@@ -2637,3 +2637,27 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   upstream registry/proof population changes materially, and bind old/new
   fingerprints plus the causal reason. Orthogonal next work must change the
   operator or proof population and score a direct key/domain/time-to-hit metric.
+
+## B-SCRATCH-REGISTRY-P8-STREAM — Complete registry does not activate the frozen P8 stream
+
+- **Evidence:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A`, runner SHA `2260bec7…`,
+  passive persistent adapter SHA `7e1a58d8…`, result SHA `12d2f4ab…`, attacker-
+  freeze SHA `0bfd7a57…`.
+- **Result:** fresh matched solvers traverse all 256 binary-reflected-Gray cells
+  at coordinates `(119,121,123,124,139,164,165,166)`, seed zero and 512
+  conflicts/cell. Both `C8` and `C8 AND G3426` return exactly `0 SAT / 0 UNSAT /
+  256 UNKNOWN`, so survivor count stays 256 and candidate/domain gain is zero.
+  Registry conditioning increases decisions by `11.44%`, propagations by
+  `15.19%` and summed native wall by `17.82%` without a terminal cell. Target
+  mask 229 survives, verifies 8/8 blocks and satisfies all registry clauses.
+- **Conclusion:** learned-clause persistence plus the mature registry changes
+  trajectory cost but does not turn this fixed P8 partition into exact recovery
+  or cell pruning at the tested horizon.
+- **Do not repeat:** conflict-cap, seed, Gray-order, coordinate, arm-order or
+  registry-clause-order sweeps; do not convert UNKNOWN work differences into
+  entropy or key evidence.
+- **Breadcrumb/reopen:** change proof population. First passively export complete
+  learned clauses that are already entirely over key variables; never obtain a
+  stronger clause by deleting internal literals. If direct export is empty,
+  move to one exact structured A518B assumption-core/key-clause distiller. The
+  P8 adapter may reopen only after such materially new proof evidence exists.

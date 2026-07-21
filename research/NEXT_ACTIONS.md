@@ -1,33 +1,44 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the terminal causal-registry unary backbone. Its
-512 polarities remain UNKNOWN at the fixed horizon, so no cap extension is
-authorized. The conditional-reopen rule instead selects the old persistent P8
-Gray-stream adapter on a materially changed upstream field: eight-block APPLE8
-with and without the complete O1C-0110 registry. Page 23 itself remains fresh
-and is not used as a live page.
+Last ranked: 2026-07-22 after the terminal registry-P8 stream. Both matched
+arms leave all `256/256` P8 cells UNKNOWN at the fixed horizon, so no cap, seed,
+order, coordinate or width rescue is authorized on that adapter. The next paid
+question changes proof population: passively export only complete CaDiCaL
+learned clauses whose every literal is already one of key variables `1..256`.
+Never strip internal literals from a mixed clause. Page 23 remains fresh and is
+not used as a live page.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Freeze and execute `SCRATCH-FULL256-REGISTRY-P8-STREAM-A`: persistent P8 Gray streams on matched `C8` and `C8 AND G3426` | State of the art exact recovery/domain | Extreme | Extreme | Moderate | Any terminal cell gives a verified key or exact `2^248`-cell removal; matched arms isolate registry compounding |
-| 2 | Build an A518B Full256 K4,4 key-clause distiller only after its exact formula artifact exists; A518B's current math record is not yet a candidate frontier | State of the art domain compression | Extreme | High | High | Tests a materially new proof population for key-only learned clauses rather than another contrast reader |
-| 3 | If P8 is also all-UNKNOWN, derive one proof-population-changing key-only clause exporter on existing APPLE8 before constructing A518B | State of the art domain compression | High | High | Moderate | Tests whether persistent learned proof memory contains any exact key-space consequence even without terminal cells |
+| 1 | Build `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A`: a passive learned-clause callback over existing APPLE8 that retains only clauses already entirely over key variables and compares `C8` with `C8 AND G3426` at one frozen matched stream | State of the art exact key-domain compression | Extreme | Extreme | Low–moderate | Any non-tautological key-only clause is an explicit exact key-space consequence; zero export kills this route immediately without tuning |
+| 2 | Specify the append-only `O1 Live Supervisor`: versioned transcript envelope, bounded O1C-0027/0028-compatible state, immutable checkpoints and hot-reader changes; cold formula/encoder/phase changes fork and replay | Enables continuous compounding rather than batch resets | High | Extreme | Low | Every later solver/result event can update one living state without conflating incompatible representations |
+| 3 | Only if direct export is empty or too weak, materialize one exact A518B Full256 K4,4 formula and its assumption-core/key-clause distiller; do not count equivalent bases as independent information | State of the art domain compression | Extreme | High | High | Tests a genuinely new structured proof population instead of a deeper cap on APPLE8 |
 
 ## Current resume
 
-The causal-registry backbone result is persisted and the P8 successor is source-
-frozen. Execute it once. Reuse coordinates
-`(119,121,123,124,139,164,165,166)`, binary-
-reflected Gray order, seed zero and 512 conflicts per cell without change. Run
-one persistent solver on immutable eight-block APPLE8 `C8` and one fresh matched
-solver on temporary `C8 AND G3426`; learned clauses may survive between the 256
-cells only within an arm. Freeze all 512 rows before historical truth access.
-UNSAT in `C8` is an unconditional cell candidate; UNSAT in `C8 AND G` is a
-conditioned-domain candidate after target survival. Both require hit-only
-checked proof before promotion. Any SAT model must verify all eight public
-blocks. Page 23 remains 245/245 certified with 267 slots, attic 3,136 unique and
-logical registry 3,426; do not consume it. The formerly ranked plain 4,096-
-conflict APPLE8 shot is removed as a same-surface cap extension.
+The registry-P8 result is persisted: both arms are exactly `0 SAT / 0 UNSAT /
+256 UNKNOWN`, result SHA `12d2f4ab…`, attacker-freeze SHA `0bfd7a57…`. Preserve
+that applicability fingerprint and do not replay it as a cap/seed/order/
+coordinate rescue. Implement the smallest passive CaDiCaL `Learner` exporter
+on existing APPLE8. Accept each learned clause atomically, canonicalize and
+retain it only if every absolute variable lies in `1..256`; mixed clauses are
+counted by width/key-literal occupancy and discarded, never projected by
+deleting internal literals. Compare fresh matched `C8` and `C8 AND G3426`
+streams, bind source/formula/transcript hashes and directly report key-only
+clause counts, widths, signed supports, deduplicated/subsumption antichain,
+first-hit work and target survival. A hit earns hit-only independent entailment
+checking before any exact-domain promotion; zero hits closes this exporter and
+moves immediately to A518B. Page 23 remains 245/245 certified with 267 slots,
+attic 3,136 unique and logical registry 3,426; do not consume it.
+
+In parallel, write the live-supervisor contract around existing bounded-state
+mechanisms rather than another model: one append-only event log and one
+checkpointed state per immutable `(formula, encoder, phase-basis)` version;
+reader weights, query operators and temperatures are hot, while a cold change
+creates an explicit fork/replay. The supervisor may train on unlimited
+self-generated ChaCha transcripts, but sealed evaluation labels never flow back
+until reveal. This infrastructure must immediately ingest the next key-clause
+stream or it is deferred; no standalone framework project.
 
 ### Conditional closure and reopen rule
 

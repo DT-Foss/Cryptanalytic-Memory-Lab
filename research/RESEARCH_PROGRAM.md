@@ -1505,6 +1505,25 @@ evidence.
   reopens the unchanged persistent P8 Gray adapter at its old coordinates,
   seed zero and 512 conflicts/cell on matched eight-block `C8` versus
   `C8 AND G3426`; it changes upstream state and cell geometry, not the horizon.
+  That call is now terminal null too: both arms are `0 SAT / 0 UNSAT / 256
+  UNKNOWN`, with zero exact cell, entropy, bit or key gain. Registry conditioning
+  spends `11.44%` more decisions, `15.19%` more propagations and `17.82%` more
+  summed native wall without activation. Do not tune this tuple. The next direct
+  question changes proof population by passively collecting only CaDiCaL learned
+  clauses already wholly over key variables, followed by hit-only entailment
+  checking. Never strip internal literals from a mixed clause. Zero export
+  early-kills directly into one structured A518B K4,4 distiller.
+
+  The architecture track is also made genuinely continuous. Existing O1C-0027/
+  O1C-0028 evidence already proves a fixed bounded state can ingest once and
+  accept hot reader/query changes without replay. Build one append-only live
+  supervisor around that contract so ChaCha training transcripts, solver events
+  and exact result receipts compound continuously. Each immutable `(formula,
+  encoder, phase basis)` owns one versioned state/checkpoint lineage; hot readout
+  weights and temperatures update in place, while cold changes explicitly fork
+  or replay the append-only ledger. This avoids false resets without mixing
+  incompatible state semantics. It must first ingest the key-clause experiment;
+  otherwise defer it rather than building infrastructure in isolation.
   Never replay Page 8 through Page 22.
 
 ## Operating contract

@@ -1,6 +1,22 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T23:42:44+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T00:14:24+02:00 (`Europe/Berlin`)
+- **Latest direct-domain result:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A` is
+  terminal `RETROSPECTIVE_NO_P8_ACTIVATION_AT_FIXED_HORIZON`. Matched fresh
+  persistent CaDiCaL processes visited all 256 Gray-ordered `2^248` cells on
+  immutable eight-block `C8` and temporary `C8 AND G3426`. Both arms return
+  `0/256` SAT, `0/256` UNSAT, `256/256` UNKNOWN and therefore zero exact cell,
+  entropy, bit or key gain. Registry conditioning raises decisions by `11.44%`,
+  propagations by `15.19%` and summed native wall by `17.82%` without a terminal
+  cell. All 512 rows were attacker-frozen before historical reveal; target mask
+  `229` survives, verifies `8/8` public blocks and satisfies all `3,426`
+  registry clauses at score `21.3303054383 > 14.6061787979`. Runtime is
+  `305.237148 s`, process peak `986,988,544 B`; result SHA is `12d2f4ab…` and
+  attacker-freeze SHA `0bfd7a57…`. This closes the exact adapter/upstream/
+  formula/seed/horizon tuple without cap, seed, order or coordinate rescue.
+  Page 23 is untouched. The next direct experiment changes proof population:
+  export exact key-only consequences from existing APPLE8 before constructing
+  the more expensive A518B K4,4 distiller.
 - **Latest conditional reopen:** `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`
   is terminal `RETROSPECTIVE_NO_BACKBONE_AT_FIXED_HORIZON`. The materially new
   O1C-0110 state contributes all 3,426 chronological score-threshold no-goods /
@@ -14,19 +30,6 @@
   SHA `23331cff…`. This closes only the exact source/registry/formula/seed/
   horizon tuple. No cap/seed/order rescue follows; a future materially changed
   upstream registry may reopen the byte-identical adapter. Page 23 is untouched.
-- **Current direct-domain call:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A` is
-  source-frozen and validated, with no scientific result yet. Runner SHA is
-  `2260bec7…`; it
-  reuses native persistent P8 SHA `7e1a58d8…` unchanged. Matched fresh solvers
-  stream all 256 Gray-ordered cells at the old coordinates, seed zero and 512
-  conflicts/cell on `C8` and `C8 AND G3426`. Every SAT model receives full 8/8
-  public verification. UNSAT cells remain pending hit-only checked proof before
-  any entropy promotion. Self-test, compile, Ruff, Pyright and one targeted
-  blocker review pass. One preceding-source invocation ended in the first base
-  arm before freeze/reveal/result because it inherited the unary runner's
-  768-MiB parent watchdog; the corrected local watcher enforces the declared
-  1.5-GiB persistent-process limit without changing science. Page 23 remains
-  untouched.
 - **Latest global score conversion:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`
   is terminal `NO_WALSH_LOCKIN_BUILD_DIRECTION`. Four complete Full256/eight-
   block BUILD targets and 131,072 O1C-0057 candidate forwards finish in
@@ -308,13 +311,16 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not tune the terminal graph, FFQ, Walsh or unary-
-  backbone fields. The complete registry still leaves every one-bit polarity
-  UNKNOWN at 2,048 conflicts. Reopen the frozen persistent P8 Gray adapter on
-  the materially changed eight-block field instead: matched `C8` and
-  `C8 AND G3426`, old coordinates/order/seed/512-conflict cell budget unchanged.
-  This tests exact multi-bit cell emptiness rather than a deeper unary solve.
-  Page 23 stays fresh and is never submitted as a live page.
+- **Immediate decision:** do not tune the terminal graph, FFQ, Walsh, unary-
+  backbone or registry-P8 fields. Registry-P8 also leaves all 512 cells UNKNOWN
+  at its fixed horizon. Change proof population instead: derive one exact
+  key-only learned-clause exporter from existing APPLE8, quantify nontrivial
+  256-variable consequences, then either stream those clauses into bounded O1/
+  Attic state or early-kill before the costlier A518B K4,4 distiller. In
+  parallel, specify a versioned 24/7 O1 supervisor whose fixed encoder/state can
+  ingest every future transcript continuously; formula/encoder changes fork or
+  replay rather than silently pretending old state is compatible. Page 23 stays
+  fresh and is never submitted as a live page.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2154,12 +2160,15 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the terminal causal-registry backbone
-[result](research/SCRATCH_FULL256_CAUSAL_REGISTRY_BACKBONE_RESULT_20260721.json)
-and [ranked actions](research/NEXT_ACTIONS.md). Execute the frozen matched
-registry-P8 successor without changing its old coordinates, Gray order, seed or
-512-conflict cell budget. Preserve the unary applicability fingerprint and do
-not seed/cap/order-sweep it. Do not touch DEVELOPMENT, siblings or fresh Page 23.
+Resume from the terminal registry-P8
+[result](research/SCRATCH_FULL256_REGISTRY_P8_STREAM_RESULT_20260721.json)
+and [ranked actions](research/NEXT_ACTIONS.md). Do not tune or replay its seed,
+cap, Gray order, coordinates or registry. Build the first exact key-only
+learned-clause export on existing APPLE8 and gate it on attacker-valid
+256-variable consequences before A518B. Keep the 24/7 O1 supervisor as the
+parallel architecture track, with hot readouts on one live state and explicit
+versioned replay/fork for cold formula, encoder or phase changes. Do not touch
+DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),
