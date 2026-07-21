@@ -18,7 +18,7 @@ import subprocess
 import threading
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterator, Mapping, Sequence
+from typing import Generator, Iterator, Mapping, Sequence, cast
 
 import numpy as np
 
@@ -568,7 +568,7 @@ def iter_native_probe_records(
     conflict_limit: int,
     seed: int,
     timeout_seconds: float,
-) -> Iterator[ProbeStreamHeader | ProbeRecord]:
+) -> Generator[ProbeStreamHeader | ProbeRecord, None, None]:
     """Yield one strict header followed by ordered probe records.
 
     Stdout is consumed one JSON object at a time; the full proof stream is never
@@ -669,7 +669,7 @@ def iter_native_probe_records(
             )
         if stderr.strip():
             raise CaDiCaLSensorError("native paired sensor emitted stderr")
-    except Exception:
+    except BaseException:
         if process.poll() is None:
             try:
                 os.killpg(process.pid, signal.SIGKILL)
@@ -811,7 +811,9 @@ class ClauseProvenanceIndex:
         if operation_id >= 0:
             operation = self.operation_metadata[operation_id]
             round_value = operation.get("round")
-            phase_index = 20 if round_value is None else int(round_value) - 1
+            phase_index = (
+                20 if round_value is None else int(cast(int, round_value)) - 1
+            )
             if not 0 <= phase_index <= 20:
                 raise CaDiCaLSensorError("semantic round is out of range")
             vector[phase_index] = 1.0
@@ -1102,9 +1104,64 @@ def summarize_probe_prefixes(
     return results
 
 
+def _close_iterator(iterator: object) -> None:
+    close = getattr(iterator, "close", None)
+    if callable(close):
+        close()
+
+
+class _PairedRecordIterator:
+    def __init__(
+        self,
+        records: Iterator[ProbeStreamHeader | ProbeRecord],
+    ) -> None:
+        self._records = records
+        self._closed = False
+
+    def __iter__(self) -> _PairedRecordIterator:
+        return self
+
+    def __next__(self) -> tuple[ProbeRecord, ProbeRecord]:
+        if self._closed:
+            raise StopIteration
+        try:
+            zero = next(self._records)
+        except StopIteration:
+            self._closed = True
+            raise
+        except BaseException:
+            self.close()
+            raise
+        try:
+            one = next(self._records)
+        except StopIteration as exc:
+            self._closed = True
+            raise CaDiCaLSensorError("native probe stream ends mid-pair") from exc
+        except BaseException:
+            self.close()
+            raise
+        if not isinstance(zero, ProbeRecord) or not isinstance(one, ProbeRecord):
+            self.close()
+            raise CaDiCaLSensorError("native stream contains an extra header")
+        if (
+            zero.bit_index != one.bit_index
+            or zero.assumed_value != 0
+            or one.assumed_value != 1
+        ):
+            self.close()
+            raise CaDiCaLSensorError("native paired probe order differs")
+        return zero, one
+
+    def close(self) -> None:
+        if self._closed:
+            return
+        self._closed = True
+        _close_iterator(self._records)
+
+
 def paired_records(
     records: Iterator[ProbeStreamHeader | ProbeRecord],
-) -> tuple[ProbeStreamHeader, Iterator[tuple[ProbeRecord, ProbeRecord]]]:
+) -> tuple[ProbeStreamHeader, _PairedRecordIterator]:
     """Split a strict native stream into its header and ordered bit pairs."""
 
     try:
@@ -1112,29 +1169,9 @@ def paired_records(
     except StopIteration as exc:
         raise CaDiCaLSensorError("native probe stream is empty") from exc
     if not isinstance(first, ProbeStreamHeader):
+        _close_iterator(records)
         raise CaDiCaLSensorError("native probe stream does not start with a header")
-
-    def iterator() -> Iterator[tuple[ProbeRecord, ProbeRecord]]:
-        while True:
-            try:
-                zero = next(records)
-            except StopIteration:
-                return
-            try:
-                one = next(records)
-            except StopIteration as exc:
-                raise CaDiCaLSensorError("native probe stream ends mid-pair") from exc
-            if not isinstance(zero, ProbeRecord) or not isinstance(one, ProbeRecord):
-                raise CaDiCaLSensorError("native stream contains an extra header")
-            if (
-                zero.bit_index != one.bit_index
-                or zero.assumed_value != 0
-                or one.assumed_value != 1
-            ):
-                raise CaDiCaLSensorError("native paired probe order differs")
-            yield zero, one
-
-    return first, iterator()
+    return first, _PairedRecordIterator(records)
 
 
 def pair_commitment(zero: ProbeRecord, one: ProbeRecord) -> str:
