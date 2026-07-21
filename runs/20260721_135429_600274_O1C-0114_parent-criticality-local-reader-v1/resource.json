@@ -1,0 +1,1 @@
+{"attempt_id":"O1C-0114","budget_peak_rss_bytes":536870912,"budget_wall_seconds":30,"compliant":true,"cpu_seconds":0.039890999999999996,"fresh_targets":0,"gpu_calls":0,"mps_calls":0,"page_burns":0,"peak_rss_bytes":42205184,"schema":"o1-256-o1c114-parent-criticality-local-reader-resource-v1","solver_calls":0,"wall_seconds":0.041254542011301965}
