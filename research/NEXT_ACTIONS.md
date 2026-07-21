@@ -1,32 +1,85 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the fixed public-path CountSketch/readout and the
-independent twelve-cube Apple W8 panel both returned null, without consuming
-DEVELOPMENT, fresh targets or Page 23.
+Last ranked: 2026-07-21 after the orthogonal carry-Möbius panel also returned
+null, without consuming DEVELOPMENT, fresh targets or Page 23. The queue now
+moves from representation scores to an explicit public byte-rank metric while
+all 256 target bits remain unknown.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Execute `SCRATCH-APPLE-CARRY-MOBIUS-A`: `F11-F10-F01+F00` over 128 fixed disjoint adjacent pairs × four public-SHAKE backgrounds × four BUILD targets, using exact forward carry traces only | State of the art joint evidence | Extreme | High | Moderate | Tests interaction rather than unary direction on 8,192 traced blocks while diversifying completely away from solver/proof/no-good sensors |
-| 2 | Freeze pair selection before labels and retain only endpoint rotation, legal corner destruction and target-LOO identity as equal-work controls; no pair, horizon, width or reader sweep | State of the art mechanism | High | High | Low | Distinguishes a real joint relation from endpoint identity, additive unary leakage and selection artifacts in one run |
-| 3 | If Möbius is null, close that exact sensor and move to a separately specified candidate-manifold/rank experiment; do not return to RUP bins, H16 horizons or W8 cube tuning | State of the art search evidence | High | Medium | Moderate | Enforces substrate diversification instead of increasing cheap-kill cadence inside one null cluster |
-| 4 | Only after a directed BUILD effect beats identity and every matched control, allocate formal O1C promotion and test the unchanged operator on DEVELOPMENT then one fresh target | State of the art recovery | Extreme | High | Moderate | Separates discovery throughput from prospective evidence without weakening positive claims |
-| 5 | After transfer, compose proposals with exact verification and the existing residual-recovery backend; keep Page 23 fresh until such a promoted operator exists | State of the art recovery | Extreme | Extreme | Moderate | Converts portable joint information into rank, residual-width, time-to-hit or exact-recovery gain |
+| 1 | Implement and execute `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`: 32 byte coordinates × 256 values × four public-SHAKE complement fills × four BUILD targets = 131,072 exact attacker-computable Full20 blocks | State of the art byte ranking | Extreme | High | Moderate | Directly asks whether public residual geometry compresses true-byte rank while all 256 target bits remain unknown |
+| 2 | Freeze one 36-dimensional field before labels: six exact binary-mask geometry statistics plus zlib9/bz2-9/lzma6 byte lengths for each of four fills; standardize and form truth-byte prototypes on the three training targets only | State of the art mechanism | High | High | Low | Makes the candidate-manifold proposal executable without redundant fixed-zero length deltas or pretending known-state F8/aggregate CASI is already a key ranker |
+| 3 | Rank the held-out true byte under fixed mean-squared prototype distance and compare equal-work raw-output Hamming, coordinate-rotated prototypes, target-deranged output and SHAKE public order; no feature, codec, fill, distance or regularization sweep | State of the art search evidence | Extreme | High | Low | Separates key-specific byte rank compression from universal output/candidate geometry in one run |
+| 4 | If null, close exactly this manifold and switch substrate again; if fold-consistent rank compression beats every control, promote the unchanged operator to O1C and one prospective DEVELOPMENT target | State of the art recovery | Extreme | Extreme | Moderate | Prevents both same-family polishing and premature rejection of a real sub-256 frontier gain |
+| 5 | After transfer, compose ranked byte proposals with the existing exact verifier/residual backend and measure effective domain or equal-work time-to-hit; keep Page 23 fresh until such a promoted operator exists | State of the art recovery | Extreme | Extreme | Moderate | Converts portable byte information into a joint-search or exact-recovery gain |
 
 ## Current resume
 
-Resume after two decisive nulls. `SCRATCH-RUP-PUBLIC-PATH-A` returns primary
-NLL `0.686509045` versus identity `0.685181238`, `0/4` positive-gain folds and
-negative mean margins against both destroyed order and +1 coordinate rotation.
+Resume after three decisive orthogonal nulls. `SCRATCH-RUP-PUBLIC-PATH-A`
+returns primary NLL `0.686509045` versus identity `0.685181238`, `0/4`
+positive-gain folds and negative mean margins against both destroyed order and
++1 coordinate rotation.
 This retires that fixed public-path compression/readout, not every conceivable
 unary path representation. `SCRATCH-APPLE-W8-CUBE-PRUNER-A` then
 retains `4/4` truth cubes but prunes neither the `4` one-bit-corrupted teacher
-cubes nor the `4` attacker-valid public cubes. That is no signal on this exact
-twelve-cube panel, not an exhaustive W8 impossibility claim. Implement exactly
-one direct four-corner degree-2 screen on exact forward carry traces; do not
-reconstruct it from unary cache or open a parameter garden. Page 23 remains
-245/245 certified with 267 slots, attic 3,136 unique and logical registry 3,426;
-do not consume it unless an unchanged promoted operator first beats every
-BUILD-LOO control.
+cubes nor the `4` attacker-valid public cubes. `SCRATCH-APPLE-CARRY-MOBIUS-A`
+then gains only `0.000785436` nat/relation at `259/512`, loses to common mode by
+`0.001407565` mean NLL and is only `0.000011027` ahead of target derangement.
+Close all three exact sensors without tuning. Implement the frozen public byte
+manifold above and make held-out true-byte rank—not another representation
+score—the outcome. Page 23 remains 245/245 certified with 267 slots, attic
+3,136 unique and logical registry 3,426; do not consume it unless an unchanged
+promoted operator first beats every BUILD-LOO control.
+
+### Frozen byte-manifold contract
+
+- Let `D` be the exact ASCII bytes `SCRATCH-PUBLIC-BYTE-MANIFOLD-A-V1`, let
+  `P = canonical_json_bytes(public_view.describe())`, and let `LE16` encode one
+  unsigned integer in two little-endian bytes. For target `t`, byte coordinate
+  `j` and fill `r`, the 32-byte public complement is
+  `SHAKE256(D || NUL || "FILL" || NUL || P || LE16(j) || LE16(r), 32 bytes)`;
+  candidate value `v` replaces byte `j`. Evaluate exactly
+  the target's first RFC-8439 counter/nonce block at 20 rounds and XOR its 64
+  output bytes with the target's public output block. No target key byte enters
+  candidate generation.
+- Unpack that 512-bit residual mask little-bit-first. For its one positions
+  numbered `1..512`, record population mean and population standard deviation;
+  for successive one-position gaps, record their population mean and standard
+  deviation. Empty populations map to zero. Add the number of zero-to-one runs
+  after a virtual leading zero and lag-1 autocorrelation of the centered Boolean
+  mask, using the full centered sum of squares as denominator and zero when that
+  denominator is zero. These are the six geometry fields.
+- Add exactly three lengths of the raw 64 residual bytes: `zlib.compress(level=9)`,
+  `bz2.compress(compresslevel=9)` and `lzma.compress(preset=6)`. Concatenating
+  the nine fields for fills `r=0..3` gives the fixed 36D row. Fixed-zero deltas
+  are omitted because at constant input length they are affine duplicates.
+- For outer target fold `t` and coordinate `j`, compute population mean/SD from
+  all `3*256` rows of the other three targets at coordinate `j`; zero-variance
+  columns map to zero. Keep the three standardized correct-byte training rows
+  as separate prototypes. Candidate score is mean squared Euclidean distance
+  to all three prototypes, lower better; no fitted weight or regularization
+  exists.
+- Coordinate rotation scores normalized coordinate-`j` candidates against the
+  separately normalized truth prototypes of `(j+1) mod 32`. Target derangement
+  keeps candidate keys, counter and nonce fixed but replaces the residual XOR
+  block by public output block `(t+1) mod 4`. Raw Hamming is the mean residual
+  popcount over four fills.
+- The sole public tie/order key is the lexicographic pair
+  `(SHAKE256(D || NUL || "ORDER" || NUL || P || LE16(j) || LE16(v), 32 bytes),
+  v)`. It breaks every score tie and alone defines the
+  public-order control. All primary/control feature arrays and hashes freeze
+  before BUILD truth bytes are materialized.
+
+The predeclared primary score is mean `log2(256 / true_rank)` over the 128
+held-out target-byte questions. Strong promotion requires at least `0.25`
+bit/byte gain over the exact public order, positive gain on all four outer
+target folds, and at least `0.10` bit/byte mean margin plus `3/4` fold wins over
+each matched control. A breadcrumb requires positive mean gain, positive mean
+margin over every control and at least `3/4` positive folds. Anything weaker is
+terminal null; there is no post-result threshold, feature or distance change.
+Even a strong result is only transferable byte-rank evidence. A Full-256 domain
+or recovery claim requires a separately frozen composition that improves joint
+search under equal work.
 
 ## Scratch-to-promotion rule
 

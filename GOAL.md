@@ -127,6 +127,11 @@ and breadcrumb, not a fake SOTA claim and not a worthless null.
   document count. Reuse an existing exact sensor/evaluator whenever possible;
   build infrastructure only when a concrete experiment cannot be expressed
   correctly without it.
+- Enforce substrate diversity as a scientific gate. Two consecutive nulls in
+  one super-substrate force the next scratch onto a different information
+  source, and at least every second discovery question must directly measure
+  key/byte/joint-candidate rank, effective domain or equal-work time-to-hit.
+  Faster representation-only nulls do not satisfy that quota.
 
 ## Current boundary
 
@@ -149,14 +154,26 @@ peak RSS. This establishes no prune signal on the tested twelve supplied cubes
 under the fixed depth-30-plus-switch schedule; it does not quantify every W8
 cube constructor, corruption location or carry mechanism.
 
-The next reversible question is `SCRATCH-APPLE-CARRY-MOBIUS-A`: one true
-four-corner degree-2 screen `F11-F10-F01+F00` over 128 fixed disjoint adjacent
-within-word key pairs and four public-SHAKE backgrounds per target. Its response
-is a fixed CountSketch of exact forward ChaCha carry-out bits from 8,192 traced
-blocks—no solver telemetry, RUP ancestry, no-goods or target trace. It gets
-matched degree-1/common-mode, pair-rotation, target-derangement and output-defect
-controls; a null closes that exact sensor without a pair, background, bucket or
-reader sweep. Page 23 remains fresh and unburned.
+The orthogonal `SCRATCH-APPLE-CARRY-MOBIUS-A` question is now closed. Its exact
+four-corner response over 128 adjacent pairs, four public-SHAKE backgrounds and
+four BUILD targets gains `0.000785436` nat/relation and scores `259/512`, but
+common mode is better by `0.001407565` mean NLL and target derangement is only
+`0.000011027` behind. The fixed carry CountSketch/pair panel therefore does not
+promote; no pair, background, bucket or reader sweep follows.
+
+The next reversible question is `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`, a byte-local
+candidate-rank diagnostic rather than another internal reader. For each of 32
+key-byte coordinates it enumerates all 256 values inside four public-SHAKE
+complement fills on four BUILD targets: 131,072 attacker-computable full-round
+candidate blocks, with no truth-seeded complement and all 256 target bits
+unknown. A frozen 36-dimensional residual-mask geometry/stdlib-codec field is
+fit target-left-out and ranks the true byte `1..256`. Raw output Hamming,
+coordinate-rotated prototypes, target-deranged output and one exactly specified
+SHAKE public order are fixed controls. This can establish transferable byte-rank
+signal only; it licenses no Full-256 candidate-rank, entropy, domain or recovery
+claim until a separately frozen joint composition beats equal-work search. A
+null closes this exact field without feature, codec, fill or distance tuning.
+Page 23 remains fresh and unburned.
 
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP

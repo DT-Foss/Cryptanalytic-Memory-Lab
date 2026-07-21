@@ -1,11 +1,23 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T17:43:19+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T18:37:13+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
+- **Latest orthogonal inversion scratch:** `SCRATCH-APPLE-CARRY-MOBIUS-A`
+  executes exactly 8,192 attacker-computable RFC 8439 block traces over all 128
+  fixed disjoint adjacent key-bit pairs, four public-SHAKE complements and four
+  BUILD targets. The degree-2 carry response gains only `0.000785436`
+  nat/relation over the training-prior baseline and scores `259/512`; it loses
+  to common-mode by `0.001407565` mean NLL and is separated from target
+  derangement by only `0.000011027`. Classification is
+  `NO_CARRY_MOBIUS_PAIR_SIGNAL` in `3.101103 s` at `63,225,856 B` peak RSS.
+  This closes the exact 256-bucket carry-Mobius sensor, pair panel, backgrounds
+  and ridge reader without a sweep. It does not close all forward ARX
+  interactions. Zero solver/proof/no-good inputs, target traces, DEVELOPMENT,
+  fresh targets or Pages were used.
 - **Latest inversion scratch:** `SCRATCH-RUP-PUBLIC-PATH-A` is the fixed exact-
   path unary discriminator selected after the coarse router. Exact public
   output `(lane, bit, value)` anchors and
@@ -19,7 +31,7 @@
   `144.080895 s` at `163,102,720 B`; this fixed 256-bucket public-path sensor
   and ridge reader are retired without a rescue sweep. This is not a theorem
   over every possible unary path representation.
-- **Latest independent substrate screen:** `SCRATCH-APPLE-W8-CUBE-PRUNER-A`
+- **Previous independent substrate screen:** `SCRATCH-APPLE-W8-CUBE-PRUNER-A`
   runs twelve exact supplied-cube checks over four BUILD targets. All four
   truth-containing cubes survive, but `0/4` one-bit-corrupted teacher cubes and
   `0/4` public-output-hash cubes are pruned; all forward/reverse conflict
@@ -53,6 +65,10 @@
   Null scratches receive one compact machine-readable breadcrumb, not a full
   publication lifecycle. Irreversible Page burns, secret-label reveals and
   provenance-changing operations retain the existing fail-closed preflight.
+  Two consecutive nulls sharing one super-substrate trigger a mandatory
+  substrate change; at least every second discovery question must move a key,
+  byte, joint-candidate, domain or time-to-hit metric directly rather than only
+  refining an internal representation.
 - **Latest inversion decision:** O1C-0115 is terminal
   `RETROSPECTIVE_BOUNDARY_NO_LOCAL_DIRECTION`. Across 40 deterministic wrong
   256-bit bases and all 10,280 distinct base/neighbor candidates, the exact
@@ -195,15 +211,21 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not formalize, tune or repeat either latest null.
-  The next scratch is `SCRATCH-APPLE-CARRY-MOBIUS-A`: 128 fixed disjoint
-  within-word adjacent pairs, four public-SHAKE backgrounds, all
-  `00/01/10/11` corners and exact forward carry traces only—8,192 block traces,
-  no CNF/solver/proof/no-good input. It must preserve matched work and beat
-  degree-1/common-mode, pair-rotation, target-derangement and output-defect
-  controls on BUILD-LOO parity information. Only a directed effect enters
-  DEVELOPMENT/fresh testing and later exact completion. Page 23 stays fresh;
-  never replay Page 22 during discovery.
+- **Immediate decision:** do not formalize, tune or repeat any of the three
+  latest nulls. The next scratch is `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`: for every
+  one of 32 key-byte coordinates, enumerate all 256 byte values inside four
+  public-SHAKE complement fills on each of four BUILD targets—131,072 exact
+  full-round candidate blocks with all 256 target bits unknown. Freeze the
+  exact 36D residual-mask geometry/stdlib-codec field specified in
+  `research/NEXT_ACTIONS.md` before labels, then measure the
+  true-byte rank under target-LOO prototype distance. Raw output Hamming,
+  coordinate-rotated prototypes, target-deranged output and deterministic
+  public ordering are mandatory controls. Only fold-consistent rank compression
+  that beats every control can enter DEVELOPMENT or the residual backend. This
+  is a defined candidate-manifold adapter, not a claim that aggregate CASI or
+  known-key F8 already ranks keys. It is byte-local and licenses no Full-256
+  candidate-rank, domain or recovery claim before a separate equal-work joint
+  composition. Page 23 stays fresh; never replay Page 22 during discovery.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first

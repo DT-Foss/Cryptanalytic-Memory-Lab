@@ -816,10 +816,13 @@ The orthogonal `SCRATCH-APPLE-W8-CUBE-PRUNER-A` supplied-cube test also returns
 zero exact conflicts: `4/4` truth cubes survive as required, but neither four
 one-bit-corrupted teacher cubes nor four public-output-derived cubes are pruned.
 This is a null for the exact twelve-cube panel under the fixed schedule, not an
-exhaustive claim over W8 constructors. The next BUILD-only question changes
-interaction degree and sensor semantics together: `SCRATCH-APPLE-CARRY-MOBIUS-A`
-executes 8,192 exact forward ChaCha traces across 128 fixed disjoint adjacent
-pairs and four public-derived backgrounds, with no solver/proof/no-good sensor.
+exhaustive claim over W8 constructors. `SCRATCH-APPLE-CARRY-MOBIUS-A` then
+changes interaction degree and sensor semantics together and executes 8,192
+exact forward ChaCha traces across 128 fixed disjoint adjacent pairs and four
+public-derived backgrounds, with no solver/proof/no-good sensor. Primary scores
+`259/512` and gains `0.000785436` nat/relation but loses to common mode by
+`0.001407565` mean NLL, so that fixed sensor closes. The next BUILD-only question
+moves directly to held-out true-byte rank in `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`.
 Page 23 remains unburned.
 
 The score threshold `14.606178797892962` and every UB use the same score units
@@ -1450,9 +1453,19 @@ evidence.
   signed-pivot, coarse-router and fixed 256-bucket exact public-path readers.
   The independent Apple W8 supplied-cube screen returns zero conflicts
   on its twelve-cube panel, including its one-bit-corrupted teacher controls.
-  The next recovery bridge is a direct
-  four-corner degree-2 Möbius screen on a non-RUP ChaCha-causal pair substrate;
-  the continuation engine remains available and Page 23 stays fresh.
+  `SCRATCH-APPLE-CARRY-MOBIUS-A` then tests the direct four-corner degree-2
+  response on 8,192 exact forward-carry traces: primary gains only
+  `0.000785436` nat/relation at `259/512`, loses to common mode by
+  `0.001407565` mean NLL and is separated from target derangement by only
+  `0.000011027`. That exact carry sensor closes without tuning. The next bridge
+  is `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`, an attacker-valid 131,072-block screen
+  that ranks every held-out true byte among all 256 values using the exact
+  frozen 36D residual-mask geometry/stdlib-codec field in `NEXT_ACTIONS.md` and
+  matched public controls. This is a byte-local candidate-rank test, not a
+  Full-256 candidate rank or a claim that known-state F8/aggregate CASI already
+  performs key recovery. Joint domain reduction requires a separately frozen
+  equal-work composition. The continuation engine remains available and Page 23
+  stays fresh.
   Never replay Page 8 through Page 22.
 
 ## Operating contract
