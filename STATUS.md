@@ -1,15 +1,19 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T23:21:56+02:00 (`Europe/Berlin`)
-- **Current conditional reopen:** `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`
-  is source-frozen and validated, not yet executed. It applies the unchanged
-  512-polarity Full256 backbone question to the materially changed O1C-0110
-  upstream state: 3,426 chronological score-threshold no-goods / 9,687,641
-  literals appended only to a temporary immutable-APPLE8 copy. The fixed call
-  uses seed zero and 2,048 conflicts per fresh COW child. Python source SHA is
-  `36f5e921…`; native source SHA is `5c85b772…`. Any UNSAT polarity remains a
-  retrospective conditioned-bit candidate until a hit-only checked proof;
-  any SAT key must verify all eight public blocks. Page 23 remains untouched.
+- **Last updated:** 2026-07-21T23:42:44+02:00 (`Europe/Berlin`)
+- **Latest conditional reopen:** `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`
+  is terminal `RETROSPECTIVE_NO_BACKBONE_AT_FIXED_HORIZON`. The materially new
+  O1C-0110 state contributes all 3,426 chronological score-threshold no-goods /
+  9,687,641 literals to temporary APPLE8, but all 512 fresh key-polarity probes
+  remain UNKNOWN at the fixed 2,048-conflict horizon: zero SAT, zero UNSAT,
+  zero conditioned-bit candidates, zero promoted bits and zero keys. The late
+  target survives exactly at score `21.3303054383 > 14.6061787979`, satisfies
+  `3,426/3,426` registry clauses and publicly verifies `8/8` blocks. Runtime is
+  `929.006164 s`; process peak is `975,208,448 B`, conservative native
+  parent+child peak `707,952,640 B`. Result SHA is `dc290a01…`, attacker-freeze
+  SHA `23331cff…`. This closes only the exact source/registry/formula/seed/
+  horizon tuple. No cap/seed/order rescue follows; a future materially changed
+  upstream registry may reopen the byte-identical adapter. Page 23 is untouched.
 - **Latest global score conversion:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`
   is terminal `NO_WALSH_LOCKIN_BUILD_DIRECTION`. Four complete Full256/eight-
   block BUILD targets and 131,072 O1C-0057 candidate forwards finish in
@@ -291,13 +295,12 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not tune the terminal graph, FFQ or Walsh fields.
-  The global Walsh screen shows that O1C-0057's supplied-candidate rank does not
-  become a primary-specific degree-one key field under the frozen affine probe.
-  Reopen the old exact-backbone question on the materially changed O1C-0110
-  upstream state: APPLE8 plus all 3,426 certified score-threshold no-goods, both
-  polarities of every key bit, one fixed horizon and direct UNSAT-bit/SAT-key
-  output. This is the first operational use of the conditional-reopen rule.
+- **Immediate decision:** do not tune the terminal graph, FFQ, Walsh or unary-
+  backbone fields. The complete registry still leaves every one-bit polarity
+  UNKNOWN at 2,048 conflicts. Reopen the frozen persistent P8 Gray adapter on
+  the materially changed eight-block field instead: matched `C8` and
+  `C8 AND G3426`, old coordinates/order/seed/512-conflict cell budget unchanged.
+  This tests exact multi-bit cell emptiness rather than a deeper unary solve.
   Page 23 stays fresh and is never submitted as a live page.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
@@ -2138,11 +2141,12 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the frozen causal-registry backbone
-[contract](research/NEXT_ACTIONS.md) and execute its source exactly once at
-`research/SCRATCH_FULL256_CAUSAL_REGISTRY_BACKBONE_RESULT_20260721.json`.
-Do not alter its source, seed, 2,048-conflict horizon or formula; do not sweep
-Walsh/FFQ/graph or touch DEVELOPMENT, siblings or fresh Page 23.
+Resume from the terminal causal-registry backbone
+[result](research/SCRATCH_FULL256_CAUSAL_REGISTRY_BACKBONE_RESULT_20260721.json)
+and [ranked actions](research/NEXT_ACTIONS.md). Freeze then execute the matched
+registry-P8 successor without changing its old coordinates, Gray order, seed or
+512-conflict cell budget. Preserve the unary applicability fingerprint and do
+not seed/cap/order-sweep it. Do not touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

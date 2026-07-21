@@ -2615,3 +2615,25 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   may reopen only after a semantically new upstream branch/proof population has
   its own positive fingerprint; a different seed or larger probe panel is not
   a changed state.
+
+## B-SCRATCH-CAUSAL-REGISTRY-BACKBONE — Complete registry does not activate unary polarities at 2,048 conflicts
+
+- **Evidence:** `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`, Python source SHA
+  `36f5e921…`, native source SHA `5c85b772…`, result SHA `dc290a01…`, attacker-
+  freeze SHA `23331cff…`.
+- **Result:** all 512 fresh COW probes over both polarities of all 256 key bits
+  return UNKNOWN at the fixed seed-zero / 2,048-conflict horizon. There are
+  zero SAT models, zero UNSAT polarities, zero conditioned-bit candidates,
+  zero promoted entropy and zero keys. The late target remains SAT, verifies
+  all eight public blocks, scores `21.3303054383 >= 14.6061787979` and directly
+  satisfies all 3,426 registry clauses.
+- **Conclusion:** the complete O1C-0110 no-good registry is a valid materially
+  changed upstream state, but appending it as passive formula knowledge does
+  not by itself make a unary key polarity terminal at this horizon.
+- **Do not repeat:** seed, polarity order, conflict cap, fork schedule or clause
+  ordering sweeps on the same registry/formula tuple; do not mislabel UNKNOWN
+  trajectory differences as domain reduction.
+- **Breadcrumb/reopen:** keep the adapter byte-identical. Reopen only after the
+  upstream registry/proof population changes materially, and bind old/new
+  fingerprints plus the causal reason. Orthogonal next work must change the
+  operator or proof population and score a direct key/domain/time-to-hit metric.

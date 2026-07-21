@@ -1,32 +1,32 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the terminal global Walsh screen. The conditional
-reopen rule now selects a direct exact-domain experiment: rerun a historical
-Full256 backbone question only after replacing its old upstream state by the
-complete O1C-0110 causal registry. The new formula is the unchanged APPLE8
-public relation conditioned by all 3,426 score-threshold no-goods accumulated
-through Page 22 and type-safe closure. Page 23 itself remains fresh and is not
-used as a live page.
+Last ranked: 2026-07-21 after the terminal causal-registry unary backbone. Its
+512 polarities remain UNKNOWN at the fixed horizon, so no cap extension is
+authorized. The conditional-reopen rule instead selects the old persistent P8
+Gray-stream adapter on a materially changed upstream field: eight-block APPLE8
+with and without the complete O1C-0110 registry. Page 23 itself remains fresh
+and is not used as a live page.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Freeze and execute `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`: test both polarities of all 256 key bits in APPLE8 plus the exact 3,426-clause registry | State of the art exact recovery/domain | Extreme | Extreme | Moderate | Every UNSAT polarity is one exact conditioned-domain bit; SAT can return a publicly verified full key |
-| 2 | If all 512 backbone probes remain UNKNOWN, freeze one plain matched APPLE8-vs-baseline time-to-key shot at 4,096 conflicts; do not reinterpret it as O1C-0057 attribution | State of the art recovery | High | Extreme | Low | Tests whether APPLE8's earlier six exact prunes compound into an actual key without the score callback |
-| 3 | Build an A518B Full256 K4,4 key-clause distiller only after its exact formula artifact exists; A518B's current math record is not yet a candidate frontier | State of the art domain compression | Extreme | High | High | Tests a materially new proof population for key-only learned clauses rather than another contrast reader |
+| 1 | Freeze and execute `SCRATCH-FULL256-REGISTRY-P8-STREAM-A`: persistent P8 Gray streams on matched `C8` and `C8 AND G3426` | State of the art exact recovery/domain | Extreme | Extreme | Moderate | Any terminal cell gives a verified key or exact `2^248`-cell removal; matched arms isolate registry compounding |
+| 2 | Build an A518B Full256 K4,4 key-clause distiller only after its exact formula artifact exists; A518B's current math record is not yet a candidate frontier | State of the art domain compression | Extreme | High | High | Tests a materially new proof population for key-only learned clauses rather than another contrast reader |
+| 3 | If P8 is also all-UNKNOWN, derive one proof-population-changing key-only clause exporter on existing APPLE8 before constructing A518B | State of the art domain compression | High | High | Moderate | Tests whether persistent learned proof memory contains any exact key-space consequence even without terminal cells |
 
 ## Current resume
 
-The causal-registry backbone source is frozen and locally validated. Execute it
-once at the canonical output path. Rebuild the logical registry read-only from
-O1C-0110, append it only to a temporary copy of the immutable APPLE8 CNF, and
-verify the exact 3,426-clause / 9,687,641-literal inventory and input identity
-before any solve. Probe all 512 key-polarity assumptions at the fixed 2,048-
-conflict horizon and seed zero. Freeze statuses and any model candidates before
-the consumed target's truth/survival diagnostic. The direct domain is
-explicitly `APPLE8 relation AND O1C-0057 score >= tau`; it is not the
-unconditional ChaCha keyspace unless post-freeze target survival is
-independently confirmed. Page 23 remains 245/245 certified with 267 slots,
-attic 3,136 unique and logical registry 3,426; do not consume it.
+Persist the completed causal-registry backbone result, then freeze the P8
+successor. Reuse coordinates `(119,121,123,124,139,164,165,166)`, binary-
+reflected Gray order, seed zero and 512 conflicts per cell without change. Run
+one persistent solver on immutable eight-block APPLE8 `C8` and one fresh matched
+solver on temporary `C8 AND G3426`; learned clauses may survive between the 256
+cells only within an arm. Freeze all 512 rows before historical truth access.
+UNSAT in `C8` is an unconditional cell candidate; UNSAT in `C8 AND G` is a
+conditioned-domain candidate after target survival. Both require hit-only
+checked proof before promotion. Any SAT model must verify all eight public
+blocks. Page 23 remains 245/245 certified with 267 slots, attic 3,136 unique and
+logical registry 3,426; do not consume it. The formerly ranked plain 4,096-
+conflict APPLE8 shot is removed as a same-surface cap extension.
 
 ### Conditional closure and reopen rule
 
