@@ -1,6 +1,15 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T22:43:00+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T23:21:56+02:00 (`Europe/Berlin`)
+- **Current conditional reopen:** `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`
+  is source-frozen and validated, not yet executed. It applies the unchanged
+  512-polarity Full256 backbone question to the materially changed O1C-0110
+  upstream state: 3,426 chronological score-threshold no-goods / 9,687,641
+  literals appended only to a temporary immutable-APPLE8 copy. The fixed call
+  uses seed zero and 2,048 conflicts per fresh COW child. Python source SHA is
+  `36f5e921…`; native source SHA is `5c85b772…`. Any UNSAT polarity remains a
+  retrospective conditioned-bit candidate until a hit-only checked proof;
+  any SAT key must verify all eight public blocks. Page 23 remains untouched.
 - **Latest global score conversion:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`
   is terminal `NO_WALSH_LOCKIN_BUILD_DIRECTION`. Four complete Full256/eight-
   block BUILD targets and 131,072 O1C-0057 candidate forwards finish in
@@ -2129,10 +2138,10 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the terminal global Walsh
-[result](research/SCRATCH_PARENT_CRITICALITY_WALSH_LOCKIN_RESULT_20260721.json)
-and [ranked actions](research/NEXT_ACTIONS.md). Freeze the direct O1C-0110
-causal-registry backbone source, then execute it once. Do not sweep
+Resume from the frozen causal-registry backbone
+[contract](research/NEXT_ACTIONS.md) and execute its source exactly once at
+`research/SCRATCH_FULL256_CAUSAL_REGISTRY_BACKBONE_RESULT_20260721.json`.
+Do not alter its source, seed, 2,048-conflict horizon or formula; do not sweep
 Walsh/FFQ/graph or touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative

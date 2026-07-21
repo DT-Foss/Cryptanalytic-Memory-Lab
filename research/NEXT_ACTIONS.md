@@ -16,14 +16,15 @@ used as a live page.
 
 ## Current resume
 
-Persist the terminal Walsh result before freezing the backbone source. Rebuild
-the logical registry read-only from O1C-0110, append it only to a temporary copy
-of the immutable APPLE8 CNF, and verify the exact 3,426-clause / 9,687,641-
-literal inventory and input identity before any solve. Probe all 512
-key-polarity assumptions at one fixed conflict horizon. Freeze statuses and any
-model candidates before the consumed target's truth/survival diagnostic. The
-direct domain is explicitly `APPLE8 relation AND O1C-0057 score >= tau`; it is
-not the unconditional ChaCha keyspace unless post-freeze target survival is
+The causal-registry backbone source is frozen and locally validated. Execute it
+once at the canonical output path. Rebuild the logical registry read-only from
+O1C-0110, append it only to a temporary copy of the immutable APPLE8 CNF, and
+verify the exact 3,426-clause / 9,687,641-literal inventory and input identity
+before any solve. Probe all 512 key-polarity assumptions at the fixed 2,048-
+conflict horizon and seed zero. Freeze statuses and any model candidates before
+the consumed target's truth/survival diagnostic. The direct domain is
+explicitly `APPLE8 relation AND O1C-0057 score >= tau`; it is not the
+unconditional ChaCha keyspace unless post-freeze target survival is
 independently confirmed. Page 23 remains 245/245 certified with 267 slots,
 attic 3,136 unique and logical registry 3,426; do not consume it.
 
@@ -44,6 +45,73 @@ attic 3,136 unique and logical registry 3,426; do not consume it.
   causal reason the outcome can differ and the direct key/domain metric. This
   rule preserves breadcrumbs without turning every historical null into an
   evergreen rerun queue.
+
+<!-- CAUSAL-REGISTRY-BACKBONE-CONTRACT-BEGIN -->
+### Frozen causal-registry Full256 backbone contract
+
+- The sole Python science source is
+  `scratch/full256_causal_registry_backbone_screen.py`, SHA-256
+  `36f5e921c080017d8cf1fae919c3c602fe949d455b354f74f62d0fd41c712aee`.
+  Its sole native source is
+  `scratch/cadical_full256_causal_registry_backbone.cpp`, SHA-256
+  `5c85b77296c286279cf0bdff882a94097cd3bf4f7fd16ffc89d9efd3e215ce09`.
+  Run once with `--output` set to
+  `research/SCRATCH_FULL256_CAUSAL_REGISTRY_BACKBONE_RESULT_20260721.json`.
+  `--self-test` is lifecycle-only and reads neither science artifacts nor the
+  historical reveal. No source, seed, horizon, polarity order or formula may
+  change between freeze and publication.
+- The immutable public APPLE8 base has 257,024 variables, 1,518,472 clauses and
+  SHA `e1fc0ac93724004291c960ea06e5584c598853b9ea8370552be09f29e73e2432`.
+  The potential SHA is
+  `8c6101b49c7050caf895bd9c496c05bcea9f43a2b27f378d7306be38b00d5390`,
+  grouping SHA
+  `3da85bae132d829252a68f0e3fd99220ea7d1ef365042806af810ff02f75f636`,
+  semantic-map SHA
+  `7f7438a6277086787ff2cf9b6d7468367b4edd82a65b9cfc4f9249f7ecda3318`
+  and bound-rule SHA
+  `0683778d9c5a447f415f5de962e2f92f76263d96187339e1af5e4a7495da48d2`.
+  The 2,981 observed variables have SHA
+  `86b80faf204a81015a16e14ce695f3becdb6b06967b5a987c1537d03711e9fc5`.
+  Threshold is exactly `14.606178797892962`, binary64 little-endian
+  `2ef540115d362d40`.
+- Reconstruct O1C-0110's complete chronological logical registry read-only:
+  exactly 3,426 clauses, 9,687,641 literals and 38,764,459 serialized bytes,
+  registry SHA
+  `1a7ac7a4c8b5289d30e185d7eabe9c2829412f4742c3fbdcc0149e8f5b1197db`,
+  clause-aggregate SHA
+  `265dd870cc7c076947b4a13bc9a380b54c2542cf8a99b947bedcfab859d2bdeb`
+  and inventory SHA
+  `8efb74a693e52256a0fb5707d445d0e4eaa3ab1a47f8dd009b84dd9530dcaa27`.
+  Append these clauses only to a temporary CNF. The source CNF, every prior run
+  and the fresh Page-23 bundle are immutable and hash-checked after the call.
+- Let `C` be the APPLE8 relation, `D = C AND score >= tau`, and `G` the complete
+  registry of score-threshold no-goods. Since `D` entails every clause in `G`,
+  `C AND G` is a relaxation of `D`. Therefore
+  `UNSAT(C AND G AND polarity)` soundly excludes that polarity from `D` after
+  independent target survival. `SAT(C AND G)` need not meet the threshold; only
+  a returned key that independently verifies all eight public ChaCha blocks is
+  a full preimage.
+- Parse `C AND G` once into a pristine parent and launch 512 sequential fresh
+  COW children, key variables 1 through 256, negative then positive polarity,
+  fixed seed zero and exactly 2,048 requested conflicts. Status 20 counts only
+  when CaDiCaL also reports the assumption failed. Status 10 serializes key
+  variables 1..256 and must pass independent 8/8 public verification. No solver
+  state survives between polarities.
+- Durably freeze every attacker-side row and candidate before this process
+  first reads the already historical reveal. This is explicitly retrospective:
+  the old broker receipt binds the old O1C-0057 freeze, not this new artifact.
+  Post-freeze lifecycle must verify the historical commitment, public 8/8
+  relation, full target-key SAT in the exact temporary formula, threshold
+  survival and direct satisfaction of all 3,426 registry clauses.
+- A publicly verified SAT model is an exact Full256 preimage. An UNSAT polarity
+  is only a retrospective conditioned-bit candidate until a separate hit-only
+  proof-emitting reproduction is checked; it contributes zero promoted entropy
+  before that check. Generate proofs only if a hit exists. An all-UNKNOWN run is
+  terminal for this exact `(source, registry, formula, seed, horizon)` tuple:
+  no seed, cap, width, order or polarity sweep follows, but a future materially
+  changed upstream registry may reopen the byte-identical adapter under the
+  conditional-reopen rule.
+<!-- CAUSAL-REGISTRY-BACKBONE-CONTRACT-END -->
 
 <!-- PARENT-CRITICALITY-WALSH-LOCKIN-CONTRACT-BEGIN -->
 ### Frozen parent-criticality Walsh lock-in contract
