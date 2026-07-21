@@ -40,33 +40,47 @@ registry 3,426; do not consume it.
   evergreen rerun queue.
 
 <!-- PARENT-CRITICALITY-WALSH-LOCKIN-CONTRACT-BEGIN -->
-### Parent-criticality Walsh lock-in pre-freeze contract
+### Frozen parent-criticality Walsh lock-in contract
 
+- The sole science source is
+  `scratch/parent_criticality_walsh_lockin_screen.py`, SHA-256
+  `c7e37d9d56d08b931c5aa6d99ea5a9bb2be702652089cf2bed1defb1bf3e5c48`.
+  Run it once with `--output` pointing at the canonical research JSON;
+  `--self-test` is non-scientific. No source, population, carrier or gate may
+  change between this freeze and result persistence.
 - The upstream primitive is exactly the O1C-0057 prefix-8 score: the unchanged
   O1C-0043 parent-criticality reader, reader SHA `c4149a46…`, eight contiguous
   standard Full20 blocks, per-block decoy calibration and unweighted signed
   prefix sum. Primary and the unchanged key-coordinate-rotated arm receive
   identical work. There is no refit, reweighting, sign choice or block choice.
-- For each public target digest, derive one public-only affine codebook
-  `K(u)=a xor G^T u`, `u in F2^12`. Its 256 columns are distinct nonzero
-  characters and span all 12 dimensions. Thus the 4,096 candidate keys are
-  unique, every key coordinate is exactly balanced and every pair of coordinate
-  carriers is exactly orthogonal. Neither anchor nor columns may depend on the
-  target key.
+- For each canonical `PublicTargetView.digest()`, seed SHAKE256 with the fixed
+  experiment domain plus that digest. Retain the twelve basis masks and the
+  first 244 remaining nonzero 12-bit masks under the source-frozen SHA256
+  `SELECT` order; assign all 256 masks to key coordinates under its independent
+  `POSITION` order and derive the 32-byte affine offset under `OFFSET`. Enumerate
+  `u=0..4095` as `K(u)=a xor G^T u`. Per-target column, offset, ordered-key and
+  complete-codebook hashes are frozen. This gives unique keys, exact coordinate
+  balance, pairwise orthogonal carriers and a witnessed rank-12 generator with
+  no truth-dependent constructor choice.
 - Center and sample-standardize the frozen prefix-8 score over the 4,096 rows.
   Stream it once into only 256 `float64` registers,
   `M_i=sum_u z(u)(-1)^K_i(u)/sqrt(4096)`. The fixed bit logit is `-alpha*M_i`:
-  a positive score coefficient votes for truth bit zero. The 2,048-byte
-  register bank is not B-0010's closed 4,096-mode invertible table surrogate.
+  O1C-0057 is higher-is-better, so `M_i>0` votes truth bit zero,
+  `truth_spin=(-1)^truth_bit`, and BUILD alignment is
+  `mean_i(M_i*truth_spin_i)`. Exact-zero logits map to bit zero. Aggregate
+  sample standard deviation `<=1e-12` fails closed, and raw mean/std are
+  reported per arm and target. The 2,048-byte register bank is not B-0010's
+  closed 4,096-mode invertible table surrogate.
 - Run four uniform Full256 BUILD targets first. Continue only if primary
   truth-signed alignment is positive on at least three targets and its mean is
   strictly greater than the matched key-rotated control. Failure is terminal
   for this exact score SHA, affine-domain rule, 12-bit codebook and carrier.
-- A BUILD pass earns exactly four CAL targets and four sealed HOLDOUT targets.
-  Each arm independently chooses only
+- A BUILD pass earns exactly four CAL targets. Each arm independently chooses only
   `alpha in {0,1/64,1/32,1/16,1/8,1/4,1/2,1}` by CAL mean 256-bit code length,
-  with the listed order as the deterministic tie break. There is no direction,
-  dimension, sample-count, block-count or alpha-grid sweep.
+  with the listed order as the deterministic tie break. Primary `alpha=0`
+  terminates without spending HOLDOUT; otherwise the one fixed four-target
+  HOLDOUT runs. There is no direction, dimension, sample-count, block-count or
+  alpha-grid sweep.
 - Before any HOLDOUT key label is scored, freeze both 256-logit fields, their
   hashes, one independent public 4,096-decoy panel, the factorized MAP and the
   exact factorized top-256 beam. Enumerate and publicly verify every MAP/top-256
@@ -76,7 +90,8 @@ registry 3,426; do not consume it.
 - Report mean 256-bit code length/compression, positive-compression targets,
   primary-control margin, exact byte ranks, 4,097-panel joint rank/gain,
   top-256 truth inclusion, public verifications and bounded live-state bytes.
-  Promote on a verified key, or jointly on at least `0.5` bit/key compression,
+  Promote on a pre-frozen candidate that both verifies publicly and equals the
+  post-freeze revealed key, or jointly on at least `0.5` bit/key compression,
   positive compression on `3/4` HOLDOUT targets, `0.5` bit/key over control,
   `0.10` bit/byte byte-rank gain and `0.5` bit joint-rank gain. Otherwise close
   this exact applicability fingerprint without rescue.
@@ -85,6 +100,8 @@ registry 3,426; do not consume it.
   degree-one spectrum of O1C-0057 under simultaneous global interventions. The
   old full-basis Walsh closure forbids table-equivalent 4,096-register claims;
   it does not close this 256-register key-coordinate projection.
+- Attribution is explicitly only against the matched key-rotated arm and public
+  prior; no clause-rotated comparison is claimed by this screen.
 <!-- PARENT-CRITICALITY-WALSH-LOCKIN-CONTRACT-END -->
 
 <!-- FFQ-ARX-SKETCH-CONTRACT-BEGIN -->
