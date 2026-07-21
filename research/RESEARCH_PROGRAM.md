@@ -775,6 +775,17 @@ clause slots. Manifest `f1b9bd7f…`; zero solver/reveal/truth/refit calls. Neve
 replay Page 18 through Page 22, tune the consumed signs, or consume Page 23 before
 the next operator is frozen.
 
+H113 is refuted in its frozen direction. O1C-0113 converts all 3,426 logical
+identities into 23 chronological maximin experts and ranks one historical truth
+jointly with 4,096 sealed decoys. Higher forbidden-trail distance puts truth at
+`4097/4097` under both primary and key-literal rotation; block rotation is 2,264,
+so neither promotion gate passes. The run takes 29.924596 s at 681,492,480 B and
+uses zero solver/Page/fresh-target/GPU/MPS calls. A post-result reversal places
+primary at rank 1 across every prefix and block rotation at 2,451, but key
+rotation also remains rank 1. This is not a rescued result: it activates H114's
+single local-direction diagnostic and the independent BUILD-frozen 16-channel
+reader, while Page 23 remains unburned.
+
 The score threshold `14.606178797892962` and every UB use the same score units
 and retained direction, but the threshold is a fixed cutoff while minimum UB is
 a statistic over one run's visited trails. The historical minimum
@@ -1392,9 +1403,12 @@ evidence.
   clauses plus the first bounded local-prunable breadcrumb field. O1C-0110
   atomically publishes Page 23 with 245 certified rows and 267 slots. O1C-0111
   closes the direct two-coordinate sign at `0/2`; O1C-0112 closes seven
-  unconditional marginal bank readers, primary `130/255`. The next recovery
-  bridge must learn output-conditioned relations across BUILD targets while the
-  continuation engine remains available. Never replay Page 8 through Page 22.
+  unconditional marginal bank readers, primary `130/255`. O1C-0113 closes
+  higher-is-better lineage maximin at primary rank `4097/4097` and preserves its
+  opposite-boundary rank as a local-direction breadcrumb only. The next recovery
+  bridge tests that local landscape and the already selected BUILD-only
+  parent-criticality reader in parallel while the continuation engine remains
+  available. Never replay Page 8 through Page 22.
 
 ## Operating contract
 

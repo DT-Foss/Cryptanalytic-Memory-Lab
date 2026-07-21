@@ -1,0 +1,1 @@
+PYTHONPATH=src .venv/bin/python -m o1_crypto_lab.o1c113_lineage_maximin_rank_run --config configs/o1c113_lineage_maximin_rank_v1.json

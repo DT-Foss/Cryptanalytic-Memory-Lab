@@ -1,0 +1,1 @@
+{"attempt_id":"O1C-0113","budget_peak_rss_bytes":1073741824,"budget_wall_seconds":300,"compliant":true,"cpu_seconds":29.800686,"fresh_targets":0,"gpu_calls":0,"mps_calls":0,"native_solver_calls":0,"page_burns":0,"peak_rss_bytes":681492480,"schema":"o1-256-o1c113-lineage-maximin-resource-v1","science_solver_calls":0,"wall_seconds":29.92459629199584}

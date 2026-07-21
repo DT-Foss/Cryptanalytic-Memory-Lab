@@ -1,18 +1,24 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T11:36:00+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T13:02:51+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
-- **Latest reader result:** O1C-0111 and O1C-0112 are terminal retrospective
-  negatives. The frozen two-coordinate reader is `0/2` in both arms. The frozen
-  255-coordinate primary is `130/255`, one-sided tail `0.401134`, conservative
-  cyclic rank `198/256`, and zero exact bytes/words. Best secondary raw count is
-  `138/255`, but tail `0.105161`, rank `166/256` and negative sign-flip margin.
-  Raw marginal bank sign is closed as a key orientation; no post-reveal flip or
-  formula sweep is authorized.
+- **Latest reader result:** O1C-0113 is terminal
+  `RETROSPECTIVE_LINEAGE_MAXIMIN_NO_ALIGNMENT`. The prospectively frozen
+  higher-is-better 23-lineage primary ranks the historical truth `4097/4097` at
+  P1/P2/P23; key-literal rotation is also `4097/4097`, block rotation
+  `2264/4097`. Both gates fail. A labelled post-result reversal ranks primary 1
+  at every prefix and block rotation 2,451, but key rotation also remains 1.
+  This cannot rescue the result; it opens only the exact boundary-proximity
+  local-direction diagnostic. O1C-0111/0112 marginal signs remain closed.
+- **O1C-0113 execution:** exact 4,096-decoy, eight-block Full-Round forward rank
+  completed in 29.924596 s at 681,492,480 B peak RSS, with zero solver, Page,
+  fresh-target, GPU or MPS calls. Scope is 255 key + 2,726 internal + zero public
+  endpoint variables. Formula freeze is commit `04aa684`; capsule manifest is
+  `471c5e36…`. Page 23 remains unburned.
 - **Retained continuation state:** O1C-0110 publishes 23 chunks / 3,136 unique /
   3,146 occurrences / ten duplicates and a 3,426-identity logical registry.
   Fresh Page 23 is 245/245 certified, SHA `023c1565…`, with exactly 267 clause
@@ -129,10 +135,12 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** finish O1C-0110's lossless Page-23 publication, retain
-  the bank as an O(256) causal/query-priority carrier, and move the recovery
-  bridge to a BUILD-learned output-conditioned relational operator on a fresh
-  target. Never replay Page 22 or tune the consumed marginal signs.
+- **Immediate decision:** in parallel, test whether the unchanged O1C-0113
+  boundary proximity gives one-bit search direction on the consumed target and
+  freeze the already selected 136-byte/16-channel BUILD-only parent-criticality
+  reader for no-refit DEVELOPMENT evaluation. Do not burn Page 23 until one of
+  those operators passes a prospective gate. Never replay Page 22 or tune the
+  consumed marginal signs/maximin direction.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first

@@ -1,25 +1,24 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 (Page 23 is atomically published; O1C-0111/O1C-0112
-close raw breadcrumb and full-bank marginal sign as key orientation).
+Last ranked: 2026-07-21 after O1C-0113 closed higher-is-better lineage maximin
+and exposed exact-rank-1 posthoc boundary proximity as a local-direction question.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Freeze O1C-0113 as a BUILD-learned, output-conditioned **relational** reader over causal provenance/bank increments, with raw marginal sign as a fixed negative control; do not consume Page 23 during design | State of the art recovery | Extreme | Extreme | Low-to-moderate | Tests whether the bounded state becomes key-oriented only after conditioning, without tuning the consumed O1C-0112 target |
-| 2 | After O1C-0113 source/config/reader freeze, consume fresh Page 23 / lineage 36 exactly once with the relational sidecar and complete 3,426-identity novelty gate | State of the art mechanism/recovery | Extreme | Extreme | One irreversible call | Simultaneously tests a fourth compounding Full-256 clause gain and a prospectively frozen key-evidence operator |
-| 3 | Route any positive relational field into the already exact complete-key scorer/decoder and report key rank, NLL/entropy compression and verified beam hit; do not require 256/256 as the only progress gate | State of the art recovery | Extreme | High | Low after field | Converts evidence into the actual moonshot metric instead of another uncalibrated sign count |
-| 4 | Keep O1C-0094's 18,034-byte quotient and Page-23 bank as lossless state/identity carriers only; no 109-relation proof campaign or marginal-sign sweep | State of the art mechanism | High | Extreme | Zero now | Preserves bounded-state leverage without spending the fresh Page on a closed mechanism |
+| 1 | Complete the zero-Page consumed-target boundary-landscape diagnostic: apply the unchanged lower-is-better O1C-0113 score to every one-bit move from deterministic fixed-radius bases and measure wrong-bit direction AUC against block rotation | State of the art search mechanism | Extreme | Extreme | Low | Distinguishes an actionable inverse gradient from a supplied-candidate verifier without spending a target or Page |
+| 2 | Freeze O1C-0114's already selected 136-byte, 16-channel BUILD-only local parent-criticality reader and evaluate it unchanged on the two physically held-out DEVELOPMENT targets; raw sign remains the matched control | State of the art causal evidence | Extreme | Extreme | Low | Tests the 59.88% BUILD-LOO relation on unseen full-256 keys without graph expansion or another formula tournament |
+| 3 | Only after a positive local-direction or held-out relational gate, replicate the unchanged mechanism on a sealed output-only target and route its field into the exact full-key scorer/frontier | State of the art recovery | Extreme | High | Moderate | Converts the first portable relational effect into rank, entropy and verified beam metrics |
+| 4 | Keep Page 23 / lineage 36 fresh until an operator has a prospective positive gate; retain the 18,034-byte quotient and bank as state carriers, not unconditional signs | State of the art mechanism | High | Extreme | Zero now | Avoids spending the irreversible continuation on a closed orientation |
 
 ## Current resume
 
-Resume from O1C-0110's published fresh Page 23 / lineage 36. Page 22 is burned
-and never replayed. Page 23 is 4 emitted + 3/41/149 inherited derived + 48 new
-derived = 245/245 certified active clauses, SHA `023c1565…`, with exactly 267
-slots; attic 3,136 unique and logical registry 3,426, manifest `f1b9bd7f…`.
-O1C-0111 is `0/2` in both raw breadcrumb arms. O1C-0112 primary is `130/255`,
-tail `0.401134`, cyclic rank `198/256`, negative sign-flip margin; no secondary
-passes. Never invert or sweep those signs. Keep Page 23 unburned while O1C-0113
-freezes a genuinely conditioned relational operator.
+Resume from O1C-0113's sealed raw matrices and the independent BUILD reader.
+The frozen higher-is-better primary is null at `4097/4097`; never flip it into an
+official success. Its post-result lower-is-better diagnostic is rank 1 at every
+primary prefix, rank 1 under key-literal rotation and rank 2,451 under internal
+block rotation. Determine local search direction once, while O1C-0114 freezes
+the no-refit 16-channel reader. Page 23 remains 245/245 certified with 267 slots,
+attic 3,136 unique and logical registry 3,426; do not consume it yet.
 O1C-0092's sole local-0 / lineage-27 call consumed Page 14 at
 requested/actual/billed `128/10/10` and fully emitted `261` trail-upper-bound
 no-goods / `756,414` literals. O1C-0093 preserves every occurrence and grows the

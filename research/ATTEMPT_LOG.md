@@ -4630,3 +4630,33 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   key/posterior/entropy result. Freeze the next operator before consuming it.
 - **Artifact:** [result](O1C0110_PAGE23_TYPE_SAFE_CAUSAL_ROLLOVER_RESULT_20260721.md)
   and [manifest](o1c110_page23_type_safe_causal_rollover_seed_20260721/causal-rollover-preparation-manifest.json).
+
+## O1C-0113 — lineage-factorized forbidden-state maximin rank
+
+- **Time:** 2026-07-21 13:00:47 CEST; 29.924596 s in-capsule wall.
+- **Source freeze:** commit `04aa684`; exact 4,096 O1C-0057 decoys, eight-block
+  publication, 3,426 Page-23 logical identities and 23 chronological lineages.
+- **Protocol:** evaluate one union 3,971-variable forward scope for all candidates,
+  freeze primary/key-rotated/block-rotated `23x4096` raw matrices and six
+  Rank-PoE prefixes, then insert the broker-verified historical truth once under
+  symmetric 4,097-candidate midranks. No solver, Page, fresh target, refit, GPU or
+  MPS call.
+- **Outcome:** `RETROSPECTIVE_LINEAGE_MAXIMIN_NO_ALIGNMENT`. Frozen primary ranks
+  `4097/4097` at P1/P2/P23 and `4007/4097` at P4/P8; key-literal rotation also
+  ranks `4097/4097` at P23, block rotation ranks `2264/4097`. Both promotion
+  gates fail; O1C-0057 score-order correlation is `-0.0249672`.
+- **Boundary breadcrumb:** a post-result lower-is-better diagnostic ranks primary
+  `1/4097` at every prefix and block rotation `2451/4097`, but key rotation also
+  ranks 1. This cannot rescue the frozen result. It identifies target-boundary
+  proximity in aligned internal trajectories and authorizes one consumed-target
+  local-direction diagnostic, not a sign sweep or recovery claim.
+- **Lifecycle note:** one pre-freeze metadata-only reveal-file access exposed field
+  names but zero key material; it is recorded explicitly. The formal process still
+  fsynced every score artifact before its sole truth-bearing read.
+- **Resources:** 681,492,480 B peak RSS, 29.800686 CPU s; limits pass. Page 23
+  remains unburned.
+- **Artifacts:** [result](O1C0113_LINEAGE_MAXIMIN_RANK_RESULT_20260721.json),
+  [interpretation](O1C0113_LINEAGE_MAXIMIN_RANK_INTERPRETATION_20260721.md),
+  [design](O1C0113_LINEAGE_MAXIMIN_RANK_DESIGN_20260721.md), and
+  [capsule](../runs/20260721_130047_884979_O1C-0113_lineage-maximin-rank-v1/RUN.md),
+  manifest SHA `471c5e36…`.

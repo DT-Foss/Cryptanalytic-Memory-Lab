@@ -2521,3 +2521,26 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Artifacts:** O1C-0111 [interpretation](O1C0111_BREADCRUMB_SIGN_ALIGNMENT_INTERPRETATION_20260721.md),
   O1C-0112 [interpretation](O1C0112_FULL_BANK_SIGN_ALIGNMENT_INTERPRETATION_20260721.md),
   and joint [capsule](../runs/20260721_113111_793173_O1C-0111_O1C-0112_joint-refrozen-historical-alignment-v1/RUN.md).
+
+## B-0113 — Distance from a forbidden trail points in the wrong direction
+
+- **Evidence:** O1C-0113 freezes higher standardized clause-satisfaction distance
+  as better, takes the minimum per chronological lineage and compounds 23
+  lineage ranks over the exact O1C-0057 4,096-decoy population.
+- **Result:** historical truth is primary rank `4097/4097` at P1, P2 and P23;
+  key-literal rotation is also `4097/4097`, while internal-block rotation is
+  `2264/4097`. The frozen strong and breadcrumb gates fail.
+- **Conclusion:** the true target trajectory is not maximally far from the long
+  forbidden trails. It sits on an unusually thin satisfaction boundary. The
+  exact higher-is-better maximin/Rank-PoE projection is closed.
+- **Do not repeat:** retroactively flip O1C-0113 into a promoted result, select
+  favorable lineages/prefixes, weaken the key-rotation gate or burn Page 23 to
+  repeat the same orientation.
+- **Breadcrumb:** the explicitly post-result lower-is-better diagnostic is
+  primary rank 1 at every prefix and block-rotated rank 2,451, but key rotation
+  also remains rank 1. Test whether unchanged boundary proximity predicts which
+  one-bit move corrects a wrong key. If it does not, classify this as a dense
+  supplied-candidate verifier rather than an inverse/search mechanism.
+- **Artifacts:** [interpretation](O1C0113_LINEAGE_MAXIMIN_RANK_INTERPRETATION_20260721.md),
+  [result](O1C0113_LINEAGE_MAXIMIN_RANK_RESULT_20260721.json), and
+  [capsule](../runs/20260721_130047_884979_O1C-0113_lineage-maximin-rank-v1/RUN.md).
