@@ -1,31 +1,32 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after `SCRATCH-RUP-ROUTER-A` cheap-killed the learned
-coarse recursive ancestry router without consuming DEVELOPMENT, fresh targets
-or Page 23.
+Last ranked: 2026-07-21 after the fixed public-path CountSketch/readout and the
+independent twelve-cube Apple W8 panel both returned null, without consuming
+DEVELOPMENT, fresh targets or Page 23.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Test one exact public-output-rooted ordered RUP-path kernel on the four BUILD targets, retaining output `(lane, bit, value)` and exact operation ancestry relative to the queried key coordinate | State of the art causal evidence | Extreme | Extreme | Low | Tests the precise identity/order information that every O1C-0114--0118 and coarse-router reader discarded |
-| 2 | Use one fixed bounded CountSketch/readout and only output-anchor derangement, path-order destruction, +1 coordinate roll and branch-swap oddness; do not sweep buckets, widths, rounds or horizons | State of the art mechanism | High | Extreme | Low | Separates exact output/path alignment from inventory, order and coordinate artifacts in one decisive run |
-| 3 | If exact unary ancestry is null, close that family and test the genuinely new degree-2 paired-intervention Möbius term `F11-F10-F01+F00`; do not cosmetically re-bin unary H16 evidence | State of the art joint evidence | Extreme | Extreme | Moderate | Moves from unary response to key-coordinate interaction rather than resampling the same representation |
-| 4 | Only after a directed BUILD effect beats identity and every matched control, allocate the formal O1C promotion, freeze the unchanged operator and test DEVELOPMENT/fresh output-only transfer | State of the art recovery | Extreme | High | Moderate | Separates discovery throughput from publication-grade evidence without weakening positive claims |
-| 5 | After transfer, compose proposals with O1C-0113's exact-key verifier and the existing residual-recovery backend; keep Page 23 fresh until such a promoted operator exists | State of the art recovery | Extreme | Extreme | Moderate | Converts portable direction into material search-space reduction or exact recovery while preserving the irreversible continuation |
+| 1 | Execute `SCRATCH-APPLE-CARRY-MOBIUS-A`: `F11-F10-F01+F00` over 128 fixed disjoint adjacent pairs × four public-SHAKE backgrounds × four BUILD targets, using exact forward carry traces only | State of the art joint evidence | Extreme | High | Moderate | Tests interaction rather than unary direction on 8,192 traced blocks while diversifying completely away from solver/proof/no-good sensors |
+| 2 | Freeze pair selection before labels and retain only endpoint rotation, legal corner destruction and target-LOO identity as equal-work controls; no pair, horizon, width or reader sweep | State of the art mechanism | High | High | Low | Distinguishes a real joint relation from endpoint identity, additive unary leakage and selection artifacts in one run |
+| 3 | If Möbius is null, close that exact sensor and move to a separately specified candidate-manifold/rank experiment; do not return to RUP bins, H16 horizons or W8 cube tuning | State of the art search evidence | High | Medium | Moderate | Enforces substrate diversification instead of increasing cheap-kill cadence inside one null cluster |
+| 4 | Only after a directed BUILD effect beats identity and every matched control, allocate formal O1C promotion and test the unchanged operator on DEVELOPMENT then one fresh target | State of the art recovery | Extreme | High | Moderate | Separates discovery throughput from prospective evidence without weakening positive claims |
+| 5 | After transfer, compose proposals with exact verification and the existing residual-recovery backend; keep Page 23 fresh until such a promoted operator exists | State of the art recovery | Extreme | Extreme | Moderate | Converts portable joint information into rank, residual-width, time-to-hit or exact-recovery gain |
 
 ## Current resume
 
-Resume from `SCRATCH-RUP-ROUTER-A`. Its 272D learned recursive motif router
-returns primary NLL `0.685565340` versus O1C-0114 identity `0.685181238`, so
-base gain is `-0.000384102` nat/bit and active correctness falls `294→293/491`.
-Primary beats matched inventory sorting in only `2/4` folds and loses to the +1
-coordinate control in all four. This closes the coarse learned ancestry family
-without formalization. The response energy relative to inventory sorting leaves
-one sharper untested question: preserve exact public output-bit/value identity
-and complete ordered RUP-to-operation paths, both absent from the current
-router. Reuse the exact public sensor and four BUILD targets; change only that
-representation. Page 23 remains 245/245 certified with 267 slots, attic 3,136
-unique and logical registry 3,426; do not consume it unless the unchanged
-promoted operator first beats every BUILD target-LOO control.
+Resume after two decisive nulls. `SCRATCH-RUP-PUBLIC-PATH-A` returns primary
+NLL `0.686509045` versus identity `0.685181238`, `0/4` positive-gain folds and
+negative mean margins against both destroyed order and +1 coordinate rotation.
+This retires that fixed public-path compression/readout, not every conceivable
+unary path representation. `SCRATCH-APPLE-W8-CUBE-PRUNER-A` then
+retains `4/4` truth cubes but prunes neither the `4` one-bit-corrupted teacher
+cubes nor the `4` attacker-valid public cubes. That is no signal on this exact
+twelve-cube panel, not an exhaustive W8 impossibility claim. Implement exactly
+one direct four-corner degree-2 screen on exact forward carry traces; do not
+reconstruct it from unary cache or open a parameter garden. Page 23 remains
+245/245 certified with 267 slots, attic 3,136 unique and logical registry 3,426;
+do not consume it unless an unchanged promoted operator first beats every
+BUILD-LOO control.
 
 ## Scratch-to-promotion rule
 

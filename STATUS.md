@@ -1,21 +1,32 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T16:56:08+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T17:43:19+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
-- **Latest inversion scratch:** `SCRATCH-RUP-ROUTER-A` tests a learned 272D
-  coordinate-relative recursive RAW-RUP ancestry router on the same four BUILD
-  targets. It completes 2,048 branches in `70.589071 s` at `162,332,672 B`
-  peak RSS with an `8,720 B` grouped deployment state/readout. Primary NLL is
-  `0.685565340` versus O1C-0114 identity `0.685181238`, a loss of
-  `0.000384102` nat/bit; active correctness is `293/491`. It beats matched
-  inventory sorting by `0.000900681` nat/bit but only in `2/4` folds, while the
-  +1 coordinate control rejects it in every fold. All archived O1C-0043 fields
-  remain byte-exact and branch-swap oddness is exact. Classification is
-  `NO_TRANSFER`; zero DEVELOPMENT/fresh/Page/ledger use, no formal promotion.
+- **Latest inversion scratch:** `SCRATCH-RUP-PUBLIC-PATH-A` is the fixed exact-
+  path unary discriminator selected after the coarse router. Exact public
+  output `(lane, bit, value)` anchors and
+  ordered semantic paths are present for every one of 30,267 nonconclusion
+  events, with zero unrooted events, exact O1C-0043 field reproduction and
+  exact branch-swap oddness. Nevertheless primary BUILD-LOO NLL is
+  `0.686509045` versus identity `0.685181238`, a loss of `0.001327807`
+  nat/bit, and only `295/491` active bits are correct. Primary has `0/4`
+  positive-gain folds and beats neither +1 coordinate rotation nor destroyed
+  path order in any fold. Classification is `NO_TRANSFER` in
+  `144.080895 s` at `163,102,720 B`; this fixed 256-bucket public-path sensor
+  and ridge reader are retired without a rescue sweep. This is not a theorem
+  over every possible unary path representation.
+- **Latest independent substrate screen:** `SCRATCH-APPLE-W8-CUBE-PRUNER-A`
+  runs twelve exact supplied-cube checks over four BUILD targets. All four
+  truth-containing cubes survive, but `0/4` one-bit-corrupted teacher cubes and
+  `0/4` public-output-hash cubes are pruned; all forward/reverse conflict
+  classes agree and total exact conflicts are zero. Classification is
+  `NO_CUBE_PRUNE_SIGNAL` in `9.194796 s` at `56,705,024 B`. This shows no prune
+  signal on the exact twelve-cube panel under the fixed depth-30 plus 336-switch
+  schedule; it does not exhaust other W8 cube constructors.
 - **Previous chronology scratch:** O1C-0117 is
   `SCRATCH_NO_ADVANCE_RESPONSE_WITHOUT_ORDER`. Four BUILD target-left-out folds
   and 2,048 public native branches completed in `53.704088 s` at
@@ -184,16 +195,15 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not formalize or parameter-sweep O1C-0117/0118 or
-  `SCRATCH-RUP-ROUTER-A`. The next scratch preserves exact public output
-  `(lane, bit, value)` identity and ordered RUP-to-ChaCha operation ancestry
-  relative to each queried key coordinate. Cheap-kill that one new question on
-  BUILD against output-anchor derangement, path-order destruction, +1
-  coordinate rotation and exact branch-swap oddness. Only a directed
-  control-beating NLL effect may enter the formal DEVELOPMENT/fresh pipeline and
-  then compose with O1C-0113 verification or the residual-recovery backend.
-  Page 23 stays fresh; do not replay Page 22 or read opened DEVELOPMENT/fresh
-  labels during discovery.
+- **Immediate decision:** do not formalize, tune or repeat either latest null.
+  The next scratch is `SCRATCH-APPLE-CARRY-MOBIUS-A`: 128 fixed disjoint
+  within-word adjacent pairs, four public-SHAKE backgrounds, all
+  `00/01/10/11` corners and exact forward carry traces only—8,192 block traces,
+  no CNF/solver/proof/no-good input. It must preserve matched work and beat
+  degree-1/common-mode, pair-rotation, target-derangement and output-defect
+  controls on BUILD-LOO parity information. Only a directed effect enters
+  DEVELOPMENT/fresh testing and later exact completion. Page 23 stays fresh;
+  never replay Page 22 during discovery.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first

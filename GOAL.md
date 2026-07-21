@@ -130,23 +130,33 @@ and breadcrumb, not a fake SOTA claim and not a worthless null.
 
 ## Current boundary
 
-The active inverse boundary is now past O1C-0114--0118 and the unnumbered
-`SCRATCH-RUP-ROUTER-A`. The unconditional 16-channel local reader, retained
-HAMIR response, random-phase chronology, coarse signed-pivot chronology and a
-learned 272D coarse ancestry router all fail BUILD target-left-out transfer. The
-latest router completes in `70.589071 s`, uses an `8,720 B` grouped deployment
-state/readout, and worsens identity NLL by `0.000384102` nat/bit. It consumes no
-DEVELOPMENT/fresh labels or Pages and is not promoted. Native chronology retains
-response energy relative to inventory sorting, but the tested coarse public and
-operation bins are not key-coordinate aligned.
+The active inverse boundary is now past O1C-0114--0118 and both unnumbered RUP
+scratches. `SCRATCH-RUP-PUBLIC-PATH-A` retained the previously missing exact
+public output `(lane, bit, value)` anchor and ordered semantic ancestry, but its
+four-target BUILD-LOO primary worsens O1C-0114 identity NLL from `0.685181238`
+to `0.686509045` (`-0.001327807` nat/bit gain), with `0/4` positive folds. It
+also loses to path-order destruction and +1 coordinate rotation. This fixed
+256-bucket public-path sensor plus ridge readout is closed without a width,
+bucket, horizon or reader sweep. That is an operational ROI decision, not a
+proof that every possible unary public-path representation is null.
 
-The next distinct reversible question is an exact public-output-rooted ordered
-RUP-path kernel: retain public output `(lane, bit, value)` identity and exact
-ordered operation ancestry relative to the queried key coordinate. Cheap-kill
-it once on the same four BUILD targets against output-anchor derangement,
-path-order destruction, +1 coordinate rotation and exact branch-swap oddness.
-Only a directed control-beating NLL gain may enter Stage B. Page 23 remains
-fresh and unburned.
+The first orthogonal carry-domain cheap kill is also complete.
+`SCRATCH-APPLE-W8-CUBE-PRUNER-A` tests twelve supplied W8 domains across the
+same four BUILD targets. All four truth-containing cubes are retained, but the
+exact propagator rejects `0/4` one-bit-corrupted teacher cubes and `0/4`
+public-output-derived cubes: `0` conflicts in `9.194796 s` at `56,705,024 B`
+peak RSS. This establishes no prune signal on the tested twelve supplied cubes
+under the fixed depth-30-plus-switch schedule; it does not quantify every W8
+cube constructor, corruption location or carry mechanism.
+
+The next reversible question is `SCRATCH-APPLE-CARRY-MOBIUS-A`: one true
+four-corner degree-2 screen `F11-F10-F01+F00` over 128 fixed disjoint adjacent
+within-word key pairs and four public-SHAKE backgrounds per target. Its response
+is a fixed CountSketch of exact forward ChaCha carry-out bits from 8,192 traced
+blocks—no solver telemetry, RUP ancestry, no-goods or target trace. It gets
+matched degree-1/common-mode, pair-rotation, target-derangement and output-defect
+controls; a null closes that exact sensor without a pair, background, bucket or
+reader sweep. Page 23 remains fresh and unburned.
 
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP

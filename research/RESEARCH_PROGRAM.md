@@ -805,8 +805,22 @@ then closed coarse signed-pivot half/role chronology. The unnumbered
 `-0.000384102` nat/bit versus identity in `70.589071 s`, with zero
 DEVELOPMENT/fresh/Page use. Native order has response energy relative to sorted
 inventory, but not transferable key-coordinate alignment under any tested coarse
-reader. The next BUILD-only question preserves exact public output-bit/value
-identity and complete ordered RUP-to-operation paths. Page 23 remains unburned.
+reader. `SCRATCH-RUP-PUBLIC-PATH-A` then preserves exact public output-bit/value
+identity and complete ordered semantic ancestry, yet worsens identity NLL by
+`0.001327807` nat/bit and beats neither destroyed order nor +1 coordinate
+rotation in any fold. This retires the fixed 256-bucket public-path sensor and
+ridge readout without a rescue sweep; it does not prove every possible unary
+path representation null.
+
+The orthogonal `SCRATCH-APPLE-W8-CUBE-PRUNER-A` supplied-cube test also returns
+zero exact conflicts: `4/4` truth cubes survive as required, but neither four
+one-bit-corrupted teacher cubes nor four public-output-derived cubes are pruned.
+This is a null for the exact twelve-cube panel under the fixed schedule, not an
+exhaustive claim over W8 constructors. The next BUILD-only question changes
+interaction degree and sensor semantics together: `SCRATCH-APPLE-CARRY-MOBIUS-A`
+executes 8,192 exact forward ChaCha traces across 128 fixed disjoint adjacent
+pairs and four public-derived backgrounds, with no solver/proof/no-good sensor.
+Page 23 remains unburned.
 
 The score threshold `14.606178797892962` and every UB use the same score units
 and retained direction, but the threshold is a fixed cutoff while minimum UB is
@@ -1431,10 +1445,14 @@ evidence.
   136-byte unconditional local reader at `135/281`, O1C-0115 closes scalar
   local navigation at mean AUC `0.498176`, and O1C-0116 closes retained H16
   witness-response HAMIR at identity delta `-0.000543246` nat/bit. O1C-0117,
-  O1C-0118 and `SCRATCH-RUP-ROUTER-A` subsequently close random-phase raw
-  chronology, coarse signed pivots and learned coarse ancestry routing. The next
-  recovery bridge is the BUILD-only exact public-output-rooted ordered RUP-path
-  kernel; the continuation engine remains available and Page 23 stays fresh.
+  O1C-0118, `SCRATCH-RUP-ROUTER-A` and `SCRATCH-RUP-PUBLIC-PATH-A`
+  subsequently return null for the tested random-phase raw chronology, coarse
+  signed-pivot, coarse-router and fixed 256-bucket exact public-path readers.
+  The independent Apple W8 supplied-cube screen returns zero conflicts
+  on its twelve-cube panel, including its one-bit-corrupted teacher controls.
+  The next recovery bridge is a direct
+  four-corner degree-2 Möbius screen on a non-RUP ChaCha-causal pair substrate;
+  the continuation engine remains available and Page 23 stays fresh.
   Never replay Page 8 through Page 22.
 
 ## Operating contract
