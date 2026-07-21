@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T14:09:31+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T15:29:10+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
@@ -19,10 +19,17 @@
   `0.6974881234 > log(2)`. Its predeclared +1 coordinate control reaches
   `155/281` and NLL `0.6880470772`, but BUILD-LOO strongly selects shift 0 and
   rejects a portable offset; no DEVELOPMENT shift sweep is authorized.
-- **O1C-0114/O1C-0115 execution:** the one-shot reader completed in 0.041255 s
+- **Latest response-reader result:** O1C-0116 is terminal
+  `BUILD_NULL_IDENTITY_PRESERVED`. The exact 16,937-byte composed HAMIR state
+  leaves active correctness unchanged at `294/491` but worsens BUILD-LOO mean
+  NLL from O1C-0114's `0.685181238` to `0.685724484`; three of four folds select
+  `alpha=0`. Identity-erased, target-salted and key-rotated controls also fail.
+  This closes only retained H16 active-witness aggregation, not raw chronology.
+- **O1C-0114/O1C-0115/O1C-0116 execution:** the one-shot reader completed in 0.041255 s
   at 42,205,184 B after durable prediction freeze; the full landscape
-  reproduced in 60.625357 s at 796,131,328 B. Both used zero solver, Page,
-  fresh-target, GPU or MPS calls. Result SHAs are `1113c676…` and `ca32a647…`.
+  reproduced in 60.625357 s at 796,131,328 B; HAMIR completed in 16.481279 s at
+  133,758,976 B. All used zero solver, Page, fresh-target, GPU or MPS calls.
+  Result SHAs are `1113c676…`, `ca32a647…` and `9c9715f5…`.
   O1C-0111/0112/0113 marginal/global directions remain closed; Page 23 remains
   unburned.
 - **Retained continuation state:** O1C-0110 publishes 23 chunks / 3,136 unique /
@@ -141,13 +148,13 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** O1C-0116 changes representation rather than scaling a
-  closed reader: on BUILD only, retain coordinate-local chronological-lineage
-  response and active minimum-witness identity/geometry, then require target-LOO
-  gain over the exact O1C-0114 local/raw/rotation controls. Only a positive
-  operator may advance unchanged to a sealed target and compose with O1C-0113's
-  verifier basin. Do not burn Page 23, replay Page 22, resweep scalar signs/
-  prefixes/radii/shifts, or tune on opened DEVELOPMENT labels.
+- **Immediate decision:** O1C-0117 moves upstream of O1C-0116's lossy Counter
+  collapse. Regenerate the four public BUILD streams once, retain lossless
+  chronological native RUP events in a separately billed ledger, and compare a
+  bounded recurrent two-pole state against count-preserving order destruction
+  and coordinate rotation. It must reproduce all O1C-0114 aggregate field bytes
+  exactly. Do not burn Page 23, replay Page 22, resweep HAMIR/scalar parameters,
+  or read opened DEVELOPMENT/fresh labels.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -1983,17 +1990,14 @@ O1C-0017 result boundary are documented in
 ## Resume here
 
 Resume from the authoritative
-[O1C-0115 result](research/O1C0115_BOUNDARY_LANDSCAPE_RESULT_20260721.json),
-its
-[interpretation](research/O1C0115_BOUNDARY_LANDSCAPE_INTERPRETATION_20260721.md),
-the independent
-[O1C-0114 result](research/O1C0114_PARENT_CRITICALITY_LOCAL_READER_RESULT_20260721.json),
-and [ranked actions](research/NEXT_ACTIONS.md). O1C-0115 closes scalar repair at
-mean AUC `0.498176`; O1C-0114 closes the 136-byte unconditional local reader at
-`135/281`. Resume with O1C-0116's BUILD-only chronological-lineage/active-
-minimum-witness response representation. Do not touch opened DEVELOPMENT labels,
-resweep the consumed scalar or shift, or spend fresh Page 23 before BUILD-LOO
-beats all frozen controls. Attacker-valid recovered bits remain zero.
+[O1C-0116 result](research/O1C0116_HAMIR_RESPONSE_RESULT_20260721.json), its
+[interpretation](research/O1C0116_HAMIR_RESPONSE_INTERPRETATION_20260721.md),
+and [ranked actions](research/NEXT_ACTIONS.md). O1C-0116 preserves O1C-0114's
+`294/491` BUILD active count but loses `0.000543246` nat/bit; retained H16 HAMIR
+is closed without a resweep. Resume with O1C-0117 at the raw chronological RUP
+event tap before Counter aggregation, while byte-reproducing O1C-0114's fields.
+Do not touch opened DEVELOPMENT labels or spend fresh Page 23. Attacker-valid
+recovered bits remain zero.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

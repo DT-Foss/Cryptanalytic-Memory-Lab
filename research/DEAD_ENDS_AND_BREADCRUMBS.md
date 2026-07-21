@@ -2578,3 +2578,20 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Breadcrumb:** keep the scalar as a cheap supplied-candidate verifier. Build
   direction from coordinate-local lineage/witness responses on multiple BUILD
   targets, then compose verification only after that operator transfers.
+
+## B-0116 — Retained H16 witness response does not improve the identity branch
+
+- **Evidence:** O1C-0116 preserves active minimum-witness identity and exact
+  bit-0/bit-1 intervention response in a bounded four-family, two-pole HAMIR
+  carrier, then fits a nested target-OOF residual over O1C-0114 on BUILD only.
+- **Result:** active correctness is unchanged at `294/491`, but mean NLL worsens
+  by `0.000543246` nat/bit. Three of four primary folds choose `alpha=0`; the
+  fourth loses. Identity-erased, target-salted and key-rotated controls all fail.
+- **Conclusion:** the retained H16 Counter field does not contain a portable
+  additive bit-orientation response under this exact representation. Exact
+  antisymmetry and bounded-state contracts pass, so this is not an interface bug.
+- **Do not repeat:** HAMIR pole/phase/width/clip/ridge/alpha or active-witness
+  variants over the same aggregated H16 inputs.
+- **Breadcrumb:** Counter aggregation erased event order before O1C-0116 could
+  inspect it. Tap native paired ProofEvents upstream, reproduce the old fields
+  byte-for-byte, and compare chronology with identical-token digest sorting.

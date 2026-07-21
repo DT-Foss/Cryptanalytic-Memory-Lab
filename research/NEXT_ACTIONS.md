@@ -1,25 +1,25 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after O1C-0114 closed the unconditional BUILD-local
-reader and O1C-0115 closed inverse-scalar one-bit navigation.
+Last ranked: 2026-07-21 after O1C-0116 closed Counter-aggregated H16 HAMIR while
+preserving O1C-0114's identity branch.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Build O1C-0116 entirely on BUILD targets: retain chronological factor/lineage order, active minimum-witness identity and coordinate-intervention response instead of collapsing every coordinate into an unconditional scalar | State of the art causal evidence | Extreme | Extreme | Low | Tests whether response geometry, rather than more width or another scalar sign, restores portable bit orientation |
-| 2 | Require target-LOO gain over the frozen O1C-0114 local/raw/rotation controls on every BUILD fold; if null, close this representation without touching opened DEVELOPMENT or fresh labels | State of the art mechanism | High | Extreme | Low | Gives a clean representation decision without another consumed target or arbitrary sweep |
-| 3 | Only after a positive BUILD gate, freeze the unchanged operator on sealed output-only data and compose its candidate proposals with O1C-0113's exact-key verifier basin | State of the art recovery | Extreme | High | Moderate | Converts portable local direction into rank, entropy, beam and exact ChaCha20 verification metrics |
-| 4 | Keep Page 23 / lineage 36 fresh until that prospective operator passes; retain the 18,034-byte quotient and bank as state carriers, not unconditional signs | State of the art mechanism | High | Extreme | Zero now | Preserves the irreversible continuation for an evidence-producing reader |
+| 1 | Build O1C-0117 at the raw ProofEvent tap before Counter aggregation; regenerate the four public BUILD streams and persist a lossless chronological ledger while updating one bounded recurrent state | State of the art causal evidence | Extreme | Extreme | Moderate | Directly tests the only representation axis O1C-0116 could not observe: causal order |
+| 2 | Require exact byte reproduction of all O1C-0114 fields and target-LOO NLL gain over its frozen identity, plus matched digest-sorted and coordinate-rotated controls | State of the art mechanism | Extreme | Extreme | Low after regeneration | Separates useful chronology from event inventory, indexing artifacts and pipeline drift |
+| 3 | Only after a positive BUILD gate, freeze the unchanged operator on sealed output-only data and compose proposals with O1C-0113's exact-key verifier basin | State of the art recovery | Extreme | High | Moderate | Converts portable local direction into rank, entropy, beam and exact ChaCha20 verification metrics |
+| 4 | Keep Page 23 / lineage 36 fresh; do not resweep O1C-0116 widths/phases/ridge or reinterpret its four-target null | State of the art mechanism | High | Extreme | Zero now | Preserves the irreversible continuation while moving to a genuinely new observable |
 
 ## Current resume
 
-Resume from O1C-0115's mean repair AUC `0.498176` and O1C-0114's frozen
-`135/281` DEVELOPMENT transfer. Both scalar navigation and unconditional local
-orientation are closed; do not resweep their signs, prefixes, radii, masks,
-ridge values or coordinate shifts. Start O1C-0116 from the existing BUILD
-factor streams and preserve chronological-lineage/minimum-witness response
-before compression. Page 23 remains 245/245 certified with 267 slots, attic
-3,136 unique and logical registry 3,426; do not consume it unless the unchanged
-new operator first beats all frozen controls under BUILD target-LOO.
+Resume from O1C-0116's BUILD-only primary `294/491`, NLL `0.685724484`, and
+identity delta `-0.000543246` nat/bit. The retained H16 response is closed; do
+not resweep its signs, widths, phases, witnesses, ridge or alphas. O1C-0117 must
+tap the raw chronological native RUP stream before Counter collapse, reproduce
+O1C-0114's fields byte-for-byte, and test order against count-preserving digest
+sorting plus coordinate rotation. Page 23 remains 245/245 certified with 267
+slots, attic 3,136 unique and logical registry 3,426; do not consume it unless
+the unchanged new operator first beats every BUILD target-LOO control.
 O1C-0092's sole local-0 / lineage-27 call consumed Page 14 at
 requested/actual/billed `128/10/10` and fully emitted `261` trail-upper-bound
 no-goods / `756,414` literals. O1C-0093 preserves every occurrence and grows the

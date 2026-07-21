@@ -1,0 +1,1 @@
+PYTHONPATH=src .venv/bin/python -m o1_crypto_lab.o1c116_hamir_response_run --config configs/o1c116_hamir_response_v1.json

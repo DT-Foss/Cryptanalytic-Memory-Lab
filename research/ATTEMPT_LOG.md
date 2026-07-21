@@ -4713,3 +4713,31 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   [design](O1C0115_BOUNDARY_LANDSCAPE_DESIGN_20260721.md), and
   [capsule](../runs/20260721_140743_018226_O1C-0115_boundary-landscape-v1/RUN.md),
   manifest SHA `f6d71a4f…`.
+
+## O1C-0116 — HAMIR active-witness identity residual
+
+- **Time:** 2026-07-21 15:25:58–15:26:14 CEST; 16.481279 s wall.
+- **Source freeze:** commit `6c3015c`; config SHA `d7f619b5…`; result SHA
+  `9c9715f5…`. Twelve focused tests pass, Ruff is clean and Pyright reports zero
+  errors before the formal run.
+- **Protocol:** on four public BUILD targets, compute exact bit-0/bit-1 candidate
+  forward assignments for the active H16 minimum witness. Bind role/sign family,
+  unordered witness identity and intervention amplitude into four complex
+  channels at poles `0.5/0.875`; fit only a nested target-OOF additive residual
+  over frozen O1C-0114. Primary, identity-erased, target-salted and key-rotated
+  arms use matched work. Features, carriers, inner OOF and source seals precede
+  all corresponding label-dependent selection.
+- **Outcome:** `BUILD_NULL_IDENTITY_PRESERVED`. Primary stays `294/491` active
+  but NLL worsens `0.685181238→0.685724484`; alphas are `0,0,0.86,0` and the
+  nonzero fold also worsens. Controls reach `289/491`, `290/491`, `291/491` and
+  all gain/control gates fail. Branch swap remains exact negation (`0.0` error).
+- **State/resources:** label-free carrier `16,673` B, HAMIR component `16,801`
+  B, composed deployment `16,937` B; 36,864 candidate forward evaluations;
+  133,758,976 B peak RSS. Zero solver/Page/DEVELOPMENT/fresh/sibling/GPU/MPS.
+- **Decision:** close retained Counter-aggregated H16 HAMIR without a resweep.
+  Preserve O1C-0114 and move O1C-0117 before Counter aggregation to test raw RUP
+  chronology against count-preserving order destruction. Page 23 stays fresh.
+- **Artifacts:** [result](O1C0116_HAMIR_RESPONSE_RESULT_20260721.json),
+  [interpretation](O1C0116_HAMIR_RESPONSE_INTERPRETATION_20260721.md),
+  [design](O1C0116_HAMIR_RESPONSE_DESIGN_20260721.md), and
+  [capsule](../runs/20260721_132558_148790_O1C-0116_hamir-response-v1/RUN.md).
