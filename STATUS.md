@@ -14,6 +14,14 @@
   SHA `23331cff…`. This closes only the exact source/registry/formula/seed/
   horizon tuple. No cap/seed/order rescue follows; a future materially changed
   upstream registry may reopen the byte-identical adapter. Page 23 is untouched.
+- **Current direct-domain call:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A` is
+  source-frozen and validated, not yet executed. Runner SHA is `f2e08c37…`; it
+  reuses native persistent P8 SHA `7e1a58d8…` unchanged. Matched fresh solvers
+  stream all 256 Gray-ordered cells at the old coordinates, seed zero and 512
+  conflicts/cell on `C8` and `C8 AND G3426`. Every SAT model receives full 8/8
+  public verification. UNSAT cells remain pending hit-only checked proof before
+  any entropy promotion. Self-test, compile, Ruff, Pyright and one targeted
+  blocker review pass; Page 23 remains untouched.
 - **Latest global score conversion:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`
   is terminal `NO_WALSH_LOCKIN_BUILD_DIRECTION`. Four complete Full256/eight-
   block BUILD targets and 131,072 O1C-0057 candidate forwards finish in
@@ -2143,7 +2151,7 @@ discovery runs scratch-first.
 
 Resume from the terminal causal-registry backbone
 [result](research/SCRATCH_FULL256_CAUSAL_REGISTRY_BACKBONE_RESULT_20260721.json)
-and [ranked actions](research/NEXT_ACTIONS.md). Freeze then execute the matched
+and [ranked actions](research/NEXT_ACTIONS.md). Execute the frozen matched
 registry-P8 successor without changing its old coordinates, Gray order, seed or
 512-conflict cell budget. Preserve the unary applicability fingerprint and do
 not seed/cap/order-sweep it. Do not touch DEVELOPMENT, siblings or fresh Page 23.

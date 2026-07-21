@@ -15,8 +15,9 @@ and is not used as a live page.
 
 ## Current resume
 
-Persist the completed causal-registry backbone result, then freeze the P8
-successor. Reuse coordinates `(119,121,123,124,139,164,165,166)`, binary-
+The causal-registry backbone result is persisted and the P8 successor is source-
+frozen. Execute it once. Reuse coordinates
+`(119,121,123,124,139,164,165,166)`, binary-
 reflected Gray order, seed zero and 512 conflicts per cell without change. Run
 one persistent solver on immutable eight-block APPLE8 `C8` and one fresh matched
 solver on temporary `C8 AND G3426`; learned clauses may survive between the 256
@@ -45,6 +46,58 @@ conflict APPLE8 shot is removed as a same-surface cap extension.
   causal reason the outcome can differ and the direct key/domain metric. This
   rule preserves breadcrumbs without turning every historical null into an
   evergreen rerun queue.
+
+<!-- FULL256-REGISTRY-P8-STREAM-CONTRACT-BEGIN -->
+### Frozen Full256 registry-P8 stream contract
+
+- The sole science runner is
+  `scratch/full256_registry_p8_stream_screen.py`, SHA-256
+  `f2e08c37521364efea6c27b1dfbdf0848e30ec445dd9bf9c88ab187dce0d09c2`.
+  It reuses the byte-identical native persistent adapter
+  `scratch/cadical_o1_p8_causal_stream.cpp`, SHA-256
+  `7e1a58d86c897c08e3398f231d1cb00e10897fdb464bbcc4c8c91188d2c95bc2`,
+  and the already frozen hit-verification helper SHA
+  `5c85b77296c286279cf0bdff882a94097cd3bf4f7fd16ffc89d9efd3e215ce09`.
+  Run once with `--output` set to
+  `research/SCRATCH_FULL256_REGISTRY_P8_STREAM_RESULT_20260721.json`.
+  `--self-test` reads no science artifact or historical reveal.
+- The public base arm is immutable eight-block APPLE8 `C8`: 257,024 variables,
+  1,518,472 clauses, SHA
+  `e1fc0ac93724004291c960ea06e5584c598853b9ea8370552be09f29e73e2432`.
+  The conditioned arm appends only to a temporary copy the complete O1C-0110
+  registry `G3426`: exactly 3,426 clauses / 9,687,641 literals, registry SHA
+  `1a7ac7a4c8b5289d30e185d7eabe9c2829412f4742c3fbdcc0149e8f5b1197db`,
+  aggregate SHA
+  `265dd870cc7c076947b4a13bc9a380b54c2542cf8a99b947bedcfab859d2bdeb`
+  and inventory SHA
+  `8efb74a693e52256a0fb5707d445d0e4eaa3ab1a47f8dd009b84dd9530dcaa27`.
+  Page 23 is reconstructed read-only and never submitted as a live page.
+- Both arms use the exact retained P8 coordinates
+  `(119,121,123,124,139,164,165,166)`, binary-reflected Gray order, seed zero
+  and 512 conflicts per cell. Each arm visits all 256 disjoint cells of
+  `2^248` keys in one persistent CaDiCaL 3.0.0 process; globally valid learned
+  clauses, activities and phases persist between assumption solves. The second
+  arm starts in a fresh process. There is no O1 potential callback, alternate
+  order, seed, width or horizon.
+- Every SAT row serializes key variables 1..256 and must independently reproduce
+  all eight public ChaCha20 blocks; such a model is a complete public preimage.
+  Every UNSAT row is an exact-cell candidate only until a separate hit-only
+  proof-emitting reproduction is checked. Before that check, promoted cell
+  count and attacker-valid entropy gain remain zero. No prophylactic proofs are
+  generated for UNKNOWN cells.
+- Freeze both complete 256-row transcripts, public SAT verifications, sources,
+  formula identities and transcript hashes durably before this process first
+  reads the already historical reveal. Post-freeze, verify the true P8 mask is
+  not excluded, the full target key is SAT in `C8 AND G`, all eight public
+  blocks match, score is at least exact threshold `14.606178797892962`, and all
+  3,426 registry clauses are directly satisfied.
+- Report base and conditioned survivor counts, candidate
+  `log2(256/survivors)`, registry incremental candidate gain, first terminal
+  ordinal/work, verified preimages, complete row freezes, wall/CPU/RSS and the
+  explicit retrospective boundary. Registry attribution requires strictly
+  fewer conditioned survivors than base. All-UNKNOWN closes only this exact
+  adapter/upstream/formula tuple; no cap/seed/order/coordinate rescue follows.
+<!-- FULL256-REGISTRY-P8-STREAM-CONTRACT-END -->
 
 <!-- CAUSAL-REGISTRY-BACKBONE-CONTRACT-BEGIN -->
 ### Frozen causal-registry Full256 backbone contract
