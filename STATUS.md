@@ -1,17 +1,22 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T01:25:27+02:00 (`Europe/Berlin`)
-- **Active exact-domain call:** `H-K44-ASSUMPTION-CORE-122` is source-frozen
-  for one public Full256 comparison. Forty-eight unique attacker-generated
-  keys (16 O1C-0057 top / 16 top-1 one-bit contrasts / 16 panel controls) feed
-  persistent complete-key assumptions into matched `C8` and exact A518B K4,4
-  formulas at 4,096 conflicts/candidate. The new native adapter's synthetic
-  test already returns the expected exact width-one core for a wrong key and
-  SAT for a valid key; exhaustive width-1/4 and sampled width-32 encoder tests,
-  Ruff and Pyright pass. Public preflight deterministically builds K4,4 at
-  259,616 variables / 1,536,024 clauses / SHA `7ee69899…`, with zero public
-  candidate matches. The sole science call has not yet run; reveal and Page 23
-  remain untouched.
+- **Last updated:** 2026-07-22T01:27:33+02:00 (`Europe/Berlin`)
+- **Latest exact-domain result:** O1C-0119 is
+  `EXACT_STRUCTURED_KEY_DOMAIN_CORE_EXPORT`. In `8.571290 s`, persistent C8 and
+  exact A518B-K4,4 each return `48/48` public wrong-key assumption cores. Their
+  direct clause populations are byte-identical: 48 globally distinct width-255
+  key clauses, each excluding an exact two-key subcube. Same-arm resolution of
+  the intended top-1/one-bit contrast star adds 16 globally distinct width-254
+  clauses, each excluding an exact four-key subcube; the combined set has 64
+  clauses and a 47-clause subsumption antichain. All direct cores omit variable
+  256 and each resolvent additionally omits its contrast pivot, sharply exposing
+  the recursive opportunity: feed an exact core back as the next smaller
+  assumption set and distill until the proof frontier stops. No bit/key is yet
+  recovered. The late target satisfies all 64 clauses and is SAT in both arms.
+  Result SHA is `98242739…`, attacker-freeze SHA `19212c6d…`, process peak RSS
+  `95,731,712 B`; no Page, fresh-target, sibling or GPU work occurred. H122 is
+  supported; K4,4 receives no differential credit because its exact clauses are
+  identical to C8. Page 23 remains untouched.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and

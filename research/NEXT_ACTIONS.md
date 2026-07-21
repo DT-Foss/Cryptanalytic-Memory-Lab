@@ -1,44 +1,37 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22 after the terminal key-clause export. The unchanged
-matched APPLE8 streams yield zero complete key-only learned clauses across
-`119,227/119,107` callbacks. They nevertheless expose mixed proof clauses with
-up to `71/81` key literals, localizing the next paid question to exact elimination
-of the remaining internal variables under a materially different A518B K4,4
-proof population. No cap, seed, order, coordinate or passive-export replay is
-authorized. Never strip internal literals from a mixed clause. Page 23 remains
-fresh and is not used as a live page.
+Last ranked: 2026-07-22 after O1C-0119's positive exact key-domain export. C8
+and A518B-K4,4 each return `48/48` failed-assumption cores and the same 48
+width-255 clauses; the public top-1/one-bit star adds 16 globally distinct
+width-254 clauses. The internal-literal barrier is therefore crossed. The
+shortest next question is no longer another representation: feed each exact
+core back as the next partial assumption set and measure recursive proof
+distillation directly. Page 23 remains fresh and unused.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Materialize one exact A518B Full256 K4,4 formula and pair it with an assumption-core/internal-remainder distiller; derive only checked key-only consequences and never count equivalent bases as independent entropy | State of the art exact key-domain compression | Extreme | High | High | Tests whether structured proof geometry can eliminate the internal literals that blocked all `238,334` passive callbacks, producing a checked key clause, exact domain cut or verified key |
-| 2 | Wire the append-only `O1 Live Supervisor` directly to A518B proof events using O1's implemented learning-progress scheduler and bounded hard-example replay; keep one state lineage per immutable formula/encoder/phase basis | Enables continuous compounding and adaptive evidence selection | High | Extreme | Moderate | Converts every exact core/resolution outcome into persistent state and schedules the next clause family without resetting compatible state |
-| 3 | If A518B produces no checked consequence, inspect its first exact assumption-core population for a different eliminable internal separator; do not return to passive APPLE8 telemetry or repeat the same proof tuple | State of the art domain compression | High | High | Moderate | Distinguishes absent key coupling from a poor elimination boundary using a new exact artifact, not a seed/cap rescue |
+| 1 | Re-submit the public O1C-0057 top-1 failed core recursively in one persistent solver; accept only exact UNSAT shrinkage or a publicly verified SAT preimage, then test one fixed hierarchical deletion schedule | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Measures how many key dimensions one living proof state can free before the Full256 terminal frontier, and whether K4,4 changes that frontier |
+| 2 | Stream every accepted core transition into the bounded O1 provenance bridge and let its live selector rank the next coordinate group; keep formula/encoder/order identity in the state lineage | Adaptive exact-domain compounding | High | Extreme | Moderate | Replaces arbitrary assumption order with learned proof-progress scheduling while keeping every domain cut exact |
+| 3 | Replicate the winning fixed distiller on multiple attacker-generated anchors only after the single-anchor gate is positive | Search-frontier scaling | Extreme | High | Moderate | Tests whether exact excluded subcubes compound beyond one local candidate geometry without a blind parameter sweep |
 
 ## Current resume
 
-The key-clause-export result is persisted: base and conditioned arms reproduce
-their old transcripts yet export exactly zero key-only clauses, result SHA
-`4f647f05…`, attacker-freeze SHA `9aa9eab3…`. Preserve that applicability
-fingerprint and do not replay it as a cap/seed/order/coordinate/registry rescue.
-The retained signal is a proof-boundary location, not recovery: mixed clauses
-reach 71/81 key literals but every one still contains internal variables.
-Materialize one exact A518B K4,4 Full256 formula, define an attacker-valid
-assumption-core or checked-resolution operator that eliminates those internal
-variables, and freeze the formula/operator before the sole science call. Report
-checked key-only clause counts, signed widths, exact domain cuts, first-hit work,
-target survival and verified recovery. Equivalent A518B bases are conditioning
-views, not independent entropy. Page 23 remains 245/245 certified with 267
-slots, attic 3,136 unique and logical registry 3,426; do not consume it.
+O1C-0119 is persisted at result SHA `98242739…` and attacker-freeze SHA
+`19212c6d…`. Its 64 globally distinct clauses are exact, target-satisfied and
+free of internal variables. The complete C8/K4,4 overlap means the next test
+must credit recursive assumption reduction, not Walsh representation. Start
+from the public top-1 candidate, use one target-independent coordinate order,
+retain learned clauses across queries, recursively replace the active set with
+every strictly smaller failed core, then make one fixed hierarchical deletion
+pass. Report final clause width, `256-width` exact excluded-subcube log2 size,
+calls/conflicts per excluded key, SAT preimage verification and C8/K4,4 delta.
+Freeze all attacker rows before reveal. Page 23 remains 245/245 certified with
+267 slots, attic 3,136 unique and logical registry 3,426; do not consume it.
 
-In parallel, finish the fresh read-only O1 audit and wire only a mechanism that
-immediately ingests A518B events. The leading candidate is the implemented
-learning-progress source scheduler plus bounded hard-example replay around one
-append-only event log and one checkpointed state per immutable `(formula,
-encoder, phase-basis)` version. Reader weights, query operators and temperatures
-are hot; a cold change creates an explicit fork/replay. Unlimited self-generated
-ChaCha transcripts may train the stream, but sealed evaluation labels never
-flow back until reveal. No standalone framework project.
+The O1 repository audit is complete and must not restart. After a positive
+distillation result, wire its exact transition receipts into the existing
+bounded live-state/provenance bridge; no standalone supervisor framework and no
+additional architecture reread precedes the real call.
 
 <!-- FULL256-K44-ASSUMPTION-CORE-CONTRACT-BEGIN -->
 ### Frozen Full256 A518B assumption-core contract

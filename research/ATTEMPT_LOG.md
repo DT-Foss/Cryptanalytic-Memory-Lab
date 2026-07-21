@@ -4741,3 +4741,31 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   [interpretation](O1C0116_HAMIR_RESPONSE_INTERPRETATION_20260721.md),
   [design](O1C0116_HAMIR_RESPONSE_DESIGN_20260721.md), and
   [capsule](../runs/20260721_132558_148790_O1C-0116_hamir-response-v1/RUN.md).
+
+## O1C-0119 — exact Full256 assumption-core export
+
+- **Time:** 2026-07-22 01:27:24–01:27:33 CEST; `8.571290458 s` wall.
+- **Source freeze:** commit `f7a6f0c`; runner SHA `012e21ab…`; native adapter
+  SHA `60180481…`; immutable result SHA `98242739…`; attacker-freeze SHA
+  `19212c6d…`.
+- **Protocol:** stream 16 O1C-0057 top candidates, 16 deterministic one-bit
+  contrasts around top-1 and 16 panel controls as complete-key assumptions
+  through one persistent CaDiCaL process on C8 and one on exact A518B-K4,4.
+  Negate every failed assumption core and apply only same-arm one-pivot binary
+  resolution before opening the historical reveal.
+- **Outcome:** `EXACT_STRUCTURED_KEY_DOMAIN_CORE_EXPORT`. Both arms return
+  `48/48` direct cores and the same 48 width-255 clauses. The contrast star
+  yields 32 arm-qualified / 16 globally distinct width-254 resolvents. The
+  combined exact population is 64 clauses with a 47-clause subsumption
+  antichain; each narrowest clause excludes exactly four keys.
+- **Structure:** every direct core omits variable 256. Every resolvent omits
+  variable 256 plus its one-bit pivot; C8 and K4,4 have complete direct and
+  derived overlap, so no representation differential is claimed.
+- **Verification/resources:** target satisfies all 64 clauses and is SAT in both
+  formulas; zero recovered bits/keys. Process peak `95,731,712 B`; no Page,
+  fresh-target, sibling, GPU or MPS work.
+- **Decision:** H122 is supported. Immediately feed the exact core back as a
+  smaller partial assumption set and recursively distill it; do not add another
+  passive representation layer first.
+- **Artifacts:** [result](SCRATCH_FULL256_K44_ASSUMPTION_CORE_RESULT_20260722.json)
+  and [capsule](../runs/20260722_012724_O1C-0119_full256-k44-assumption-core-v1/RUN.md).

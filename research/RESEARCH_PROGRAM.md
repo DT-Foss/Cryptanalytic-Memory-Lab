@@ -1516,9 +1516,16 @@ evidence.
   complete key-only clauses, checked implicates, entropy, bits or keys. Every
   clause retains an internal variable. Mixed clauses nevertheless reach `71/81`
   key literals, sharply locating the unresolved boundary. Never strip those
-  internal literals. Move directly to one structured A518B K4,4 assumption-core
-  or checked-resolution distiller whose scientific outputs are checked key-only
-  consequences, exact domain cuts and verified recovery.
+  internal literals. O1C-0119 now crosses that boundary exactly: matched C8 and
+  A518B-K4,4 processes export the same 48 width-255 key clauses, while the
+  public top-1/one-bit contrast star resolves to 16 globally distinct width-254
+  clauses. This is an exact four-key subcube exclusion, not a posterior or
+  recovered bit; its complete arm overlap denies K4,4 differential credit. The
+  direct successor is recursive proof distillation: re-submit the returned core
+  itself as the next partial assumption set in one persistent solver, retain
+  only terminal UNSAT shrinkage or a publicly verified SAT preimage, and measure
+  excluded-subcube growth against conflicts and calls before adding another
+  representation layer.
 
   The architecture track is also made genuinely continuous. A fresh read-only
   audit of original O1 code confirms chunk-persistent bounded `Z` in
