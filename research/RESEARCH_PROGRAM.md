@@ -1495,7 +1495,16 @@ evidence.
   once, then promote unchanged on a positive or close without tuning on a null.
   The executed result is terminal null at that fingerprint: both arms choose
   `alpha=0` and return zero key/rank margin. Preserve FFQ only for a materially
-  changed upstream field under the conditional-reopen rule.
+  changed upstream field under the conditional-reopen rule. The subsequent
+  global O1C-0057 Walsh lock-in is also control-negative, so CAL/HOLDOUT stop
+  before spend. Applying the conditional-reopen rule to the old unary backbone
+  on the materially changed complete O1C-0110 registry then returns 512/512
+  UNKNOWN at the fixed 2,048-conflict horizon: zero SAT, UNSAT, bit, entropy or
+  key gain, while the target survives at score `21.330305` and satisfies all
+  3,426 clauses. Close only that exact tuple. The next direct-domain question
+  reopens the unchanged persistent P8 Gray adapter at its old coordinates,
+  seed zero and 512 conflicts/cell on matched eight-block `C8` versus
+  `C8 AND G3426`; it changes upstream state and cell geometry, not the horizon.
   Never replay Page 8 through Page 22.
 
 ## Operating contract
