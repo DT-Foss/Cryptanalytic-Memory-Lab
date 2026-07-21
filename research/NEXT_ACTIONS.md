@@ -1,24 +1,25 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the frozen FFQ science run also selected
-`alpha=0` in both arms and returned exactly zero compression, byte/joint
-control margin, top-256 inclusion or verification. Graph and FFQ are closed at
-their exact evidence fingerprints. The next action must materially change the
-upstream evidence state or satisfy an explicit conditional-reopen criterion.
+Last ranked: 2026-07-21 after the conditional-reopen audit. The immediate
+highest-ROI attempt is a new 256-register global demodulator for the strongest
+positive upstream primitive, O1C-0057. It is not an O1C-0058 replay: O1C-0058
+measured 256 local one-bit finite differences around one decoy, whereas this
+screen averages the complete-key score over one balanced affine 12-dimensional
+key subspace and projects it onto 256 orthogonal key-coordinate carriers.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Complete the read-only conditional-reopen map over the strongest positive historical adapters and latest sibling state; choose one exact new applicability fingerprint | State of the art recovery | Extreme | Extreme | Low | Prevents both dogmatic permanent closure and same-state replay |
-| 2 | Freeze and execute one direct Full256 entropy/rank/domain test on that materially changed upstream field | State of the art inverse | Extreme | High | Moderate | Returns to an outcome-bearing attack instead of representation tuning |
+| 1 | Freeze and execute `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`: globally demodulate the positive O1C-0057 eight-block score into 256 bit logits | State of the art recovery | Extreme | Extreme | Moderate | Tests whether supplied-candidate rank contains globally addressable key information |
+| 2 | If and only if the BUILD lock-in gate fails, preserve its applicability fingerprint and move to the conditional A518B joint-frontier→frozen-O1C-0057 scorer bridge once that frontier exists | State of the art exact search | Extreme | High | High | Changes the upstream branch population rather than tuning a null demodulator |
 
 ## Current resume
 
-Resume from immutable FFQ result SHA `35e900f5…`, scientific payload
-`fb767ff8…`. Both arms shrink to the same public prior, so no FFQ parameter or
-feature continuation is earned on this field. Select one materially different
-upstream evidence fingerprint, state its reopen/new-mechanism basis, and run a
-direct key metric. Page 23 remains 245/245 certified with 267 slots, attic
-3,136 unique and logical registry 3,426; do not consume it.
+Implement and freeze the lock-in contract below. Reuse O1C-0057's reader and
+eight-block score path byte-for-byte; do not tune that upstream primitive. A
+BUILD failure ends this exact affine codebook/carrier adapter immediately. A
+pass alone earns the fixed CAL/HOLDOUT continuation, not a parameter sweep.
+Page 23 remains 245/245 certified with 267 slots, attic 3,136 unique and logical
+registry 3,426; do not consume it.
 
 ### Conditional closure and reopen rule
 
@@ -37,6 +38,54 @@ direct key metric. Page 23 remains 245/245 certified with 267 slots, attic
   causal reason the outcome can differ and the direct key/domain metric. This
   rule preserves breadcrumbs without turning every historical null into an
   evergreen rerun queue.
+
+<!-- PARENT-CRITICALITY-WALSH-LOCKIN-CONTRACT-BEGIN -->
+### Parent-criticality Walsh lock-in pre-freeze contract
+
+- The upstream primitive is exactly the O1C-0057 prefix-8 score: the unchanged
+  O1C-0043 parent-criticality reader, reader SHA `c4149a46…`, eight contiguous
+  standard Full20 blocks, per-block decoy calibration and unweighted signed
+  prefix sum. Primary and the unchanged key-coordinate-rotated arm receive
+  identical work. There is no refit, reweighting, sign choice or block choice.
+- For each public target digest, derive one public-only affine codebook
+  `K(u)=a xor G^T u`, `u in F2^12`. Its 256 columns are distinct nonzero
+  characters and span all 12 dimensions. Thus the 4,096 candidate keys are
+  unique, every key coordinate is exactly balanced and every pair of coordinate
+  carriers is exactly orthogonal. Neither anchor nor columns may depend on the
+  target key.
+- Center and sample-standardize the frozen prefix-8 score over the 4,096 rows.
+  Stream it once into only 256 `float64` registers,
+  `M_i=sum_u z(u)(-1)^K_i(u)/sqrt(4096)`. The fixed bit logit is `-alpha*M_i`:
+  a positive score coefficient votes for truth bit zero. The 2,048-byte
+  register bank is not B-0010's closed 4,096-mode invertible table surrogate.
+- Run four uniform Full256 BUILD targets first. Continue only if primary
+  truth-signed alignment is positive on at least three targets and its mean is
+  strictly greater than the matched key-rotated control. Failure is terminal
+  for this exact score SHA, affine-domain rule, 12-bit codebook and carrier.
+- A BUILD pass earns exactly four CAL targets and four sealed HOLDOUT targets.
+  Each arm independently chooses only
+  `alpha in {0,1/64,1/32,1/16,1/8,1/4,1/2,1}` by CAL mean 256-bit code length,
+  with the listed order as the deterministic tie break. There is no direction,
+  dimension, sample-count, block-count or alpha-grid sweep.
+- Before any HOLDOUT key label is scored, freeze both 256-logit fields, their
+  hashes, one independent public 4,096-decoy panel, the factorized MAP and the
+  exact factorized top-256 beam. Enumerate and publicly verify every MAP/top-256
+  candidate against the first block and, on a match, all eight blocks. Mere
+  post-freeze truth inclusion is reported separately and never becomes a key or
+  recovered-bit claim without public verification.
+- Report mean 256-bit code length/compression, positive-compression targets,
+  primary-control margin, exact byte ranks, 4,097-panel joint rank/gain,
+  top-256 truth inclusion, public verifications and bounded live-state bytes.
+  Promote on a verified key, or jointly on at least `0.5` bit/key compression,
+  positive compression on `3/4` HOLDOUT targets, `0.5` bit/key over control,
+  `0.10` bit/byte byte-rank gain and `0.5` bit joint-rank gain. Otherwise close
+  this exact applicability fingerprint without rescue.
+- This is materially different from O1C-0058's one-base/one-bit-neighbor local
+  derivative and O1C-0115's scalar Hamming-radius landscape. It asks for the
+  degree-one spectrum of O1C-0057 under simultaneous global interventions. The
+  old full-basis Walsh closure forbids table-equivalent 4,096-register claims;
+  it does not close this 256-register key-coordinate projection.
+<!-- PARENT-CRITICALITY-WALSH-LOCKIN-CONTRACT-END -->
 
 <!-- FFQ-ARX-SKETCH-CONTRACT-BEGIN -->
 ### Frozen feed-forward quotient ARX sketch contract
