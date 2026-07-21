@@ -15,13 +15,18 @@
   horizon tuple. No cap/seed/order rescue follows; a future materially changed
   upstream registry may reopen the byte-identical adapter. Page 23 is untouched.
 - **Current direct-domain call:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A` is
-  source-frozen and validated, not yet executed. Runner SHA is `f2e08c37…`; it
+  source-frozen and validated, with no scientific result yet. Runner SHA is
+  `2260bec7…`; it
   reuses native persistent P8 SHA `7e1a58d8…` unchanged. Matched fresh solvers
   stream all 256 Gray-ordered cells at the old coordinates, seed zero and 512
   conflicts/cell on `C8` and `C8 AND G3426`. Every SAT model receives full 8/8
   public verification. UNSAT cells remain pending hit-only checked proof before
   any entropy promotion. Self-test, compile, Ruff, Pyright and one targeted
-  blocker review pass; Page 23 remains untouched.
+  blocker review pass. One preceding-source invocation ended in the first base
+  arm before freeze/reveal/result because it inherited the unary runner's
+  768-MiB parent watchdog; the corrected local watcher enforces the declared
+  1.5-GiB persistent-process limit without changing science. Page 23 remains
+  untouched.
 - **Latest global score conversion:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`
   is terminal `NO_WALSH_LOCKIN_BUILD_DIRECTION`. Four complete Full256/eight-
   block BUILD targets and 131,072 O1C-0057 candidate forwards finish in

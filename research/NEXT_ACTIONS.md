@@ -52,7 +52,7 @@ conflict APPLE8 shot is removed as a same-surface cap extension.
 
 - The sole science runner is
   `scratch/full256_registry_p8_stream_screen.py`, SHA-256
-  `f2e08c37521364efea6c27b1dfbdf0848e30ec445dd9bf9c88ab187dce0d09c2`.
+  `2260bec79f9c800bd85bf55b056036ca9930e7bab4dd1737939b44750f854319`.
   It reuses the byte-identical native persistent adapter
   `scratch/cadical_o1_p8_causal_stream.cpp`, SHA-256
   `7e1a58d86c897c08e3398f231d1cb00e10897fdb464bbcc4c8c91188d2c95bc2`,
@@ -97,6 +97,12 @@ conflict APPLE8 shot is removed as a same-surface cap extension.
   explicit retrospective boundary. Registry attribution requires strictly
   fewer conditioned survivors than base. All-UNKNOWN closes only this exact
   adapter/upstream/formula tuple; no cap/seed/order/coordinate rescue follows.
+- One invocation of the preceding runner SHA ended during the first base arm
+  before attacker freeze, reveal read or result publication because it reused
+  the unary fork-runner's 768-MiB parent watchdog instead of this contract's
+  persistent-process boundary. The source fix changes only local resource
+  enforcement/progress/error reporting, keeps the 1.5-GiB declared ceiling and
+  leaves every scientific parameter unchanged.
 <!-- FULL256-REGISTRY-P8-STREAM-CONTRACT-END -->
 
 <!-- CAUSAL-REGISTRY-BACKBONE-CONTRACT-BEGIN -->

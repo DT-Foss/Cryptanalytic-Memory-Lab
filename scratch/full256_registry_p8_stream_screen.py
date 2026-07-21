@@ -14,9 +14,14 @@ import argparse
 import hashlib
 import json
 import math
+import os
 import resource
+import select
+import signal
+import subprocess
 import sys
 import tempfile
+import threading
 import time
 from datetime import datetime
 from pathlib import Path
@@ -49,6 +54,8 @@ CELL_COUNT = 256
 RESIDUAL_BITS = 248
 ARM_TIMEOUT_SECONDS = 3_600.0
 MAXIMUM_PROCESS_RSS_BYTES = 1_610_612_736
+MAXIMUM_NATIVE_OUTPUT_BYTES = 4 * 1024 * 1024
+NATIVE_SETUP_TIMEOUT_SECONDS = 120.0
 
 
 class RegistryP8StreamError(RuntimeError):
@@ -84,6 +91,173 @@ def _peak_rss_bytes() -> int:
 def _children_cpu_seconds() -> float:
     usage = resource.getrusage(resource.RUSAGE_CHILDREN)
     return float(usage.ru_utime + usage.ru_stime)
+
+
+def _process_group_rss(pgid: int) -> tuple[int, int]:
+    try:
+        completed = subprocess.run(
+            ["ps", "-axo", "pid=,pgid=,rss="],
+            capture_output=True,
+            text=True,
+            timeout=2.0,
+            check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return 0, 0
+    if completed.returncode:
+        return 0, 0
+    parent = 0
+    total = 0
+    for line in completed.stdout.splitlines():
+        fields = line.split()
+        if len(fields) != 3:
+            continue
+        try:
+            pid, group, rss_kib = (int(field) for field in fields)
+        except ValueError:
+            continue
+        if group == pgid:
+            rss = rss_kib * 1024
+            total += rss
+            if pid == pgid:
+                parent = rss
+    return parent, total
+
+
+def _watch_native_resources(
+    pid: int, stop: threading.Event, violation: list[str]
+) -> None:
+    while not stop.wait(0.2):
+        parent, total = _process_group_rss(pid)
+        if max(parent, total) > MAXIMUM_PROCESS_RSS_BYTES:
+            violation.append("persistent native process exceeded 1.5 GiB")
+            try:
+                os.killpg(pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            return
+
+
+def _read_native_line(
+    process: subprocess.Popen[bytes],
+    *,
+    deadline: float,
+    violation: Sequence[str],
+) -> bytes:
+    if process.stdout is None:
+        raise RegistryP8StreamError("native stdout pipe is absent")
+    while True:
+        if violation:
+            raise RegistryP8StreamError(violation[0])
+        remaining = deadline - time.monotonic()
+        if remaining <= 0.0:
+            try:
+                os.killpg(process.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            raise RegistryP8StreamError("native P8 output deadline expired")
+        ready, _, _ = select.select([process.stdout], [], [], min(0.25, remaining))
+        if ready:
+            return process.stdout.readline()
+        if process.poll() is not None:
+            return process.stdout.readline()
+
+
+def _run_native_jsonl(
+    executable: Path,
+    command_tail: Sequence[str],
+    *,
+    arm_name: str,
+) -> list[dict[str, object]]:
+    command = [str(executable), *command_tail]
+    try:
+        process = subprocess.Popen(
+            command,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            start_new_session=True,
+        )
+    except OSError as exc:
+        raise RegistryP8StreamError("native P8 helper failed to start") from exc
+    stop = threading.Event()
+    violation: list[str] = []
+    watcher = threading.Thread(
+        target=_watch_native_resources,
+        args=(process.pid, stop, violation),
+        daemon=True,
+    )
+    watcher.start()
+    started = time.monotonic()
+    rows: list[dict[str, object]] = []
+    byte_count = 0
+    try:
+        for index in range(CELL_COUNT + 1):
+            deadline = (
+                started + NATIVE_SETUP_TIMEOUT_SECONDS
+                if index == 0
+                else started + ARM_TIMEOUT_SECONDS
+            )
+            raw = _read_native_line(
+                process, deadline=deadline, violation=violation
+            )
+            if not raw:
+                return_code = process.wait(timeout=5.0)
+                stderr = (
+                    process.stderr.read().decode("utf-8", errors="replace").strip()
+                    if process.stderr is not None
+                    else ""
+                )
+                detail = stderr or f"exit status {return_code}"
+                raise RegistryP8StreamError(
+                    f"native P8 JSONL ended at {index}/{CELL_COUNT + 1}: {detail}"
+                )
+            byte_count += len(raw)
+            if byte_count > MAXIMUM_NATIVE_OUTPUT_BYTES:
+                raise RegistryP8StreamError("native P8 output byte cap exceeded")
+            try:
+                value = json.loads(raw)
+            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                raise RegistryP8StreamError(
+                    f"native P8 row {index} is not JSON"
+                ) from exc
+            if not isinstance(value, dict):
+                raise RegistryP8StreamError(f"native P8 row {index} is not an object")
+            rows.append(value)
+            if index and index % 32 == 0:
+                print(
+                    f"registry P8: {arm_name} {index}/256 cells",
+                    file=sys.stderr,
+                    flush=True,
+                )
+        remaining = max(0.0, started + ARM_TIMEOUT_SECONDS - time.monotonic())
+        try:
+            return_code = process.wait(timeout=remaining)
+        except subprocess.TimeoutExpired as exc:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
+            raise RegistryP8StreamError("native P8 arm timeout expired") from exc
+        if process.stdout is None or process.stderr is None:
+            raise RegistryP8StreamError("native P8 pipe is absent")
+        trailing = process.stdout.read()
+        stderr = process.stderr.read().decode("utf-8", errors="replace").strip()
+        byte_count += len(trailing)
+        if trailing.strip() or byte_count > MAXIMUM_NATIVE_OUTPUT_BYTES:
+            raise RegistryP8StreamError("native P8 output contains extra rows")
+        if violation:
+            raise RegistryP8StreamError(violation[0])
+        if return_code != 0 or stderr:
+            detail = stderr or f"exit status {return_code}"
+            raise RegistryP8StreamError(f"native P8 helper failed: {detail}")
+        return rows
+    finally:
+        stop.set()
+        watcher.join(timeout=3.0)
+        if process.poll() is None:
+            try:
+                os.killpg(process.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            process.wait()
 
 
 def _integer(value: object, name: str) -> int:
@@ -293,7 +467,7 @@ def _run_arm(
     name: str,
     public: PublicTargetView,
 ) -> dict[str, object]:
-    values = backbone._run_native_jsonl(  # noqa: SLF001
+    values = _run_native_jsonl(
         executable,
         (
             "--cnf",
@@ -307,9 +481,7 @@ def _run_arm(
             "--seed",
             str(SEED),
         ),
-        expected_rows=CELL_COUNT + 1,
-        timeout_seconds=ARM_TIMEOUT_SECONDS,
-        progress=False,
+        arm_name=name,
     )
     header, rows = _validate_native_values(values, public=public)
     print(f"registry P8: {name} 256/256 cells", file=sys.stderr, flush=True)
