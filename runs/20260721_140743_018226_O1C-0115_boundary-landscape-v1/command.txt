@@ -1,0 +1,1 @@
+PYTHONPATH=src .venv/bin/python -m o1_crypto_lab.o1c115_boundary_landscape_run --config configs/o1c115_boundary_landscape_v1.json

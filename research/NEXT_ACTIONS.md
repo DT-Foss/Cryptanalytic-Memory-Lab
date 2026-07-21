@@ -1,24 +1,25 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after O1C-0113 closed higher-is-better lineage maximin
-and exposed exact-rank-1 posthoc boundary proximity as a local-direction question.
+Last ranked: 2026-07-21 after O1C-0114 closed the unconditional BUILD-local
+reader and O1C-0115 closed inverse-scalar one-bit navigation.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Complete the zero-Page consumed-target boundary-landscape diagnostic: apply the unchanged lower-is-better O1C-0113 score to every one-bit move from deterministic fixed-radius bases and measure wrong-bit direction AUC against block rotation | State of the art search mechanism | Extreme | Extreme | Low | Distinguishes an actionable inverse gradient from a supplied-candidate verifier without spending a target or Page |
-| 2 | Freeze O1C-0114's already selected 136-byte, 16-channel BUILD-only local parent-criticality reader and evaluate it unchanged on the two physically held-out DEVELOPMENT targets; raw sign remains the matched control | State of the art causal evidence | Extreme | Extreme | Low | Tests the 59.88% BUILD-LOO relation on unseen full-256 keys without graph expansion or another formula tournament |
-| 3 | Only after a positive local-direction or held-out relational gate, replicate the unchanged mechanism on a sealed output-only target and route its field into the exact full-key scorer/frontier | State of the art recovery | Extreme | High | Moderate | Converts the first portable relational effect into rank, entropy and verified beam metrics |
-| 4 | Keep Page 23 / lineage 36 fresh until an operator has a prospective positive gate; retain the 18,034-byte quotient and bank as state carriers, not unconditional signs | State of the art mechanism | High | Extreme | Zero now | Avoids spending the irreversible continuation on a closed orientation |
+| 1 | Build O1C-0116 entirely on BUILD targets: retain chronological factor/lineage order, active minimum-witness identity and coordinate-intervention response instead of collapsing every coordinate into an unconditional scalar | State of the art causal evidence | Extreme | Extreme | Low | Tests whether response geometry, rather than more width or another scalar sign, restores portable bit orientation |
+| 2 | Require target-LOO gain over the frozen O1C-0114 local/raw/rotation controls on every BUILD fold; if null, close this representation without touching opened DEVELOPMENT or fresh labels | State of the art mechanism | High | Extreme | Low | Gives a clean representation decision without another consumed target or arbitrary sweep |
+| 3 | Only after a positive BUILD gate, freeze the unchanged operator on sealed output-only data and compose its candidate proposals with O1C-0113's exact-key verifier basin | State of the art recovery | Extreme | High | Moderate | Converts portable local direction into rank, entropy, beam and exact ChaCha20 verification metrics |
+| 4 | Keep Page 23 / lineage 36 fresh until that prospective operator passes; retain the 18,034-byte quotient and bank as state carriers, not unconditional signs | State of the art mechanism | High | Extreme | Zero now | Preserves the irreversible continuation for an evidence-producing reader |
 
 ## Current resume
 
-Resume from O1C-0113's sealed raw matrices and the independent BUILD reader.
-The frozen higher-is-better primary is null at `4097/4097`; never flip it into an
-official success. Its post-result lower-is-better diagnostic is rank 1 at every
-primary prefix, rank 1 under key-literal rotation and rank 2,451 under internal
-block rotation. Determine local search direction once, while O1C-0114 freezes
-the no-refit 16-channel reader. Page 23 remains 245/245 certified with 267 slots,
-attic 3,136 unique and logical registry 3,426; do not consume it yet.
+Resume from O1C-0115's mean repair AUC `0.498176` and O1C-0114's frozen
+`135/281` DEVELOPMENT transfer. Both scalar navigation and unconditional local
+orientation are closed; do not resweep their signs, prefixes, radii, masks,
+ridge values or coordinate shifts. Start O1C-0116 from the existing BUILD
+factor streams and preserve chronological-lineage/minimum-witness response
+before compression. Page 23 remains 245/245 certified with 267 slots, attic
+3,136 unique and logical registry 3,426; do not consume it unless the unchanged
+new operator first beats all frozen controls under BUILD target-LOO.
 O1C-0092's sole local-0 / lineage-27 call consumed Page 14 at
 requested/actual/billed `128/10/10` and fully emitted `261` trail-upper-bound
 no-goods / `756,414` literals. O1C-0093 preserves every occurrence and grows the

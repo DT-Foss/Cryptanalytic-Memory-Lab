@@ -1,0 +1,76 @@
+{
+  "schema": "o1-256-o1c115-boundary-landscape-config-v1",
+  "attempt_id": "O1C-0115",
+  "slug": "boundary-landscape-v1",
+  "claim_level": "CONSUMED_RETROSPECTIVE_DIAGNOSTIC",
+  "hypothesis": "O1C-0113's lower-is-better exact-key boundary proximity is more than supplied-candidate verification: from wrong 256-bit keys, its one-bit response ranks injected wrong coordinates above already-correct coordinates across Hamming radii 8 through 128, while internal block rotation destroys the direction.",
+  "inputs": {
+    "publication": {
+      "path": "runs/20260719_062932_O1C-0057_multiblock-parent-criticality-rank-v1/publication.json",
+      "serialized_bytes": 1791,
+      "sha256": "637b2447ba03d450fd90384462bb577dcf2f32e5feac2241502c62545da8a765"
+    },
+    "historical_reveal": {
+      "path": "runs/20260719_062932_O1C-0057_multiblock-parent-criticality-rank-v1/reveal.json",
+      "serialized_bytes": 2714,
+      "sha256": "63706f65c9e355711621e2188494514d1c201306d2b6a5c6928833aedfd77efd"
+    },
+    "semantic_map": {
+      "path": "runs/20260717_054138_O1C-0011_full256-public-cnf-foundation-v1/artifacts/cnf/full256_chacha20.map.json",
+      "serialized_bytes": 3699044,
+      "sha256": "7f7438a6277086787ff2cf9b6d7468367b4edd82a65b9cfc4f9249f7ecda3318"
+    },
+    "o1c113_primary_scores": {
+      "path": "runs/20260721_130047_884979_O1C-0113_lineage-maximin-rank-v1/scores/lineage-primary.f64le",
+      "serialized_bytes": 753664,
+      "sha256": "7539e9ca4131e9c0e80b73f0e795cb383ae0732e4b9e8e6666cbf399bebf27d8"
+    },
+    "o1c113_block_rotated_scores": {
+      "path": "runs/20260721_130047_884979_O1C-0113_lineage-maximin-rank-v1/scores/lineage-block_rotated.f64le",
+      "serialized_bytes": 753664,
+      "sha256": "900844d4c8e8565d11c40b9f870f4854e6830aaa8dea8daa4dd64ac241fc8f7e"
+    }
+  },
+  "sources": {
+    "o1c113_core": "src/o1_crypto_lab/o1c113_lineage_maximin_rank.py",
+    "runner": "src/o1_crypto_lab/o1c115_boundary_landscape_run.py",
+    "expected_sha256": {
+      "o1c113_core": "f5f3ee09be9a2e2af5fd6efd802f4f8f59b8f780c6c230090a905c803237eb58",
+      "runner": "59937bc7a0703b4712fd52167a5daede864ede28ca490ac0794baf3acd45968d"
+    }
+  },
+  "panel": {
+    "domain": "o1c115-boundary-landscape-v1",
+    "radii": [8, 16, 32, 64, 128],
+    "masks_per_radius": 8,
+    "neighbors_per_base": 256,
+    "candidate_count": 10280,
+    "mask_manifest_sha256": "884cbdff0064e63d983793d238863431ffd58cc64fddfb642e0fcc705c987431",
+    "bit_order": "RFC-little-bit-order",
+    "delta": "base_scalar-minus-one_bit_neighbor_scalar",
+    "lower_scalar_is_better": true
+  },
+  "statistics": {
+    "auc": "P(delta_injected_wrong > delta_already_correct) plus half ties",
+    "balanced_direction_accuracy": "half*(injected_wrong_improves_rate + already_correct_worsens_rate)",
+    "direction_ties_are_failures": true,
+    "cluster_bootstrap_resamples": 1000,
+    "stratified_mean_auc_bootstrap_resamples": 100000,
+    "quantile_method": "linear"
+  },
+  "budgets": {
+    "maximum_wall_seconds": 120,
+    "maximum_peak_rss_bytes": 1073741824,
+    "maximum_solver_calls": 0,
+    "maximum_page_burns": 0,
+    "maximum_fresh_targets": 0,
+    "maximum_gpu_calls": 0,
+    "maximum_mps_calls": 0,
+    "maximum_sibling_reads": 0,
+    "maximum_sibling_writes": 0
+  },
+  "outputs": {
+    "authoritative_result": "research/O1C0115_BOUNDARY_LANDSCAPE_RESULT_20260721.json"
+  },
+  "next_action": "Treat the exact-key concentration as a supplied-candidate verifier, not an inverse gradient. Do not resweep scalar signs, prefixes, radii, masks, or this historical target. Replace scalar collapse with a BUILD-only coordinate-local lineage-response or active-min-witness reader, and only then require target-LOO/fresh transfer before composing it with verification or beam search. Page 23 remains unburned."
+}

@@ -2544,3 +2544,37 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Artifacts:** [interpretation](O1C0113_LINEAGE_MAXIMIN_RANK_INTERPRETATION_20260721.md),
   [result](O1C0113_LINEAGE_MAXIMIN_RANK_RESULT_20260721.json), and
   [capsule](../runs/20260721_130047_884979_O1C-0113_lineage-maximin-rank-v1/RUN.md).
+
+## B-0114 — BUILD-positive unconditional local logits do not transfer
+
+- **Evidence:** O1C-0114 fixes 16 role/pivot count/score channels, target-LOO
+  ridge selection and a 136-byte state using four BUILD targets only, then
+  durably freezes all predictions before one DEVELOPMENT label read.
+- **Result:** BUILD-LOO is `294/491` at NLL `0.685181`, but DEVELOPMENT is only
+  `135/281` (`48.04%`) at NLL `0.697488 > log(2)`; both targets are below half.
+  The +1 rotation control reaches `155/281`, yet BUILD shift +1 is only
+  `254/491` at NLL `0.697826` versus shift 0's `294/491` / `0.685181`.
+- **Conclusion:** local role/pivot aggregates overfit BUILD orientation and
+  discard the cross-coordinate/chronological response needed for transfer. The
+  DEVELOPMENT rotation is not a global indexing fix.
+- **Do not repeat:** role/ridge/sign/normalization/shift sweeps on opened labels,
+  posthoc rotation promotion, or a wider unconditional local MLP.
+- **Breadcrumb:** factor events remain useful inputs. Preserve lineage identity,
+  active minimum-witness identity and intervention response before compression.
+
+## B-0115 — Exact-key boundary proximity is verification, not navigation
+
+- **Evidence:** O1C-0115 evaluates every one-bit move from 40 deterministic
+  wrong keys at five radii using exactly the O1C-0113 lower-is-better scalar and
+  matched internal-block rotation.
+- **Result:** primary mean repair AUC `0.498176`, 95%
+  `[0.482091,0.513796]`; all radius intervals include half. Block control is
+  `0.503007`; distance correlations are weak and wrong-signed. Two bases have
+  no correcting improvement.
+- **Conclusion:** the rank-1 truth and its strict 256-neighbor basin are real,
+  but do not yield a transferable one-bit gradient away from truth.
+- **Do not repeat:** scalar sign/prefix/lineage/radius/mask sweeps, random-walk
+  hill-climbing or target-selected scalar mixtures on O1C-0057.
+- **Breadcrumb:** keep the scalar as a cheap supplied-candidate verifier. Build
+  direction from coordinate-local lineage/witness responses on multiple BUILD
+  targets, then compose verification only after that operator transfers.

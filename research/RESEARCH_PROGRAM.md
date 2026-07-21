@@ -786,6 +786,19 @@ rotation also remains rank 1. This is not a rescued result: it activates H114's
 single local-direction diagnostic and the independent BUILD-frozen 16-channel
 reader, while Page 23 remains unburned.
 
+H114 and H115 are now refuted without spending a new Page or fresh target.
+O1C-0115 exhausts all 10,280 one-bit moves from 40 deterministic bases and finds
+mean repair AUC `0.498176` with every radius interval containing half; the
+rank-1 exact-truth basin is therefore retained only as supplied-candidate
+verification, not navigation. Independently, O1C-0114 freezes a 136-byte
+BUILD-only role/pivot reader before its single DEVELOPMENT label read, then
+transfers only `135/281` active bits at NLL `0.697488`. The apparent +1
+DEVELOPMENT rotation does not reproduce under BUILD target-LOO. O1C-0116 must
+therefore change representation, preserving chronological factor/lineage order,
+active minimum-witness identity and intervention response on BUILD only. It may
+advance unchanged to sealed data only after target-LOO gain over the exact
+O1C-0114 local/raw/rotation controls; Page 23 remains unburned.
+
 The score threshold `14.606178797892962` and every UB use the same score units
 and retained direction, but the threshold is a fixed cutoff while minimum UB is
 a statistic over one run's visited trails. The historical minimum
@@ -1405,10 +1418,12 @@ evidence.
   closes the direct two-coordinate sign at `0/2`; O1C-0112 closes seven
   unconditional marginal bank readers, primary `130/255`. O1C-0113 closes
   higher-is-better lineage maximin at primary rank `4097/4097` and preserves its
-  opposite-boundary rank as a local-direction breadcrumb only. The next recovery
-  bridge tests that local landscape and the already selected BUILD-only
-  parent-criticality reader in parallel while the continuation engine remains
-  available. Never replay Page 8 through Page 22.
+  opposite-boundary rank as a verifier breadcrumb only. O1C-0114 then closes the
+  136-byte unconditional local reader at `135/281`, and O1C-0115 closes scalar
+  local navigation at mean AUC `0.498176`. The next recovery bridge is O1C-0116's
+  BUILD-only chronological-lineage/active-minimum-witness response operator;
+  the continuation engine remains available and Page 23 stays fresh. Never
+  replay Page 8 through Page 22.
 
 ## Operating contract
 

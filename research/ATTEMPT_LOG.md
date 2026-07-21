@@ -4660,3 +4660,56 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   [design](O1C0113_LINEAGE_MAXIMIN_RANK_DESIGN_20260721.md), and
   [capsule](../runs/20260721_130047_884979_O1C-0113_lineage-maximin-rank-v1/RUN.md),
   manifest SHA `471c5e36…`.
+
+## O1C-0114 — BUILD-frozen parent-criticality local reader
+
+- **Time:** 2026-07-21 13:54:29 CEST; 0.041255 s in-capsule wall.
+- **Source freeze:** commit `afafde7`; primary state 17 f64 / 136 B / SHA
+  `27121a6e…`, matched raw-sign control 16 B / SHA `c592173e…`.
+- **BUILD selection:** fixed target-LOO grid selects local `lambda=0.1` at
+  `294/491` active and NLL `0.685181238`, versus raw sign `lambda=0.001`,
+  `273/491`, NLL `0.687921727`. No DEVELOPMENT value selected any parameter.
+- **Protocol:** persist both states and six complete target/control prediction
+  vectors before one 64-byte semantic label read. Two fields contain 1,287 and
+  925 public-only factors; 151/130 coordinates are active. Zero target refits,
+  solver, Page, fresh-target, GPU or MPS calls.
+- **Outcome:** `CONSUMED_DEVELOPMENT_LOCAL_READER_NO_TRANSFER`. Primary is
+  `75/151` and `60/130`, pooled `135/281=48.04%`, NLL `0.697488123`,
+  `-3.206` compression bits. Raw sign is `151/281` but NLL `0.700423104`.
+  Fixed +1 rotation is `155/281`, NLL `0.688047077`; a BUILD-only shift audit
+  leaves shift 0 uniquely best and rejects a portable off-by-one mechanism.
+- **Lifecycle/resources:** prediction-freeze SHA `f282aba1…`; one earlier
+  metadata/hash-only pathname access exposed zero label bits, zero semantic
+  reads before freeze, one afterward. 42,205,184 B peak RSS; Page 23 unburned.
+- **Artifacts:** [result](O1C0114_PARENT_CRITICALITY_LOCAL_READER_RESULT_20260721.json),
+  [interpretation](O1C0114_PARENT_CRITICALITY_LOCAL_READER_INTERPRETATION_20260721.md),
+  [design](O1C0114_PARENT_CRITICALITY_LOCAL_READER_DESIGN_20260721.md), and
+  [capsule](../runs/20260721_135429_600274_O1C-0114_parent-criticality-local-reader-v1/RUN.md),
+  manifest SHA `23abd88c…`.
+
+## O1C-0115 — inverse-boundary local-direction landscape
+
+- **Time:** 2026-07-21 14:07:43 CEST; 60.625357 s in-capsule wall.
+- **Panel:** eight deterministic SHA-ranked masks at each radius
+  `8/16/32/64/128`, every 256 one-bit neighbor, 40 bases and
+  `10,280/10,280` distinct candidates. Mask manifest `884cbdff…`; union scope
+  3,970 variables.
+- **Protocol:** separately insert every candidate into the sealed 4,096-decoy
+  lineage distributions, compound ascending midrank quantiles over all 23
+  slots, and compare injected-wrong versus already-correct bit deltas. Primary
+  and block rotation use matched work; no solver, Page or fresh target.
+- **Outcome:** `RETROSPECTIVE_BOUNDARY_NO_LOCAL_DIRECTION`. Primary per-radius
+  AUC is `0.513506/0.513273/0.488835/0.503034/0.490290`; every clustered 95%
+  interval contains half. Mean within-base AUC `0.498176`, stratified interval
+  `[0.482091,0.513796]`; block control `0.503007`. Two bases have no helpful
+  correcting move, while zero are strict all-neighbor local minima. Distance
+  correlations are null/wrong-signed.
+- **Decision:** retain the exact truth basin as a supplied-candidate verifier,
+  close scalar/prefix/radius/mask repair sweeps, and replace collapse with a
+  BUILD-only chronological-lineage/active-min-witness response reader.
+- **Resources/artifacts:** 796,131,328 B peak RSS, no swaps/GPU/MPS; Page 23
+  unburned. [Result](O1C0115_BOUNDARY_LANDSCAPE_RESULT_20260721.json),
+  [interpretation](O1C0115_BOUNDARY_LANDSCAPE_INTERPRETATION_20260721.md),
+  [design](O1C0115_BOUNDARY_LANDSCAPE_DESIGN_20260721.md), and
+  [capsule](../runs/20260721_140743_018226_O1C-0115_boundary-landscape-v1/RUN.md),
+  manifest SHA `f6d71a4f…`.

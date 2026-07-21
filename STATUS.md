@@ -1,24 +1,30 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T13:02:51+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T14:09:31+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
-- **Latest reader result:** O1C-0113 is terminal
-  `RETROSPECTIVE_LINEAGE_MAXIMIN_NO_ALIGNMENT`. The prospectively frozen
-  higher-is-better 23-lineage primary ranks the historical truth `4097/4097` at
-  P1/P2/P23; key-literal rotation is also `4097/4097`, block rotation
-  `2264/4097`. Both gates fail. A labelled post-result reversal ranks primary 1
-  at every prefix and block rotation 2,451, but key rotation also remains 1.
-  This cannot rescue the result; it opens only the exact boundary-proximity
-  local-direction diagnostic. O1C-0111/0112 marginal signs remain closed.
-- **O1C-0113 execution:** exact 4,096-decoy, eight-block Full-Round forward rank
-  completed in 29.924596 s at 681,492,480 B peak RSS, with zero solver, Page,
-  fresh-target, GPU or MPS calls. Scope is 255 key + 2,726 internal + zero public
-  endpoint variables. Formula freeze is commit `04aa684`; capsule manifest is
-  `471c5e36…`. Page 23 remains unburned.
+- **Latest inversion decision:** O1C-0115 is terminal
+  `RETROSPECTIVE_BOUNDARY_NO_LOCAL_DIRECTION`. Across 40 deterministic wrong
+  256-bit bases and all 10,280 distinct base/neighbor candidates, the exact
+  inverse O1C-0113 scalar has mean repair AUC `0.498175634`, stratified 95%
+  `[0.482091500,0.513795713]`; every fixed-radius interval includes 0.5 and the
+  block-rotated control is `0.503007291`. The exact truth remains a sharp
+  supplied-candidate basin, but scalar repair/hill-climbing is closed.
+- **Latest bit-reader result:** O1C-0114 is terminal
+  `CONSUMED_DEVELOPMENT_LOCAL_READER_NO_TRANSFER`. The exact 136-byte BUILD-only
+  reader transfers only `135/281` active bits (`48.04%`), pooled NLL
+  `0.6974881234 > log(2)`. Its predeclared +1 coordinate control reaches
+  `155/281` and NLL `0.6880470772`, but BUILD-LOO strongly selects shift 0 and
+  rejects a portable offset; no DEVELOPMENT shift sweep is authorized.
+- **O1C-0114/O1C-0115 execution:** the one-shot reader completed in 0.041255 s
+  at 42,205,184 B after durable prediction freeze; the full landscape
+  reproduced in 60.625357 s at 796,131,328 B. Both used zero solver, Page,
+  fresh-target, GPU or MPS calls. Result SHAs are `1113c676…` and `ca32a647…`.
+  O1C-0111/0112/0113 marginal/global directions remain closed; Page 23 remains
+  unburned.
 - **Retained continuation state:** O1C-0110 publishes 23 chunks / 3,136 unique /
   3,146 occurrences / ten duplicates and a 3,426-identity logical registry.
   Fresh Page 23 is 245/245 certified, SHA `023c1565…`, with exactly 267 clause
@@ -135,12 +141,13 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** in parallel, test whether the unchanged O1C-0113
-  boundary proximity gives one-bit search direction on the consumed target and
-  freeze the already selected 136-byte/16-channel BUILD-only parent-criticality
-  reader for no-refit DEVELOPMENT evaluation. Do not burn Page 23 until one of
-  those operators passes a prospective gate. Never replay Page 22 or tune the
-  consumed marginal signs/maximin direction.
+- **Immediate decision:** O1C-0116 changes representation rather than scaling a
+  closed reader: on BUILD only, retain coordinate-local chronological-lineage
+  response and active minimum-witness identity/geometry, then require target-LOO
+  gain over the exact O1C-0114 local/raw/rotation controls. Only a positive
+  operator may advance unchanged to a sealed target and compose with O1C-0113's
+  verifier basin. Do not burn Page 23, replay Page 22, resweep scalar signs/
+  prefixes/radii/shifts, or tune on opened DEVELOPMENT labels.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -1976,22 +1983,19 @@ O1C-0017 result boundary are documented in
 ## Resume here
 
 Resume from the authoritative
-[O1C-0085 result](research/O1C0085_APPLE8_PARENT_CENTERED_CONTINUATION_RESULT_20260720.json),
+[O1C-0115 result](research/O1C0115_BOUNDARY_LANDSCAPE_RESULT_20260721.json),
 its
-[interpretation](research/O1C0085_APPLE8_PARENT_CENTERED_CONTINUATION_INTERPRETATION_20260720.md),
-and sealed
-[capsule](runs/20260720_170426_298664_O1C-0085_apple8-parent-centered-continuation-v1/RUN.md).
-Result SHA-256 is
-`d65fcaa76caa50905b5061b99cdf3ea10841449bdec6e9d20344e17bbe1e2ca4`;
-capsule-manifest SHA-256 is
-`c6f4cb50ab5e7b0e57afbe5bbaccf53106008094be824c35bb7f849a8d4be492`.
-The one Page-10 / lineage-23 call is terminal and must never be replayed. It
-adds 23 globally novel exact trail-UB clauses, leaves a 277-clause next vault
-available, and evolves the bank to `2c0c4ccb…`, without key/model/closure or
-attacker-valid entropy/domain gain. Resume work is zero-call ingestion of all
-23 clauses and fresh Page-11 projection under H090, followed only after every
-seal passes by at most one new production call. The detailed lineage provenance
-continues with the authoritative
+[interpretation](research/O1C0115_BOUNDARY_LANDSCAPE_INTERPRETATION_20260721.md),
+the independent
+[O1C-0114 result](research/O1C0114_PARENT_CRITICALITY_LOCAL_READER_RESULT_20260721.json),
+and [ranked actions](research/NEXT_ACTIONS.md). O1C-0115 closes scalar repair at
+mean AUC `0.498176`; O1C-0114 closes the 136-byte unconditional local reader at
+`135/281`. Resume with O1C-0116's BUILD-only chronological-lineage/active-
+minimum-witness response representation. Do not touch opened DEVELOPMENT labels,
+resweep the consumed scalar or shift, or spend fresh Page 23 before BUILD-LOO
+beats all frozen controls. Attacker-valid recovered bits remain zero.
+
+The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),
 its
 [human report](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.md),
