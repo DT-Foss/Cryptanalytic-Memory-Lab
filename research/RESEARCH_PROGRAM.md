@@ -821,9 +821,19 @@ changes interaction degree and sensor semantics together and executes 8,192
 exact forward ChaCha traces across 128 fixed disjoint adjacent pairs and four
 public-derived backgrounds, with no solver/proof/no-good sensor. Primary scores
 `259/512` and gains `0.000785436` nat/relation but loses to common mode by
-`0.001407565` mean NLL, so that fixed sensor closes. The next BUILD-only question
-moves directly to held-out true-byte rank in `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`.
-Page 23 remains unburned.
+`0.001407565` mean NLL, so that fixed sensor closes.
+`SCRATCH-PUBLIC-BYTE-MANIFOLD-A` then closes the frozen 36D public
+residual/codec manifold at `-0.174861800` bits/byte versus exact public order,
+`0/4` positive folds and `0/128` rank-1 bytes. The direct
+`SCRATCH-FROZEN-SCORE-P8-DOMAIN-A` conversion also early-kills: identity and
+primary each certify `0/256` cells at 512 requested conflicts. Primary uses
+`19.61%` fewer decisions and `37.90%` fewer propagations but yields no domain
+gain, bit or key. `SCRATCH-P8-CAUSAL-STREAM-A` then retains learned clauses
+across the identical Gray-ordered cells; both arms again leave `256/256` cells
+alive, while primary uses `23.52%` more decisions and `55.50%` more
+propagations. The complete fixed P8/O1C-0043 conversion is closed. The next
+BUILD-only question moves to exact public ARX-graph message passing rather than
+another solver reader. Page 23 remains unburned.
 
 The score threshold `14.606178797892962` and every UB use the same score units
 and retained direction, but the threshold is a fixed cutoff while minimum UB is
@@ -1457,15 +1467,18 @@ evidence.
   response on 8,192 exact forward-carry traces: primary gains only
   `0.000785436` nat/relation at `259/512`, loses to common mode by
   `0.001407565` mean NLL and is separated from target derangement by only
-  `0.000011027`. That exact carry sensor closes without tuning. The next bridge
-  is `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`, an attacker-valid 131,072-block screen
-  that ranks every held-out true byte among all 256 values using the exact
-  frozen 36D residual-mask geometry/stdlib-codec field in `NEXT_ACTIONS.md` and
-  matched public controls. This is a byte-local candidate-rank test, not a
-  Full-256 candidate rank or a claim that known-state F8/aggregate CASI already
-  performs key recovery. Joint domain reduction requires a separately frozen
-  equal-work composition. The continuation engine remains available and Page 23
-  stays fresh.
+  `0.000011027`. That exact carry sensor closes without tuning. The subsequent
+  131,072-block `SCRATCH-PUBLIC-BYTE-MANIFOLD-A` loses exact public order by
+  `0.174861800` bits/byte, and isolated `SCRATCH-FROZEN-SCORE-P8-DOMAIN-A`
+  certifies zero cells for both identity and primary. Those two exact adapters
+  close without rescue sweeps. The subsequent persistent Gray stream also
+  removes no cell and recovers no bit/key; primary instead increases decisions
+  by `23.52%` and propagations by `55.50%`. That score/P8 conversion is terminal.
+  The next bridge is `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A`: one fixed tied
+  message-passing inverse over exact eight-block Full20 connectivity, trained on
+  self-generated keys and evaluated from public inputs only by frozen key NLL,
+  byte rank, top-K and exact verification. The continuation engine remains
+  available and Page 23 stays fresh.
   Never replay Page 8 through Page 22.
 
 ## Operating contract

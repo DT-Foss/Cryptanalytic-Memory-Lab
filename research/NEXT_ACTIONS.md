@@ -1,36 +1,130 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the orthogonal carry-Möbius panel also returned
-null, without consuming DEVELOPMENT, fresh targets or Page 23. The queue now
-moves from representation scores to an explicit public byte-rank metric while
-all 256 target bits remain unknown.
+Last ranked: 2026-07-21 after the persistent P8 causal stream also returned
+`0/256` UNSAT and `0/256` SAT in both arms, without DEVELOPMENT, fresh targets
+or Page 23. Primary persistent work is worse than identity. Public byte
+manifold, isolated P8 and persistent P8 are now closed; the queue changes the
+information substrate to the exact public cipher graph.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Implement and execute `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`: 32 byte coordinates × 256 values × four public-SHAKE complement fills × four BUILD targets = 131,072 exact attacker-computable Full20 blocks | State of the art byte ranking | Extreme | High | Moderate | Directly asks whether public residual geometry compresses true-byte rank while all 256 target bits remain unknown |
-| 2 | Freeze one 36-dimensional field before labels: six exact binary-mask geometry statistics plus zlib9/bz2-9/lzma6 byte lengths for each of four fills; standardize and form truth-byte prototypes on the three training targets only | State of the art mechanism | High | High | Low | Makes the candidate-manifold proposal executable without redundant fixed-zero length deltas or pretending known-state F8/aggregate CASI is already a key ranker |
-| 3 | Rank the held-out true byte under fixed mean-squared prototype distance and compare equal-work raw-output Hamming, coordinate-rotated prototypes, target-deranged output and SHAKE public order; no feature, codec, fill, distance or regularization sweep | State of the art search evidence | Extreme | High | Low | Separates key-specific byte rank compression from universal output/candidate geometry in one run |
-| 4 | If null, close exactly this manifold and switch substrate again; if fold-consistent rank compression beats every control, promote the unchanged operator to O1C and one prospective DEVELOPMENT target | State of the art recovery | Extreme | Extreme | Moderate | Prevents both same-family polishing and premature rejection of a real sub-256 frontier gain |
-| 5 | After transfer, compose ranked byte proposals with the existing exact verifier/residual backend and measure effective domain or equal-work time-to-hit; keep Page 23 fresh until such a promoted operator exists | State of the art recovery | Extreme | Extreme | Moderate | Converts portable byte information into a joint-search or exact-recovery gain |
+| 1 | Implement `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` in `scratch/`: exact eight-block Full20 operator graph, eight shared latent key words, one fixed tied message operator and bounded O1 coordinate state | State of the art inverse | Extreme | Extreme | High | Tests whether exposing cipher connectivity creates blind key evidence absent from raw-token O1C-0036 |
+| 2 | Train once on deterministic self-generated BUILD keys; internal words/carries may be auxiliary labels but never deployment input; freeze the complete model and held-out logits before truth | State of the art learned inversion | Extreme | Extreme | Moderate | Makes the original contrast-key-stream/O1 idea real without target leakage or solver-reader reuse |
+| 3 | Score disjoint held-out Full256 targets by 256-bit NLL/compression, byte rank, top-K inclusion and exact public verification; compare public-prior and graph-destroyed controls at matched work | State of the art recovery evidence | Extreme | High | Moderate | Directly measures blind recovery information rather than representation telemetry |
+| 4 | If compression is nonpositive, fewer than `3/4` folds improve and byte rank does not lift, close the exact graph student with no depth, width, loss, seed or schedule sweep | State of the art recovery | Extreme | Extreme | Low | Prevents a new neural-architecture treadmill |
+| 5 | Only after that result, consider the fixed cross-block feed-forward-cancelled ARX sketch as the one cheaper fallback; keep partial-bound byte rank demoted as exhausted score substrate | State of the art bit/byte ranking | High | High | Low | Preserves one independent public ARX fallback without returning to O1C-0043/P8 |
 
 ## Current resume
 
-Resume after three decisive orthogonal nulls. `SCRATCH-RUP-PUBLIC-PATH-A`
-returns primary NLL `0.686509045` versus identity `0.685181238`, `0/4`
-positive-gain folds and negative mean margins against both destroyed order and
-+1 coordinate rotation.
-This retires that fixed public-path compression/readout, not every conceivable
-unary path representation. `SCRATCH-APPLE-W8-CUBE-PRUNER-A` then
-retains `4/4` truth cubes but prunes neither the `4` one-bit-corrupted teacher
-cubes nor the `4` attacker-valid public cubes. `SCRATCH-APPLE-CARRY-MOBIUS-A`
-then gains only `0.000785436` nat/relation at `259/512`, loses to common mode by
-`0.001407565` mean NLL and is only `0.000011027` ahead of target derangement.
-Close all three exact sensors without tuning. Implement the frozen public byte
-manifold above and make held-out true-byte rank—not another representation
-score—the outcome. Page 23 remains 245/245 certified with 267 slots, attic
-3,136 unique and logical registry 3,426; do not consume it unless an unchanged
-promoted operator first beats every BUILD-LOO control.
+Resume after `SCRATCH-P8-CAUSAL-STREAM-A` completed BUILD-0000 in
+`80.180698 s` at `133,021,696 B` process peak. Both persistent arms leave
+`256/256` cells alive, so comparative domain gain, recovered bits and keys are
+exactly zero. Primary uses `23.52%` more decisions and `55.50%` more
+propagations than identity; close the complete isolated/persistent P8 family
+without tuning. Implement the public ARX graph inverse above, which changes the
+information source rather than another solver adapter. Page 23 remains 245/245
+certified with 267 slots, attic 3,136 unique and logical registry 3,426; do not
+consume it.
 
+The isolated P8 contract below is completed and retained byte-identically. Its
+result is `research/SCRATCH_FROZEN_SCORE_P8_DOMAIN_RESULT_20260721.json`; it is
+not an open action and must not be cap/coordinate swept.
+
+The causal-stream contract below is completed and retained byte-identically.
+Its result is `research/SCRATCH_P8_CAUSAL_STREAM_RESULT_20260721.json`; it is
+not an open action and must not be schedule/cap/reader swept.
+
+The byte-manifold contract below is completed and retained byte-identically as
+the provenance bound by result SHA `7fde6467356d...`; it is not an open action.
+
+<!-- P8-DOMAIN-CONTRACT-BEGIN -->
+### Frozen P8 domain contract
+
+- Scope is BUILD-only Stage A. Load the four sealed public one-block BUILD
+  views and the byte-exact O1C-0043 `fields/build-*.bin` artifacts. The retained
+  global O1C-0043 reader is the exact `c4149a4695b13efac42268162f8381956c9616f24f25741abbce8d46be6f4d30`
+  weight vector. This is deliberately an in-sample conversion screen: target
+  truth is unavailable to cell generation/search and enters only after every
+  transcript hash freezes; a positive BUILD result is never called transfer.
+- Define aggregate public support for key variable `v` as the sum of
+  `abs(score_units)` over every factor with `key_variable == v` in all four
+  natural BUILD fields. Select the eight variables by descending support then
+  ascending variable number, and sort the selected set ascending for encoding.
+  For mask `m=0..255`, selected variable at sorted offset `r` is assumed true
+  iff bit `r` of `m` is one. These 256 mutually exclusive cells cover all keys
+  exactly once and leave 248 key bits free per cell.
+- Rebuild and verify the target's standard one-block Full20 public CNF with zero
+  key units. For each arm, parse it once into a pristine CaDiCaL 3.0.0 parent,
+  use `plain`, seed `0`, quiet, `factor=0`, `lucky=0`, `walk=0`, `rephase=0`,
+  `forcephase=1`, root-propagate once, then sequentially fork 256 isolated
+  children. Each child applies exactly the eight assumptions, sets a 512-
+  conflict limit, solves, emits one row and exits; no learned clause survives
+  into another cell.
+- `identity` is ordinary internal CaDiCaL under those options. `primary` uses
+  the unchanged natural ParentCriticality field compiled with that target's
+  frozen O1C-0043 feature mean/std and retained reader, with external decisions
+  restricted to the field's key variables exactly as O1C-0046. If continuation
+  is earned, `key_rotated` and `clause_rotated` use the existing exact field
+  transforms, the same reader and their own deterministic O1C-0043 decoy
+  calibration; no truth-derived calibration or new fit is permitted.
+- A cell is certified removed only on native status `UNSAT`; `UNKNOWN` and
+  unverified `SAT` both survive. Every SAT key must independently reproduce the
+  public ChaCha block. Let `S[a,t] = 256 - UNSAT[a,t]` and primary gain be
+  `B[t] = log2(S[identity,t] / S[primary,t])`; positive means less surviving
+  ambient Full256 domain at equal requested conflicts. Report the exact UNSAT
+  set, survivor count, actual conflicts/decisions/propagations, verified keys,
+  and after transcript freeze only, whether the true cell survived.
+- Early kill is exact: run only BUILD-0000 `identity` and `primary`. If both
+  certify zero cells, classify `NO_COARSE_DOMAIN_ACTIVATION` and stop. If
+  primary does not strictly reduce survivors versus identity, record any generic
+  identity pruning but close reader conversion. A strict primary advantage
+  earns BUILD-0000 rotations and all four arms on BUILD-0001..0003. Strong
+  promotion requires mean `B >= 0.25`, nonnegative `B` on all four targets,
+  positive `B` on at least three and a strictly smaller pooled survivor count
+  than both rotations. Any weaker full-panel positive is a breadcrumb only and
+  may earn at most one unchanged already-consumed discrimination test. No
+  coordinate, conflict-cap, seed, reader, potential or target sweep follows a
+  null.
+<!-- P8-DOMAIN-CONTRACT-END -->
+
+<!-- P8-CAUSAL-STREAM-CONTRACT-BEGIN -->
+### Frozen P8 causal-stream contract
+
+- Scope is BUILD-0000 only. Reuse the exact public Full20 CNF, selected
+  coordinates `(119,121,123,124,139,164,165,166)`, O1C-0043 field,
+  per-target frozen mean/std, retained reader, key-only decision scope, seed
+  `0`, CaDiCaL 3.0.0 options and 512-conflict quantum from the completed
+  isolated P8 screen. No target truth, DEVELOPMENT, fresh target or Page enters
+  search; BUILD truth is materialized only after both arm transcripts freeze.
+- Run two pristine processes: score-neutral `identity` and unchanged
+  `primary`. Each parses and root-propagates once, then keeps one incremental
+  solver alive for all 256 cells. Visit ordinal `i=0..255` at mask
+  `g(i)=i XOR (i>>1)` (binary-reflected Gray code). For every cell, apply the
+  eight mask assumptions and call `limit("conflicts",512)` immediately before
+  `solve`; CaDiCaL defines this limit per next solve. Assumptions clear between
+  solves while globally valid learned clauses and solver state remain.
+- Record per-cell status and delta/cumulative conflicts, decisions and
+  propagations. Cumulative statistics must be monotone. Every `UNKNOWN` solve
+  must consume at least the requested 512 new conflicts; CaDiCaL may cross the
+  stop check by a small amount, so actual deltas are reported rather than
+  normalized. Only `UNSAT` certifies removal of that entire `2^248` cell;
+  `UNKNOWN` survives. Every `SAT` key must satisfy its assumptions and
+  independently reproduce the public ChaCha block. Continue the frozen schedule
+  after SAT so both arms retain comparable full transcripts.
+- Let `S[a]=256-UNSAT[a]`, `G[a]=log2(256/S[a])` and the strict O1 increment be
+  `B=log2(S[identity]/S[primary])`. After transcript freeze, the true cell must
+  not be UNSAT. A publicly verified key equal to BUILD truth is exact recovery.
+  A primary promotion requires either exact recovery or
+  `S[primary] < S[identity]` with `S[primary] < 256`. Identity-only pruning is
+  retained as generic incremental-SAT domain gain, not credited to O1.
+- If both arms keep all 256 cells alive, classify
+  `NO_PERSISTENT_P8_ACTIVATION` and close. No second pass, reverse schedule,
+  cap, seed, reader, coordinate, potential or target sweep follows. A true-cell
+  UNSAT is an implementation fault: repair and replay this unchanged contract;
+  it is never a scientific result.
+<!-- P8-CAUSAL-STREAM-CONTRACT-END -->
+
+<!-- BYTE-MANIFOLD-CONTRACT-BEGIN -->
 ### Frozen byte-manifold contract
 
 - Let `D` be the exact ASCII bytes `SCRATCH-PUBLIC-BYTE-MANIFOLD-A-V1`, let
@@ -56,30 +150,41 @@ promoted operator first beats every BUILD-LOO control.
 - For outer target fold `t` and coordinate `j`, compute population mean/SD from
   all `3*256` rows of the other three targets at coordinate `j`; zero-variance
   columns map to zero. Keep the three standardized correct-byte training rows
-  as separate prototypes. Candidate score is mean squared Euclidean distance
-  to all three prototypes, lower better; no fitted weight or regularization
-  exists.
+  as separate prototypes. With normalized candidate row `z[t,j,v,d]`, score
+  exactly `sum(q != t, d)(z[t,j,v,d] - z[q,j,keybyte[q,j],d])^2 / (3*36)`,
+  lower better. This is mean distance to all prototypes, never nearest-prototype
+  distance; no fitted weight or regularization exists.
 - Coordinate rotation scores normalized coordinate-`j` candidates against the
   separately normalized truth prototypes of `(j+1) mod 32`. Target derangement
   keeps candidate keys, counter and nonce fixed but replaces the residual XOR
-  block by public output block `(t+1) mod 4`. Raw Hamming is the mean residual
-  popcount over four fills.
+  block by public output block `(t+1) mod 4`; its prototype is still selected by
+  target `t`'s true byte at coordinate `j`. Raw Hamming is the mean residual
+  popcount over four fills. Primary and target-deranged arms each recompute their
+  own target-LOO training scaler; Hamming and public order use no scaler.
 - The sole public tie/order key is the lexicographic pair
   `(SHAKE256(D || NUL || "ORDER" || NUL || P || LE16(j) || LE16(v), 32 bytes),
   v)`. It breaks every score tie and alone defines the
   public-order control. All primary/control feature arrays and hashes freeze
-  before BUILD truth bytes are materialized.
+  before BUILD truth bytes are materialized. For each outer fold, the scorer
+  receives only the other three targets' truth-byte arrays; it freezes and
+  hashes all 256 finite scores for every arm before a separate rank lookup
+  receives the held-out byte.
 
-The predeclared primary score is mean `log2(256 / true_rank)` over the 128
-held-out target-byte questions. Strong promotion requires at least `0.25`
-bit/byte gain over the exact public order, positive gain on all four outer
-target folds, and at least `0.10` bit/byte mean margin plus `3/4` fold wins over
-each matched control. A breadcrumb requires positive mean gain, positive mean
-margin over every control and at least `3/4` positive folds. Anything weaker is
-terminal null; there is no post-result threshold, feature or distance change.
+Rank is one-based ascending lexicographic position of `(finite_score,
+order_hash, v)`; public-order rank is ascending `(order_hash, v)`, with exact
+float equality and no tolerance/average ties. Define
+`M[a,t] = mean_j(log2(256 / rank[a,t,j]))`, `G[t] = M[primary,t]-M[order,t]`
+and `Delta[c,t] = M[primary,t]-M[c,t]` for matched controls
+`{raw_hamming, coordinate_rotation, target_derangement}`. Strong promotion
+requires `mean(G) >= 0.25`, all four `G[t] > 0`, and for every matched control
+`mean(Delta[c]) >= 0.10` with at least `3/4` positive folds. A breadcrumb
+requires `mean(G) > 0`, at least `3/4` positive `G[t]`, and positive mean
+`Delta[c]` for every matched control. Anything weaker is terminal null; there
+is no post-result threshold, feature or distance change.
 Even a strong result is only transferable byte-rank evidence. A Full-256 domain
 or recovery claim requires a separately frozen composition that improves joint
 search under equal work.
+<!-- BYTE-MANIFOLD-CONTRACT-END -->
 
 ## Scratch-to-promotion rule
 

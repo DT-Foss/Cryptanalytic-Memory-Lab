@@ -1,12 +1,50 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T18:37:13+02:00 (`Europe/Berlin`)
-- **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
+- **Last updated:** 2026-07-21T20:10:51+02:00 (`Europe/Berlin`)
+- **Retained irreversible state:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
-- **Latest orthogonal inversion scratch:** `SCRATCH-APPLE-CARRY-MOBIUS-A`
+- **Latest direct-domain scratch:** `SCRATCH-P8-CAUSAL-STREAM-A` runs one
+  persistent CaDiCaL instance per arm through the complete frozen 256-cell P8
+  partition in binary-reflected Gray order. Both identity and primary return
+  `0/256` UNSAT, `0/256` SAT and `256/256` survivors, hence exactly zero
+  certified domain gain, recovered bits or keys. The true cell at mask `196`
+  survives both arms. Persistence reverses the isolated diagnostic advantage:
+  primary uses `3,927,522` decisions versus `3,179,707` (`+23.52%`),
+  `229,935,372` propagations versus `147,870,861` (`+55.50%`) and `3.89x`
+  identity's summed native wall time. Classification is
+  `NO_PERSISTENT_P8_ACTIVATION` in `80.180698 s` at `133,021,696 B` process
+  peak, with zero DEVELOPMENT/fresh/Page, sibling or GPU use. The artifact is
+  `research/SCRATCH_P8_CAUSAL_STREAM_RESULT_20260721.json`, scientific payload
+  SHA `701c5f1f…`. This exact persistent P8/O1C-0043 conversion is terminal.
+- **Previous direct-domain scratch:** `SCRATCH-FROZEN-SCORE-P8-DOMAIN-A`
+  partitions the complete Full256 keyspace into 256 cells of `2^248` keys and
+  gives every cell 512 requested Full20 CaDiCaL conflicts with all remaining
+  key bits unknown. BUILD-0000 returns `0/256` UNSAT and `0/256` SAT for both
+  score-neutral identity and the unchanged O1C-0043/O1C-0045 primary, hence
+  exactly zero certified domain gain, recovered bits or keys. The early kill
+  stops rotations and other targets. Primary nevertheless changes the search
+  trajectory from `4,688,681` to `3,769,144` decisions (`-19.61%`) and from
+  `58,368,703` to `36,244,774` propagations (`-37.90%`) at essentially the
+  same conflict count. Classification is `NO_COARSE_DOMAIN_ACTIVATION` in
+  `52.697546 s` at `118,472,704 B` peak, with zero DEVELOPMENT/fresh/Page or
+  sibling access. This is not recovery progress; its sole persistent
+  continuation is now complete and negative.
+- **Latest direct-rank scratch:** `SCRATCH-PUBLIC-BYTE-MANIFOLD-A` completes
+  131,072 attacker-computable Full20 candidate blocks and all 128 frozen
+  target-left-out byte-rank questions. Primary mean log-rank gain is
+  `1.437935437` bits/byte, below the exact public-order control's
+  `1.612797237`; every fold loses, for mean relative gain `-0.174861800`
+  bits/byte and `0/4` positive folds. Primary geometric rank is `94.488/256`,
+  rank-1 count is `0/128`, exact public matches and recovered key bits are zero.
+  Classification is `NO_PUBLIC_BYTE_MANIFOLD_SIGNAL`. The deterministic result
+  used `216.848591 s` wall, `215.380316 s` CPU and `70,057,984 B` peak RSS with
+  zero solver/proof inputs, DEVELOPMENT/fresh targets, Pages, sibling access or
+  target traces. This closes exactly the frozen 36D residual-mask/codec field;
+  no feature, codec, fill, distance or regularization sweep follows.
+- **Previous orthogonal inversion scratch:** `SCRATCH-APPLE-CARRY-MOBIUS-A`
   executes exactly 8,192 attacker-computable RFC 8439 block traces over all 128
   fixed disjoint adjacent key-bit pairs, four public-SHAKE complements and four
   BUILD targets. The degree-2 carry response gains only `0.000785436`
@@ -211,21 +249,16 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not formalize, tune or repeat any of the three
-  latest nulls. The next scratch is `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`: for every
-  one of 32 key-byte coordinates, enumerate all 256 byte values inside four
-  public-SHAKE complement fills on each of four BUILD targets—131,072 exact
-  full-round candidate blocks with all 256 target bits unknown. Freeze the
-  exact 36D residual-mask geometry/stdlib-codec field specified in
-  `research/NEXT_ACTIONS.md` before labels, then measure the
-  true-byte rank under target-LOO prototype distance. Raw output Hamming,
-  coordinate-rotated prototypes, target-deranged output and deterministic
-  public ordering are mandatory controls. Only fold-consistent rank compression
-  that beats every control can enter DEVELOPMENT or the residual backend. This
-  is a defined candidate-manifold adapter, not a claim that aggregate CASI or
-  known-key F8 already ranks keys. It is byte-local and licenses no Full-256
-  candidate-rank, domain or recovery claim before a separate equal-work joint
-  composition. Page 23 stays fresh; never replay Page 22 during discovery.
+- **Immediate decision:** do not rescue-sweep P8, partial-bound byte rank or
+  O1C-0113's post-result sign. Build one scratch-only public ARX graph inverse:
+  exact eight-block Full20 ADD/XOR/ROTATE/feed-forward connectivity, shared
+  latent key-word nodes, one tied message operator and one bounded O1 coordinate
+  state. Self-generated training may expose internal states/carries as auxiliary
+  labels; held-out deployment receives public counter/nonce/output only. Freeze
+  all 256 logits before labels and judge direct compression, byte rank, top-K
+  inclusion and verified key only. A null closes the exact architecture without
+  depth/width/loss/seed tuning. Page 23 stays fresh; never replay Page 22 during
+  discovery.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2065,15 +2098,12 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the authoritative
-[O1C-0116 result](research/O1C0116_HAMIR_RESPONSE_RESULT_20260721.json), its
-[interpretation](research/O1C0116_HAMIR_RESPONSE_INTERPRETATION_20260721.md),
-and [ranked actions](research/NEXT_ACTIONS.md). O1C-0116 preserves O1C-0114's
-`294/491` BUILD active count but loses `0.000543246` nat/bit; retained H16 HAMIR
-is closed without a resweep. Resume with O1C-0117 at the raw chronological RUP
-event tap before Counter aggregation, while byte-reproducing O1C-0114's fields.
-Do not touch opened DEVELOPMENT labels or spend fresh Page 23. Attacker-valid
-recovered bits remain zero.
+Resume from the completed persistent-P8
+[result](research/SCRATCH_P8_CAUSAL_STREAM_RESULT_20260721.json) and
+[ranked actions](research/NEXT_ACTIONS.md). Identity and primary each leave
+`256/256` cells alive; recovered bits remain zero, and primary persistent work
+is worse. Close that conversion and implement the scratch-only public ARX graph
+inverse. Do not touch opened DEVELOPMENT labels or spend fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

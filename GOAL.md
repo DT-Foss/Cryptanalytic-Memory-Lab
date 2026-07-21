@@ -161,19 +161,40 @@ common mode is better by `0.001407565` mean NLL and target derangement is only
 `0.000011027` behind. The fixed carry CountSketch/pair panel therefore does not
 promote; no pair, background, bucket or reader sweep follows.
 
-The next reversible question is `SCRATCH-PUBLIC-BYTE-MANIFOLD-A`, a byte-local
-candidate-rank diagnostic rather than another internal reader. For each of 32
-key-byte coordinates it enumerates all 256 values inside four public-SHAKE
-complement fills on four BUILD targets: 131,072 attacker-computable full-round
-candidate blocks, with no truth-seeded complement and all 256 target bits
-unknown. A frozen 36-dimensional residual-mask geometry/stdlib-codec field is
-fit target-left-out and ranks the true byte `1..256`. Raw output Hamming,
-coordinate-rotated prototypes, target-deranged output and one exactly specified
-SHAKE public order are fixed controls. This can establish transferable byte-rank
-signal only; it licenses no Full-256 candidate-rank, entropy, domain or recovery
-claim until a separately frozen joint composition beats equal-work search. A
-null closes this exact field without feature, codec, fill or distance tuning.
-Page 23 remains fresh and unburned.
+`SCRATCH-PUBLIC-BYTE-MANIFOLD-A` is now closed at its exact gate. Across all 128
+held-out BUILD byte questions, primary mean log-rank is `1.437935437` bits/byte
+versus `1.612797237` for the exact public order: `-0.174861800` relative
+bits/byte, `0/4` positive folds, `0/128` rank-1 bytes and zero recovered bits.
+The fixed 36D residual-mask/codec geometry is terminal without a feature,
+codec, fill, distance or reader sweep. This directly executes the proposed
+F3-to-F2-style candidate-manifold test; its null does not reject every possible
+candidate manifold, only this fully specified public residual geometry.
+
+`SCRATCH-FROZEN-SCORE-P8-DOMAIN-A` is now closed at its exact early gate. Both
+identity and primary leave all `256/256` cells alive at 512 requested conflicts,
+so certified domain gain, recovered bits and keys remain zero. Primary does use
+`19.61%` fewer decisions and `37.90%` fewer propagations, but trajectory economy
+without UNSAT or SAT is not promoted. No cap, coordinate, seed, rotation or
+target sweep follows.
+
+`SCRATCH-P8-CAUSAL-STREAM-A` is also closed at its exact gate. Both persistent
+Gray streams leave all `256/256` cells alive, so certified domain gain,
+recovered bits and keys remain zero. Persistence reverses rather than compounds
+the isolated trajectory economy: primary uses `23.52%` more decisions, `55.50%`
+more propagations and `3.89x` the native wall time of identity. This fixed
+O1C-0043/P8 score stream is terminal without a cap, schedule, coordinate,
+reader, potential or target sweep.
+
+The next reversible question changes the information substrate rather than the
+solver adapter. `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` exposes the exact public
+ADD/XOR/ROTATE/feed-forward connectivity of eight Full20 blocks to one tied
+message-passing operator with shared latent key-word nodes and a bounded O1
+coordinate state. Training may use self-generated keys, internal states and
+carries as auxiliary labels; deployment receives only counter, nonce and output,
+and every held-out key label remains unread until logits freeze. The only
+promotion metrics are blind 256-bit compression, byte rank, top-K inclusion or
+independent exact verification. A null closes the fixed depth, width, loss and
+schedule without a sweep. Page 23 remains fresh and unburned.
 
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP
