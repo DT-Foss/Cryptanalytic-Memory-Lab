@@ -798,10 +798,15 @@ preserves active minimum-witness identity and exact intervention response in a
 16,937-byte HAMIR residual, but the primary stays `294/491` and worsens NLL by
 `0.000543246` nat/bit; three of four folds select the identity branch and every
 matched control gate fails. The retained Counter-aggregated H16 basis is closed.
-O1C-0117 must move before the first Counter collapse, byte-reproduce all
-O1C-0114 fields, and test a bounded raw-event chronology recurrence against
-count-preserving order destruction and coordinate rotation. Page 23 remains
-unburned.
+O1C-0117 moved before the first Counter collapse and byte-reproduced all
+O1C-0114 fields, but its random-phase chronology worsened identity NLL. O1C-0118
+then closed coarse signed-pivot half/role chronology. The unnumbered
+`SCRATCH-RUP-ROUTER-A` closes a learned 272D coarse recursive ancestry route at
+`-0.000384102` nat/bit versus identity in `70.589071 s`, with zero
+DEVELOPMENT/fresh/Page use. Native order has response energy relative to sorted
+inventory, but not transferable key-coordinate alignment under any tested coarse
+reader. The next BUILD-only question preserves exact public output-bit/value
+identity and complete ordered RUP-to-operation paths. Page 23 remains unburned.
 
 The score threshold `14.606178797892962` and every UB use the same score units
 and retained direction, but the threshold is a fixed cutoff while minimum UB is
@@ -1425,10 +1430,12 @@ evidence.
   opposite-boundary rank as a verifier breadcrumb only. O1C-0114 then closes the
   136-byte unconditional local reader at `135/281`, O1C-0115 closes scalar
   local navigation at mean AUC `0.498176`, and O1C-0116 closes retained H16
-  witness-response HAMIR at identity delta `-0.000543246` nat/bit. The next
-  recovery bridge is O1C-0117's BUILD-only raw chronological RUP recurrence
-  before Counter aggregation; the continuation engine remains available and
-  Page 23 stays fresh. Never replay Page 8 through Page 22.
+  witness-response HAMIR at identity delta `-0.000543246` nat/bit. O1C-0117,
+  O1C-0118 and `SCRATCH-RUP-ROUTER-A` subsequently close random-phase raw
+  chronology, coarse signed pivots and learned coarse ancestry routing. The next
+  recovery bridge is the BUILD-only exact public-output-rooted ordered RUP-path
+  kernel; the continuation engine remains available and Page 23 stays fresh.
+  Never replay Page 8 through Page 22.
 
 ## Operating contract
 
@@ -1437,6 +1444,10 @@ evidence.
 - Cheap scratch screens may iterate in-process and record timestamp, mechanism,
   dataset, score, runtime and memory in one concise log entry. They do not require
   a new architecture, capsule or publication bundle.
+- Until a scratch beats its predeclared BUILD gate, it may add only a
+  `scratch/*.py` implementation and one compact `research/SCRATCH_*.json` result:
+  no numbered production module/test family, run capsule, ATTEMPT_LOG or
+  RESULTS_INDEX entry.
 - The first positive cached result and every fresh-target experiment receive a
   monotone `O1C-NNNN` ID and immutable timestamped run directory with the usual
   command, source, resource and metric record.

@@ -1,12 +1,22 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T16:37:36+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T16:56:08+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
-- **Latest inversion scratch:** O1C-0117 is
+- **Latest inversion scratch:** `SCRATCH-RUP-ROUTER-A` tests a learned 272D
+  coordinate-relative recursive RAW-RUP ancestry router on the same four BUILD
+  targets. It completes 2,048 branches in `70.589071 s` at `162,332,672 B`
+  peak RSS with an `8,720 B` grouped deployment state/readout. Primary NLL is
+  `0.685565340` versus O1C-0114 identity `0.685181238`, a loss of
+  `0.000384102` nat/bit; active correctness is `293/491`. It beats matched
+  inventory sorting by `0.000900681` nat/bit but only in `2/4` folds, while the
+  +1 coordinate control rejects it in every fold. All archived O1C-0043 fields
+  remain byte-exact and branch-swap oddness is exact. Classification is
+  `NO_TRANSFER`; zero DEVELOPMENT/fresh/Page/ledger use, no formal promotion.
+- **Previous chronology scratch:** O1C-0117 is
   `SCRATCH_NO_ADVANCE_RESPONSE_WITHOUT_ORDER`. Four BUILD target-left-out folds
   and 2,048 public native branches completed in `53.704088 s` at
   `190,824,448 B` peak RSS. The raw chronological carrier worsens the frozen
@@ -16,7 +26,7 @@
   the state relative to identical-inventory sorting, but the exact random
   semantic-phase/two-pole basis is not key-coordinate aligned. It is closed
   before formalization; zero DEVELOPMENT/fresh labels or Pages were consumed.
-- **Latest cheap kill:** O1C-0118 tests the simplest remaining raw-order signal:
+- **Previous cheap kill:** O1C-0118 tests the simplest remaining raw-order signal:
   signed RUP pivots in first/second-half chronology crossed with parent roles
   `0/1/2/3+`. The four-target scratch completes in `57.443988 s` at
   `146,800,640 B` aggregate peak. Every primary outer fold selects `alpha=0`,
@@ -174,12 +184,13 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not formalize or parameter-sweep O1C-0117/0118.
-  The next scratch is the materially different learned coordinate-relative
-  RAW-RUP ancestry-edge router, not more halves, roles, pivot widths or poles.
-  Cheap-kill it on BUILD
-  against identity, coordinate and matched-inventory controls. Only a directed
-  control-beating effect may enter the formal DEVELOPMENT/fresh pipeline and
+- **Immediate decision:** do not formalize or parameter-sweep O1C-0117/0118 or
+  `SCRATCH-RUP-ROUTER-A`. The next scratch preserves exact public output
+  `(lane, bit, value)` identity and ordered RUP-to-ChaCha operation ancestry
+  relative to each queried key coordinate. Cheap-kill that one new question on
+  BUILD against output-anchor derangement, path-order destruction, +1
+  coordinate rotation and exact branch-swap oddness. Only a directed
+  control-beating NLL effect may enter the formal DEVELOPMENT/fresh pipeline and
   then compose with O1C-0113 verification or the residual-recovery backend.
   Page 23 stays fresh; do not replay Page 22 or read opened DEVELOPMENT/fresh
   labels during discovery.
@@ -1541,7 +1552,12 @@ O1C-0017 result boundary are documented in
 | Page-21 type-safe rollover | — | 2026-07-21 07:51 | O1C-0106 zero-call three-namespace projection and atomic Page-21 / lineage-34 publication | prepared: fresh unburned Page 21 is 203 emitted + 3 inherited-derived + 41 new-derived = 247 clauses / 690,330 literals / 2,762,499 B, SHA `36091952…`; real v8/native-equivalent certification passes 247/247 with maximum UB `14.605986705470585 < tau` and 265-clause headroom. All eleven ACTIVE exclusions remain byte-exact in logical sidecars; registry stays 2,692. Canonical 17-file bundle manifest `91044c23…`; zero calls/reads/reveals/refits | complete |
 | Sibling W52 (external, read-only) | — | — | no live process after reboot | last durable checkpoint 417,495/16,777,216 cells (2.488464%) | unknown |
 
-## Highest-ROI next actions
+## Historical Page-21 continuation actions (superseded)
+
+This list records the earlier irreversible continuation plan and is not the
+active task list. The canonical current ranking and resume point are
+`research/NEXT_ACTIONS.md`; Page 23 remains fresh while reversible inverse
+discovery runs scratch-first.
 
 1. Bind O1C-0107's fresh native/adapter/runner generation to the exact published
    Page 21 / lineage 34, manifest `91044c23…`, residency `b55e8cb2…`, activation

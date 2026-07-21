@@ -1,28 +1,29 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after O1C-0117 cheap-killed the random-phase basis and
-O1C-0118 cheap-killed the eight-dimensional signed-pivot half/role reader.
+Last ranked: 2026-07-21 after `SCRATCH-RUP-ROUTER-A` cheap-killed the learned
+coarse recursive ancestry router without consuming DEVELOPMENT, fresh targets
+or Page 23.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Test one learned coordinate-relative RAW-RUP ancestry-edge router in a four-BUILD scratch with matched identity, coordinate and inventory controls | State of the art causal evidence | Extreme | Extreme | Low | Tests whether learned event-to-query routing, rather than raw order or pivot polarity alone, is the missing inverse operator |
-| 2 | Kill the proposal before implementation if it reduces to O1C-0012..0016 global proof difficulty, O1C-0019's old 330D picker, O1C-0114 unconditional local logits or an O1C-0117 phase/width resweep | State of the art mechanism | High | Extreme | Near zero | Prevents rediscovery loops and spends work only on a new mathematical question |
-| 3 | Only after a directed BUILD effect beats every matched control, allocate the formal O1C promotion, freeze the unchanged operator and test DEVELOPMENT/fresh output-only transfer | State of the art recovery | Extreme | High | Moderate | Separates discovery throughput from publication-grade evidence without weakening positive claims |
-| 4 | After transfer, compose proposals with O1C-0113's exact-key verifier and the existing residual-recovery backend; measure bits, NLL, rank, beam inclusion and time-to-hit | State of the art recovery | Extreme | Extreme | Moderate | Converts portable direction into material search-space reduction or exact recovery |
-| 5 | Keep Page 23 / lineage 36 fresh; do not formalize or resweep the O1C-0117 null | State of the art mechanism | High | Extreme | Zero now | Preserves the irreversible continuation while discovery remains reversible |
+| 1 | Test one exact public-output-rooted ordered RUP-path kernel on the four BUILD targets, retaining output `(lane, bit, value)` and exact operation ancestry relative to the queried key coordinate | State of the art causal evidence | Extreme | Extreme | Low | Tests the precise identity/order information that every O1C-0114--0118 and coarse-router reader discarded |
+| 2 | Use one fixed bounded CountSketch/readout and only output-anchor derangement, path-order destruction, +1 coordinate roll and branch-swap oddness; do not sweep buckets, widths, rounds or horizons | State of the art mechanism | High | Extreme | Low | Separates exact output/path alignment from inventory, order and coordinate artifacts in one decisive run |
+| 3 | If exact unary ancestry is null, close that family and test the genuinely new degree-2 paired-intervention Möbius term `F11-F10-F01+F00`; do not cosmetically re-bin unary H16 evidence | State of the art joint evidence | Extreme | Extreme | Moderate | Moves from unary response to key-coordinate interaction rather than resampling the same representation |
+| 4 | Only after a directed BUILD effect beats identity and every matched control, allocate the formal O1C promotion, freeze the unchanged operator and test DEVELOPMENT/fresh output-only transfer | State of the art recovery | Extreme | High | Moderate | Separates discovery throughput from publication-grade evidence without weakening positive claims |
+| 5 | After transfer, compose proposals with O1C-0113's exact-key verifier and the existing residual-recovery backend; keep Page 23 fresh until such a promoted operator exists | State of the art recovery | Extreme | Extreme | Moderate | Converts portable direction into material search-space reduction or exact recovery while preserving the irreversible continuation |
 
 ## Current resume
 
-Resume from the two compact chronology scratch results. O1C-0117 primary NLL is
-`0.685584310` versus O1C-0114 identity `0.685181238`, identical-inventory
-sorting `0.686541730` and +1 coordinate rotation `0.684580166`; active accuracy
-stays `294/491`. O1C-0118 then gives exact identity NLL `0.685181238`,
-`294/491` and fold alphas `0/0/0/0`; simple signed-pivot early/late roles are
-also closed. These prove the raw stream and field-reproduction path but reject
-both fixed random phase and coarse pivot polarity. Do not formalize, resweep or
-celebrate either null. Reuse only the attacker-valid event substrate for the
-learned coordinate-relative ancestry router already distinguished from
-O1C-0012..0019. Page 23 remains 245/245 certified with 267 slots, attic 3,136
+Resume from `SCRATCH-RUP-ROUTER-A`. Its 272D learned recursive motif router
+returns primary NLL `0.685565340` versus O1C-0114 identity `0.685181238`, so
+base gain is `-0.000384102` nat/bit and active correctness falls `294→293/491`.
+Primary beats matched inventory sorting in only `2/4` folds and loses to the +1
+coordinate control in all four. This closes the coarse learned ancestry family
+without formalization. The response energy relative to inventory sorting leaves
+one sharper untested question: preserve exact public output-bit/value identity
+and complete ordered RUP-to-operation paths, both absent from the current
+router. Reuse the exact public sensor and four BUILD targets; change only that
+representation. Page 23 remains 245/245 certified with 267 slots, attic 3,136
 unique and logical registry 3,426; do not consume it unless the unchanged
 promoted operator first beats every BUILD target-LOO control.
 
@@ -32,6 +33,9 @@ promoted operator first beats every BUILD target-LOO control.
   one primary metric and the minimum equal-budget controls that can falsify the
   mechanism. No full capsule, broad regression suite, DEVELOPMENT/fresh reveal
   or Page burn.
+- Before promotion, permit only `scratch/*.py` and one compact
+  `research/SCRATCH_*.json`: no numbered `src/o1_crypto_lab/o1c*`, numbered test
+  family, run capsule, ATTEMPT_LOG or RESULTS_INDEX entry.
 - Null: write one compact JSON breadcrumb containing hypothesis, exact boundary,
   decisive metrics and next distinct mechanism; stop the family without polish.
 - Borderline: permit one predeclared discrimination test, never a parameter

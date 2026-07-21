@@ -91,6 +91,24 @@ and breadcrumb, not a fake SOTA claim and not a worthless null.
 
 ## Iteration rule
 
+- Discovery is explicitly two-stage. **Stage A** is a reversible BUILD-only
+  scratch with a `SCRATCH-*` identity, one outcome metric and only the matched
+  controls/invariants required to answer the new mathematical question. It gets
+  no O1C number, broad regression suite, immutable capsule, DEVELOPMENT/fresh
+  target or publication lifecycle. Before the gate passes it may add only the
+  scratch implementation and one compact result artifact: no numbered `src/`
+  module, numbered test family, run capsule, ATTEMPT_LOG or RESULTS_INDEX entry.
+  A null closes immediately; a borderline result may receive exactly one
+  predeclared discrimination test.
+- **Stage B** begins only after a directed Stage-A effect beats identity and its
+  mechanism-specific controls. The operator is then frozen unchanged, receives
+  a monotone O1C identity and proportional tests/capsule, and may earn
+  DEVELOPMENT followed by a fresh sealed target. “Substantive iteration” in
+  older project text means this promoted or irreversible stage, not every
+  exploratory scratch.
+- Irreversible Page burns, target-label reveals, destructive native calls and
+  provenance/state publications remain fail-closed regardless of runtime. The
+  scratch shortcut never weakens those boundaries.
 - A positive consumed result at any progress-ladder level earns one unchanged
   consumed repeat. A repeated positive earns one fresh sealed uniform target.
 - A failed repeat closes that exact mechanism. Record one terse do-not-repeat
@@ -105,8 +123,30 @@ and breadcrumb, not a fake SOTA claim and not a worthless null.
   real effect. They do not precede every exploratory run.
 - Bookkeeping is proportional: one machine-readable result and one resume line
   per paid run. Tests and adapters support the run but never count as the result.
+- Optimize attempts that execute distinct hypotheses, not green-check or
+  document count. Reuse an existing exact sensor/evaluator whenever possible;
+  build infrastructure only when a concrete experiment cannot be expressed
+  correctly without it.
 
 ## Current boundary
+
+The active inverse boundary is now past O1C-0114--0118 and the unnumbered
+`SCRATCH-RUP-ROUTER-A`. The unconditional 16-channel local reader, retained
+HAMIR response, random-phase chronology, coarse signed-pivot chronology and a
+learned 272D coarse ancestry router all fail BUILD target-left-out transfer. The
+latest router completes in `70.589071 s`, uses an `8,720 B` grouped deployment
+state/readout, and worsens identity NLL by `0.000384102` nat/bit. It consumes no
+DEVELOPMENT/fresh labels or Pages and is not promoted. Native chronology retains
+response energy relative to inventory sorting, but the tested coarse public and
+operation bins are not key-coordinate aligned.
+
+The next distinct reversible question is an exact public-output-rooted ordered
+RUP-path kernel: retain public output `(lane, bit, value)` identity and exact
+ordered operation ancestry relative to the queried key coordinate. Cheap-kill
+it once on the same four BUILD targets against output-anchor derangement,
+path-order destruction, +1 coordinate rotation and exact branch-swap oddness.
+Only a directed control-beating NLL gain may enter Stage B. Page 23 remains
+fresh and unburned.
 
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP
