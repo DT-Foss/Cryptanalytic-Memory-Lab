@@ -1,6 +1,18 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T00:14:24+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T00:34:56+02:00 (`Europe/Berlin`)
+- **Current proof-population call:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
+  source-frozen and ready for its sole BUILD invocation. Native source SHA is
+  `3aa101cc…`; runner SHA is `b3c0946e…`. A passive CaDiCaL `Learner` observes
+  the unchanged matched `C8` and `C8 AND G3426` persistent P8 streams, accepts
+  complete learned clauses atomically and spools only clauses already wholly
+  over key variables 1..256. Mixed clauses are measured but never strengthened
+  by deleting internal literals. Base and conditioned hits enter separate typed
+  candidate sidecars and remain unpromoted until hit-only checked entailment.
+  The old transcript hashes `21480e2c…` and `4c596e50…` must reproduce exactly.
+  Native compile/help, Ruff, Pyright, Python compile, lifecycle self-test and one
+  focused P0/P1 review pass; its sole cross-arm duplicate-count issue is fixed.
+  Page 23 remains untouched.
 - **Latest direct-domain result:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A` is
   terminal `RETROSPECTIVE_NO_P8_ACTIVATION_AT_FIXED_HORIZON`. Matched fresh
   persistent CaDiCaL processes visited all 256 Gray-ordered `2^248` cells on

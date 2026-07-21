@@ -1514,16 +1514,20 @@ evidence.
   checking. Never strip internal literals from a mixed clause. Zero export
   early-kills directly into one structured A518B K4,4 distiller.
 
-  The architecture track is also made genuinely continuous. Existing O1C-0027/
-  O1C-0028 evidence already proves a fixed bounded state can ingest once and
-  accept hot reader/query changes without replay. Build one append-only live
-  supervisor around that contract so ChaCha training transcripts, solver events
-  and exact result receipts compound continuously. Each immutable `(formula,
-  encoder, phase basis)` owns one versioned state/checkpoint lineage; hot readout
-  weights and temperatures update in place, while cold changes explicitly fork
-  or replay the append-only ledger. This avoids false resets without mixing
-  incompatible state semantics. It must first ingest the key-clause experiment;
-  otherwise defer it rather than building infrastructure in isolation.
+  The architecture track is also made genuinely continuous. A fresh read-only
+  audit of original O1 code confirms chunk-persistent bounded `Z` in
+  `streaming_train.py`, explicit optimizer-only weight updates, and implemented
+  `active-lp` source scheduling plus a bounded hard-example replay deck in
+  `active_sourcing.py`. Existing O1C-0027/O1C-0028 evidence likewise proves a
+  fixed bounded state can ingest once and accept hot reader/query changes without
+  replay. Build one append-only live supervisor around those exact mechanisms so
+  ChaCha transcripts, solver events and result receipts compound continuously.
+  Each immutable `(formula, encoder, phase basis)` owns one state/checkpoint
+  lineage including weights, optimizer, carried state, cursor, RNG, scheduler
+  and replay deck; hot reader changes update in place, cold changes fork/replay.
+  The first scheduler sources are key-clause families, coordinate groups, carry
+  signatures, proof motifs and output segments. It must ingest the key-clause
+  experiment immediately or be deferred rather than becoming isolated infra.
   Never replay Page 8 through Page 22.
 
 ## Operating contract

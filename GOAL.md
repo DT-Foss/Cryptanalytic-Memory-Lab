@@ -32,6 +32,28 @@ posteriors. The bounded state may expose unary confidence, sparse signed joint
 factors, proof-ancestry identity and live search-control state. Coordinate logits
 are one reader of that state, not the definition of the inverse architecture.
 
+### Continuous-learning contract
+
+The original O1 implementation confirms two distinct timescales that must not
+be conflated. Its GSSM latent `Z` persists across chunks at bounded size, while
+weight learning occurs only in explicit optimizer steps; inference-only bridge
+scripts do not silently update weights. CryptO1 therefore runs one continuous
+state lineage per immutable `(formula, event encoder, phase basis)` and may also
+perform explicit online optimizer steps on self-generated training streams.
+
+Hot reader weights, query operators and temperatures apply immediately to the
+same state. Cold formula/encoder/phase changes create a versioned fork and replay
+the append-only event ledger; they never reinterpret an incompatible state. A
+restartable checkpoint includes model weights, optimizer, carried state, stream
+cursor, RNG, source scheduler and replay deck rather than weights alone.
+
+Reuse O1's implemented `active-lp` learning-progress scheduler and bounded hard-
+example replay as the first control policy. Sources are clause families, key
+coordinate groups, carry signatures, proof motifs and public-output segments;
+surprise and improvement decide what the living learner sees next. This is the
+default 24/7 path after the current key-clause stream, not an isolated framework
+project and not a substitute for exact public verification.
+
 A526 is a retained terminal engine, not the definition of the entire problem.
 Its native contract remains coordinates `0..51` residual and `52..255` fixed,
 but a useful joint decoder may target another residual geometry or hand a

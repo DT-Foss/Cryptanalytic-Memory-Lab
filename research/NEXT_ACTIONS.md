@@ -3,14 +3,15 @@
 Last ranked: 2026-07-22 after the terminal registry-P8 stream. Both matched
 arms leave all `256/256` P8 cells UNKNOWN at the fixed horizon, so no cap, seed,
 order, coordinate or width rescue is authorized on that adapter. The next paid
-question changes proof population: passively export only complete CaDiCaL
+question changes proof population. The passive exporter is now source-frozen:
+export only complete CaDiCaL
 learned clauses whose every literal is already one of key variables `1..256`.
 Never strip internal literals from a mixed clause. Page 23 remains fresh and is
 not used as a live page.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Build `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A`: a passive learned-clause callback over existing APPLE8 that retains only clauses already entirely over key variables and compares `C8` with `C8 AND G3426` at one frozen matched stream | State of the art exact key-domain compression | Extreme | Extreme | Low–moderate | Any non-tautological key-only clause is an explicit exact key-space consequence; zero export kills this route immediately without tuning |
+| 1 | Execute source-frozen `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A`: a passive learned-clause callback over existing APPLE8 that retains only clauses already entirely over key variables and compares `C8` with `C8 AND G3426` at one frozen matched stream | State of the art exact key-domain compression | Extreme | Extreme | Low–moderate | Any non-tautological key-only clause is an explicit exact key-space consequence; zero export kills this route immediately without tuning |
 | 2 | Specify the append-only `O1 Live Supervisor`: versioned transcript envelope, bounded O1C-0027/0028-compatible state, immutable checkpoints and hot-reader changes; cold formula/encoder/phase changes fork and replay | Enables continuous compounding rather than batch resets | High | Extreme | Low | Every later solver/result event can update one living state without conflating incompatible representations |
 | 3 | Only if direct export is empty or too weak, materialize one exact A518B Full256 K4,4 formula and its assumption-core/key-clause distiller; do not count equivalent bases as independent information | State of the art domain compression | Extreme | High | High | Tests a genuinely new structured proof population instead of a deeper cap on APPLE8 |
 
@@ -19,8 +20,8 @@ not used as a live page.
 The registry-P8 result is persisted: both arms are exactly `0 SAT / 0 UNSAT /
 256 UNKNOWN`, result SHA `12d2f4ab…`, attacker-freeze SHA `0bfd7a57…`. Preserve
 that applicability fingerprint and do not replay it as a cap/seed/order/
-coordinate rescue. Implement the smallest passive CaDiCaL `Learner` exporter
-on existing APPLE8. Accept each learned clause atomically, canonicalize and
+coordinate rescue. Execute the source-frozen passive CaDiCaL `Learner` exporter
+once. Accept each learned clause atomically, canonicalize and
 retain it only if every absolute variable lies in `1..256`; mixed clauses are
 counted by width/key-literal occupancy and discarded, never projected by
 deleting internal literals. Compare fresh matched `C8` and `C8 AND G3426`
@@ -39,6 +40,41 @@ creates an explicit fork/replay. The supervisor may train on unlimited
 self-generated ChaCha transcripts, but sealed evaluation labels never flow back
 until reveal. This infrastructure must immediately ingest the next key-clause
 stream or it is deferred; no standalone framework project.
+
+<!-- FULL256-KEY-CLAUSE-EXPORT-CONTRACT-BEGIN -->
+### Frozen Full256 key-clause export contract
+
+- The sole runner is `scratch/full256_key_clause_export_screen.py`, SHA-256
+  `b3c0946eda8e471935fbab104c8d4e8a37e61edd8e99dbf85fdd78b8417f0008`.
+  Its native source is `scratch/cadical_full256_key_clause_export.cpp`, SHA-256
+  `3aa101cccabe96e41d627f22e63d534bedda00583736e2a65ea4fe3452236c7b`,
+  and it textually embeds the frozen P8 helper SHA `7e1a58d8…`. Run once with
+  output `research/SCRATCH_FULL256_KEY_CLAUSE_EXPORT_RESULT_20260722.json`.
+  Self-test reads no science artifact or historical reveal.
+- Recreate the exact matched `C8` and temporary `C8 AND G3426` arms, coordinates
+  `(119,121,123,124,139,164,165,166)`, binary-reflected Gray order, seed zero
+  and 512 conflicts per cell. The passive callback must reproduce prior stable
+  transcript SHAs `21480e2c…` and `4c596e50…` including exact conflicts,
+  decisions, propagations and statuses; any difference invalidates the run.
+- The learner accepts each callback clause atomically. It retains a candidate
+  iff every `abs(literal) <= 256`. It never deletes an internal literal from a
+  mixed clause. All-clause width and key-occupancy histograms are breadcrumbs;
+  key-only occurrences spool outside the native solver to preserve RSS headroom.
+- Canonicalize and deduplicate within arms, calculate exact signed subsumption
+  antichains and signed coordinate support, and compute the combined headline
+  from the cross-arm set union rather than adding per-arm counts. Keep base
+  `C8` candidates and conditioned `C8 AND G3426` candidates as distinct typed
+  provenance namespaces. Neither enters the score-threshold no-good vault.
+- Freeze both complete typed sidecars and observer transcripts before historical
+  reveal. Late truth may only verify target survival and direct satisfaction of
+  every exported clause. No candidate becomes an exact promoted implicate or
+  entropy gain until a separate hit-only `F AND NOT C` checked-entailment run.
+- A structured candidate has width at most 254 and earns immediate checked
+  entailment plus live O1 ingestion. Width-255/256-only output is recorded as a
+  weak dense hit and does not block A518B. Zero in both arms closes this exact
+  exporter without seed/cap/order/coordinate/width rescue and moves directly to
+  one exact A518B K4,4 proof-population experiment. Page 23 stays fresh.
+<!-- FULL256-KEY-CLAUSE-EXPORT-CONTRACT-END -->
 
 ### Conditional closure and reopen rule
 
