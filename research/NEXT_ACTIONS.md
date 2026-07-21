@@ -33,6 +33,38 @@ distillation result, wire its exact transition receipts into the existing
 bounded live-state/provenance bridge; no standalone supervisor framework and no
 additional architecture reread precedes the real call.
 
+<!-- FULL256-RECURSIVE-CORE-DISTILLATION-CONTRACT-BEGIN -->
+### Frozen O1C-0120 recursive core-distillation contract
+
+- Runner `scratch/full256_recursive_core_distillation_screen.py` has SHA-256
+  `c333e04de38bee585af5a55d9e3c56565e9d5b2470e9d2c5b0dec8cc3b0711e8`;
+  native source `scratch/cadical_full256_core_shrinker.cpp` has SHA-256
+  `3cbe8e519bd7d6386e38255fd993e14391be421e53cc25866ce3ef6e4a7eb858`.
+  Compile with pinned CaDiCaL 3.0.0. Run once to
+  `research/O1C0120_FULL256_RECURSIVE_CORE_DISTILLATION_RESULT_20260722.json`.
+- Rebuild the exact O1C-0119 A518B-K4,4 formula SHA `7ee69899…`. Select the
+  unchanged public O1C-0057 top-1 candidate and its exact same-arm width-254
+  resolvent, whose active assumptions omit variables 143 and 256. The
+  predecessor result/freeze SHAs are `98242739…` / `19212c6d…`; the new runner
+  does not read the reveal-bearing predecessor result.
+- Use natural variables 1..256, seed zero, 4,096 conflicts/query, at most 512
+  queries and one persistent learned-clause state. Every status-20 failed subset
+  strictly replaces the active state and feeds back immediately. At its fixed
+  point, make one per-stage snapshot deletion pass at scheduled sizes
+  `128,64,32,16,8,4,2,1`; do not retry prior chunks or claim inclusion
+  minimality. UNKNOWN retains the last exact core. SAT is terminal only after
+  its complete key model independently reproduces all eight public blocks.
+- Freeze source/formula/order, every query mask/core/status/resource row, final
+  clause and any public-verified SAT model before historical reveal. After
+  freeze, require the historical target to verify 8/8 and satisfy the final
+  clause. Report width trajectory, `256-width` exact excluded-subcube log2
+  cardinality, queries, conflicts, excluded-keys-per-conflict log2 efficiency,
+  recovered bits/keys and terminal reason. Page 23 and siblings stay untouched.
+- Width at most 253 or a verified key is positive. Width 254 is no new domain
+  compression and closes only this exact seed/order/formula/budget tuple. No
+  comfort repeat, permutation, cap or second-arm sweep precedes the result.
+<!-- FULL256-RECURSIVE-CORE-DISTILLATION-CONTRACT-END -->
+
 <!-- FULL256-K44-ASSUMPTION-CORE-CONTRACT-BEGIN -->
 ### Frozen Full256 A518B assumption-core contract
 

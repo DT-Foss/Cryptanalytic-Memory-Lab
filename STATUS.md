@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T01:27:33+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T01:53:39+02:00 (`Europe/Berlin`)
 - **Latest exact-domain result:** O1C-0119 is
   `EXACT_STRUCTURED_KEY_DOMAIN_CORE_EXPORT`. In `8.571290 s`, persistent C8 and
   exact A518B-K4,4 each return `48/48` public wrong-key assumption cores. Their
@@ -17,6 +17,16 @@
   `95,731,712 B`; no Page, fresh-target, sibling or GPU work occurred. H122 is
   supported; K4,4 receives no differential credit because its exact clauses are
   identical to C8. Page 23 remains untouched.
+- **Active exact-domain successor:** O1C-0120 / H123 is source-ready for one
+  A518B-K4,4 call. It starts from O1C-0119's exact top-1 width-254 resolvent
+  (variables 143 and 256 free), recursively feeds every status-20 failed subset
+  back into the same persistent solver, then runs one bounded natural-order
+  `128,64,32,16,8,4,2,1` deletion schedule. Seed, formula and 4,096-conflict
+  horizon are unchanged; only recursive proof feedback is new. UNKNOWN cannot
+  remove a bit; SAT must reproduce all eight public blocks. The real gate is
+  width at most 253 or a verified key. Native source `3cbe8e51…`, runner
+  `c333e04d…`; compile, synthetic self-feed, exact-core and SAT-model tests,
+  Ruff, Pyright and PyCompile pass. No science/reveal/Page call has run.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and
