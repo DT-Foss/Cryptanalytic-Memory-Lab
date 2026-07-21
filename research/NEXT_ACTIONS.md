@@ -1,45 +1,44 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22 after the terminal registry-P8 stream. Both matched
-arms leave all `256/256` P8 cells UNKNOWN at the fixed horizon, so no cap, seed,
-order, coordinate or width rescue is authorized on that adapter. The next paid
-question changes proof population. The passive exporter is now source-frozen:
-export only complete CaDiCaL
-learned clauses whose every literal is already one of key variables `1..256`.
-Never strip internal literals from a mixed clause. Page 23 remains fresh and is
-not used as a live page.
+Last ranked: 2026-07-22 after the terminal key-clause export. The unchanged
+matched APPLE8 streams yield zero complete key-only learned clauses across
+`119,227/119,107` callbacks. They nevertheless expose mixed proof clauses with
+up to `71/81` key literals, localizing the next paid question to exact elimination
+of the remaining internal variables under a materially different A518B K4,4
+proof population. No cap, seed, order, coordinate or passive-export replay is
+authorized. Never strip internal literals from a mixed clause. Page 23 remains
+fresh and is not used as a live page.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Execute source-frozen `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A`: a passive learned-clause callback over existing APPLE8 that retains only clauses already entirely over key variables and compares `C8` with `C8 AND G3426` at one frozen matched stream | State of the art exact key-domain compression | Extreme | Extreme | Low–moderate | Any non-tautological key-only clause is an explicit exact key-space consequence; zero export kills this route immediately without tuning |
-| 2 | Specify the append-only `O1 Live Supervisor`: versioned transcript envelope, bounded O1C-0027/0028-compatible state, immutable checkpoints and hot-reader changes; cold formula/encoder/phase changes fork and replay | Enables continuous compounding rather than batch resets | High | Extreme | Low | Every later solver/result event can update one living state without conflating incompatible representations |
-| 3 | Only if direct export is empty or too weak, materialize one exact A518B Full256 K4,4 formula and its assumption-core/key-clause distiller; do not count equivalent bases as independent information | State of the art domain compression | Extreme | High | High | Tests a genuinely new structured proof population instead of a deeper cap on APPLE8 |
+| 1 | Materialize one exact A518B Full256 K4,4 formula and pair it with an assumption-core/internal-remainder distiller; derive only checked key-only consequences and never count equivalent bases as independent entropy | State of the art exact key-domain compression | Extreme | High | High | Tests whether structured proof geometry can eliminate the internal literals that blocked all `238,334` passive callbacks, producing a checked key clause, exact domain cut or verified key |
+| 2 | Wire the append-only `O1 Live Supervisor` directly to A518B proof events using O1's implemented learning-progress scheduler and bounded hard-example replay; keep one state lineage per immutable formula/encoder/phase basis | Enables continuous compounding and adaptive evidence selection | High | Extreme | Moderate | Converts every exact core/resolution outcome into persistent state and schedules the next clause family without resetting compatible state |
+| 3 | If A518B produces no checked consequence, inspect its first exact assumption-core population for a different eliminable internal separator; do not return to passive APPLE8 telemetry or repeat the same proof tuple | State of the art domain compression | High | High | Moderate | Distinguishes absent key coupling from a poor elimination boundary using a new exact artifact, not a seed/cap rescue |
 
 ## Current resume
 
-The registry-P8 result is persisted: both arms are exactly `0 SAT / 0 UNSAT /
-256 UNKNOWN`, result SHA `12d2f4ab…`, attacker-freeze SHA `0bfd7a57…`. Preserve
-that applicability fingerprint and do not replay it as a cap/seed/order/
-coordinate rescue. Execute the source-frozen passive CaDiCaL `Learner` exporter
-once. Accept each learned clause atomically, canonicalize and
-retain it only if every absolute variable lies in `1..256`; mixed clauses are
-counted by width/key-literal occupancy and discarded, never projected by
-deleting internal literals. Compare fresh matched `C8` and `C8 AND G3426`
-streams, bind source/formula/transcript hashes and directly report key-only
-clause counts, widths, signed supports, deduplicated/subsumption antichain,
-first-hit work and target survival. A hit earns hit-only independent entailment
-checking before any exact-domain promotion; zero hits closes this exporter and
-moves immediately to A518B. Page 23 remains 245/245 certified with 267 slots,
-attic 3,136 unique and logical registry 3,426; do not consume it.
+The key-clause-export result is persisted: base and conditioned arms reproduce
+their old transcripts yet export exactly zero key-only clauses, result SHA
+`4f647f05…`, attacker-freeze SHA `9aa9eab3…`. Preserve that applicability
+fingerprint and do not replay it as a cap/seed/order/coordinate/registry rescue.
+The retained signal is a proof-boundary location, not recovery: mixed clauses
+reach 71/81 key literals but every one still contains internal variables.
+Materialize one exact A518B K4,4 Full256 formula, define an attacker-valid
+assumption-core or checked-resolution operator that eliminates those internal
+variables, and freeze the formula/operator before the sole science call. Report
+checked key-only clause counts, signed widths, exact domain cuts, first-hit work,
+target survival and verified recovery. Equivalent A518B bases are conditioning
+views, not independent entropy. Page 23 remains 245/245 certified with 267
+slots, attic 3,136 unique and logical registry 3,426; do not consume it.
 
-In parallel, write the live-supervisor contract around existing bounded-state
-mechanisms rather than another model: one append-only event log and one
-checkpointed state per immutable `(formula, encoder, phase-basis)` version;
-reader weights, query operators and temperatures are hot, while a cold change
-creates an explicit fork/replay. The supervisor may train on unlimited
-self-generated ChaCha transcripts, but sealed evaluation labels never flow back
-until reveal. This infrastructure must immediately ingest the next key-clause
-stream or it is deferred; no standalone framework project.
+In parallel, finish the fresh read-only O1 audit and wire only a mechanism that
+immediately ingests A518B events. The leading candidate is the implemented
+learning-progress source scheduler plus bounded hard-example replay around one
+append-only event log and one checkpointed state per immutable `(formula,
+encoder, phase-basis)` version. Reader weights, query operators and temperatures
+are hot; a cold change creates an explicit fork/replay. Unlimited self-generated
+ChaCha transcripts may train the stream, but sealed evaluation labels never
+flow back until reveal. No standalone framework project.
 
 <!-- FULL256-KEY-CLAUSE-EXPORT-CONTRACT-BEGIN -->
 ### Frozen Full256 key-clause export contract

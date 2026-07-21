@@ -1,18 +1,23 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T00:34:56+02:00 (`Europe/Berlin`)
-- **Current proof-population call:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
-  source-frozen and ready for its sole BUILD invocation. Native source SHA is
-  `3aa101cc…`; runner SHA is `b3c0946e…`. A passive CaDiCaL `Learner` observes
-  the unchanged matched `C8` and `C8 AND G3426` persistent P8 streams, accepts
-  complete learned clauses atomically and spools only clauses already wholly
-  over key variables 1..256. Mixed clauses are measured but never strengthened
-  by deleting internal literals. Base and conditioned hits enter separate typed
-  candidate sidecars and remain unpromoted until hit-only checked entailment.
-  The old transcript hashes `21480e2c…` and `4c596e50…` must reproduce exactly.
-  Native compile/help, Ruff, Pyright, Python compile, lifecycle self-test and one
-  focused P0/P1 review pass; its sole cross-arm duplicate-count issue is fixed.
-  Page 23 remains untouched.
+- **Last updated:** 2026-07-22T00:44:50+02:00 (`Europe/Berlin`)
+- **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
+  terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
+  `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and
+  `4c596e50…`. Their passive CaDiCaL callbacks observe `119,227` and `119,107`
+  complete learned clauses / `3,977,356` and `4,265,209` learned literals, but
+  export exactly zero clauses wholly over key variables 1..256: zero checked
+  implicates, entropy, recovered bits or keys. Every clause remains attached to
+  at least one internal variable. The sharp retained breadcrumb is structural:
+  mixed clauses contain as many as `71` key literals in base and `81` under the
+  registry; counts at key occupancy >=32 are `40/41`, and >=64 are `1/2`.
+  Internal literals were never deleted. Runtime is `295.794601 s`, process peak
+  `962,428,928 B`; result SHA is `4f647f05…`, attacker-freeze SHA `9aa9eab3…`.
+  Target mask 229 still verifies all eight public blocks and all 3,426 registry
+  clauses at `21.3303054383 > 14.6061787979`. H121 is refuted for this exact
+  stream. No cap/seed/order/coordinate replay follows; the next paid question
+  is one exact A518B K4,4 assumption-core/internal-remainder distiller. Page 23
+  remains untouched.
 - **Latest direct-domain result:** `SCRATCH-FULL256-REGISTRY-P8-STREAM-A` is
   terminal `RETROSPECTIVE_NO_P8_ACTIVATION_AT_FIXED_HORIZON`. Matched fresh
   persistent CaDiCaL processes visited all 256 Gray-ordered `2^248` cells on
@@ -2172,15 +2177,18 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the terminal registry-P8
-[result](research/SCRATCH_FULL256_REGISTRY_P8_STREAM_RESULT_20260721.json)
-and [ranked actions](research/NEXT_ACTIONS.md). Do not tune or replay its seed,
-cap, Gray order, coordinates or registry. Build the first exact key-only
-learned-clause export on existing APPLE8 and gate it on attacker-valid
-256-variable consequences before A518B. Keep the 24/7 O1 supervisor as the
-parallel architecture track, with hot readouts on one live state and explicit
-versioned replay/fork for cold formula, encoder or phase changes. Do not touch
-DEVELOPMENT, siblings or fresh Page 23.
+Resume from the terminal key-clause-export
+[result](research/SCRATCH_FULL256_KEY_CLAUSE_EXPORT_RESULT_20260722.json)
+and [ranked actions](research/NEXT_ACTIONS.md). The unchanged APPLE8 stream
+contains no complete key-only learned clause, despite mixed clauses reaching
+71/81 key literals. Do not tune or replay its seed, cap, Gray order, coordinates
+or registry, and never project a mixed clause by deleting internal literals.
+Materialize one exact A518B K4,4 proof population and use assumption cores or
+checked resolution to eliminate the internal remainder, scoring only checked
+key clauses, exact domain cuts or verified recovery. Keep the 24/7 O1 supervisor
+as the parallel architecture track, with hot readouts on one live state and
+explicit versioned replay/fork for cold formula, encoder or phase changes. Do
+not touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

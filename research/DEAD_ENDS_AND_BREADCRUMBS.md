@@ -2661,3 +2661,26 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   stronger clause by deleting internal literals. If direct export is empty,
   move to one exact structured A518B assumption-core/key-clause distiller. The
   P8 adapter may reopen only after such materially new proof evidence exists.
+
+## B-SCRATCH-KEY-CLAUSE-EXPORT — Passive APPLE8 learning emits no complete key-only clause
+
+- **Evidence:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A`, native source SHA
+  `3aa101cc…`, runner SHA `b3c0946e…`, result SHA `4f647f05…`, attacker-freeze
+  SHA `9aa9eab3…`.
+- **Result:** byte-identical base and registry-conditioned P8 streams reproduce
+  transcript SHAs `21480e2c…` and `4c596e50…`. Passive callbacks observe
+  `119,227/119,107` complete learned clauses and `3,977,356/4,265,209` literals,
+  yet retain `0/0` clauses wholly over key variables 1..256. Exact candidate,
+  checked-implicate, domain, bit and key gain are all zero.
+- **Conclusion:** ordinary persistent APPLE8 CDCL learning does not spontaneously
+  project a key-only consequence at this fixed stream. Every learned clause is
+  mixed. The useful boundary location is that those mixed clauses nevertheless
+  reach `71/81` key literals; counts at key occupancy >=32 are `40/41`, and at
+  >=64 are `1/2`.
+- **Do not repeat:** cap, seed, Gray order, coordinate set, registry order or
+  passive observer variants on this tuple. Never create a stronger clause by
+  deleting its internal literals.
+- **Breadcrumb/reopen:** change proof population and perform exact elimination.
+  Build one A518B K4,4 formula and use assumption cores or checked resolution to
+  remove the internal remainder. Promote only independently checked key clauses,
+  exact domain cuts or a publicly verified key.

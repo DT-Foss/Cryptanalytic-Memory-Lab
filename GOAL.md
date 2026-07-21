@@ -51,8 +51,8 @@ Reuse O1's implemented `active-lp` learning-progress scheduler and bounded hard-
 example replay as the first control policy. Sources are clause families, key
 coordinate groups, carry signatures, proof motifs and public-output segments;
 surprise and improvement decide what the living learner sees next. This is the
-default 24/7 path after the current key-clause stream, not an isolated framework
-project and not a substitute for exact public verification.
+default 24/7 path around the next A518B assumption-core/key-clause stream, not an
+isolated framework project and not a substitute for exact public verification.
 
 A526 is a retained terminal engine, not the definition of the entire problem.
 Its native contract remains coordinates `0..51` residual and `52..255` fixed,

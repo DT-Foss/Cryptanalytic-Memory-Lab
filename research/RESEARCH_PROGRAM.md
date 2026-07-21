@@ -1511,8 +1511,14 @@ evidence.
   summed native wall without activation. Do not tune this tuple. The next direct
   question changes proof population by passively collecting only CaDiCaL learned
   clauses already wholly over key variables, followed by hit-only entailment
-  checking. Never strip internal literals from a mixed clause. Zero export
-  early-kills directly into one structured A518B K4,4 distiller.
+  checking. That call is now terminal null: the stable base/conditioned streams
+  expose `119,227/119,107` clauses and `3,977,356/4,265,209` literals but zero
+  complete key-only clauses, checked implicates, entropy, bits or keys. Every
+  clause retains an internal variable. Mixed clauses nevertheless reach `71/81`
+  key literals, sharply locating the unresolved boundary. Never strip those
+  internal literals. Move directly to one structured A518B K4,4 assumption-core
+  or checked-resolution distiller whose scientific outputs are checked key-only
+  consequences, exact domain cuts and verified recovery.
 
   The architecture track is also made genuinely continuous. A fresh read-only
   audit of original O1 code confirms chunk-persistent bounded `Z` in
