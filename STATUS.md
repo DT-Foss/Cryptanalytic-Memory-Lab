@@ -1,6 +1,17 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T00:44:50+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T01:25:27+02:00 (`Europe/Berlin`)
+- **Active exact-domain call:** `H-K44-ASSUMPTION-CORE-122` is source-frozen
+  for one public Full256 comparison. Forty-eight unique attacker-generated
+  keys (16 O1C-0057 top / 16 top-1 one-bit contrasts / 16 panel controls) feed
+  persistent complete-key assumptions into matched `C8` and exact A518B K4,4
+  formulas at 4,096 conflicts/candidate. The new native adapter's synthetic
+  test already returns the expected exact width-one core for a wrong key and
+  SAT for a valid key; exhaustive width-1/4 and sampled width-32 encoder tests,
+  Ruff and Pyright pass. Public preflight deterministically builds K4,4 at
+  259,616 variables / 1,536,024 clauses / SHA `7ee69899…`, with zero public
+  candidate matches. The sole science call has not yet run; reveal and Page 23
+  remain untouched.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and

@@ -40,6 +40,54 @@ are hot; a cold change creates an explicit fork/replay. Unlimited self-generated
 ChaCha transcripts may train the stream, but sealed evaluation labels never
 flow back until reveal. No standalone framework project.
 
+<!-- FULL256-K44-ASSUMPTION-CORE-CONTRACT-BEGIN -->
+### Frozen Full256 A518B assumption-core contract
+
+- The sole runner is `scratch/full256_k44_assumption_core_screen.py`, SHA-256
+  `012e21ab6ffa8907f3501054e36abce16fc117239595958b9e4d1fb450608942`.
+  Its sole native adapter is `scratch/cadical_full256_assumption_core.cpp`,
+  SHA-256 `60180481eb1c6a12d1bfd048d6b4907783e532fc4a291c0cbf3b844d0e2479ba`.
+  Run once to
+  `research/SCRATCH_FULL256_K44_ASSUMPTION_CORE_RESULT_20260722.json`.
+  Self-test compiles the adapter, obtains a width-one failed core and a SAT
+  model on a synthetic 256-variable formula, checks 260 exhaustive width-1/4
+  adder assignments, 16 width-32 samples and one exact resolution step. It
+  reads no science artifact or reveal.
+- The public stream is exactly 48 unique complete keys in 16 interleaved
+  triples: the 16 highest frozen O1C-0057 prefix-8 primary scores, 16 distinct
+  public-digest-selected one-bit flips around rank one, and 16 deterministic
+  non-top panel controls. Panel SHA is `d5e52a50…`, score SHA `8bdcc5a0…` and
+  complete TSV SHA `8a789a8fa852150bbdfd27d0e0d8674e48f51cb66cd99ca7522e78fa59c5a3df`.
+  Candidate generation and public 8/8 verification occur before any reveal.
+- Arm `C8` is immutable `257,024` variables / `1,518,472` clauses / SHA
+  `e1fc0ac9…`. Arm `A518B-K44` is rebuilt only in temporary storage from the
+  immutable canonical shared-key CNF SHA `7d99d86b…`: add the identical 2,048
+  public P20 units, then per key lane 16 width-32 parity-cut edges, eight
+  width-4 completion edges and four width-1 completion edges. This yields
+  `259,616` variables, `1,536,024` clauses, 4,384 fresh carries, 224 relations
+  and preflight formula SHA
+  `7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd`.
+  The bases have the same exact solution set; representation rows are never
+  counted as key information.
+- Each arm starts one fresh CaDiCaL 3.0.0 process, retains learned clauses
+  across the ordered stream, assumes all key variables 1..256 LSB-first, and
+  receives 4,096 conflicts per candidate at seed zero. For every UNSAT row,
+  negate exactly the literals marked by `failed`; this is the exported
+  key-only implicate. No internal literal is deleted. Deduplicate, compute the
+  signed subsumption antichain, then perform one bounded binary-resolution pass
+  only when parents have exactly one complementary pivot; reject tautologies
+  and perform no projection or multi-hop closure.
+- Freeze candidates, formula hashes, all solver rows, exact direct clauses,
+  same-arm resolvents and resource transcripts before the historical reveal is first
+  read. Late truth may verify all eight public blocks, SAT of the K4,4 formula
+  and satisfaction of every exported clause. Report minimum width,
+  `256-width` log2 excluded-subcube cardinality, conservative single-clause
+  entropy gain, unit implications, exact preimages, arm delta and wall/RSS.
+  Width below 256 is exact domain compression; width 256 alone is only a
+  one-key no-good. Do not sum overlapping subcubes or call frame redundancy
+  entropy. Page 23 and every sibling remain untouched.
+<!-- FULL256-K44-ASSUMPTION-CORE-CONTRACT-END -->
+
 <!-- FULL256-KEY-CLAUSE-EXPORT-CONTRACT-BEGIN -->
 ### Frozen Full256 key-clause export contract
 
