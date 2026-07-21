@@ -211,6 +211,12 @@ blocks using `Y_b-Y_0`, then applies one fixed flat ARX CountSketch/Ridge reader
 against a matched raw-output arm. It directly measures key compression, byte and
 joint rank rather than representation fit.
 
+The FFQ screen is now implemented and frozen at source `81012985…`, explicit
+feature manifest `8162c67d…` and shared CountSketch map `bb5ffe83…`. Static
+checks, two deterministic lifecycle smokes and targeted claim review pass. The
+next action is one unchanged `2048/256/256` BUILD science run; only its frozen
+key compression/ranks or attacker-side verified beam can move the frontier.
+
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP
 reaches at most `118/204` and the post-reveal oracle beam at most `123/204`.

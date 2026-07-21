@@ -1,6 +1,16 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T21:42:10+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T21:59:38+02:00 (`Europe/Berlin`)
+- **Active quotient screen:** `SCRATCH-FFQ-ARX-SKETCH-A` is implemented and
+  source-frozen at `81012985…`. It encodes the exact public eight-block
+  feed-forward quotient and matched raw-output arm through one shared 28,384-row
+  manifest (`8162c67d…`), signed CountSketch-512 (`bb5ffe83…`) and Ridge-32
+  readout. Static checks and two deterministic non-science smokes pass; freeze
+  SHA is `8823e422…`, runtime 1.25 s and peak 80,560,128 B. Targeted review
+  found and closed the sole P1 exact-claim bug: every frozen MAP/top-256
+  candidate is now enumerated through public Full20 verification, while mere
+  beam inclusion remains non-exact. Commit the exact contract, check load once
+  and run the fixed `2048/256/256` BUILD science panel.
 - **Latest public inverse screen:** `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` is
   terminal `NO_PUBLIC_ARX_GRAPH_INVERSE_SIGNAL`. Both calibration panels choose
   `alpha=0`; primary, per-round lane-destroyed control and public prior therefore
@@ -260,13 +270,11 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not tune or replay the terminal graph student.
-  Implement `SCRATCH-FFQ-ARX-SKETCH-A`: analytically remove the shared unknown
-  feed-forward key translation across eight public blocks, hash one fixed
-  28,384-dimensional bit/carry/rotation/cross-block stream to 512 dimensions,
-  fit one Ridge key readout and compare against the identical raw-output arm.
-  Judge direct 256-bit compression, byte and 4,097-candidate joint rank, top-256
-  and exact verification. Page 23 stays fresh.
+- **Immediate decision:** commit the source-frozen FFQ screen and contract, check
+  load once and execute it without flags exactly once. Judge direct 256-bit
+  compression, byte and same-panel 4,097-candidate joint rank, frozen top-256
+  and attacker-side Full20 verification. A null closes the exact feature map,
+  sketch, Ridge and panels without tuning. Page 23 stays fresh.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2106,11 +2114,10 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the terminal public ARX graph
-[result](research/SCRATCH_PUBLIC_ARX_GRAPH_INVERSE_RESULT_20260721.json) and
-[ranked actions](research/NEXT_ACTIONS.md). Implement the one fixed FFQ ARX
-sketch in scratch, smoke/freeze once, then run its BUILD-only direct metric.
-Do not reopen the graph model or touch DEVELOPMENT, siblings or fresh Page 23.
+Resume from source-frozen `scratch/ffq_arx_sketch_screen.py`, SHA `81012985…`,
+and its exact [contract](research/NEXT_ACTIONS.md). Commit source plus contract,
+inspect load once, then run it without flags and persist canonical stdout. Do
+not reopen the graph model or touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

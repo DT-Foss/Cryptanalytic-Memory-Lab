@@ -1,25 +1,71 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the frozen public ARX graph inverse chose
-`alpha=0` in both arms and returned exactly zero compression, control margin,
-top-256 hits or verified keys. The fixed graph student is closed. The queue now
-uses an exact algebraic cross-block feed-forward quotient rather than another
-learned topology or solver-reader adapter.
+Last ranked: 2026-07-21 after the frozen FFQ implementation passed static
+checks, two deterministic lifecycle smokes and targeted P1 review. The fixed
+graph student remains closed. The sole open action is the source-frozen FFQ
+science run below; no architecture or parameter work precedes it.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Implement `SCRATCH-FFQ-ARX-SKETCH-A`: exact public feed-forward quotient across eight blocks, fixed 28,384D ARX stream, SHAKE CountSketch-512 and one Ridge key readout | State of the art bit/joint rank | High | Extreme | Low | Tests whether analytically removing the shared key translation exposes a flat Full20 signal |
-| 2 | Compare quotient and raw-output arms at identical mapping/work on `2048/256/256` uniform keys; freeze logits before labels | State of the art inverse | High | High | Low | Attributes any public inverse signal specifically to the quotient rather than generic raw leakage |
-| 3 | Score direct 256-bit compression, byte rank, truth rank among 4,096 decoys, top-256 and exact verification; close the exact sketch on a null | State of the art recovery evidence | High | High | Low | Produces a real key metric without a neural/solver sweep |
+| 1 | Execute source-frozen `SCRATCH-FFQ-ARX-SKETCH-A` once and persist canonical JSON unchanged | State of the art bit/joint rank | High | Extreme | Low | Tests whether exact shared-translation cancellation exposes a flat Full20 signal |
+| 2 | If FFQ or raw passes its predeclared direct gate, promote that unchanged arm to one prospective panel; otherwise close the complete fixed sketch | State of the art inverse | High | High | Low | Separates reusable public inversion from BUILD selection without a sweep |
 
 ## Current resume
 
-Resume from immutable graph result SHA `c56fbb83…`, scientific payload
-`7cbc330d…`. Both nonzero logit fields worsen calibration and shrink to zero, so
-there is no graph breadcrumb to tune. Implement the fixed FFQ sketch above and
-freeze its exact feature order, CountSketch seed, Ridge `lambda=32`, panels and
-gate before science. Page 23 remains 245/245 certified with 267 slots, attic
-3,136 unique and logical registry 3,426; do not consume it.
+Resume from `scratch/ffq_arx_sketch_screen.py` at SHA-256
+`810129850253d2ef52c948308a1628e7f9b0c120b5274f96e6ac1d12b9bdb598`.
+Static checks pass; two smokes reproduce both models, candidate/logit freeze
+`8823e422…` and scientific SHA `b279bb88…`. Commit this source and contract,
+check load once, then execute science exactly once. Page 23 remains 245/245
+certified with 267 slots, attic 3,136 unique and logical registry 3,426; do not
+consume it.
+
+<!-- FFQ-ARX-SKETCH-CONTRACT-BEGIN -->
+### Frozen feed-forward quotient ARX sketch contract
+
+- Sole science source is `scratch/ffq_arx_sketch_screen.py`, SHA-256
+  `810129850253d2ef52c948308a1628e7f9b0c120b5274f96e6ac1d12b9bdb598`.
+  Run with no flags; `--smoke` is non-science. No source, panel or parameter
+  change is allowed between this freeze and result persistence.
+- Use eight contiguous standard Full20 blocks. On public lanes `0..3,12..15`,
+  quotient words are `W[b,l]=Y[b,l]-X[b,l] mod 2^32`. On key lanes `4..11`,
+  expose only `W[0,l]=0` and the seven deltas
+  `W[b,l]=Y[b,l]-Y[0,l] mod 2^32`; raw `Y[0,l]` is forbidden there. The raw arm
+  uses unchanged `Y` in the same 128 word positions.
+- One explicit 28,384-row ledger contains 4,096 bit signs, 3,968 adjacent-bit
+  products, 16,384 rotation products at `7/8/12/16`, 3,584 adjacent-block
+  same-lane/bit products and 352 counter/nonce signs. Manifest SHA is
+  `8162c67d…`. Both arms use the identical per-row bucket/sign mapping into 512
+  SHAKE-derived CountSketch buckets, SHA `bb5ffe83…`, with no normalization.
+- Generate disjoint deterministic uniform panels of `2,048` training, `256`
+  calibration and `256` four-fold holdout keys. Fit one centered primal Ridge
+  readout with fixed `lambda=32` per arm. Calibration may select only
+  `alpha in {0,0.25,0.5,1,2,4}`. Deployment encoders accept
+  `PublicTargetView` only.
+- Before any holdout label scoring, freeze both complete logit fields, model and
+  feature hashes, 4,096 unique public SHAKE decoys per target and both
+  factorized top-256 beams. A revealed truth collision with a pre-frozen decoy
+  is a fail-closed invariant fault. Both arms and the public prior rank truth on
+  the same 4,097-candidate panel with the same public hash tie order; joint gain
+  over public is `log2(rank_public/rank_arm)`.
+- An arm promotes on an attacker-side publicly verified MAP/top-256 candidate
+  that equals post-freeze truth, or simultaneously: at least `0.5` bit/key
+  compression over the 256-bit prior, positive compression in `3/4` folds,
+  at least `0.10` bit/byte over public tie order and at least `0.5` bit joint
+  gain over public order. FFQ attribution additionally requires at least `0.5`
+  bit/key over raw, positive FFQ/raw compression margin in `3/4` folds and
+  strictly better byte and joint gains. A raw-only pass is retained as
+  `RAW_PUBLIC_INVERSE_SIGNAL`, not attributed to cancellation.
+- Every frozen MAP/top-256 candidate is actually enumerated through a public
+  first-block reject and full-eight-block confirmation. Mere truth inclusion is
+  reported separately and never sets recovered bits. If neither arm passes,
+  classify `NO_FFQ_ARX_SIGNAL` and close this exact ledger, sketch, Ridge,
+  alpha grid and panel without a sweep.
+- BUILD-only, reversible and isolated: zero DEVELOPMENT/fresh target, Page,
+  sibling, solver, GPU or MPS use. Persist canonical stdout once as
+  `research/SCRATCH_FFQ_ARX_SKETCH_RESULT_20260721.json`; stderr is progress
+  telemetry only.
+<!-- FFQ-ARX-SKETCH-CONTRACT-END -->
 
 <!-- ARX-GRAPH-INVERSE-CONTRACT-BEGIN -->
 ### Frozen public ARX graph inverse contract

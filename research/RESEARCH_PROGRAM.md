@@ -1484,6 +1484,9 @@ evidence.
   terminal null: both arms shrink to `alpha=0`, yielding zero compression,
   control margin or hit. Close without model tuning. The fixed successor is the
   public cross-block feed-forward quotient plus one flat matched ARX sketch.
+  That successor is now source-frozen at `81012985…` with exact manifest
+  `8162c67d…`, matched sketch `bb5ffe83…` and direct `2048/256/256` gate. Execute
+  once, then promote unchanged on a positive or close without tuning on a null.
   Never replay Page 8 through Page 22.
 
 ## Operating contract
