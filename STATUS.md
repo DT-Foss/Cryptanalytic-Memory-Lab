@@ -1,11 +1,37 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T15:29:10+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T16:37:36+02:00 (`Europe/Berlin`)
 - **Current truth:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
   result SHA is `22ec1c6a…`; Page 22 is burned forever. O1C-0110 has atomically
   published the fresh typed Page-23 successor with zero solver work.
+- **Latest inversion scratch:** O1C-0117 is
+  `SCRATCH_NO_ADVANCE_RESPONSE_WITHOUT_ORDER`. Four BUILD target-left-out folds
+  and 2,048 public native branches completed in `53.704088 s` at
+  `190,824,448 B` peak RSS. The raw chronological carrier worsens the frozen
+  O1C-0114 NLL by `0.000403072` nat/bit and loses to the predeclared +1
+  coordinate control by `0.001004144` nat/bit. All four archived O1C-0043
+  fields reproduce byte-exactly and branch swap is exact. Chronology changes
+  the state relative to identical-inventory sorting, but the exact random
+  semantic-phase/two-pole basis is not key-coordinate aligned. It is closed
+  before formalization; zero DEVELOPMENT/fresh labels or Pages were consumed.
+- **Latest cheap kill:** O1C-0118 tests the simplest remaining raw-order signal:
+  signed RUP pivots in first/second-half chronology crossed with parent roles
+  `0/1/2/3+`. The four-target scratch completes in `57.443988 s` at
+  `146,800,640 B` aggregate peak. Every primary outer fold selects `alpha=0`,
+  so primary NLL is exactly the O1C-0114 identity (`0.685181238`) and active
+  correctness remains `294/491`. Inventory and +1 rotation both worsen the
+  base; this is clean `NO_TRANSFER`, not hidden positive order evidence. All
+  four archived fields remain byte-exact; DEVELOPMENT/fresh/Page use is zero.
+- **ROI protocol:** reversible BUILD discovery is scratch-first. A new
+  representation receives only the minimum correctness checks and matched
+  controls needed to answer its mathematical question. It earns a numbered
+  formal freeze/capsule, broad test suite and prospective target only after a
+  directed BUILD effect beats identity and coordinate/inventory controls.
+  Null scratches receive one compact machine-readable breadcrumb, not a full
+  publication lifecycle. Irreversible Page burns, secret-label reveals and
+  provenance-changing operations retain the existing fail-closed preflight.
 - **Latest inversion decision:** O1C-0115 is terminal
   `RETROSPECTIVE_BOUNDARY_NO_LOCAL_DIRECTION`. Across 40 deterministic wrong
   256-bit bases and all 10,280 distinct base/neighbor candidates, the exact
@@ -148,13 +174,15 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** O1C-0117 moves upstream of O1C-0116's lossy Counter
-  collapse. Regenerate the four public BUILD streams once, retain lossless
-  chronological native RUP events in a separately billed ledger, and compare a
-  bounded recurrent two-pole state against count-preserving order destruction
-  and coordinate rotation. It must reproduce all O1C-0114 aggregate field bytes
-  exactly. Do not burn Page 23, replay Page 22, resweep HAMIR/scalar parameters,
-  or read opened DEVELOPMENT/fresh labels.
+- **Immediate decision:** do not formalize or parameter-sweep O1C-0117/0118.
+  The next scratch is the materially different learned coordinate-relative
+  RAW-RUP ancestry-edge router, not more halves, roles, pivot widths or poles.
+  Cheap-kill it on BUILD
+  against identity, coordinate and matched-inventory controls. Only a directed
+  control-beating effect may enter the formal DEVELOPMENT/fresh pipeline and
+  then compose with O1C-0113 verification or the residual-recovery backend.
+  Page 23 stays fresh; do not replay Page 22 or read opened DEVELOPMENT/fresh
+  labels during discovery.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first

@@ -1,0 +1,65 @@
+{
+  "schema": "o1-256-o1c117-chronological-rup-scratch-result-v1",
+  "attempt_id": "O1C-0117",
+  "classification": "SCRATCH_NO_ADVANCE_RESPONSE_WITHOUT_ORDER",
+  "documented_utc": "2026-07-21T14:12:55Z",
+  "hypothesis": "A bounded two-pole recurrence over raw H16 RUP chronology retains portable key-bit orientation that is absent after sorting the identical semantic-event inventory.",
+  "prediction": "Across four BUILD target-left-out folds, the primary chronology arm improves the fold-matched O1C-0114 NLL and beats both an identical-inventory sorted replay and a +1 coordinate rotation.",
+  "scratch_boundary": {
+    "build_only": true,
+    "formal_capsule": false,
+    "development_or_fresh_labels_read": false,
+    "page23_unburned": true,
+    "attacker_valid_recovered_bits": 0,
+    "temporary_lossless_ledgers_deleted_after_measurement": true
+  },
+  "source": {
+    "git_head": "1a2874de7cf7e51da39ad8451ae18bec141772b9",
+    "chronology_core_sha256": "e03702f76136f717c37ad937744f7281d5cca64012f4ddb8a01b40df9598801b",
+    "residual_core_sha256": "9311a4ef98608fd4c91d7962e6a33ae91600c0af61e1fc6f31ed1abef0e330fa",
+    "scratch_runner_sha256": "5c153c2de925340c31590d8dba632bb230f8ac8d3bf2a23961e2c59b8e3dd975"
+  },
+  "mechanism": {
+    "carrier_bytes": 18480,
+    "features": 8,
+    "views": ["local", "lineage"],
+    "poles": [0.75, 0.96875],
+    "conflict_horizon": 16,
+    "target_count": 4,
+    "native_probe_branches": 2048,
+    "nonconclusion_events": 30267
+  },
+  "metrics": {
+    "base_mean_nll": 0.6851812377661513,
+    "base_active_correct": 294,
+    "active_count": 491,
+    "primary": {
+      "mean_nll": 0.6855843095185947,
+      "base_nll_improvement": -0.0004030717524434735,
+      "active_correct": 294,
+      "alphas": [0.0, 1.19, 0.51, 0.0],
+      "fold_improvements": [0.0, -0.0018477489085945153, 0.00023546189881995527, 0.0]
+    },
+    "inventory": {
+      "mean_nll": 0.6865417298433958,
+      "base_nll_improvement": -0.001360492077244535,
+      "active_correct": 291,
+      "alphas": [0.0, 2.0, 0.685, 0.0]
+    },
+    "coordinate_rotated": {
+      "mean_nll": 0.6845801656917022,
+      "base_nll_improvement": 0.0006010720744490383,
+      "active_correct": 293,
+      "alphas": [1.975, 1.7, 1.52, 1.175]
+    },
+    "primary_minus_inventory_nll_advantage": 0.0009574203248010615,
+    "primary_minus_coordinate_rotated_nll_advantage": -0.0010041438268925118,
+    "wall_seconds": 53.70408758299891,
+    "peak_rss_bytes": 190824448,
+    "temporary_artifact_bytes": 78054250,
+    "all_four_archived_fields_byte_exact": true,
+    "branch_swap_max_abs_error": 0.0
+  },
+  "interpretation": "Native chronology changes the representation relative to identical sorted inventory, but the change is not aligned with the queried key coordinate: it loses to the +1 row rotation, improves only one fold, and preserves no active-bit accuracy gain. The exact random semantic-phase/two-pole basis is rejected before formalization.",
+  "next_action": "Do not formalize or sweep this basis. Test one materially different learned or explicitly coordinate-relative router in a BUILD-only scratch gate, retaining inventory and coordinate controls."
+}

@@ -1,25 +1,45 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after O1C-0116 closed Counter-aggregated H16 HAMIR while
-preserving O1C-0114's identity branch.
+Last ranked: 2026-07-21 after O1C-0117 cheap-killed the random-phase basis and
+O1C-0118 cheap-killed the eight-dimensional signed-pivot half/role reader.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Build O1C-0117 at the raw ProofEvent tap before Counter aggregation; regenerate the four public BUILD streams and persist a lossless chronological ledger while updating one bounded recurrent state | State of the art causal evidence | Extreme | Extreme | Moderate | Directly tests the only representation axis O1C-0116 could not observe: causal order |
-| 2 | Require exact byte reproduction of all O1C-0114 fields and target-LOO NLL gain over its frozen identity, plus matched digest-sorted and coordinate-rotated controls | State of the art mechanism | Extreme | Extreme | Low after regeneration | Separates useful chronology from event inventory, indexing artifacts and pipeline drift |
-| 3 | Only after a positive BUILD gate, freeze the unchanged operator on sealed output-only data and compose proposals with O1C-0113's exact-key verifier basin | State of the art recovery | Extreme | High | Moderate | Converts portable local direction into rank, entropy, beam and exact ChaCha20 verification metrics |
-| 4 | Keep Page 23 / lineage 36 fresh; do not resweep O1C-0116 widths/phases/ridge or reinterpret its four-target null | State of the art mechanism | High | Extreme | Zero now | Preserves the irreversible continuation while moving to a genuinely new observable |
+| 1 | Test one learned coordinate-relative RAW-RUP ancestry-edge router in a four-BUILD scratch with matched identity, coordinate and inventory controls | State of the art causal evidence | Extreme | Extreme | Low | Tests whether learned event-to-query routing, rather than raw order or pivot polarity alone, is the missing inverse operator |
+| 2 | Kill the proposal before implementation if it reduces to O1C-0012..0016 global proof difficulty, O1C-0019's old 330D picker, O1C-0114 unconditional local logits or an O1C-0117 phase/width resweep | State of the art mechanism | High | Extreme | Near zero | Prevents rediscovery loops and spends work only on a new mathematical question |
+| 3 | Only after a directed BUILD effect beats every matched control, allocate the formal O1C promotion, freeze the unchanged operator and test DEVELOPMENT/fresh output-only transfer | State of the art recovery | Extreme | High | Moderate | Separates discovery throughput from publication-grade evidence without weakening positive claims |
+| 4 | After transfer, compose proposals with O1C-0113's exact-key verifier and the existing residual-recovery backend; measure bits, NLL, rank, beam inclusion and time-to-hit | State of the art recovery | Extreme | Extreme | Moderate | Converts portable direction into material search-space reduction or exact recovery |
+| 5 | Keep Page 23 / lineage 36 fresh; do not formalize or resweep the O1C-0117 null | State of the art mechanism | High | Extreme | Zero now | Preserves the irreversible continuation while discovery remains reversible |
 
 ## Current resume
 
-Resume from O1C-0116's BUILD-only primary `294/491`, NLL `0.685724484`, and
-identity delta `-0.000543246` nat/bit. The retained H16 response is closed; do
-not resweep its signs, widths, phases, witnesses, ridge or alphas. O1C-0117 must
-tap the raw chronological native RUP stream before Counter collapse, reproduce
-O1C-0114's fields byte-for-byte, and test order against count-preserving digest
-sorting plus coordinate rotation. Page 23 remains 245/245 certified with 267
-slots, attic 3,136 unique and logical registry 3,426; do not consume it unless
-the unchanged new operator first beats every BUILD target-LOO control.
+Resume from the two compact chronology scratch results. O1C-0117 primary NLL is
+`0.685584310` versus O1C-0114 identity `0.685181238`, identical-inventory
+sorting `0.686541730` and +1 coordinate rotation `0.684580166`; active accuracy
+stays `294/491`. O1C-0118 then gives exact identity NLL `0.685181238`,
+`294/491` and fold alphas `0/0/0/0`; simple signed-pivot early/late roles are
+also closed. These prove the raw stream and field-reproduction path but reject
+both fixed random phase and coarse pivot polarity. Do not formalize, resweep or
+celebrate either null. Reuse only the attacker-valid event substrate for the
+learned coordinate-relative ancestry router already distinguished from
+O1C-0012..0019. Page 23 remains 245/245 certified with 267 slots, attic 3,136
+unique and logical registry 3,426; do not consume it unless the unchanged
+promoted operator first beats every BUILD target-LOO control.
+
+## Scratch-to-promotion rule
+
+- Discovery: 5–30 minute target when possible, BUILD only, temporary artifacts,
+  one primary metric and the minimum equal-budget controls that can falsify the
+  mechanism. No full capsule, broad regression suite, DEVELOPMENT/fresh reveal
+  or Page burn.
+- Null: write one compact JSON breadcrumb containing hypothesis, exact boundary,
+  decisive metrics and next distinct mechanism; stop the family without polish.
+- Borderline: permit one predeclared discrimination test, never a parameter
+  garden or control shopping.
+- Directed positive: only then allocate formal freeze/capsule/tests, seal the
+  unchanged operator and spend prospective evidence.
+- Irreversible work: Page burns, label reveals, state/provenance publication and
+  destructive native calls keep full fail-closed checks regardless of runtime.
 O1C-0092's sole local-0 / lineage-27 call consumed Page 14 at
 requested/actual/billed `128/10/10` and fully emitted `261` trail-upper-bound
 no-goods / `756,414` literals. O1C-0093 preserves every occurrence and grows the
