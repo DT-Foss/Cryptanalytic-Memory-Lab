@@ -82,8 +82,9 @@ attic 3,136 unique and logical registry 3,426; do not consume it.
   `265dd870cc7c076947b4a13bc9a380b54c2542cf8a99b947bedcfab859d2bdeb`
   and inventory SHA
   `8efb74a693e52256a0fb5707d445d0e4eaa3ab1a47f8dd009b84dd9530dcaa27`.
-  Append these clauses only to a temporary CNF. The source CNF, every prior run
-  and the fresh Page-23 bundle are immutable and hash-checked after the call.
+  Append these clauses only to a temporary CNF. Every immutable input is
+  source-sealed before use; the source CNF and fresh Page-23 bundle are checked
+  again after the call.
 - Let `C` be the APPLE8 relation, `D = C AND score >= tau`, and `G` the complete
   registry of score-threshold no-goods. Since `D` entails every clause in `G`,
   `C AND G` is a relaxation of `D`. Therefore
