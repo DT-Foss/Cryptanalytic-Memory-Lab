@@ -1,0 +1,106 @@
+{
+  "schema": "o1-256-o1c114-parent-criticality-local-reader-config-v1",
+  "attempt_id": "O1C-0114",
+  "slug": "parent-criticality-local-reader-v1",
+  "claim_level": "CONSUMED_DEVELOPMENT_BRANCH_TRANSFER",
+  "hypothesis": "The O1C-0043 parent-criticality field contains coordinate-local causal orientation that its original 15-channel candidate-rank reader discarded. A 136-byte BUILD-only reader over role-1/2 x pivot-class x count/score channels transfers bit orientation to held-out DEVELOPMENT without target labels, target-specific fitting, candidate enumeration, or a solver call.",
+  "prediction": "After all 512 DEVELOPMENT predictions are durably frozen, the primary reader exceeds 0.5 pooled active accuracy on both targets and beats the 0.5 baseline, matched raw-sign reader, and one-coordinate rotation in pooled all-bit NLL. Strong transfer additionally requires at least 0.57 pooled active accuracy, 0.002 nat/bit gain over the half baseline, and 0.001 nat/bit gain over both controls; smaller correctly directed transfer remains a breadcrumb rather than being discarded.",
+  "source": {
+    "reader_core": "src/o1_crypto_lab/o1c114_parent_criticality_local_reader.py",
+    "runner": "src/o1_crypto_lab/o1c114_parent_criticality_local_reader_run.py",
+    "expected_sha256": {
+      "reader_core": "d39c5ab4659b853cbbeaaddc9e1d5e0f2c1da6f1a9f68a18fb46f1d57c7471c8",
+      "runner": "35a700b0999b5801b0628931961472efd46bee750ddaa06c4a837fb30383997d"
+    },
+    "development_fields": [
+      {
+        "target_id": "development-0000",
+        "path": "runs/20260718_233458_O1C-0043_parent-criticality-rank-v1/fields/development-0000.bin",
+        "serialized_bytes": 41240,
+        "sha256": "5f63805e45fcd8a161c061bd73ae31434e870db6ee3d7ca0f173890c0710307e",
+        "factor_count": 1287,
+        "source_sha256": "d507671f02115da629d18b9d1caa31226477604f93cbfb121dba0d6fcc039890"
+      },
+      {
+        "target_id": "development-0001",
+        "path": "runs/20260718_233458_O1C-0043_parent-criticality-rank-v1/fields/development-0001.bin",
+        "serialized_bytes": 29656,
+        "sha256": "64abbcc57aaac485ba1a5c8eb641dcd9d95cf2d529480f3d4bb58b5308b9451d",
+        "factor_count": 925,
+        "source_sha256": "d55e29383cb629d11bcaf6938447e1e7cbbc8b3c1eb7193eef60b928febc31bd"
+      }
+    ],
+    "development_labels": {
+      "path": "runs/20260717_152827_O1C-0018_full256-online-real-gate-dev-v1/artifacts/labels.bitpack",
+      "serialized_bytes": 64,
+      "sha256": "4462b2d6321469cc4faf41f961ecc95499d265429e9923f526f3122195772dfd"
+    }
+  },
+  "reader": {
+    "feature_order": [
+      "r1_all_count",
+      "r1_all_score",
+      "r1_latent_count",
+      "r1_latent_score",
+      "r1_self_count",
+      "r1_self_score",
+      "r1_pair_count",
+      "r1_pair_score",
+      "r2_all_count",
+      "r2_all_score",
+      "r2_latent_count",
+      "r2_latent_score",
+      "r2_self_count",
+      "r2_self_score",
+      "r2_pair_count",
+      "r2_pair_score"
+    ],
+    "transform": "sign(x)*log1p(abs(x)); divide by per-target population std without mean subtraction",
+    "inactive_coordinate_probability": 0.5,
+    "selected_l2": 0.1,
+    "state_bytes": 136,
+    "state_sha256": "27121a6e3dee2d4852d31d3e5b392e77de79924661995344bc1f5cd37a8b82c0",
+    "raw_sign_selected_l2": 0.001,
+    "raw_sign_state_bytes": 16,
+    "raw_sign_state_sha256": "c592173eceadb51f4f06f673826d3bb353a42f94acc2e3a97aeecda837bf2382",
+    "target_specific_refit": false
+  },
+  "protocol": {
+    "development_target_ids": [
+      "development-0000",
+      "development-0001"
+    ],
+    "coordinate_rotation": 1,
+    "prediction_freeze_before_labels": true,
+    "development_label_semantic_reads_before_freeze": 0,
+    "known_metadata_hash_only_label_accesses_before_freeze": 1,
+    "known_label_bits_exposed_before_freeze": 0,
+    "development_generator_calls_before_freeze": 0,
+    "label_read_policy": "one exact 64-byte read after durable prediction-freeze.json",
+    "fresh_targets": 0
+  },
+  "gates": {
+    "strong_minimum_active_accuracy": 0.57,
+    "strong_minimum_baseline_nll_gain": 0.002,
+    "strong_minimum_control_nll_gain": 0.001,
+    "breadcrumb_minimum_active_accuracy": 0.5,
+    "require_each_target_above_half": true,
+    "require_primary_better_than_raw_sign": true,
+    "require_primary_better_than_coordinate_rotation": true
+  },
+  "budgets": {
+    "maximum_wall_seconds": 30,
+    "maximum_peak_rss_bytes": 536870912,
+    "maximum_solver_calls": 0,
+    "maximum_page_burns": 0,
+    "maximum_fresh_targets": 0,
+    "maximum_gpu_calls": 0,
+    "maximum_mps_calls": 0,
+    "maximum_sibling_reads": 0,
+    "maximum_sibling_writes": 0
+  },
+  "outputs": {
+    "authoritative_result": "research/O1C0114_PARENT_CRITICALITY_LOCAL_READER_RESULT_20260721.json"
+  },
+  "next_action": "If strong or breadcrumb transfer survives both controls, retain the exact 136-byte operator and test it unchanged on a genuinely sealed fresh Full-Round 256-bit target before search injection. If transfer is null, close this exact local role/pivot basis without another scalar or width sweep and compose a BUILD-only active-min-witness/lineage-response reader with the O1C-0113 verifier basin. Page 23 remains unburned in either case."
+}
