@@ -1,15 +1,17 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T20:48:06+02:00 (`Europe/Berlin`)
-- **Active science screen:** `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` is now
-  implemented and source-frozen at `2f1bf61d…`. It traverses the exact public
-  eight-block Full20 ARX graph through 483 tied reverse-forward-reverse layers,
-  eight shared latent key words and an 864-byte bounded O1 fast state. Primary
-  and per-round lane-destroyed control are work-matched. Static checks pass; a
-  deterministic non-science smoke reproduces model hashes `cf407003…` and
-  `6709eb76…` plus logit freeze `dfd6271e…` in 9.91 s at 536,428,544 B peak.
-  The frozen `1,024/128/256`, four-epoch CPU science run is the next action;
-  no key, bit, rank or entropy result is claimed from the smoke.
+- **Last updated:** 2026-07-21T21:42:10+02:00 (`Europe/Berlin`)
+- **Latest public inverse screen:** `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` is
+  terminal `NO_PUBLIC_ARX_GRAPH_INVERSE_SIGNAL`. Both calibration panels choose
+  `alpha=0`; primary, per-round lane-destroyed control and public prior therefore
+  all score exactly 256.0 bits/key, with zero compression/control margin in all
+  four folds, zero top-256 hits and zero verified keys. The exact 483-layer,
+  5,248-factor, eight-block Full20 graph completed in `2977.755951 s` at
+  `1,619,869,696 B` peak with zero DEVELOPMENT/fresh/Page/sibling/GPU use.
+  Scientific payload SHA is `7cbc330d…`; immutable result is
+  `research/SCRATCH_PUBLIC_ARX_GRAPH_INVERSE_RESULT_20260721.json`. Close this
+  fixed graph student without tuning. Next test the public feed-forward quotient
+  `Y[b,key_lane]-Y[0,key_lane]` with one fixed flat ARX sketch versus raw output.
 - **Retained irreversible state:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
@@ -258,12 +260,13 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** commit the source-frozen public ARX graph screen and
-  exact contract, check host load once, then execute it once without flags.
-  Judge only frozen blind compression, byte rank, top-K inclusion and verified
-  key against the work-matched graph-destroyed control. A null closes the exact
-  architecture without depth/width/loss/seed tuning. Page 23 stays fresh; never
-  replay Page 22 during discovery.
+- **Immediate decision:** do not tune or replay the terminal graph student.
+  Implement `SCRATCH-FFQ-ARX-SKETCH-A`: analytically remove the shared unknown
+  feed-forward key translation across eight public blocks, hash one fixed
+  28,384-dimensional bit/carry/rotation/cross-block stream to 512 dimensions,
+  fit one Ridge key readout and compare against the identical raw-output arm.
+  Judge direct 256-bit compression, byte and 4,097-candidate joint rank, top-256
+  and exact verification. Page 23 stays fresh.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2103,11 +2106,11 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the frozen ARX graph source and
-[ranked actions](research/NEXT_ACTIONS.md). Commit source plus contract, inspect
-load once, then run `.venv/bin/python scratch/public_arx_graph_inverse_screen.py`
-exactly once and persist canonical stdout. Do not touch opened DEVELOPMENT
-labels, siblings or fresh Page 23.
+Resume from the terminal public ARX graph
+[result](research/SCRATCH_PUBLIC_ARX_GRAPH_INVERSE_RESULT_20260721.json) and
+[ranked actions](research/NEXT_ACTIONS.md). Implement the one fixed FFQ ARX
+sketch in scratch, smoke/freeze once, then run its BUILD-only direct metric.
+Do not reopen the graph model or touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

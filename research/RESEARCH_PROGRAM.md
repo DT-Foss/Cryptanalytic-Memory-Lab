@@ -1480,8 +1480,10 @@ evidence.
   byte rank, top-K and exact verification. The continuation engine remains
   available and Page 23 stays fresh. The implementation is now source-frozen at
   `2f1bf61d…`; static checks, deterministic lifecycle smoke and one targeted
-  blocker review pass. Execute its exact `1,024/128/256` science contract once,
-  then promote unchanged on a positive or close without model tuning on a null.
+  blocker review pass. Its exact `1,024/128/256` science contract is now
+  terminal null: both arms shrink to `alpha=0`, yielding zero compression,
+  control margin or hit. Close without model tuning. The fixed successor is the
+  public cross-block feed-forward quotient plus one flat matched ARX sketch.
   Never replay Page 8 through Page 22.
 
 ## Operating contract

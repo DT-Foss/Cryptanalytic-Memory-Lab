@@ -1,26 +1,25 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the public ARX graph inverse implementation passed
-static checks, deterministic lifecycle smoke and one targeted validity review.
-Public byte manifold, isolated P8 and persistent P8 remain closed. The next and
-only open action is the frozen science run below; it changes the information
-substrate to the exact public cipher graph.
+Last ranked: 2026-07-21 after the frozen public ARX graph inverse chose
+`alpha=0` in both arms and returned exactly zero compression, control margin,
+top-256 hits or verified keys. The fixed graph student is closed. The queue now
+uses an exact algebraic cross-block feed-forward quotient rather than another
+learned topology or solver-reader adapter.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Execute the frozen `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` science command once; persist its canonical JSON unchanged | State of the art inverse | Extreme | Extreme | Moderate | Tests exact public graph connectivity by blind key compression, byte rank, top-K and verification |
-| 2 | If the frozen gate passes, promote the byte-identical model/logit contract to one unchanged prospective target panel | State of the art learned inversion | Extreme | Extreme | Moderate | Separates reusable attacker-valid evidence from BUILD selection |
-| 3 | If the gate fails, close this exact graph student immediately and implement only the already-fixed cross-block feed-forward-cancelled ARX sketch | State of the art bit/byte ranking | High | High | Low | Preserves one orthogonal public ARX fallback without a model sweep |
+| 1 | Implement `SCRATCH-FFQ-ARX-SKETCH-A`: exact public feed-forward quotient across eight blocks, fixed 28,384D ARX stream, SHAKE CountSketch-512 and one Ridge key readout | State of the art bit/joint rank | High | Extreme | Low | Tests whether analytically removing the shared key translation exposes a flat Full20 signal |
+| 2 | Compare quotient and raw-output arms at identical mapping/work on `2048/256/256` uniform keys; freeze logits before labels | State of the art inverse | High | High | Low | Attributes any public inverse signal specifically to the quotient rather than generic raw leakage |
+| 3 | Score direct 256-bit compression, byte rank, truth rank among 4,096 decoys, top-256 and exact verification; close the exact sketch on a null | State of the art recovery evidence | High | High | Low | Produces a real key metric without a neural/solver sweep |
 
 ## Current resume
 
-Resume from source-frozen `scratch/public_arx_graph_inverse_screen.py`, SHA-256
-`2f1bf61de9372a74bc70a502d13f16da272972a72bd1a5008b9b27fc766dec85`.
-Static checks pass, targeted review found no P0/P1 blocker, and deterministic
-smoke reproduces both model hashes plus logit-freeze SHA `dfd6271e…`; smoke is
-explicitly non-science. Commit this contract, check host load once, then execute
-the science command exactly once. Page 23 remains 245/245 certified with 267
-slots, attic 3,136 unique and logical registry 3,426; do not consume it.
+Resume from immutable graph result SHA `c56fbb83…`, scientific payload
+`7cbc330d…`. Both nonzero logit fields worsen calibration and shrink to zero, so
+there is no graph breadcrumb to tune. Implement the fixed FFQ sketch above and
+freeze its exact feature order, CountSketch seed, Ridge `lambda=32`, panels and
+gate before science. Page 23 remains 245/245 certified with 267 slots, attic
+3,136 unique and logical registry 3,426; do not consume it.
 
 <!-- ARX-GRAPH-INVERSE-CONTRACT-BEGIN -->
 ### Frozen public ARX graph inverse contract

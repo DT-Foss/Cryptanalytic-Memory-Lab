@@ -203,6 +203,14 @@ O1 fast state. Its deterministic smoke is lifecycle-only. The next action is
 one unchanged `1,024/128/256` BUILD science run against a matched per-round
 lane-destroyed graph; only its post-freeze key metrics can move the frontier.
 
+That run is now terminal null: both arms select calibration `alpha=0`, leaving
+exactly 256.0 bits/key and zero control margin, top-256 hit or verification.
+Do not tune the graph student. The next orthogonal question analytically removes
+the shared feed-forward key translation from equal key lanes across eight public
+blocks using `Y_b-Y_0`, then applies one fixed flat ARX CountSketch/Ridge reader
+against a matched raw-output arm. It directly measures key compression, byte and
+joint rank rather than representation fit.
+
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP
 reaches at most `118/204` and the post-reveal oracle beam at most `123/204`.
