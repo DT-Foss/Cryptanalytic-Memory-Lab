@@ -1478,7 +1478,10 @@ evidence.
   message-passing inverse over exact eight-block Full20 connectivity, trained on
   self-generated keys and evaluated from public inputs only by frozen key NLL,
   byte rank, top-K and exact verification. The continuation engine remains
-  available and Page 23 stays fresh.
+  available and Page 23 stays fresh. The implementation is now source-frozen at
+  `2f1bf61d…`; static checks, deterministic lifecycle smoke and one targeted
+  blocker review pass. Execute its exact `1,024/128/256` science contract once,
+  then promote unchanged on a positive or close without model tuning on a null.
   Never replay Page 8 through Page 22.
 
 ## Operating contract

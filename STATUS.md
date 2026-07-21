@@ -1,6 +1,15 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T20:10:51+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T20:48:06+02:00 (`Europe/Berlin`)
+- **Active science screen:** `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` is now
+  implemented and source-frozen at `2f1bf61d…`. It traverses the exact public
+  eight-block Full20 ARX graph through 483 tied reverse-forward-reverse layers,
+  eight shared latent key words and an 864-byte bounded O1 fast state. Primary
+  and per-round lane-destroyed control are work-matched. Static checks pass; a
+  deterministic non-science smoke reproduces model hashes `cf407003…` and
+  `6709eb76…` plus logit freeze `dfd6271e…` in 9.91 s at 536,428,544 B peak.
+  The frozen `1,024/128/256`, four-epoch CPU science run is the next action;
+  no key, bit, rank or entropy result is claimed from the smoke.
 - **Retained irreversible state:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
@@ -249,16 +258,12 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not rescue-sweep P8, partial-bound byte rank or
-  O1C-0113's post-result sign. Build one scratch-only public ARX graph inverse:
-  exact eight-block Full20 ADD/XOR/ROTATE/feed-forward connectivity, shared
-  latent key-word nodes, one tied message operator and one bounded O1 coordinate
-  state. Self-generated training may expose internal states/carries as auxiliary
-  labels; held-out deployment receives public counter/nonce/output only. Freeze
-  all 256 logits before labels and judge direct compression, byte rank, top-K
-  inclusion and verified key only. A null closes the exact architecture without
-  depth/width/loss/seed tuning. Page 23 stays fresh; never replay Page 22 during
-  discovery.
+- **Immediate decision:** commit the source-frozen public ARX graph screen and
+  exact contract, check host load once, then execute it once without flags.
+  Judge only frozen blind compression, byte rank, top-K inclusion and verified
+  key against the work-matched graph-destroyed control. A null closes the exact
+  architecture without depth/width/loss/seed tuning. Page 23 stays fresh; never
+  replay Page 22 during discovery.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2098,12 +2103,11 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the completed persistent-P8
-[result](research/SCRATCH_P8_CAUSAL_STREAM_RESULT_20260721.json) and
-[ranked actions](research/NEXT_ACTIONS.md). Identity and primary each leave
-`256/256` cells alive; recovered bits remain zero, and primary persistent work
-is worse. Close that conversion and implement the scratch-only public ARX graph
-inverse. Do not touch opened DEVELOPMENT labels or spend fresh Page 23.
+Resume from the frozen ARX graph source and
+[ranked actions](research/NEXT_ACTIONS.md). Commit source plus contract, inspect
+load once, then run `.venv/bin/python scratch/public_arx_graph_inverse_screen.py`
+exactly once and persist canonical stdout. Do not touch opened DEVELOPMENT
+labels, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

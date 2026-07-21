@@ -196,6 +196,13 @@ promotion metrics are blind 256-bit compression, byte rank, top-K inclusion or
 independent exact verification. A null closes the fixed depth, width, loss and
 schedule without a sweep. Page 23 remains fresh and unburned.
 
+That question is now implemented and frozen at source SHA `2f1bf61d…`: eight
+Full20 blocks, 5,320 word nodes, 5,248 exact factors, 483 tied
+reverse-forward-reverse layers, eight shared latent key words and an 864-byte
+O1 fast state. Its deterministic smoke is lifecycle-only. The next action is
+one unchanged `1,024/128/256` BUILD science run against a matched per-round
+lane-destroyed graph; only its post-freeze key metrics can move the frontier.
+
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP
 reaches at most `118/204` and the post-reveal oracle beam at most `123/204`.

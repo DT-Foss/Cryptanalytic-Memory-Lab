@@ -1,30 +1,67 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the persistent P8 causal stream also returned
-`0/256` UNSAT and `0/256` SAT in both arms, without DEVELOPMENT, fresh targets
-or Page 23. Primary persistent work is worse than identity. Public byte
-manifold, isolated P8 and persistent P8 are now closed; the queue changes the
-information substrate to the exact public cipher graph.
+Last ranked: 2026-07-21 after the public ARX graph inverse implementation passed
+static checks, deterministic lifecycle smoke and one targeted validity review.
+Public byte manifold, isolated P8 and persistent P8 remain closed. The next and
+only open action is the frozen science run below; it changes the information
+substrate to the exact public cipher graph.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Implement `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` in `scratch/`: exact eight-block Full20 operator graph, eight shared latent key words, one fixed tied message operator and bounded O1 coordinate state | State of the art inverse | Extreme | Extreme | High | Tests whether exposing cipher connectivity creates blind key evidence absent from raw-token O1C-0036 |
-| 2 | Train once on deterministic self-generated BUILD keys; internal words/carries may be auxiliary labels but never deployment input; freeze the complete model and held-out logits before truth | State of the art learned inversion | Extreme | Extreme | Moderate | Makes the original contrast-key-stream/O1 idea real without target leakage or solver-reader reuse |
-| 3 | Score disjoint held-out Full256 targets by 256-bit NLL/compression, byte rank, top-K inclusion and exact public verification; compare public-prior and graph-destroyed controls at matched work | State of the art recovery evidence | Extreme | High | Moderate | Directly measures blind recovery information rather than representation telemetry |
-| 4 | If compression is nonpositive, fewer than `3/4` folds improve and byte rank does not lift, close the exact graph student with no depth, width, loss, seed or schedule sweep | State of the art recovery | Extreme | Extreme | Low | Prevents a new neural-architecture treadmill |
-| 5 | Only after that result, consider the fixed cross-block feed-forward-cancelled ARX sketch as the one cheaper fallback; keep partial-bound byte rank demoted as exhausted score substrate | State of the art bit/byte ranking | High | High | Low | Preserves one independent public ARX fallback without returning to O1C-0043/P8 |
+| 1 | Execute the frozen `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` science command once; persist its canonical JSON unchanged | State of the art inverse | Extreme | Extreme | Moderate | Tests exact public graph connectivity by blind key compression, byte rank, top-K and verification |
+| 2 | If the frozen gate passes, promote the byte-identical model/logit contract to one unchanged prospective target panel | State of the art learned inversion | Extreme | Extreme | Moderate | Separates reusable attacker-valid evidence from BUILD selection |
+| 3 | If the gate fails, close this exact graph student immediately and implement only the already-fixed cross-block feed-forward-cancelled ARX sketch | State of the art bit/byte ranking | High | High | Low | Preserves one orthogonal public ARX fallback without a model sweep |
 
 ## Current resume
 
-Resume after `SCRATCH-P8-CAUSAL-STREAM-A` completed BUILD-0000 in
-`80.180698 s` at `133,021,696 B` process peak. Both persistent arms leave
-`256/256` cells alive, so comparative domain gain, recovered bits and keys are
-exactly zero. Primary uses `23.52%` more decisions and `55.50%` more
-propagations than identity; close the complete isolated/persistent P8 family
-without tuning. Implement the public ARX graph inverse above, which changes the
-information source rather than another solver adapter. Page 23 remains 245/245
-certified with 267 slots, attic 3,136 unique and logical registry 3,426; do not
-consume it.
+Resume from source-frozen `scratch/public_arx_graph_inverse_screen.py`, SHA-256
+`2f1bf61de9372a74bc70a502d13f16da272972a72bd1a5008b9b27fc766dec85`.
+Static checks pass, targeted review found no P0/P1 blocker, and deterministic
+smoke reproduces both model hashes plus logit-freeze SHA `dfd6271e…`; smoke is
+explicitly non-science. Commit this contract, check host load once, then execute
+the science command exactly once. Page 23 remains 245/245 certified with 267
+slots, attic 3,136 unique and logical registry 3,426; do not consume it.
+
+<!-- ARX-GRAPH-INVERSE-CONTRACT-BEGIN -->
+### Frozen public ARX graph inverse contract
+
+- The sole science source is `scratch/public_arx_graph_inverse_screen.py` at
+  SHA-256 `2f1bf61de9372a74bc70a502d13f16da272972a72bd1a5008b9b27fc766dec85`.
+  Run it with no flags under `.venv/bin/python`; `--smoke` is lifecycle-only and
+  cannot support a scientific claim. No source or parameter changes are allowed
+  after this freeze and before result persistence.
+- Build deterministic disjoint panels of `1,024` train, `128` calibration and
+  `256` holdout Full256 targets. Training contains exactly 256 structured
+  one-hot keys and 768 uniform keys. Use four epochs, batch size four, hidden
+  width 24 and two CPU threads. Calibration may select only from fixed
+  nonnegative scales `(0, 0.25, 0.5, 1, 2, 4)`; it may not alter weights.
+- Each arm contains 5,320 word nodes and 5,248 exact public ADD/XOR-rotate/
+  feed-forward factors across eight Full20 blocks. Eight latent key-word nodes
+  are shared across blocks. Apply 483 tied graph layers in the fixed
+  reverse-forward-reverse schedule, then query one bounded O1 coordinate state
+  of 864 bytes at batch one. Primary plan SHA is `b29d482f…`; destroyed plan SHA
+  is `9a1d7546…`.
+- The destroyed control independently deranges lane identity at every round
+  boundary while preserving public sources, graph size, initialization, labels,
+  training order and work. Train primary and control sequentially. Training-only
+  exact SSA words may supervise the fixed auxiliary head; deployment inference
+  accepts `PublicTargetView` only and receives no key or internal trace field.
+- Freeze both complete `256 x 256` holdout logit arrays and their hashes before
+  reading holdout key labels for scoring. Report mean 256-bit code length and
+  compression versus the exact 256-bit prior, byte log-rank, MAP correct bits,
+  top-256 inclusion, four equal folds and independent Full20 verification.
+- Promotion requires an independently verified MAP/top-256 key, or all of:
+  primary compression at least `0.5` bit/key, margins of at least `0.5` versus
+  both destroyed control and prior, positive primary/control compression margin
+  in at least `3/4` folds, and byte-rank gain above both controls. Anything less
+  is `NO_PUBLIC_ARX_GRAPH_INVERSE_SIGNAL`; close this exact depth, width, loss,
+  seed and schedule without a rescue sweep.
+- The run is BUILD-only and reversible: zero DEVELOPMENT/fresh target, Page,
+  sibling, solver, GPU or MPS use. Persist canonical stdout once as
+  `research/SCRATCH_PUBLIC_ARX_GRAPH_INVERSE_RESULT_20260721.json`; stderr is
+  progress telemetry only. A runtime fault authorizes fixing the fault and
+  replaying this unchanged scientific contract, never tuning from partial data.
+<!-- ARX-GRAPH-INVERSE-CONTRACT-END -->
 
 The isolated P8 contract below is completed and retained byte-identically. Its
 result is `research/SCRATCH_FROZEN_SCORE_P8_DOMAIN_RESULT_20260721.json`; it is
