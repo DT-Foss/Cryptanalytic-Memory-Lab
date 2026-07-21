@@ -2595,3 +2595,23 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Breadcrumb:** Counter aggregation erased event order before O1C-0116 could
   inspect it. Tap native paired ProofEvents upstream, reproduce the old fields
   byte-for-byte, and compare chronology with identical-token digest sorting.
+
+## B-SCRATCH-WALSH-LOCKIN — Global O1C-0057 degree-one mass is control-negative
+
+- **Evidence:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`, frozen source SHA
+  `c7e37d9d…`, result SHA `d44a1106…`, applicability SHA `b5815d7c…`.
+- **Result:** four complete Full256/eight-block fields use one exact affine
+  `F2^12` codebook each and demodulate 4,096 complete-key O1C-0057 scores into
+  256 orthogonal registers. Primary alignment is positive on `2/4`, mean
+  `+0.003440716`; key rotation is `+0.030853029` and beats primary on every
+  target. CAL/HOLDOUT are not earned; recovered bits and keys remain zero.
+- **Conclusion:** the positive O1C-0057 supplied-panel scorer has no portable,
+  primary-specific degree-one component under this exact global intervention.
+  This is distinct from O1C-0058's local one-bit derivative, but it does not
+  convert the scorer into a bit posterior either.
+- **Do not repeat:** affine dimension/codebook/anchor, carrier direction,
+  block-prefix, alpha or sample-count sweeps on this same upstream score field.
+- **Breadcrumb/reopen:** retain the 256-register adapter byte-identically. It
+  may reopen only after a semantically new upstream branch/proof population has
+  its own positive fingerprint; a different seed or larger probe panel is not
+  a changed state.

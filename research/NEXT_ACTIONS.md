@@ -1,25 +1,31 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the conditional-reopen audit. The immediate
-highest-ROI attempt is a new 256-register global demodulator for the strongest
-positive upstream primitive, O1C-0057. It is not an O1C-0058 replay: O1C-0058
-measured 256 local one-bit finite differences around one decoy, whereas this
-screen averages the complete-key score over one balanced affine 12-dimensional
-key subspace and projects it onto 256 orthogonal key-coordinate carriers.
+Last ranked: 2026-07-21 after the terminal global Walsh screen. The conditional
+reopen rule now selects a direct exact-domain experiment: rerun a historical
+Full256 backbone question only after replacing its old upstream state by the
+complete O1C-0110 causal registry. The new formula is the unchanged APPLE8
+public relation conditioned by all 3,426 score-threshold no-goods accumulated
+through Page 22 and type-safe closure. Page 23 itself remains fresh and is not
+used as a live page.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Freeze and execute `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`: globally demodulate the positive O1C-0057 eight-block score into 256 bit logits | State of the art recovery | Extreme | Extreme | Moderate | Tests whether supplied-candidate rank contains globally addressable key information |
-| 2 | If and only if the BUILD lock-in gate fails, preserve its applicability fingerprint and move to the conditional A518B joint-frontier→frozen-O1C-0057 scorer bridge once that frontier exists | State of the art exact search | Extreme | High | High | Changes the upstream branch population rather than tuning a null demodulator |
+| 1 | Freeze and execute `SCRATCH-FULL256-CAUSAL-REGISTRY-BACKBONE-A`: test both polarities of all 256 key bits in APPLE8 plus the exact 3,426-clause registry | State of the art exact recovery/domain | Extreme | Extreme | Moderate | Every UNSAT polarity is one exact conditioned-domain bit; SAT can return a publicly verified full key |
+| 2 | If all 512 backbone probes remain UNKNOWN, freeze one plain matched APPLE8-vs-baseline time-to-key shot at 4,096 conflicts; do not reinterpret it as O1C-0057 attribution | State of the art recovery | High | Extreme | Low | Tests whether APPLE8's earlier six exact prunes compound into an actual key without the score callback |
+| 3 | Build an A518B Full256 K4,4 key-clause distiller only after its exact formula artifact exists; A518B's current math record is not yet a candidate frontier | State of the art domain compression | Extreme | High | High | Tests a materially new proof population for key-only learned clauses rather than another contrast reader |
 
 ## Current resume
 
-Implement and freeze the lock-in contract below. Reuse O1C-0057's reader and
-eight-block score path byte-for-byte; do not tune that upstream primitive. A
-BUILD failure ends this exact affine codebook/carrier adapter immediately. A
-pass alone earns the fixed CAL/HOLDOUT continuation, not a parameter sweep.
-Page 23 remains 245/245 certified with 267 slots, attic 3,136 unique and logical
-registry 3,426; do not consume it.
+Persist the terminal Walsh result before freezing the backbone source. Rebuild
+the logical registry read-only from O1C-0110, append it only to a temporary copy
+of the immutable APPLE8 CNF, and verify the exact 3,426-clause / 9,687,641-
+literal inventory and input identity before any solve. Probe all 512
+key-polarity assumptions at one fixed conflict horizon. Freeze statuses and any
+model candidates before the consumed target's truth/survival diagnostic. The
+direct domain is explicitly `APPLE8 relation AND O1C-0057 score >= tau`; it is
+not the unconditional ChaCha keyspace unless post-freeze target survival is
+independently confirmed. Page 23 remains 245/245 certified with 267 slots,
+attic 3,136 unique and logical registry 3,426; do not consume it.
 
 ### Conditional closure and reopen rule
 

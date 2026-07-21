@@ -1,6 +1,19 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T22:05:00+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-21T22:43:00+02:00 (`Europe/Berlin`)
+- **Latest global score conversion:** `SCRATCH-PARENT-CRITICALITY-WALSH-LOCKIN-A`
+  is terminal `NO_WALSH_LOCKIN_BUILD_DIRECTION`. Four complete Full256/eight-
+  block BUILD targets and 131,072 O1C-0057 candidate forwards finish in
+  `341.909940 s` at `200,081,408 B` peak. Primary truth-spin alignment is
+  positive on only `2/4` targets; mean alignment is `+0.003440716` versus the
+  matched key-rotated control's `+0.030853029`. The primary-control margin is
+  negative on every target (`-0.025594/-0.003537/-0.047138/-0.033381`). The
+  gate therefore kills CAL/HOLDOUT before any posterior, beam or reveal spend.
+  Source SHA is `c7e37d9d…`, result SHA `d44a1106…`, scientific payload
+  `3f8eb942…`, applicability fingerprint `b5815d7c…`. This closes exactly the
+  12D/4,096-candidate/256-carrier demodulator on the frozen O1C-0057 score, not
+  a future materially changed upstream score field. Do not sweep its dimension,
+  codebook, direction, block count or calibration.
 - **Latest quotient screen:** `SCRATCH-FFQ-ARX-SKETCH-A` is terminal
   `NO_FFQ_ARX_SIGNAL`. On the frozen uniform `2048/256/256` panel, quotient and
   matched raw arm both select `alpha=0`; each has exactly 256.0 bits/key, zero
@@ -19,8 +32,8 @@
   `1,619,869,696 B` peak with zero DEVELOPMENT/fresh/Page/sibling/GPU use.
   Scientific payload SHA is `7cbc330d…`; immutable result is
   `research/SCRATCH_PUBLIC_ARX_GRAPH_INVERSE_RESULT_20260721.json`. Close this
-  fixed graph student without tuning. Next test the public feed-forward quotient
-  `Y[b,key_lane]-Y[0,key_lane]` with one fixed flat ARX sketch versus raw output.
+  fixed graph student without tuning. Its fixed FFQ successor is also complete
+  and terminal; neither public-output field should be swept.
 - **Retained irreversible state:** O1C-0109 has consumed Page 22 / lineage 35 exactly once and
   returned the third compounding Full-256 native-clause gain: 267/267 globally
   novel clauses in 0.716391 native wall seconds at 371,752,960 B peak RSS. Raw
@@ -269,12 +282,14 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** do not tune the terminal graph or FFQ fields. Rank one
-  materially new upstream evidence state and one conditional reopen of the
-  strongest historical adapter; execute whichever has greater direct
-  entropy/rank/domain ROI. A prior null may reopen only when its upstream
-  evidence/architecture fingerprint changes, never as a same-state replay.
-  Page 23 stays fresh.
+- **Immediate decision:** do not tune the terminal graph, FFQ or Walsh fields.
+  The global Walsh screen shows that O1C-0057's supplied-candidate rank does not
+  become a primary-specific degree-one key field under the frozen affine probe.
+  Reopen the old exact-backbone question on the materially changed O1C-0110
+  upstream state: APPLE8 plus all 3,426 certified score-threshold no-goods, both
+  polarities of every key bit, one fixed horizon and direct UNSAT-bit/SAT-key
+  output. This is the first operational use of the conditional-reopen rule.
+  Page 23 stays fresh and is never submitted as a live page.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2114,11 +2129,11 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the terminal FFQ
-[result](research/SCRATCH_FFQ_ARX_SKETCH_RESULT_20260721.json) and
-[ranked actions](research/NEXT_ACTIONS.md). Select the next materially changed
-upstream evidence state under the conditional-reopen rule below. Do not sweep
-FFQ/graph or touch DEVELOPMENT, siblings or fresh Page 23.
+Resume from the terminal global Walsh
+[result](research/SCRATCH_PARENT_CRITICALITY_WALSH_LOCKIN_RESULT_20260721.json)
+and [ranked actions](research/NEXT_ACTIONS.md). Freeze the direct O1C-0110
+causal-registry backbone source, then execute it once. Do not sweep
+Walsh/FFQ/graph or touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),
