@@ -1,0 +1,135 @@
+{
+  "schema": "o1-256-o1c116-hamir-response-run-config-v1",
+  "attempt_id": "O1C-0116",
+  "slug": "hamir-response-v1",
+  "claim_level": "BUILD_ONLY_REPRESENTATION",
+  "source": {
+    "semantic_map": "runs/20260717_054138_O1C-0011_full256-public-cnf-foundation-v1/artifacts/cnf/full256_chacha20.map.json",
+    "hamir_core": "src/o1_crypto_lab/o1c116_hamir_response.py",
+    "residual_core": "src/o1_crypto_lab/o1c116_hamir_residual.py",
+    "runner": "src/o1_crypto_lab/o1c116_hamir_response_run.py",
+    "o1c114_reader": "src/o1_crypto_lab/o1c114_parent_criticality_local_reader.py",
+    "forward_assignment": "src/o1_crypto_lab/full256_forward_assignment.py",
+    "parent_criticality": "src/o1_crypto_lab/proof_parent_criticality.py",
+    "design": "research/O1C0116_HAMIR_RESPONSE_DESIGN_20260721.md",
+    "expected_sha256": {
+      "semantic_map": "7f7438a6277086787ff2cf9b6d7468367b4edd82a65b9cfc4f9249f7ecda3318",
+      "hamir_core": "52252cee0a4d1bd7b4a58be552a5aa52736e1fd09bb01819274a60f63deeea0f",
+      "residual_core": "6f9c1d2324214ac28913d3cb832924ddcf4f9f07c00d8f20efb06c0095911c0a",
+      "runner": "90b7a6f4f926939b01003ac68d569aae04f5ed5889f62c748e30e1fb1b8a3a8b",
+      "o1c114_reader": "d39c5ab4659b853cbbeaaddc9e1d5e0f2c1da6f1a9f68a18fb46f1d57c7471c8",
+      "forward_assignment": "d6793de3edec6cf1fb4b921f13f52cc072156c05aada7b9a3df37fe81b9f75a7",
+      "parent_criticality": "e142e0aceb621a87345baad801a456b7d3451613d98308e937f2c990dd1db056",
+      "design": "2b8c5c52641a2e8ccc19b3c037ad72cf98aefca0c4a4e2e3665aee01bc52d85d"
+    }
+  },
+  "corpus": {
+    "seed": 180018180018,
+    "split": "BUILD",
+    "indices": [0, 1, 2, 3],
+    "fresh_targets": 0,
+    "development_targets": 0,
+    "sidecars": [
+      "runs/20260717_152827_O1C-0018_full256-online-real-gate-dev-v1/artifacts/pools/build-0000.json",
+      "runs/20260717_152827_O1C-0018_full256-online-real-gate-dev-v1/artifacts/pools/build-0001.json",
+      "runs/20260717_152827_O1C-0018_full256-online-real-gate-dev-v1/artifacts/pools/build-0002.json",
+      "runs/20260717_152827_O1C-0018_full256-online-real-gate-dev-v1/artifacts/pools/build-0003.json"
+    ],
+    "sidecar_sha256": [
+      "c916798307b514f1dfb517f3edabb1b01f983a5afd2beb1294964bb48a432f79",
+      "1e6b1d30ca12dc506cf2b06352cd09d334f0719aa933d0da91bf75f3deeed8c1",
+      "644dd2d5a0a9b4db928e50e0baa13e0b5f2c7a34fd7be923c27d8a2b5988f4f9",
+      "7e6590c49473bef356a550134f9727beb69aa46808fc9fcdc505ec03e2261029"
+    ],
+    "sidecar_bytes": [7029, 7029, 7029, 7029],
+    "field_seals": [
+      {
+        "index": 0,
+        "target_id": "build-0000",
+        "path": "runs/20260718_233458_O1C-0043_parent-criticality-rank-v1/fields/build-0000.bin",
+        "bytes": 29816,
+        "sha256": "cd1addc3910fcb76c569cbd578e74be7ab3f635b939bbd899b39bbf7eb0bed54",
+        "factor_count": 930,
+        "public_view_sha256": "aac539310b1e6ee49a3a82a7e3757afd232f4d5c513a3562489ff98409990481"
+      },
+      {
+        "index": 1,
+        "target_id": "build-0001",
+        "path": "runs/20260718_233458_O1C-0043_parent-criticality-rank-v1/fields/build-0001.bin",
+        "bytes": 29112,
+        "sha256": "e7ca8e47db9a53e3076aa69e4dbc89d627a5658728b753f83f037dfe334bc7d9",
+        "factor_count": 908,
+        "public_view_sha256": "b82e8a060db376cba821ba7143cc2facede4e38db9d785b450343c66e53dce8d"
+      },
+      {
+        "index": 2,
+        "target_id": "build-0002",
+        "path": "runs/20260718_233458_O1C-0043_parent-criticality-rank-v1/fields/build-0002.bin",
+        "bytes": 12752,
+        "sha256": "afda42d32975edfd15cec5a7e2353787298db7a08a0e6e7645423c6427504021",
+        "factor_count": 412,
+        "public_view_sha256": "9cb6ad51b47ebf531855a78380e941f423b09f9ec600daa88bd4449ae832d611"
+      },
+      {
+        "index": 3,
+        "target_id": "build-0003",
+        "path": "runs/20260718_233458_O1C-0043_parent-criticality-rank-v1/fields/build-0003.bin",
+        "bytes": 35096,
+        "sha256": "497d31f8131b2b9fd8d7187283dda4707fe5bb734aff7996000190d19afc479a",
+        "factor_count": 1095,
+        "public_view_sha256": "826c8915e2c4009865637e069d88cda7b1cd981295de45aac020a220c7c96a72"
+      }
+    ]
+  },
+  "mechanism": {
+    "basis_sha256": "8afc654669a28e8b84b79b4ca03f92ace98efb3018b06d9a0e462fb9a505feed",
+    "anchor_count": 8,
+    "channel_count": 16,
+    "carrier_bytes": 16673,
+    "hamir_component_bytes": 16801,
+    "composed_deployment_bytes": 16937,
+    "branch_swap_sentinel_target": 0
+  },
+  "reader": {
+    "base_l2": 0.1,
+    "alpha_minimum": 0.0,
+    "alpha_maximum": 2.0,
+    "alpha_points": 401,
+    "offset_ridge": "scale2=sum(X*X)/16;standardized-l2=1;no-bias",
+    "nested_target_loo": true
+  },
+  "controls": {
+    "arms": ["primary", "identity_erased", "target_salted", "key_rotated"]
+  },
+  "baselines": {
+    "o1c114_local_mean_nll": 0.6851812377661513,
+    "o1c114_local_active_correct": 294,
+    "o1c114_local_active_count": 491,
+    "o1c114_raw_sign_mean_nll": 0.6879217269861749,
+    "o1c114_raw_sign_active_correct": 273,
+    "o1c114_raw_sign_active_count": 491
+  },
+  "success": {
+    "minimum_identity_nll_improvement": 0.003,
+    "minimum_control_nll_margin": 0.002,
+    "minimum_positive_folds": 3,
+    "minimum_active_correct": 305,
+    "required_active_count": 491
+  },
+  "output": {
+    "authoritative_result": "research/O1C0116_HAMIR_RESPONSE_RESULT_20260721.json"
+  },
+  "budgets": {
+    "maximum_wall_seconds": 120,
+    "maximum_peak_rss_bytes": 1073741824,
+    "maximum_persistent_artifact_bytes": 16777216,
+    "maximum_solver_calls": 0,
+    "maximum_page_burns": 0,
+    "maximum_fresh_targets": 0,
+    "maximum_development_label_reads": 0,
+    "maximum_sibling_reads": 0,
+    "maximum_sibling_writes": 0,
+    "maximum_gpu_calls": 0,
+    "maximum_mps_calls": 0
+  }
+}
