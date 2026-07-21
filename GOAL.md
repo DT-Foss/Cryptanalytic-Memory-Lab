@@ -132,6 +132,11 @@ and breadcrumb, not a fake SOTA claim and not a worthless null.
   source, and at least every second discovery question must directly measure
   key/byte/joint-candidate rank, effective domain or equal-work time-to-hit.
   Faster representation-only nulls do not satisfy that quota.
+- Scope every negative to its complete applicability fingerprint: mechanism
+  source, upstream evidence/state architecture, dataset, budget and gate. Close
+  same-state rescue sweeps, not the mechanism for eternity. Reopen a frozen
+  downstream adapter only after a material upstream-state change and record the
+  old/new fingerprints plus the causal reason a different outcome is possible.
 
 ## Current boundary
 
@@ -216,6 +221,13 @@ feature manifest `8162c67d…` and shared CountSketch map `bb5ffe83…`. Static
 checks, two deterministic lifecycle smokes and targeted claim review pass. The
 next action is one unchanged `2048/256/256` BUILD science run; only its frozen
 key compression/ranks or attacker-side verified beam can move the frontier.
+
+That run is terminal null at its exact fingerprint: both FFQ and raw choose
+`alpha=0`, giving zero compression, byte/joint margin, top-256 inclusion or
+verification. It closes this feature field and readout, not feed-forward
+quotients under every future upstream state. The next action applies the new
+conditional-reopen rule to the strongest retained positive adapter and one
+materially new public evidence source.
 
 O1C-0035 completed the literal native bridge. On the old O1C-0022 posterior,
 `0/20` top-65,536 complement beams contain the exact 204-bit complement; MAP

@@ -1,24 +1,42 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-21 after the frozen FFQ implementation passed static
-checks, two deterministic lifecycle smokes and targeted P1 review. The fixed
-graph student remains closed. The sole open action is the source-frozen FFQ
-science run below; no architecture or parameter work precedes it.
+Last ranked: 2026-07-21 after the frozen FFQ science run also selected
+`alpha=0` in both arms and returned exactly zero compression, byte/joint
+control margin, top-256 inclusion or verification. Graph and FFQ are closed at
+their exact evidence fingerprints. The next action must materially change the
+upstream evidence state or satisfy an explicit conditional-reopen criterion.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Execute source-frozen `SCRATCH-FFQ-ARX-SKETCH-A` once and persist canonical JSON unchanged | State of the art bit/joint rank | High | Extreme | Low | Tests whether exact shared-translation cancellation exposes a flat Full20 signal |
-| 2 | If FFQ or raw passes its predeclared direct gate, promote that unchanged arm to one prospective panel; otherwise close the complete fixed sketch | State of the art inverse | High | High | Low | Separates reusable public inversion from BUILD selection without a sweep |
+| 1 | Complete the read-only conditional-reopen map over the strongest positive historical adapters and latest sibling state; choose one exact new applicability fingerprint | State of the art recovery | Extreme | Extreme | Low | Prevents both dogmatic permanent closure and same-state replay |
+| 2 | Freeze and execute one direct Full256 entropy/rank/domain test on that materially changed upstream field | State of the art inverse | Extreme | High | Moderate | Returns to an outcome-bearing attack instead of representation tuning |
 
 ## Current resume
 
-Resume from `scratch/ffq_arx_sketch_screen.py` at SHA-256
-`810129850253d2ef52c948308a1628e7f9b0c120b5274f96e6ac1d12b9bdb598`.
-Static checks pass; two smokes reproduce both models, candidate/logit freeze
-`8823e422…` and scientific SHA `b279bb88…`. Commit this source and contract,
-check load once, then execute science exactly once. Page 23 remains 245/245
-certified with 267 slots, attic 3,136 unique and logical registry 3,426; do not
-consume it.
+Resume from immutable FFQ result SHA `35e900f5…`, scientific payload
+`fb767ff8…`. Both arms shrink to the same public prior, so no FFQ parameter or
+feature continuation is earned on this field. Select one materially different
+upstream evidence fingerprint, state its reopen/new-mechanism basis, and run a
+direct key metric. Page 23 remains 245/245 certified with 267 slots, attic
+3,136 unique and logical registry 3,426; do not consume it.
+
+### Conditional closure and reopen rule
+
+- A null closes only the exact tuple `(mechanism source SHA, upstream evidence
+  SHA/state architecture, dataset/split, budget, gate)`. It is never a theorem
+  that the downstream mechanism is useless under all future states.
+- Every closed attempt retains an applicability fingerprint and at least one
+  concrete reopen criterion. A retry is a new experiment only if a materially
+  changed upstream field alters the information presented to the frozen
+  mechanism, or if the original gate explicitly required an upstream effect
+  that has since appeared.
+- Reuse the old downstream adapter byte-identically on the new field first. A
+  same-field seed, width, cap, feature or calibration change is still a rescue
+  sweep and remains forbidden after a null.
+- The reopen record must name the old fingerprint, the new fingerprint, the
+  causal reason the outcome can differ and the direct key/domain metric. This
+  rule preserves breadcrumbs without turning every historical null into an
+  evergreen rerun queue.
 
 <!-- FFQ-ARX-SKETCH-CONTRACT-BEGIN -->
 ### Frozen feed-forward quotient ARX sketch contract

@@ -53,6 +53,12 @@ with it.
 - A negative result is a failed hypothesis, not a milestone. Record one concise
   do-not-repeat breadcrumb and pivot. Do not reward nulls with more ceremony or
   reinterpret them as progress.
+- A negative result is conditional on its full applicability fingerprint:
+  downstream source, upstream evidence/state, split, budget and gate. It blocks
+  same-state rescue sweeps but may reopen byte-identically after a material
+  upstream-state change with an explicit causal reason and direct key metric.
+  Maintain one concrete reopen criterion rather than declaring mechanisms
+  universally dead.
 - Stop rule: one positive consumed target earns one unchanged consumed repeat;
   only a repeat earns one fresh blind target. A failed repeat closes that reader
   immediately—no rescue sweep, extended postmortem or fresh-target spend.
@@ -1487,6 +1493,9 @@ evidence.
   That successor is now source-frozen at `81012985…` with exact manifest
   `8162c67d…`, matched sketch `bb5ffe83…` and direct `2048/256/256` gate. Execute
   once, then promote unchanged on a positive or close without tuning on a null.
+  The executed result is terminal null at that fingerprint: both arms choose
+  `alpha=0` and return zero key/rank margin. Preserve FFQ only for a materially
+  changed upstream field under the conditional-reopen rule.
   Never replay Page 8 through Page 22.
 
 ## Operating contract

@@ -1,16 +1,15 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-21T21:59:38+02:00 (`Europe/Berlin`)
-- **Active quotient screen:** `SCRATCH-FFQ-ARX-SKETCH-A` is implemented and
-  source-frozen at `81012985…`. It encodes the exact public eight-block
-  feed-forward quotient and matched raw-output arm through one shared 28,384-row
-  manifest (`8162c67d…`), signed CountSketch-512 (`bb5ffe83…`) and Ridge-32
-  readout. Static checks and two deterministic non-science smokes pass; freeze
-  SHA is `8823e422…`, runtime 1.25 s and peak 80,560,128 B. Targeted review
-  found and closed the sole P1 exact-claim bug: every frozen MAP/top-256
-  candidate is now enumerated through public Full20 verification, while mere
-  beam inclusion remains non-exact. Commit the exact contract, check load once
-  and run the fixed `2048/256/256` BUILD science panel.
+- **Last updated:** 2026-07-21T22:05:00+02:00 (`Europe/Berlin`)
+- **Latest quotient screen:** `SCRATCH-FFQ-ARX-SKETCH-A` is terminal
+  `NO_FFQ_ARX_SIGNAL`. On the frozen uniform `2048/256/256` panel, quotient and
+  matched raw arm both select `alpha=0`; each has exactly 256.0 bits/key, zero
+  compression, zero byte/joint margin over the same public order in all four
+  folds, zero top-256 inclusion and zero public verification. The complete fit,
+  4,097-candidate ranks and attacker-side beam enumeration finish in
+  `146.333186 s` at `257,146,880 B` peak. Result SHA is `35e900f5…`, scientific
+  payload `fb767ff8…`, with zero DEVELOPMENT/fresh/Page/sibling/solver/GPU use.
+  Close only this exact FFQ evidence fingerprint; do not sweep it.
 - **Latest public inverse screen:** `SCRATCH-PUBLIC-ARX-GRAPH-INVERSE-A` is
   terminal `NO_PUBLIC_ARX_GRAPH_INVERSE_SIGNAL`. Both calibration panels choose
   `alpha=0`; primary, per-round lane-destroyed control and public prior therefore
@@ -270,11 +269,12 @@
   The first formatting-contract capsule is separately terminal with one physical
   file read but zero broker calls/key bytes; commit `f2477af` fixes and tests the
   contract before an independent refreeze.
-- **Immediate decision:** commit the source-frozen FFQ screen and contract, check
-  load once and execute it without flags exactly once. Judge direct 256-bit
-  compression, byte and same-panel 4,097-candidate joint rank, frozen top-256
-  and attacker-side Full20 verification. A null closes the exact feature map,
-  sketch, Ridge and panels without tuning. Page 23 stays fresh.
+- **Immediate decision:** do not tune the terminal graph or FFQ fields. Rank one
+  materially new upstream evidence state and one conditional reopen of the
+  strongest historical adapter; execute whichever has greater direct
+  entropy/rank/domain ROI. A prior null may reopen only when its upstream
+  evidence/architecture fingerprint changes, never as a same-state replay.
+  Page 23 stays fresh.
 - **Parent truth:** O1C-0082 consumed fresh Page 8 / lineage 21 exactly once
   and is terminal `PARENT_CENTERED_NOVEL_CLAUSE_GAIN`. The live O(256)
   parent-centered reader returns and confirms `255` one-shot failure-first
@@ -2114,10 +2114,11 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from source-frozen `scratch/ffq_arx_sketch_screen.py`, SHA `81012985…`,
-and its exact [contract](research/NEXT_ACTIONS.md). Commit source plus contract,
-inspect load once, then run it without flags and persist canonical stdout. Do
-not reopen the graph model or touch DEVELOPMENT, siblings or fresh Page 23.
+Resume from the terminal FFQ
+[result](research/SCRATCH_FFQ_ARX_SKETCH_RESULT_20260721.json) and
+[ranked actions](research/NEXT_ACTIONS.md). Select the next materially changed
+upstream evidence state under the conditional-reopen rule below. Do not sweep
+FFQ/graph or touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),
