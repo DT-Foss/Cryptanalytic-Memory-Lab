@@ -48,6 +48,8 @@ IMMUTABLE_SOURCE_SHA256 = (
 LIVE_PATTERNS = (
     "O1C0126_*_20260722_LIVE.jsonl",
     "O1C0127_*_20260722_LIVE.jsonl",
+    "O1C0130_*_20260722_LIVE.jsonl",
+    "O1C0131_*_20260722_LIVE.jsonl",
 )
 HASH_BASELINE = ROOT / "scratch/o1c0126_width246_ensemble/order_core_hash.txt"
 
@@ -802,7 +804,7 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--follow",
         action="store_true",
-        help="tail O1C-0126/0127 streams indefinitely; there is no wall timeout",
+        help="tail active exact-core streams indefinitely; there is no wall timeout",
     )
     parser.add_argument(
         "--poll-seconds",
