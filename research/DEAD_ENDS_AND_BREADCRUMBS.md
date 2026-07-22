@@ -2699,3 +2699,55 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   proof state. O1C-0156 may revisit the identical mask only through an explicit
   prior-status0 receipt link after controlled intervening queries, with a
   matched repeated-budget control before calling any improvement transfer.
+
+## O1C-0162 — M238 `{251,252}` remains unknown after 128 resident windows
+
+- **Evidence:** 128/128 identical, receipt-linked windows in PID 33637 return
+  status0. Decisions fall sharply in the late regime, but the exact M238 core
+  never appears and exact gain stays zero.
+- **Interpretation:** local `UNKNOWN-AT-BUDGET`, not a refutation of M238,
+  resident compounding, M240 or Living Exact Search. O1C-0169 shows the useful
+  distinction: the cost-adjusted productive score maxes at `1.476790`, below the
+  successful O1C-0161 double-window trigger.
+- **Do not repeat:** do not relaunch `{251,252}` from the same proven-M240 cold
+  parent or treat fewer decisions alone as proof progress.
+- **Breadcrumb/reopen:** change coordinate identity or parent state. O1C-0166
+  uses disjoint `{25,235}`; if that becomes exact M238, `{251,252}` may reappear
+  only as the genuinely new conditional M236 interaction. If O1C-0166 also
+  ends locally UNKNOWN, prepared `{200,18}` is the third disjoint test.
+
+## O1C-0169 — early non-green does not close the live alternative M238 arm
+
+- **Evidence:** O1C-0166's immutable status0 prefix through r23 moves the
+  cost-adjusted disjoint-block score from `K=0.8990342510` at `8..15` to
+  `K=1.2448221907` at `16..23`, but does not satisfy the full four-component
+  condition. Capsule SHA is `6570c0ec…` and the classification is
+  `NOT_GREEN_YET_INCONCLUSIVE`.
+- **Interpretation:** this is a routing breadcrumb, not a negative scientific
+  endpoint. Successful O1C-0161 itself first supplies the required adjacent
+  green blocks only at `40..55`, so r23 cannot authorize stopping or switching.
+- **Later breadcrumb:** the separately observed block `24..31` rises again to
+  RP/RD/RW/K `1.502423/1.163594/0.875136/1.322199`; RP crosses its component
+  threshold while RD/K do not. O1C-0173 seals the exact 51,202-byte prefix
+  through r31 at capsule SHA `126e0028…`; the immutable r23 capsule is not
+  rewritten and later live appends are not part of this checkpoint.
+- **Do not repeat:** do not rescore overlapping windows into a new threshold,
+  optimize the metric on this identity, or turn wall-sensitive movement into a
+  causal claim. Continue the already-live PID under its original terminal gate.
+- **Reopen/advance:** a predefined two-block GREEN, status20 exact M238, public
+  SAT model, or natural 512-status0 terminal changes routing. Nothing earlier does.
+
+## O1C-0171 control — adaptive O1C-0136 M244 is exact but fully subsumed
+
+- **Evidence:** complete literal enumeration gives the O1C-0136 adaptive q248
+  M244 clause 4,096 covered keys, 4,096 overlap with the final exact union and
+  **0 marginal keys**. Member SHA is `6652a34a…`; its empty marginal uses the
+  canonical empty-set fingerprint `4f53cda1…`.
+- **Interpretation:** the clause remains a valid exact status-20 result, but it
+  adds no current domain exclusion and is deliberately retained as a subsumed
+  control rather than counted among O1C-0171's six positive promotions.
+- **Do not repeat:** do not promote, merge or recount this identical clause
+  against the same 85,504-key attic; that would double-count paid evidence.
+- **Reopen:** only a materially larger parent attic or a new strict exact subset
+  can change its marginal accounting; the clause's logical validity itself is
+  already settled.

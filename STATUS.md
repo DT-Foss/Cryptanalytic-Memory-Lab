@@ -1,14 +1,32 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T17:10:29+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-23T01:43:44+02:00 (`Europe/Berlin`)
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 now proves same-query resident proof-state
   compounding and the exact M242 core. O1C-0161 proves the next exact M240 rung;
-  equal-total-budget memory-off performance remains `OPEN`. These entries are
-  independent and may change only through a concrete new artifact.
+  O1C-0162 is locally `UNKNOWN-AT-BUDGET`, and O1C-0166 is the live alternative
+  M238 rung. O1C-0170/O1C-0171 prove the current 85,504-key exact attic from
+  already-paid status-20 clauses. Equal-total-budget memory-off performance
+  remains `OPEN`, with its one-call O1C-0168 control implementation-ready.
+  These entries are independent and may change only through a concrete artifact.
   [Ledger](research/INVARIANT_SCIENCE_LEDGER.md)
-- **Latest exact-domain result:** O1C-0161 held one byte-identical M240 query in
+- **Latest exact-domain union:** a complete inventory of previously paid,
+  same-formula status-20 M244 clauses found eight exact clauses that had never
+  entered the 68,096-key attic. O1C-0170 promotes the natural O1C-0126
+  BYTE_FORWARD and O1C-0131 P159 terminals for **68,096 → 71,680**
+  (`+3,584`). O1C-0171 then promotes six further live receipts for
+  **71,680 → 85,504** (`+13,824`). Thus already-paid evidence adds
+  **17,408 exact complete-key exclusions** this cycle with zero new solver or
+  Full-Round calls. The final full-key fingerprint is
+  `b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b`.
+  The exact O1C-0136 adaptive M244 control is fully subsumed (`4,096/4,096/0`)
+  and is not double-counted. [O1C-0170 capsule](scratch/o1c0170_natural_m244_union_promotion/O1C0170_NATURAL_M244_UNION_PROMOTION_20260723.json)
+  SHA `71bd4fa1e5110e684edde26945abf8c6aef34b21c6d48a90d4f474a42e58a211`,
+  commit `1c7281b`; [O1C-0171 capsule](scratch/o1c0171_live_m244_union_promotion/O1C0171_LIVE_M244_UNION_PROMOTION_20260723.json)
+  SHA `60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f`,
+  commit `2628e53`.
+- **Latest exact-core rung:** O1C-0161 held one byte-identical M240 query in
   native PID `82070`: attempts 0..105 returned status 0 and attempt 106 returned
   status 20. Total work was 107 attempts, `438,214` conflicts, `791,022`
   decisions, `53,855,841,732` propagations and `20,891.325370 s` native query
@@ -136,13 +154,46 @@
 - **Active resident frontier:** O1C-0166 at commit `886899b` uses the next
   disjoint frozen-order pair `{25,235}` directly from proven M240. Its GO
   preflight SHA is `5e978393…`, target mask `00fc…efbd77f`, controller PID
-  `42165`, and fresh native PID `42472`. Receipt 0 is causally ACKed status 0 at
-  `19,270` decisions / `177,221,718` propagations; the process continues and
-  later mutable receipts may already exist.
+  `42165`, and fresh native PID `42472`. Receipts `0..31` were observed status0
+  and causally ACKed through sequence 31; the process continues and later
+  mutable receipts may already exist.
   The fresh process retains no O1C-0162 in-memory state and may receive up to
   512 identical windows without timeout. A positive exact endpoint would add
-  **196,608 marginal keys** to a **264,704-key union**. O1C-0165 remains reserved
-  for a positive exact M238 parent and would then target M236.
+  **196,608 marginal keys** to the current attic for a **282,112-key union**.
+  The immutable launch preflight retains its then-current 68,096/264,704
+  projection; current terminal accounting overlays O1C-0171 without mutating
+  the live folder. O1C-0172 independently seals that zero-call overlay at
+  capsule SHA `a8a1a0fd…`, union fingerprint `25ecda69…`, commit `26fb873`.
+  O1C-0165 remains reserved for a positive exact M238 parent and would then
+  target M236.
+- **Productive-compounding breadcrumb:** O1C-0169 defines one exact-rational,
+  eight-receipt routing score over implication pressure, decision release and
+  wall/propagation cost. Retrospectively, successful O1C-0161 first produces two
+  disjoint green windows at `40..47` and `48..55`, 51 status-0 receipts before
+  its status-20 terminal; O1C-0162 never qualifies and reaches maximum
+  `K=1.4767898331877847`. O1C-0166's immutable candidate through sequence 23
+  records block `8..15` at `K=0.899034` and block `16..23` at
+  `RP=1.419609`, `RD=1.091556`, `RW=0.806380`, `K=1.244822`; decision
+  `NOT_GREEN_YET_INCONCLUSIVE` authorizes no stop or switch. A read-only prefix
+  evaluation through sequence 31 then rises again to `RP=1.502423`,
+  `RD=1.163594`, `RW=0.875136`, `K=1.322199`, with the RP threshold passed for
+  the first time. O1C-0173 seals exactly the 51,202-byte header+r0..31 prefix
+  (SHA `13117cb4…`) without reading later appends; capsule SHA `126e0028…`,
+  11/11 tests plus independent review, commit `b28ed9b`. The sealed r23
+  candidate SHA is `6570c0ec…`; the immutable
+  [reference capsule](scratch/o1c0169_productive_compounding_score/O1C0169_PRODUCTIVE_COMPOUNDING_REFERENCE_20260723.json)
+  has SHA `0f4a2822…`, payload SHA `ec96bd58…`, commit `006d6af`.
+- **Prepared exact successors without new science calls:** fail-closed O1C-0167
+  at commit `995e354` waits exclusively for a natural O1C-0166 512-status0
+  terminal, then targets the third disjoint M238 pair `{200,18}` for the same
+  maximal `+196,608` marginal keys and a current 282,112-key projection.
+  O1C-0168 at commit `7ddd623` is the matched
+  one-call M240 memory-off control: native capacity remains 512, the executor is
+  hard-capped at one query, the full archived 107-receipt resident trajectory is
+  audited, and a fresh receipt must canonically reproduce O1C-0161 r0 except PID
+  and wall time before any causal bridge is allowed. Its validate-only payload
+  SHA is `3af4f49d…`; 16/16 tests plus the real zero-query native-header smoke
+  pass. The scientific control call has not started.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is
@@ -1854,6 +1905,7 @@ O1C-0017 result boundary are documented in
 | Page-20 closure-composed rollover | — | 2026-07-21 05:34 | O1C-0104 zero-call native-attic ingestion plus two separate derived proof namespaces and composed Page-20 preparation | prepared: native attic 2,603 unique / 2,613 occurrences; append-only logical registry 2,692 / 119 relations / 2,579 undominated. The then-fresh Page 20 / lineage 33 is 192 native + 3 inherited-derived + 52 new-derived = 247 clauses / 690,319 literals / 2,762,455 B, SHA `537f63c5…`, with exact 265-clause headroom. Canonical 16-file / 9,605,074 B bundle, manifest `2e784eea…`; zero calls. O1C-0105 later burned Page 20 permanently | complete |
 | Page-20 clause-type boundary | — | 2026-07-21 06:10 | O1C-0105 sole sealed Page-20 / lineage-33 continuation attempt | operational terminal before native command construction: the flat grouped-bound certifier accepts 192/192 emitted, 3/3 inherited-derived and 41/52 new-derived clauses, then rejects the first of eleven resolution-valid but standalone-bound-uncertifiable clauses. One call / 128 requested are consumed; actual/billed null, command/stdout/RSS absent, science gain false. Page 20 burned; exact O1C-0103 state and all proof sidecars remain intact | complete |
 | Page-21 type-safe rollover | — | 2026-07-21 07:51 | O1C-0106 zero-call three-namespace projection and atomic Page-21 / lineage-34 publication | prepared: fresh unburned Page 21 is 203 emitted + 3 inherited-derived + 41 new-derived = 247 clauses / 690,330 literals / 2,762,499 B, SHA `36091952…`; real v8/native-equivalent certification passes 247/247 with maximum UB `14.605986705470585 < tau` and 265-clause headroom. All eleven ACTIVE exclusions remain byte-exact in logical sidecars; registry stays 2,692. Canonical 17-file bundle manifest `91044c23…`; zero calls/reads/reveals/refits | complete |
+| O1C-0166 resident M238 | controller `42165` / native `42472` | 2026-07-22 23:47 | repeated exact `{25,235}` M238 query from injected proven M240 | live and untouched; status0 receipts observed/ACKed through sequence 31, immutable O1C-0169 candidate through 23, up to 512 windows under the original terminal gate | active |
 | Sibling W52 (external, read-only) | — | — | no live process after reboot | last durable checkpoint 417,495/16,777,216 cells (2.488464%) | unknown |
 
 ## Historical Page-21 continuation actions (superseded)
@@ -1897,6 +1949,11 @@ discovery runs scratch-first.
 
 | Attempt | Time | Hypothesis | Result | Claim level | Cost | Main breadcrumb | Artifact |
 |---|---|---|---|---|---|---|---|
+| `O1C-0173` | 2026-07-23 01:34 | The first post-candidate disjoint block can be sealed without depending on later live appends or controlling the process | One 51,202-byte `pread` pins header+r0..31 / SHA `13117cb4…`; block24..31 RP/RD/RW/K `1.502423/1.163594/0.875136/1.322199`; only RP and RW guards pass | immutable zero-science descriptive checkpoint | zero solver/process/command/ACK/selector action; 11/11 tests and independent review | First RP-threshold crossing is durable, but the full positive gate remains unmet and O1C-0166 continues unchanged | [Capsule](scratch/o1c0173_o1c0166_seq31_checkpoint/O1C0173_O1C0166_SEQ31_CHECKPOINT_20260723.json) |
+| `O1C-0172` | 2026-07-23 01:25 | Current O1C-0171 attic accounting can rebase the unchanged live O1C-0166 target without reading or modifying live state | Independent 24-clause reconstruction proves 85,504 current keys; unchanged target 262,144, overlap 65,536, marginal 196,608, conditional union 282,112 / SHA `25ecda69…`. Launch 68,096/264,704 remains immutable provenance | `PROVEN_ZERO_SCIENCE_REPROJECTION`; no new exact clause/key/recovery claim | zero solver/process/live reads; 10/10 tests and independent review | Future status20 accounting is current without contaminating the running identity | [Capsule](scratch/o1c0172_live_m238_projection_rebase/O1C0172_LIVE_M238_PROJECTION_REBASE_20260723.json) |
+| `O1C-0171` | 2026-07-23 01:11 | Six already-paid exact M244 live receipts omitted from the causal attic carry nonredundant complete-key exclusions | Exact literal union promotes `71,680→85,504`, `+13,824`; six sequential marginals `3,072/3,072/1,536/2,048/2,048/2,048`; full-key SHA `b806410c…`. O1C-0136 adaptive q248 is exactly subsumed `4,096/4,096/0` | `PROVEN` exact Full-Round domain exclusion | zero solver/science calls; 11/11 tests and independent review | Systematic inventory, not another expensive call, raises the cycle's paid-evidence gain to `+17,408`; current M238 projections must use 85,504 | [Capsule](scratch/o1c0171_live_m244_union_promotion/O1C0171_LIVE_M244_UNION_PROMOTION_20260723.json) |
+| `O1C-0170` | 2026-07-23 01:04 | Two naturally terminal exact M244 clauses omitted from the 68,096-key attic have positive marginal coverage | Exact `2^19` enumeration promotes `68,096→71,680`: BYTE_FORWARD `+1,536`, P159 `+2,048`, disjoint | `PROVEN` exact Full-Round domain exclusion | zero solver/science calls; 24/24 tests and independent review | Natural completions are part of the exact attic even when their originating arms were not the active frontier | [Capsule](scratch/o1c0170_natural_m244_union_promotion/O1C0170_NATURAL_M244_UNION_PROMOTION_20260723.json) |
+| `O1C-0169-CANDIDATE` | 2026-07-23 01:01 | The retrospective productive-compounding score can describe the first eligible O1C-0166 prefix without controlling it | Immutable r23 candidate is `NOT_GREEN_YET_INCONCLUSIVE`: block16..23 RP/RD/RW/K `1.419609/1.091556/0.806380/1.244822`; later read-only block24..31 rises to `1.502423/1.163594/0.875136/1.322199` | routing breadcrumb only; no causal/predictive claim | zero solver/science calls and zero process action | RP now crosses alone, but the predefined two-block gate remains unmet; continue the same PID | [Candidate](scratch/o1c0169_productive_compounding_score/O1C0169_O1C0166_PRODUCTIVE_COMPOUNDING_CANDIDATE.json) |
 | `O1C-0106` | 2026-07-21 07:51 | Separating standalone score-certified ACTIVE clauses from general resolution-proof sidecars can preserve all 2,692 identities on a fresh executable page | Atomic zero-call publication succeeds. Page 21 / lineage 34 is `203+3+41=247` active clauses / 690,330 literals / 2,762,499 B, SHA `36091952…`; real v8/native-equivalent audit passes `247/247`, maximum UB `14.605986705470585 < tau` by `0.00019209242237749891`. All eleven rejected Page-20 resolvents remain logical sidecar evidence; registry/bank/receipt are unchanged | zero-call typed-memory/representation preparation only; no native/key/model/entropy-domain claim | zero calls/reads/reveals/refits; publish 664.25 s, 914,685,952 B max RSS, zero swaps; 20 tests in 633.39 s, 866,238,464 B max RSS, zero swaps | Type split is now a sealed executable-state contract. O1C-0107 binds this exact page, runs one gate/preflight and spends at most one fresh lineage-34 call | [Result](research/O1C0106_PAGE21_TYPE_SAFE_ROLLOVER_RESULT_20260721.md) · [Manifest](research/o1c106_page21_type_safe_rollover_seed_20260721/causal-rollover-preparation-manifest.json) · [Audit](research/o1c106_page21_type_safe_rollover_seed_20260721/page-21-v8-certification-audit.json) |
 | `O1C-0105` | 2026-07-21 06:10 | The composed Page 20 can enter the unchanged flat score-threshold vault and continue the Full-256 exclusion stream | Sole intent burns Page 20, then adapter validation rejects before command construction. Exact census: emitted `192/192`, inherited derived `3/3`, new derived `41/52` pass; eleven pivot-223 resolvents are logically proved but not independently grouped-bound certified. No native result or science evidence | `PARENT_CENTERED_CONTINUATION_OPERATIONAL_TERMINAL`; clause-type boundary only, no key/model/clause-emission/entropy-domain claim | one consumed call / 128 requested; actual/billed null; 15.273985 s runner; native command absent; Page 20 burned | Flat vault conflated two proof types. O1C-0106 keeps all proof identities externally and activates a fresh `203+3+41` Page 21 only after real-page certification | [Result](research/O1C0105_APPLE8_PARENT_CENTERED_CONTINUATION_RESULT_20260721.json) · [Interpretation](research/O1C0105_PAGE20_TYPE_BOUNDARY_INTERPRETATION_20260721.md) · [Capsule](runs/20260721_060959_396348_O1C-0105_apple8-parent-centered-continuation-v1/RUN.md) |
 | `O1C-0104` | 2026-07-21 05:34 | O1C-0103's native burst and exact proof closure can be retained losslessly while a 55-clause two-generation derived overlay strengthens fresh Page 20 with 265 slots | Zero-call rollover succeeds: native attic 2,603, separate old/new derived 5/84, append-only logical registry 2,692. Page 20 is 192 native + 3 old-derived + 52 new-derived =247 clauses, SHA `537f63c5…`; all 16 bundle files seal. It was unburned at publication and is now permanently burned by O1C-0105 | `PAGE20_CLOSURE_COMPOSED_CAUSAL_ROLLOVER_PREPARED`; representation/state only, no new native/key/model/entropy-domain claim | zero native preflight/solver/science/target/truth/reveal/refit calls; 9,605,074-byte bundle | H104 preparation achieved; its live outcome is operational-terminal/inconclusive. Never replay Page 19 or Page 20 | [Interpretation](research/O1C0104_PAGE20_CAUSAL_ROLLOVER_INTERPRETATION_20260721.md) · [Manifest](research/o1c104_page20_causal_rollover_seed_20260721/causal-rollover-preparation-manifest.json) |
@@ -2007,6 +2064,11 @@ discovery runs scratch-first.
 
 | Artifact | SHA-256 |
 |---|---|
+| `O1C-0173` sequence31 checkpoint / generator / exact live prefix | `126e00285f2d143c8bd850cf4fce9b7ab4783f85c0009ffe1c16dc9da5f20aa0` / `f0a36e9582aeb6dd1473a2ccddaf96d53ce29796f2357d32b2e7697ac3810712` / `13117cb48dbd99f0b277f76d474f727eb82f082348cb53462822435fe07dfa31` |
+| `O1C-0172` live-M238 projection capsule / generator / conditional union membership | `a8a1a0fdcc17885ea8619449d5bd36bad8212596f5bc1d79b4f9ad56d319b442` / `2e96b794ef58da9365980662c848b40d5c983c16330b81c80264ff3ea1cee12c` / `25ecda69e1bf559935e53ec53a33f96847906630149a6f261b63421d8de6fda1` |
+| `O1C-0171` exact capsule / generator / final full-key membership | `60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f` / `621ea61f9b200d82aa439df23a4548dbe333906b169cc1f01c428313ee9b5c03` / `b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b` |
+| `O1C-0170` exact capsule / generator / 71,680-key membership | `71bd4fa1e5110e684edde26945abf8c6aef34b21c6d48a90d4f474a42e58a211` / `8b426fb55712c8feba09f9009823ed5f6f343e5cdb3dcc365b384ba452bb8ab5` / `029071f1285da6bd5e5d7cce5739c71b0a2468e46cb5e55cb47565a333ec7709` |
+| `O1C-0169` O1C-0166 immutable candidate through r23 | `6570c0ec0d44664bd3983862dcb8e933f78030b7b8156dd91ac0fa7e66523992` |
 | `O1C-0159` exact capsule / generator / combined full-key membership | `f2ebb17b6fe87e87dcc4ec0ae0bba0a73c115dfc8ef0ba06ac0550d4937f9206` / `f49a53b4bf76a09e2522998cbaacf48c86b0807876ccfc622b88807b824b625b` / `2a726d32f6559f8bb20e566222d5392a48b94929f2367c44fb1f01ddb5579cf3` |
 | `O1C-0158` sealed resident-M242 preflight | `b81b07b11fde3e52521a7d24512acbf7f85712e6996d289144092dba7c843618` |
 | `O1C-0155` immutable Q062 milestone | `5294d896319560ab5e50cb0e319a453b1a031964b3b6d731434717e3c4935111` |
@@ -2346,13 +2408,22 @@ and [ranked actions](research/NEXT_ACTIONS.md). It snapshots the live process at
 Continue PID 74006 without restart or timeout. Every receipt must be fsynced and
 selector-ACKed before the next boundary command; status 0 continues. Stop normal
 progress only for status 20 exact-core/union handling or SAT public verification.
-The current exact attic is the O1C-0161-proven 68,096-key union. Preserve
-terminal O1C-0158/O1C-0160/O1C-0161 unchanged. In parallel with PID 74006, the
-next highest-ROI rung is the already-live O1C-0162 resident M240→M238
-`{251,252}` continuation in native PID 33637; continue it without restart. Its
-conditional endpoint is 264,704 keys (`+196,608`). Do not launch the unused
-O1C-0164 Q171 fallback after the positive M240 terminal. O1C-0153 remains
-parked. Do not touch DEVELOPMENT, siblings or fresh Page 23.
+The current exact attic is the O1C-0171-proven **85,504-key union** with
+full-key fingerprint `b806410c…`. Preserve terminal
+O1C-0158/O1C-0160/O1C-0161/O1C-0162 and PROVEN O1C-0170/O1C-0171 unchanged.
+In parallel with PID 74006, the highest-ROI exact rung is already-live
+O1C-0166 M240→M238 `{25,235}` in native PID 42472; continue it without restart
+or timeout. Its conditional endpoint is now 282,112 keys (`+196,608`) under the
+current-attic overlay. O1C-0169's immutable sequence-23 candidate is
+`NOT_GREEN_YET_INCONCLUSIVE` and cannot stop the PID; O1C-0173 seals the
+descriptive r31 breadcrumb, while O1C-0172 seals current terminal accounting.
+Later disjoint blocks remain descriptive until the predefined positive rule is
+met. If O1C-0166 ends naturally at 512 status0 receipts, use prepared O1C-0167
+`{200,18}` at commit `995e354`; after a positive exact
+M238 terminal, close the M236 interaction square instead. Launch prepared
+O1C-0168's single matched memory-off query only when an existing exact core
+naturally frees compute. Do not launch O1C-0164. O1C-0153 remains parked. Do not
+touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

@@ -5262,3 +5262,185 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   is `+196,608` marginal keys / a 264,704-key union. Sealed GO preflight SHA is
   `687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6`.
   O1C-0164 Q171 is disqualified by the positive M240 terminal and remains unused.
+
+## O1C-0162 — resident M238 `{251,252}` reaches its natural local boundary
+
+- **Outcome:** all 128 identical M238 windows return status0 in native PID
+  `33637`; the process ends naturally with `524,380` conflicts, `1,298,853`
+  decisions, `52,715,006,092` propagations and `23,981.684727 s` native query
+  wall at `453,443,584 B` peak.
+- **Breadcrumb:** the resident trajectory changes materially without reaching
+  status20. Last-eight versus first-eight decisions fall `55.151128%`, while
+  propagations rise `39.591971%` and propagations/decision rise `211.249679%`.
+  O1C-0169 later shows why this is not yet the productive O1C-0161 signature:
+  O1C-0162's maximum cost-adjusted K is only `1.4767898331877847`.
+- **Classification:** `{251,252}` is `UNKNOWN-AT-BUDGET` only. No exact gain is
+  promoted, and no earlier exact rung or living-mechanism result changes.
+- **Artifact:** [terminal summary](O1C0162_RESIDENT_M238_COMPOUNDING_TERMINAL_20260722.json),
+  result SHA `dcf80f18aaf0d8b543c5e46091dcdc17fe0a16fc4132b49b12e8c7c9bc8b764b`,
+  commit `0e0e8ff`.
+
+## O1C-0166 — live alternative M238 `{25,235}`
+
+- **Target:** start cold from proven O1C-0161 M240, retain no O1C-0162 process
+  state, and repeat the next disjoint frozen-order pair in native PID `42472`
+  for at most 512 status0 windows without timeout.
+- **Entry-time exact prefix (later mutable):** receipts 0..15 were status0 and causally ACKed. The
+  baseline `0..7` has median `P/conflict=70,976.021240`,
+  `D/conflict=3.814918`, `wall-us/propagation=0.477199`. Block `8..15` yields
+  `RP=1.326633`, `RD=1.065291`, `RW=1.322310`, structural `1.188802` and
+  `K=0.899034`.
+- **Interpretation:** still `OPEN`; the first block is
+  `NOT_GREEN_YET_INCONCLUSIVE` and cannot stop or switch the PID. Later mutable
+  receipts may already exist. Status20 would add up to `+196,608` exact keys;
+  SAT requires independent public verification.
+
+## O1C-0167 — third disjoint M238 successor prepared fail-closed
+
+- **Conditional action:** only a canonical natural O1C-0166 terminal with 512
+  status0 receipts, all ACKs, terminal footer and absent run lock can authorize
+  a fresh proven-M240 query on `{200,18}`. Any live, malformed, SAT or status20
+  parent refuses.
+- **Geometry:** target coverage `262,144`, unavoidable overlap `65,536`, maximal
+  marginal `+196,608`, projected union `264,704`.
+- **Gate:** 26/26 zero-science tests, Ruff/Pyright clean; validate-only reports
+  `WAITING_FOR_O1C0166_NATURAL_512_STATUS0_TERMINAL`. Commit `4b82d32`.
+- **Later zero-call current-attic rebase:** commit `995e354` pins O1C-0171,
+  reconstructs all 24 clauses / 85,504 exact keys and changes only conditional
+  accounting to overlap 65,536 / marginal 196,608 / union 282,112, fingerprint
+  `f2366b8e…`. The `{200,18}` target, O1C-0166 natural-512-status0/ACK/footer/
+  no-lock gate, executor and scientific command remain unchanged;
+  validate-only remains `WAITING`, `launchable=false`. 27/27 tests and an
+  independent review pass. The 264,704 value above remains the historical
+  launch projection, not the current overlay.
+
+## O1C-0168 — matched M240 memory-off control prepared
+
+- **Question:** can one fresh deterministic replay of the exact O1C-0161 r0
+  identity canonically reproduce cold status0 while the audited same-PID arm is
+  already known to reach status20 at r106?
+- **Contract:** native capacity remains its required 512, while the executor
+  permits exactly one scientific command: Command0, Receipt0 fsync+ingest,
+  ACK0, durable STOP1, footer query-count1/next-sequence2. Every archived
+  resident receipt r0..r106 is audited for one PID, identical identity,
+  contiguous retry/generation chain, `106×status0 → status20` and footer totals.
+  The sealed snapshot is passed through execution; it is never reread after
+  process start.
+- **Gate:** 16/16 tests, Ruff/Pyright, canonical mutation tests and an actual
+  zero-query native-header smoke pass. Trajectory SHA `9d79fe1b…`, validate-only
+  payload SHA `3af4f49d…`, commit `7ddd623`. The scientific control call has not
+  started and the memory-off ledger entry remains OPEN.
+
+## O1C-0169 — productive-compounding trajectory breadcrumb
+
+- **Formula:** exact eight-receipt medians define RP (propagations/conflict), RD
+  (inverse decisions/conflict), RW (wall/propagation) and
+  `K=sqrt(RP*RD)/max(1,RW)`. GREEN requires two adjacent disjoint windows with
+  `K>=1.75`, `RP>=1.5`, `RD>=2`, `RW<=1.25`; structural score is retained
+  separately under system contention.
+- **Retrospective result:** O1C-0161 first qualifies at `40..47 + 48..55`, well
+  before r106 status20; O1C-0162 never qualifies. This supports a routing
+  breadcrumb only, not predictive validity or a causal claim.
+- **Live rule:** O1C-0166 may create one immutable candidate capsule after r23.
+  `NOT_GREEN_YET_INCONCLUSIVE` never authorizes stopping; the positive reference
+  itself did not qualify before r55.
+- **First immutable live candidate:** the sealed O1C-0166 prefix through r23
+  preserves block `8..15` at `K=0.8990342510` and adds block `16..23` at
+  `RP=1.4196087681`, `RD=1.0915558718`, `RW=0.8063804720`,
+  `K=1.2448221907`. Decision remains `NOT_GREEN` with routing interpretation
+  `NOT_GREEN_YET_INCONCLUSIVE`; it authorizes neither stop nor switch. Candidate
+  capsule SHA is
+  `6570c0ec0d44664bd3983862dcb8e933f78030b7b8156dd91ac0fa7e66523992`.
+- **Later live breadcrumb, kept separate from the immutable candidate:** a
+  read-only evaluation of the causally ACKed status0 prefix through r31 gives
+  block `24..31` RP/RD/RW/K
+  `1.5024234207/1.1635940169/0.8751359408/1.3221992676`. RP crosses its component
+  threshold for the first time, but RD and K do not; no gate changes and the
+  live process is untouched.
+- **Artifact:** [immutable reference capsule](../scratch/o1c0169_productive_compounding_score/O1C0169_PRODUCTIVE_COMPOUNDING_REFERENCE_20260723.json),
+  SHA `0f4a282223ca1f0d19f22d31511b929479b4ca1a9329c42896d63a3d0235df12`,
+  payload SHA `ec96bd582354d7edabc454fdb795d83b8c724f93c76ab578da3a05ad050e20ae`,
+  18/18 tests, commit `006d6af`, zero solver calls.
+
+## O1C-0170 — two natural exact M244 terminals expand the attic
+
+- **Inventory:** a systematic read-only scan recovered two already-paid,
+  naturally terminal same-formula M244 clauses omitted from the O1C-0161
+  68,096-key attic: O1C-0126 BYTE_FORWARD (`ce2d4fe2…`) and O1C-0131 P159
+  (`2469322d…`).
+- **Exact result:** complete `2^19=524,288` full-key enumeration proves
+  BYTE_FORWARD contributes `+1,536`, P159 contributes `+2,048`, and their new
+  parts are disjoint. The exact union is **68,096 → 71,680**, total `+3,584`.
+- **Boundary:** `PROVEN` exact Full-Round domain exclusion from already-paid
+  clauses; zero new solver/Full-Round calls, process actions, target/reveal
+  reads, recovered bits or recovered keys.
+- **Artifact:** [capsule](../scratch/o1c0170_natural_m244_union_promotion/O1C0170_NATURAL_M244_UNION_PROMOTION_20260723.json)
+  SHA `71bd4fa1e5110e684edde26945abf8c6aef34b21c6d48a90d4f474a42e58a211`,
+  payload SHA `2e839b81a1b4819ff466cdccbb1ccd11352b72a86ade44f0fa9ef5bb23a27f4f`,
+  generator SHA `8b426fb55712c8feba09f9009823ed5f6f343e5cdb3dcc365b384ba452bb8ab5`,
+  24/24 tests plus independent review, commit `1c7281b`.
+
+## O1C-0171 — six further paid live M244 receipts expand the attic
+
+- **Inventory:** six further unique status-20 M244 clauses were present in
+  already-paid live transcripts but absent from the exact attic:
+  O1C-0127 CORE_HASH/WORD_BITPLANE q249, O1C-0130 q249, and O1C-0131
+  P034/P110/P244 q250/q250/q251.
+- **Exact result:** literal full-subcube union gives sequential marginals
+  `+3,072/+3,072/+1,536/+2,048/+2,048/+2,048`, hence
+  **71,680 → 85,504**, total `+13,824`. Across O1C-0170/O1C-0171 the paid
+  evidence adds **17,408** exact keys over O1C-0161. Final full-key SHA is
+  `b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b`.
+- **Subsumed control:** exact O1C-0136 adaptive q248 covers 4,096 keys, all
+  4,096 already in the final union, for zero marginal; it is retained as a
+  control and never double-counted.
+- **Boundary:** `PROVEN` exact Full-Round domain exclusion, zero new solver or
+  scientific calls. O1C-0166's immutable launch preflight remains untouched;
+  its future terminal accounting uses a separate current-attic overlay.
+- **Artifact:** [capsule](../scratch/o1c0171_live_m244_union_promotion/O1C0171_LIVE_M244_UNION_PROMOTION_20260723.json)
+  SHA `60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f`,
+  payload SHA `93594b195a6fa5f37031c19182a6486b194de362ee51359c3941d8579b32b4c5`,
+  generator SHA `621ea61f9b200d82aa439df23a4548dbe333906b169cc1f01c428313ee9b5c03`,
+  11/11 tests plus independent review, commit `2628e53`.
+
+## O1C-0172 — current-attic overlay for the unchanged live M238 target
+
+- **Question:** after O1C-0171 expands the exact attic, what would the already
+  live O1C-0166 `{25,235}` target add if it later returns exact status20,
+  without touching or reinterpreting its immutable launch contract?
+- **Isolation:** only the committed O1C-0171 capsule/generator and immutable
+  O1C-0166 preflight/query are read. No live JSONL, ACK, lock, PID, selector,
+  process or solver call is inspected or changed.
+- **Exact result:** independent literal reconstruction gives 24 current clauses,
+  85,504 keys / SHA `b806410c…`; the unchanged target covers 262,144, overlaps
+  65,536, contributes conditional `+196,608` and yields **282,112**, union SHA
+  `25ecda69e1bf559935e53ec53a33f96847906630149a6f261b63421d8de6fda1`.
+- **Boundary:** `PROVEN_ZERO_SCIENCE_REPROJECTION`. This supersedes 264,704
+  only for post-terminal accounting; it does not create an exact M238 clause,
+  recovered bit/key, process result or routing signal. The immutable launch
+  68,096/264,704 projection remains historical provenance.
+- **Artifact:** [capsule](../scratch/o1c0172_live_m238_projection_rebase/O1C0172_LIVE_M238_PROJECTION_REBASE_20260723.json)
+  SHA `a8a1a0fdcc17885ea8619449d5bd36bad8212596f5bc1d79b4f9ad56d319b442`,
+  generator SHA `2e96b794ef58da9365980662c848b40d5c983c16330b81c80264ff3ea1cee12c`,
+  10/10 tests plus independent review, commit `26fb873`.
+
+## O1C-0173 — immutable O1C-0166 checkpoint through sequence 31
+
+- **Boundary:** one `os.pread` reads exactly the first 51,202 bytes of the
+  append-only O1C-0166 LIVE file: header plus contiguous status0 receipts
+  `0..31`, SHA
+  `13117cb48dbd99f0b277f76d474f727eb82f082348cb53462822435fe07dfa31`.
+  Nothing after receipt31 is read, hashed or interpreted, so later appends do
+  not change the checkpoint.
+- **Exact score:** under the unchanged O1C-0169 definition, block `24..31`
+  yields RP `1.5024234207234581`, RD `1.1635940169037902`, RW
+  `0.8751359407637166` and K `1.3221992675878858`. RP crosses 1.5 and the RW
+  cost guard passes; RD and K remain below their thresholds, so the block is
+  not green.
+- **Interpretation:** the r23 capsule and `NOT_GREEN_YET_INCONCLUSIVE` decision
+  remain immutable. O1C-0173 is descriptive, defines no negative horizon and
+  authorizes no stop, switch, process signal, command, ACK or selector action.
+- **Artifact:** [capsule](../scratch/o1c0173_o1c0166_seq31_checkpoint/O1C0173_O1C0166_SEQ31_CHECKPOINT_20260723.json)
+  SHA `126e00285f2d143c8bd850cf4fce9b7ab4783f85c0009ffe1c16dc9da5f20aa0`,
+  generator SHA `f0a36e9582aeb6dd1473a2ccddaf96d53ce29796f2357d32b2e7697ac3810712`,
+  11/11 tests plus independent review, commit `b28ed9b`.

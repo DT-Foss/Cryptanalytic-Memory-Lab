@@ -1,7 +1,8 @@
 # Ranked Next Actions
 
 Last ranked from the immutable O1C-0155 Q062 snapshot, terminal O1C-0158 M242,
-PROVEN O1C-0160 promotion and terminal O1C-0161 M240; mutable O1C-0155
+PROVEN O1C-0160 promotion, terminal O1C-0161 M240, terminal O1C-0162 and the
+live O1C-0166 alternative M238 branch; mutable O1C-0155/O1C-0166
 runtime ordinals may already be later. O1C-0155 has completed Q000..Q062 in live PID 74006 with strictly
 increasing scheduler generations `1132..1479`, selector ACK 1488, 62 unique
 deletion masks and zero repeats. The continual mechanism is `PROVEN`; its
@@ -9,14 +10,19 @@ exact-gain/recovery endpoint remains open. O1C-0157 remains the sealed cold
 M242 `{9,10}` `UNKNOWN-AT-BUDGET` baseline. O1C-0158 proves that same query at
 status20 after 16 warm retries in one PID, and O1C-0160 raises the current exact
 attic to 18,944 complete keys. O1C-0161 then proves exact M240 after 106
-status-0 retries in the same PID and raises the exact attic to 68,096 keys.
+status-0 retries in the same PID and raises the then-current exact attic to
+68,096 keys. O1C-0170 and O1C-0171 then inventory already-paid exact M244
+receipts and promote the current attic to **85,504 keys** (`+17,408`) with zero
+new solver calls. O1C-0162 ends locally UNKNOWN after 128 windows; O1C-0166
+now carries the fresh disjoint `{25,235}` M238 identity in native PID 42472.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue the already-live O1C-0166 native PID 42472 unchanged: exact M240 is injected and the fresh disjoint `{25,235}` M238 query repeats at 4,096 conflicts per receipt window for up to 512 windows | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipt 0 is causally ACKed status0 and the process continues; continued compounding can add 196,608 exact keys to a 264,704-key union or return a public SAT model |
+| 1 | Continue the already-live O1C-0166 native PID 42472 unchanged: exact M240 is injected and the fresh disjoint `{25,235}` M238 query repeats at 4,096 conflicts per receipt window for up to 512 windows | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipts 0..31 were observed causally ACKed status0 and the process continues; continued compounding can add 196,608 exact keys to the current 282,112-key union projection or return a public SAT model |
 | 2 | Continue the existing O1C-0155 PID 74006 through its preflighted hierarchy; fsync and selector-ACK every receipt before the next command | Continual exact-proof learning | Extreme | Extreme | Low | Preserves accumulated proof state and advances beyond Q062 without restart |
-| 3 | Preserve O1C-0158/O1C-0160/O1C-0161 and terminal O1C-0162 as frozen rungs; after O1C-0166 status20 enumerate against 68,096, and after SAT publicly verify all eight blocks | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts the next terminal boundary into correctly deduplicated exact gain or verified recovery |
-| 4 | Keep O1C-0153 parked until its resource gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact processes |
+| 3 | At the first naturally freed exact-search core, seal and run prepared O1C-0168 once: one fresh M240 r0 replay, exact canonical match against the frozen resident comparator | First matched causal memory-on/off result | Extreme | Extreme | Very low | A match plus archived r106 status20 closes the exact-identity causal comparison; mismatch localizes hidden nondeterminism/contract drift without touching O1C-0166 |
+| 4 | Preserve frozen exact rungs; on O1C-0166 status20 enumerate against 85,504 then close the M236 interaction square, while a natural 512-status0 terminal alone authorizes prepared O1C-0167 `{200,18}` | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts either terminal into a non-redundant branch with +786,432 or +196,608 possible marginal keys |
+| 5 | Keep O1C-0153 parked until its resource gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact processes |
 
 ## Current resume
 
@@ -28,16 +34,27 @@ continues after receipt ingestion. Only status20 exact-core/union handling or
 SAT public verification holds the PID.
 
 O1C-0158/O1C-0160/O1C-0161/O1C-0162 are terminal and immutable. O1C-0161 proves
-exact M240 and fixes the attic at **68,096 keys**. O1C-0162's `{251,252}` query
+exact M240 and fixed its then-current attic at 68,096 keys; PROVEN
+O1C-0170/O1C-0171 promote already-paid exact clauses and fix the current attic
+at **85,504 keys** with full-key fingerprint `b806410c…`. O1C-0162's `{251,252}` query
 ends `UNKNOWN-AT-BUDGET` after 128 status-0 receipts; its strong same-query
 regime shift remains recorded, but it adds no exact keys and must not be
 relaunched. O1C-0166 at commit `886899b` is already live in fresh native PID
-42472 on the next disjoint pair `{25,235}`. Receipt 0 is ACKed and the process
-continues; keep this PID unchanged for up to 512 windows. Its target coverage
+42472 on the next disjoint pair `{25,235}`. Receipts 0..31 were observed
+status0 and ACKed; keep this PID unchanged for up to 512 windows. Its target coverage
 is 262,144 keys, overlap 65,536, **+196,608 marginal keys**, projected union
-**264,704**. O1C-0165 remains fail-closed until an exact positive M238 parent.
-O1C-0164 remains ineligible. Do not alter completed runners/results or spend a
-call on zero-marginal M244 merges. O1C-0153 stays parked. Do not consume Page 23.
+**282,112**. O1C-0169's immutable candidate through receipt23 records
+`K=0.899034` for block8..15 and `K=1.2448221907` for block16..23;
+`NOT_GREEN_YET_INCONCLUSIVE` cannot stop or switch the live PID. Read-only
+block24..31 rises to `K=1.3221992676` with RP `1.5024234207`; it is descriptive,
+not a new routing gate. O1C-0173 commit `b28ed9b` seals this exact r31 prefix
+without reading later appends. O1C-0172 commit `26fb873` seals current conditional
+O1C-0166 accounting without reading live state. O1C-0167 commit
+`995e354` waits fail-closed for a natural 512-status0 terminal. O1C-0168 commit
+`7ddd623` is one-call ready but waits for naturally free compute. O1C-0165
+remains fail-closed until an exact positive M238 parent. O1C-0164 remains
+ineligible. Do not alter completed runners/results or spend a call on
+zero-marginal M244 merges. O1C-0153 stays parked. Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing
