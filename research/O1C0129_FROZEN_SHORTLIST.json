@@ -1,0 +1,207 @@
+{
+  "coordinate_details": [
+    {
+      "byte_bit_lsb0": 0,
+      "coordinate": 112,
+      "key_byte": 14,
+      "key_word": 3,
+      "latest_dev_accuracy": 0.5703125,
+      "latest_dev_bce": 0.692195475101471,
+      "latest_dev_margin": 0.0019515377425705083,
+      "mean_dev_accuracy_edge": 0.0703125,
+      "mean_dev_bce_gain_nats": 0.0008904956792415986,
+      "mean_dev_margin": 0.0018231025072357927,
+      "minimum_dev_accuracy_edge": 0.0703125,
+      "minimum_dev_bce_gain_nats": 0.0008463479624064574,
+      "minimum_dev_margin": 0.0017305375695286784,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 7,
+      "word_bit_lsb0": 16
+    },
+    {
+      "byte_bit_lsb0": 1,
+      "coordinate": 217,
+      "key_byte": 27,
+      "key_word": 6,
+      "latest_dev_accuracy": 0.56640625,
+      "latest_dev_bce": 0.6923933236394078,
+      "latest_dev_margin": 0.0015414111112477258,
+      "mean_dev_accuracy_edge": 0.06640625,
+      "mean_dev_bce_gain_nats": 0.0007542753172041783,
+      "mean_dev_margin": 0.0015423163301117409,
+      "minimum_dev_accuracy_edge": 0.06640625,
+      "minimum_dev_bce_gain_nats": 0.0007260746368141779,
+      "minimum_dev_margin": 0.0014833412169537041,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 10,
+      "word_bit_lsb0": 25
+    },
+    {
+      "byte_bit_lsb0": 5,
+      "coordinate": 77,
+      "key_byte": 9,
+      "key_word": 2,
+      "latest_dev_accuracy": 0.55859375,
+      "latest_dev_bce": 0.6924287669826299,
+      "latest_dev_margin": 0.0014764749539608601,
+      "mean_dev_accuracy_edge": 0.05859375,
+      "mean_dev_bce_gain_nats": 0.0006643916681033183,
+      "mean_dev_margin": 0.00136284723096954,
+      "minimum_dev_accuracy_edge": 0.05859375,
+      "minimum_dev_bce_gain_nats": 0.000584213719603599,
+      "minimum_dev_margin": 0.0011943838617298752,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 6,
+      "word_bit_lsb0": 13
+    },
+    {
+      "byte_bit_lsb0": 3,
+      "coordinate": 107,
+      "key_byte": 13,
+      "key_word": 3,
+      "latest_dev_accuracy": 0.57421875,
+      "latest_dev_bce": 0.6926398705691099,
+      "latest_dev_margin": 0.001026588453896693,
+      "mean_dev_accuracy_edge": 0.07421875,
+      "mean_dev_bce_gain_nats": 0.0005777324129762063,
+      "mean_dev_margin": 0.0011711992125735076,
+      "minimum_dev_accuracy_edge": 0.07421875,
+      "minimum_dev_bce_gain_nats": 0.0005073099908353695,
+      "minimum_dev_margin": 0.001026588453896693,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 7,
+      "word_bit_lsb0": 11
+    },
+    {
+      "byte_bit_lsb0": 7,
+      "coordinate": 223,
+      "key_byte": 27,
+      "key_word": 6,
+      "latest_dev_accuracy": 0.578125,
+      "latest_dev_bce": 0.6926801512017846,
+      "latest_dev_margin": 0.0009431793096155161,
+      "mean_dev_accuracy_edge": 0.078125,
+      "mean_dev_bce_gain_nats": 0.0004916096772622872,
+      "mean_dev_margin": 0.0009933657808384548,
+      "minimum_dev_accuracy_edge": 0.078125,
+      "minimum_dev_bce_gain_nats": 0.0004670293581606755,
+      "minimum_dev_margin": 0.0009431793096155161,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 10,
+      "word_bit_lsb0": 31
+    },
+    {
+      "byte_bit_lsb0": 7,
+      "coordinate": 47,
+      "key_byte": 5,
+      "key_word": 1,
+      "latest_dev_accuracy": 0.5234375,
+      "latest_dev_bce": 0.6926879596430808,
+      "latest_dev_margin": 0.0010418899546493776,
+      "mean_dev_accuracy_edge": 0.0234375,
+      "mean_dev_bce_gain_nats": 0.0004489637956889281,
+      "mean_dev_margin": 0.0010151009628316388,
+      "minimum_dev_accuracy_edge": 0.0234375,
+      "minimum_dev_bce_gain_nats": 0.0004382580098630795,
+      "minimum_dev_margin": 0.0009873500239336863,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 5,
+      "word_bit_lsb0": 15
+    },
+    {
+      "byte_bit_lsb0": 0,
+      "coordinate": 72,
+      "key_byte": 9,
+      "key_word": 2,
+      "latest_dev_accuracy": 0.5625,
+      "latest_dev_bce": 0.692619881592691,
+      "latest_dev_margin": 0.0010730206340667792,
+      "mean_dev_accuracy_edge": 0.0625,
+      "mean_dev_bce_gain_nats": 0.0004722543882451265,
+      "mean_dev_margin": 0.0009593673009173168,
+      "minimum_dev_accuracy_edge": 0.0625,
+      "minimum_dev_bce_gain_nats": 0.0004198168915631184,
+      "minimum_dev_margin": 0.0008512326530762948,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 6,
+      "word_bit_lsb0": 8
+    },
+    {
+      "byte_bit_lsb0": 2,
+      "coordinate": 122,
+      "key_byte": 15,
+      "key_word": 3,
+      "latest_dev_accuracy": 0.5546875,
+      "latest_dev_bce": 0.69266297086142,
+      "latest_dev_margin": 0.0009888734712149017,
+      "mean_dev_accuracy_edge": 0.0546875,
+      "mean_dev_bce_gain_nats": 0.0004413088673970907,
+      "mean_dev_margin": 0.000899635604582727,
+      "minimum_dev_accuracy_edge": 0.0546875,
+      "minimum_dev_bce_gain_nats": 0.00040889690154510827,
+      "minimum_dev_margin": 0.0008322831708937883,
+      "selection_window_steps": [
+        14350,
+        14400,
+        14450
+      ],
+      "state_word": 7,
+      "word_bit_lsb0": 26
+    }
+  ],
+  "coordinates": [
+    112,
+    217,
+    77,
+    107,
+    223,
+    47,
+    72,
+    122
+  ],
+  "created_timestamp": 1784685974.87793,
+  "evaluator_source_sha256": "81d8fe10e1d8ad56d2e0623a5114ab82d3b38ac991cf964989bc71d64f94c0e5",
+  "fixed_dev_manifest_sha256": "25af0d78cb2501d6a2372480b1fa550aabfb526fa53c0a7b9d3a6ab574b00f7c",
+  "holdout_examined_at_selection": false,
+  "holdout_seed": 79505419141417,
+  "holdout_size": 4096,
+  "schema": "O1C0129-frozen-shortlist-v1",
+  "selection_checkpoint_sha256": "84e554b198ae389e84092c5278af25bccf80da1f46f8f0989403adac36d3ece6",
+  "selection_checkpoint_source": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/scratch/o1c0129_inverse_conveyor/run/checkpoints/step_000014450.pt",
+  "selection_checkpoint_step": 14450,
+  "selection_data": "fixed_dev_only",
+  "selection_window_steps": [
+    14350,
+    14400,
+    14450
+  ],
+  "trainer_source_sha256": "a0cd0088f3b0e8d751c4abd05f99a7dcc5bc40a8ef2271347586b2dedec4e0a2"
+}

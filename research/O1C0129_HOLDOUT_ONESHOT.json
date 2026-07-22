@@ -1,0 +1,184 @@
+{
+  "coordinate_results": [
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 0,
+      "coordinate": 112,
+      "holdout_accuracy": 0.498291015625,
+      "holdout_accuracy_wilson_95": [
+        0.48298766287530726,
+        0.5135975709341906
+      ],
+      "holdout_bce": 0.6931949173740577,
+      "holdout_bce_gain_nats": -4.773681411240904e-05,
+      "holdout_mean_signed_logit_margin": -4.735308448289288e-05,
+      "key_byte": 14,
+      "key_word": 3,
+      "one_sided_binomial_p": 0.5926513176000077,
+      "stable_transferable": false,
+      "state_word": 7,
+      "word_bit_lsb0": 16
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 1,
+      "coordinate": 217,
+      "holdout_accuracy": 0.49462890625,
+      "holdout_accuracy_wilson_95": [
+        0.4793297777545372,
+        0.509938099932456
+      ],
+      "holdout_bce": 0.6932264069473604,
+      "holdout_bce_gain_nats": -7.92263874150878e-05,
+      "holdout_mean_signed_logit_margin": -0.00012475459016059176,
+      "key_byte": 27,
+      "key_word": 6,
+      "one_sided_binomial_p": 0.7590088180986381,
+      "stable_transferable": false,
+      "state_word": 10,
+      "word_bit_lsb0": 25
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 5,
+      "coordinate": 77,
+      "holdout_accuracy": 0.497802734375,
+      "holdout_accuracy_wilson_95": [
+        0.4824998974636609,
+        0.5131096888628364
+      ],
+      "holdout_bce": 0.6931946942931972,
+      "holdout_bce_gain_nats": -4.751373325195818e-05,
+      "holdout_mean_signed_logit_margin": -5.53729389594082e-05,
+      "key_byte": 9,
+      "key_word": 2,
+      "one_sided_binomial_p": 0.616716925049166,
+      "stable_transferable": false,
+      "state_word": 6,
+      "word_bit_lsb0": 13
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 3,
+      "coordinate": 107,
+      "holdout_accuracy": 0.48828125,
+      "holdout_accuracy_wilson_95": [
+        0.4729913871507278,
+        0.5035930732572572
+      ],
+      "holdout_bce": 0.6932342204527231,
+      "holdout_bce_gain_nats": -8.70398927778071e-05,
+      "holdout_mean_signed_logit_margin": -0.0001621069715156409,
+      "key_byte": 13,
+      "key_word": 3,
+      "one_sided_binomial_p": 0.935197958580201,
+      "stable_transferable": false,
+      "state_word": 7,
+      "word_bit_lsb0": 11
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 7,
+      "coordinate": 223,
+      "holdout_accuracy": 0.4814453125,
+      "holdout_accuracy_wilson_95": [
+        0.46616818655732106,
+        0.4967572090886554
+      ],
+      "holdout_bce": 0.6932638420112198,
+      "holdout_bce_gain_nats": -0.00011666145127453564,
+      "holdout_mean_signed_logit_margin": -0.00022419690947117488,
+      "key_byte": 27,
+      "key_word": 6,
+      "one_sided_binomial_p": 0.9915953920968772,
+      "stable_transferable": false,
+      "state_word": 10,
+      "word_bit_lsb0": 31
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 7,
+      "coordinate": 47,
+      "holdout_accuracy": 0.4873046875,
+      "holdout_accuracy_wilson_95": [
+        0.47201646900279265,
+        0.5026166964391913
+      ],
+      "holdout_bce": 0.6934909664705629,
+      "holdout_bce_gain_nats": -0.0003437859106175667,
+      "holdout_mean_signed_logit_margin": -0.0005641370685225411,
+      "key_byte": 5,
+      "key_word": 1,
+      "one_sided_binomial_p": 0.9495682232443786,
+      "stable_transferable": false,
+      "state_word": 5,
+      "word_bit_lsb0": 15
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 0,
+      "coordinate": 72,
+      "holdout_accuracy": 0.500732421875,
+      "holdout_accuracy_wilson_95": [
+        0.48542670867080395,
+        0.516036762553697
+      ],
+      "holdout_bce": 0.6931502005754737,
+      "holdout_bce_gain_nats": -3.0200155284321184e-06,
+      "holdout_mean_signed_logit_margin": 1.238233062395011e-05,
+      "key_byte": 9,
+      "key_word": 2,
+      "one_sided_binomial_p": 0.46886493895226566,
+      "stable_transferable": false,
+      "state_word": 6,
+      "word_bit_lsb0": 8
+    },
+    {
+      "bonferroni_p_for_frozen_shortlist": 1.0,
+      "byte_bit_lsb0": 2,
+      "coordinate": 122,
+      "holdout_accuracy": 0.50830078125,
+      "holdout_accuracy_wilson_95": [
+        0.49299006755364055,
+        0.52359593965737
+      ],
+      "holdout_bce": 0.6930823572474765,
+      "holdout_bce_gain_nats": 6.482331246882023e-05,
+      "holdout_mean_signed_logit_margin": 0.00015009744834060257,
+      "key_byte": 15,
+      "key_word": 3,
+      "one_sided_binomial_p": 0.1475781469602221,
+      "stable_transferable": false,
+      "state_word": 7,
+      "word_bit_lsb0": 26
+    }
+  ],
+  "created_timestamp": 1784685976.4968839,
+  "frozen_shortlist_path": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/research/O1C0129_FROZEN_SHORTLIST.json",
+  "full_key_metrics": {
+    "bit_accuracy": 0.4999561309814453,
+    "byte_accuracy": 0.0039825439453125,
+    "chance_byte_accuracy": 0.00390625,
+    "chance_exact_key_rate": 8.636168555094445e-78,
+    "chance_full_key_nll_nats": 177.445678223346,
+    "exact_bytes": 522,
+    "exact_key_rate": 0.0,
+    "exact_keys": 0,
+    "full_key_nll_gain_vs_chance_nats": -0.0015223660307412956,
+    "mean_bit_bce": 0.6931531273022529,
+    "mean_exact_bytes_per_key": 0.12744140625,
+    "mean_full_key_nll_bits": 256.00219630992297,
+    "mean_full_key_nll_nats": 177.44720058937673,
+    "samples": 4096
+  },
+  "holdout_manifest_sha256": "3adaf83f3c4c8dac62c82b08b3759f09f179a52f3706dc07ef8544cfb31d177f",
+  "holdout_seed": 79505419141417,
+  "holdout_size": 4096,
+  "interpretation_guard": "Only the frozen shortlist was tested. Selection-set extremes alone are not evidence.",
+  "multiple_testing": "Bonferroni over 8 frozen coordinates",
+  "schema": "O1C0129-one-shot-holdout-v1",
+  "selection_checkpoint_sha256": "84e554b198ae389e84092c5278af25bccf80da1f46f8f0989403adac36d3ece6",
+  "selection_checkpoint_step": 14450,
+  "stable_transferable_coordinates": [],
+  "stable_transferable_count": 0
+}
