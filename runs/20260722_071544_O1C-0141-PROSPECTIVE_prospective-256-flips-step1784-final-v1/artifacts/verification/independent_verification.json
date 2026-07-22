@@ -1,0 +1,75 @@
+{
+  "attacker_contract": {
+    "internal_target_state_input_bits": 0,
+    "key_input_bits": 0,
+    "output_only": true,
+    "target_or_reveal_opened": false
+  },
+  "baseline": {
+    "accuracy": 0.4814453125,
+    "clopper_pearson_95": [
+      0.4504446541152014,
+      0.5125529097754007
+    ],
+    "exact_keys": 0,
+    "flip_bit_accuracy": 0.5222511291503906,
+    "flip_key_bce": 0.6930219531059265,
+    "one_sided_p_greater": 0.8885395727726856,
+    "pivot_rank_mean": 128.1728515625,
+    "successes": 493,
+    "trials": 1024
+  },
+  "baseline_checkpoint_sha256": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+  "claim_boundary": {
+    "interpretation": "teacher/internal improvement does not transfer to a prospective output-only inverse signal at this boundary",
+    "inverse_claim": false,
+    "recovered_keys": 0,
+    "recovery_claim": false
+  },
+  "classification": "CLEAN_PROSPECTIVE_NO_TRANSFERABLE_OUTPUT_ONLY_INVERSE_SIGNAL",
+  "evaluator_sha256": "1d02a0e31423ecf629243b062987b90530872db602c9c5cc69ec9dfe277ab81b",
+  "paired_sign": {
+    "baseline_only": 247,
+    "discordant": 503,
+    "mcnemar_one_sided_p_greater": 0.36067668740826075,
+    "target_only": 256
+  },
+  "population": {
+    "anchors": 4,
+    "flip_rows": 1024,
+    "flips_per_anchor": 256
+  },
+  "result_sha256": "9b3f2018d37d0089ccc7889507c81f4a7d5e6710723082d0d6f9a8daef73e413",
+  "schema": "o1c0141-prospective-independent-verification-v1",
+  "scientific_gate_all_true": true,
+  "target": {
+    "accuracy": 0.490234375,
+    "clopper_pearson_95": [
+      0.45919317390574,
+      0.5213318591508274
+    ],
+    "exact_keys": 0,
+    "flip_bit_accuracy": 0.5125694274902344,
+    "flip_key_bce": 0.7051131725311279,
+    "one_sided_p_greater": 0.7441585538435772,
+    "pivot_rank_mean": 130.5400390625,
+    "successes": 502,
+    "trials": 1024
+  },
+  "target_checkpoint_sha256": "c4f3215fdac51412f433dcb24e1b158387fe54c1f42551f91b3e798ce544038c",
+  "target_minus_baseline": {
+    "flip_bit_accuracy": -0.00968170166015625,
+    "flip_key_bce": 0.012091219425201416,
+    "pivot_rank_mean": 2.3671875
+  },
+  "verification_actions": {
+    "model_inference_rerun": false,
+    "process_signals": 0,
+    "solver_calls": 0,
+    "target_or_reveal_reads": 0
+  },
+  "verifier": {
+    "path": "scratch/o1c0141_prospective_finalization/verify_and_capsule.py",
+    "sha256": "a8200567a85529b10266a11a3eb2034d8127081799c2a2cae5f32b23702a1949"
+  }
+}

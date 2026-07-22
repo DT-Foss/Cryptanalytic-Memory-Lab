@@ -1,0 +1,46 @@
+{
+  "attempt_id": "O1C-0141-PROSPECTIVE",
+  "budgets": {
+    "maximum_model_inference_runs": 0,
+    "maximum_process_signals": 0,
+    "maximum_solver_calls": 0,
+    "maximum_target_or_reveal_reads": 0
+  },
+  "claim_level": "VALIDATION",
+  "command": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 scratch/o1c0141_prospective_finalization/verify_and_capsule.py --write-capsule",
+  "commit": "208f5bb0108ec6e50be27654eee0c7a362ce6428",
+  "controls": [
+    "seal the pre-encoded step-1784 and step-660 checkpoints byte-for-byte",
+    "require all scientific gates and the public-output-only inference contract",
+    "recompute sign, pivot, paired deltas, exact binomial evidence, and McNemar evidence",
+    "perform no model inference, solver call, target/reveal read, or process signal"
+  ],
+  "ended_at": "2026-07-22T07:15:44.891535+02:00",
+  "final_name": "20260722_071544_O1C-0141-PROSPECTIVE_prospective-256-flips-step1784-final-v1",
+  "hypothesis": "The fixed prospective 4x256 output-only panel tests whether the step-1784 teacher-trained state transfers beyond internal supervision.",
+  "metrics_sha256": "0e10c0aa960ab3796f8c1a7eff89e242ffb4e7034a165b4142c6520ac2f4c1c6",
+  "next_action": "Retain the clean prospective null as a routing breadcrumb; continue architectural iteration without claiming output-only inverse transfer or recovery.",
+  "prediction": "A transferable inverse signal requires above-chance sign evidence, better-than-uniform pivot rank, and improvement over the sealed step-660 baseline.",
+  "prepared_content_files": 16,
+  "prepared_content_set_sha256": "c517d9cb519d9ca911ac7b002e497d1d69079c4bae34e5ff0156fef5774a16ae",
+  "publication_phase": "prepared",
+  "run_markdown_sha256": "fca82e6d5c435d23f11860a2d832f77c52b6684eb6bdd4910dc3cddd775592fd",
+  "run_token": "e28953e5ef2967ad8f6c2cf04511f7f2",
+  "schema": "o1c-run-capsule-v1",
+  "slug": "prospective-256-flips-step1784-final-v1",
+  "source_hashes": {
+    "baseline_checkpoint": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+    "curriculum_reader": "60cf601be1e3a23531b24edece14d969a58a2dd8115a75b1a44786d4375e20bc",
+    "curriculum_source": "8c68ca6be7759d66fb342ab0c2a73d1bab8fde9e26e4acc9aeb8089104bfcb39",
+    "evaluator": "1d02a0e31423ecf629243b062987b90530872db602c9c5cc69ec9dfe277ab81b",
+    "fix_result": "39c6d2dacdd3727e80ce9131a4a731c07f0e8edfbc98b06ac094fbebf60989ae",
+    "result": "9b3f2018d37d0089ccc7889507c81f4a7d5e6710723082d0d6f9a8daef73e413",
+    "target_checkpoint": "c4f3215fdac51412f433dcb24e1b158387fe54c1f42551f91b3e798ce544038c",
+    "trainer": "13f9691b6b2879a19feee501febb33f5c455cc8110232a4775635fd977443097",
+    "verifier": "a8200567a85529b10266a11a3eb2034d8127081799c2a2cae5f32b23702a1949"
+  },
+  "stage_name": ".O1C-0141-PROSPECTIVE.e28953e5ef2967ad8f6c2cf04511f7f2.work",
+  "stage_parent": "runs",
+  "started_at": "2026-07-22T07:15:44.850356+02:00",
+  "status": "completed"
+}

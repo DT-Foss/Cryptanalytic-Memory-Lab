@@ -1,0 +1,1 @@
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 scratch/o1c0141_prospective_finalization/verify_and_capsule.py --write-capsule

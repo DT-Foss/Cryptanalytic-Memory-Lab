@@ -1,0 +1,41 @@
+{
+  "attempt_id": "O1C-0141-PROSPECTIVE",
+  "budgets": {
+    "maximum_model_inference_runs": 0,
+    "maximum_process_signals": 0,
+    "maximum_solver_calls": 0,
+    "maximum_target_or_reveal_reads": 0
+  },
+  "claim_level": "VALIDATION",
+  "commit": "208f5bb0108ec6e50be27654eee0c7a362ce6428",
+  "config": {
+    "anchors": 4,
+    "classification": "CLEAN_PROSPECTIVE_NO_TRANSFERABLE_OUTPUT_ONLY_INVERSE_SIGNAL",
+    "expected_manifest_entries": 17,
+    "flip_rows": 1024,
+    "flips_per_anchor": 256,
+    "schema": "o1c0141-prospective-finalization-v1"
+  },
+  "controls": [
+    "seal the pre-encoded step-1784 and step-660 checkpoints byte-for-byte",
+    "require all scientific gates and the public-output-only inference contract",
+    "recompute sign, pivot, paired deltas, exact binomial evidence, and McNemar evidence",
+    "perform no model inference, solver call, target/reveal read, or process signal"
+  ],
+  "hypothesis": "The fixed prospective 4x256 output-only panel tests whether the step-1784 teacher-trained state transfers beyond internal supervision.",
+  "next_action": "Retain the clean prospective null as a routing breadcrumb; continue architectural iteration without claiming output-only inverse transfer or recovery.",
+  "prediction": "A transferable inverse signal requires above-chance sign evidence, better-than-uniform pivot rank, and improvement over the sealed step-660 baseline.",
+  "publication_protocol": "manifested-prepared-state-v1",
+  "schema": "o1c-run-config-v1",
+  "source_hashes": {
+    "baseline_checkpoint": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+    "curriculum_reader": "60cf601be1e3a23531b24edece14d969a58a2dd8115a75b1a44786d4375e20bc",
+    "curriculum_source": "8c68ca6be7759d66fb342ab0c2a73d1bab8fde9e26e4acc9aeb8089104bfcb39",
+    "evaluator": "1d02a0e31423ecf629243b062987b90530872db602c9c5cc69ec9dfe277ab81b",
+    "fix_result": "39c6d2dacdd3727e80ce9131a4a731c07f0e8edfbc98b06ac094fbebf60989ae",
+    "result": "9b3f2018d37d0089ccc7889507c81f4a7d5e6710723082d0d6f9a8daef73e413",
+    "target_checkpoint": "c4f3215fdac51412f433dcb24e1b158387fe54c1f42551f91b3e798ce544038c",
+    "trainer": "13f9691b6b2879a19feee501febb33f5c455cc8110232a4775635fd977443097",
+    "verifier": "a8200567a85529b10266a11a3eb2034d8127081799c2a2cae5f32b23702a1949"
+  }
+}
