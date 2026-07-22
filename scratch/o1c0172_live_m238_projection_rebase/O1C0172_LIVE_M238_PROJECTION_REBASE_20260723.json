@@ -1,0 +1,685 @@
+{
+  "attempt_id": "O1C-0172",
+  "boundaries": {
+    "claim": "exact conditional set accounting only: current 85,504-key Attic plus unchanged O1C-0166 M238 subcube would be 282,112 keys if and only if O1C-0166 proves that clause exact",
+    "historical_reveal_read": false,
+    "key_recovery_claimed": false,
+    "live_mutable_outputs_read_or_modified": [],
+    "new_exact_clause_claimed": false,
+    "new_scientific_full_round_calls": 0,
+    "new_solver_calls": 0,
+    "page_consumed": false,
+    "processes_started_stopped_or_signaled": [],
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "target_or_reveal_consumed": false
+  },
+  "classification": "PROVEN_ZERO_SCIENCE_REPROJECTION",
+  "current_o1c0171_attic": {
+    "complete_keys": 85504,
+    "exact_clause_count": 24,
+    "exact_clause_inventory": [
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "ccad4924f4a5d0dbca20a925cf71121cad2fa46e85f0a82acbcfeb829a8fd3e4",
+        "complete_key_coverage": 1024,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          143,
+          256
+        ],
+        "mask_hex": "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "CENTER_M246",
+        "width": 246
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "a5cd502b3fd5b66b19fa45c0607fe215a69901a3d161617dd44f1afb9d1a9300",
+        "complete_key_coverage": 1024,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          34,
+          256
+        ],
+        "mask_hex": "00fffffffdffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P034_M246",
+        "width": 246
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "5458d1f126dc7e281739bd2072e0fb5281de780d387749ea20868165af204948",
+        "complete_key_coverage": 1024,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          110,
+          256
+        ],
+        "mask_hex": "00ffffffffffffffffffffffffdfffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P110_M246",
+        "width": 246
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "4f2ed1da1da79f158aeb3e417e7209de3bed87cca9f21eaff18a6eeb847bb60f",
+        "complete_key_coverage": 1024,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          159,
+          256
+        ],
+        "mask_hex": "00ffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P159_M246",
+        "width": 246
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "e47a82dd4a22c79b364654a1f4e0861e51f8b0b8c36571fa3c67585fc4dfa064",
+        "complete_key_coverage": 1024,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          244,
+          256
+        ],
+        "mask_hex": "00fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff77f",
+        "origin": "O1C-0170 baseline",
+        "source": "P244_M246",
+        "width": 246
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "701ae0acffdbb8ed1d5075056a2d3b70f7e6504edfc03c50ade61f45c00cfb59",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          34,
+          110,
+          256
+        ],
+        "mask_hex": "00fffffffdffffffffffffffffdfffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P034_P110_M245",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "ef1938d5a69cf92d80e7f0965b655dda8a16a6a74735abc3897fbb5d02fbf722",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          110,
+          244,
+          256
+        ],
+        "mask_hex": "00ffffffffffffffffffffffffdffffffffffffffffffffffffffffffffff77f",
+        "origin": "O1C-0170 baseline",
+        "source": "P110_P244_M245",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "419c83f7853e795f7f05526540dbcd541a99af35a26ca7d649876197f112239d",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          34,
+          244,
+          256
+        ],
+        "mask_hex": "00fffffffdfffffffffffffffffffffffffffffffffffffffffffffffffff77f",
+        "origin": "O1C-0170 baseline",
+        "source": "P034_P244_M245",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          34,
+          110,
+          244,
+          256
+        ],
+        "mask_hex": "00fffffffdffffffffffffffffdffffffffffffffffffffffffffffffffff77f",
+        "origin": "O1C-0170 baseline",
+        "source": "P034_P110_P244_M244",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee424bf1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "28bdf9a2d92154b66f14ff5b83667a655119318eeb47a01613b256f68d829c27",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P034_Q126",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "e67f242c04ea5870e34dee3f24dbbc873508d2d70e115ca92b16aa2cc562265e",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P110_Q126",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381893e553919b0a3600d746880ed92",
+        "clause_sha256": "641c85b274ebf4443456e178797a0b5d2710ac8308d6279cac1e72e616a93460",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P159_Q126",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880e592",
+        "clause_sha256": "71fc4a7be247bcbb0ea2c63a653a60dd3a219ce13471a180a5c2474c5a113663",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P244_Q126",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee424bf1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "2ae507aa7ffbe943b1dee5295c5d1f51dc6a0bb7e2d7eb27046da80057d26be9",
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "P034_P110_Q124",
+        "width": 245
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "5a7566818d50b77a20880eaf0074168c9c86cfa40b02b6f62aefaab78c85e71f",
+        "complete_key_coverage": 16384,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          34,
+          110,
+          244,
+          256
+        ],
+        "mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffffff77f",
+        "origin": "O1C-0170 baseline",
+        "source": "O1C0158_M242",
+        "width": 242
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "609fe7a522ee3e520fe5b89af004224c01d4cdc7cce61edeaf5209a3debe8558",
+        "complete_key_coverage": 65536,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          34,
+          110,
+          225,
+          244,
+          246,
+          256
+        ],
+        "mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f",
+        "origin": "O1C-0170 baseline",
+        "source": "O1C0161_M240",
+        "width": 240
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "ce2d4fe23b617277dd84f3653a74ae4240ab8ace8c1b06368d18d9b0b29c4ad6",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          143,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+        "origin": "O1C-0170 baseline",
+        "source": "O1C0126_BYTE_FORWARD",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381893e553919b0a3600d746880ed92",
+        "clause_sha256": "2469322d8b99aa5bd4eedce1dfca112f84697ab0fe30f7188b086dfb6a1fc2ea",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          255,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3f",
+        "origin": "O1C-0170 baseline",
+        "source": "O1C0131_P159",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "611fc25d8e0fde836c4f8d48322159c19f95608cc2654fa3e852fef5df6cdf9d",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          94,
+          122,
+          143,
+          256
+        ],
+        "mask_hex": "00ffffffffffffffffffffdffffffffdffbfffffffffffffffffffffffffff7f",
+        "origin": "O1C-0171 paid exact promotion",
+        "source": "O1C0127_CORE_HASH_Q249",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "24fb3ca8044ccfa72e8a9bc9a4f27506d6eec7a1993cc0541bceafa8d385f23a",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          33,
+          65,
+          143,
+          256
+        ],
+        "mask_hex": "00fffffffefffffffeffffffffffffffffbfffffffffffffffffffffffffff7f",
+        "origin": "O1C-0171 paid exact promotion",
+        "source": "O1C0127_WORD_BITPLANE_Q249",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "47e480b604e053a3c0e34f9175169545faf35b0bc1507c037e322224a67d9a80",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          143,
+          225,
+          246,
+          256
+        ],
+        "mask_hex": "00ffffffffffffffffffffffffffffffffbffffffffffffffffffffffeffdf7f",
+        "origin": "O1C-0171 paid exact promotion",
+        "source": "O1C0130_LIVING_ORDER_Q249",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee424bf1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "97ed2014c74b74ce9229a0c7df1e082f7b17d156648306ec49e18cd0b63915fb",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          255,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3f",
+        "origin": "O1C-0171 paid exact promotion",
+        "source": "O1C0131_P034_Q250",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+        "clause_sha256": "dbfd4f5d13a3437182b5db3058568feea1a09657a5730d1a04c07e03a1c4e2e9",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          255,
+          256
+        ],
+        "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3f",
+        "origin": "O1C-0171 paid exact promotion",
+        "source": "O1C0131_P110_Q250",
+        "width": 244
+      },
+      {
+        "candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880e592",
+        "clause_sha256": "8125dec367af10066373a8a02e2b1244c3f39117437f933d48754b60405af008",
+        "complete_key_coverage": 4096,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          256
+        ],
+        "mask_hex": "00f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "origin": "O1C-0171 paid exact promotion",
+        "source": "O1C0131_P244_Q251",
+        "width": 244
+      }
+    ],
+    "full_keys_sha256": "b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b",
+    "inventory_sha256": "02933765641c4832f208645e0652317ce4dcb23fa298277ac5ecb9162efeb39c",
+    "sealed_by": "O1C-0171"
+  },
+  "formula": {
+    "candidate_hex": "3f28ee424bf1c1b82f71187b482b06937381897e553919b0a3600d746880e592",
+    "cnf_sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "name": "full256-eight-block-a518b-k44"
+  },
+  "generator": {
+    "path": "scratch/o1c0172_live_m238_projection_rebase/generate_capsule.py",
+    "sha256": "2e96b794ef58da9365980662c848b40d5c983c16330b81c80264ff3ea1cee12c",
+    "standard_library_only": true
+  },
+  "launch_time_projection_artifact": {
+    "launch_time_attic_complete_keys": 68096,
+    "launch_time_attic_full_keys_sha256": "4c22815082e5e42d9d12893312d81d6f503bad7cf94f0da49d332adbace294a0",
+    "launch_time_projected_union_complete_keys": 264704,
+    "launch_time_projected_union_full_keys_sha256": "16a52cf11c0d5212657ba03aa6d5121ca501b63eaf96124c619818d9812839fd",
+    "source": "immutable O1C-0166 preflight",
+    "status": "preserved exactly as launch-time provenance; not rewritten, invalidated, or treated as the current Attic"
+  },
+  "post_terminal_conditional_exact_union_accounting": {
+    "current_attic": {
+      "complete_keys": 85504,
+      "exact_clause_count": 24,
+      "full_keys_sha256": "b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b"
+    },
+    "external_solver_used": false,
+    "fingerprint_contract": "sha256(canonical JSON of lexicographically sorted lowercase 64-hex complete-key set)",
+    "intersection": {
+      "complete_keys": 65536,
+      "full_keys_sha256": "4984a1440268823653ad2f51baca206dfaca542a2b917bb3c4930754ac2e3e23"
+    },
+    "method": "explicit enumeration of every complete 256-bit key in all 24 exact current clauses and in the full M238 target subcube, followed by literal Python set intersection, difference, and union",
+    "projected_union_if_proven": {
+      "complete_keys": 282112,
+      "full_keys_sha256": "25ecda69e1bf559935e53ec53a33f96847906630149a6f261b63421d8de6fda1"
+    },
+    "target_marginal_if_proven": {
+      "complete_keys": 196608,
+      "full_keys_sha256": "6fbd663dafbebc006976f1f01d59b1c444cf8c1528e8b890f16b70227e2c7152"
+    },
+    "unchanged_target_subcube": {
+      "clause_sha256": "a79dd7b20e4ef232df1baa9b9b94692850f7af0fb7a9721ea64705812d68592d",
+      "complete_keys": 262144,
+      "free_variables": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        25,
+        34,
+        110,
+        225,
+        235,
+        244,
+        246,
+        256
+      ],
+      "full_keys_sha256": "5ef275dc456bdf8fe8069c5af64dc28771a2504d283de067a64fa8733144e620",
+      "mask_hex": "00fcfffefdffffffffffffffffdffffffffffffffffffffffffffffffefbd77f",
+      "width": 238
+    }
+  },
+  "recorded_at": "2026-07-23T01:25:03+02:00",
+  "result": "O1C0166_UNCHANGED_M238_TARGET_REBASED_TO_O1C0171_ATTIC",
+  "schema": "o1-256-live-m238-projection-rebase-v1",
+  "scientific_gate": "CONDITIONAL_ON_O1C0166_EXACT_STATUS20",
+  "source_boundary": {
+    "live_o1c0166_mutable_outputs_read": [],
+    "o1c0166_immutable_preflight": {
+      "path": "scratch/o1c0166_resident_m238_extended/O1C0166_RESIDENT_M238_EXTENDED_20260722_PREFLIGHT.json",
+      "scientific_payload_sha256": "006abcc85d6e8d34781851fd71a5fb9125eb893e6ddbf92c0a9f245d322dbe69",
+      "sha256": "5e978393ece0017007f0275287530b605972b768cdb5a08a96c4cc29a8a32018"
+    },
+    "o1c0170_inventory_capsule_indirectly_pinned_by_o1c0171": {
+      "path": "scratch/o1c0170_natural_m244_union_promotion/O1C0170_NATURAL_M244_UNION_PROMOTION_20260723.json",
+      "sha256": "71bd4fa1e5110e684edde26945abf8c6aef34b21c6d48a90d4f474a42e58a211"
+    },
+    "o1c0171_capsule": {
+      "path": "scratch/o1c0171_live_m244_union_promotion/O1C0171_LIVE_M244_UNION_PROMOTION_20260723.json",
+      "sha256": "60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f",
+      "source_commit": "2628e53be92a6b5b368f424cb80388b39a6d3372",
+      "source_commit_short": "2628e53"
+    },
+    "o1c0171_generator": {
+      "path": "scratch/o1c0171_live_m244_union_promotion/generate_capsule.py",
+      "sha256": "621ea61f9b200d82aa439df23a4548dbe333906b169cc1f01c428313ee9b5c03"
+    },
+    "only_immutable_files_read": true
+  },
+  "supersession_contract": {
+    "conditional_gain_requires": "O1C-0166 terminal exact status20",
+    "does_not_supersede": [
+      "O1C-0166 launch-time 68,096/264,704 preflight artifact",
+      "O1C-0166 query, candidate, mask, seed, or scientific target",
+      "O1C-0166 live resident state, receipts, or terminal outcome"
+    ],
+    "supersedes": "only post-terminal exact-union accounting for the unchanged O1C-0166 target after O1C-0171 enlarged the proven Attic"
+  },
+  "unchanged_o1c0166_scientific_target": {
+    "attempted_drop_variables": [
+      25,
+      235
+    ],
+    "candidate_hex": "3f28ee424bf1c1b82f71187b482b06937381897e553919b0a3600d746880e592",
+    "parent_clause_sha256": "609fe7a522ee3e520fe5b89af004224c01d4cdc7cce61edeaf5209a3debe8558",
+    "parent_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f",
+    "scientific_target_changed_by_o1c0172": false,
+    "seed": 0,
+    "target_clause_exactness_claimed_by_o1c0172": false,
+    "target_clause_sha256": "a79dd7b20e4ef232df1baa9b9b94692850f7af0fb7a9721ea64705812d68592d",
+    "target_mask_hex": "00fcfffefdffffffffffffffffdffffffffffffffffffffffffffffffefbd77f",
+    "target_width": 238
+  }
+}
