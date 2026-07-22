@@ -31,7 +31,11 @@ cold discriminator** from O1C-0157. O1C-0159's later 12,800-key attic does not
 alter that live query, preflight or claim. If O1C-0158 reaches status20, first
 seal its result under the original discriminator; afterward, outside the live
 runner, re-enumerate the M242 marginal exactly against the new 12,800-key attic.
-This creates no claim conflict. Do not freeze a transient status0/retry ordinal.
+The current exact cube geometry already fixes that conditional endpoint at
+16,384 M242 keys, 10,240 keys of attic overlap, **+6,144 marginal keys** and a
+projected **18,944-key union**. The only two adjacent promoted-M245-to-M244
+merges each have zero marginal coverage, so do not spend a call on them. This
+creates no claim conflict. Do not freeze a transient status0/retry ordinal.
 O1C-0153 stays parked. Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive
