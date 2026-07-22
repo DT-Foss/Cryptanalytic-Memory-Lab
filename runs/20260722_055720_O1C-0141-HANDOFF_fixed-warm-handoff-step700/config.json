@@ -1,0 +1,41 @@
+{
+  "attempt_id": "O1C-0141-HANDOFF",
+  "budgets": {
+    "continual_run_remains_active": true,
+    "device": "mps",
+    "receipt_optimizer_steps_after_warm_start": 40,
+    "receipt_processed_examples": 640,
+    "wall_clock_timeout": null
+  },
+  "claim_level": "VALIDATION",
+  "commit": "6b0b8cbdb1b8a8cc75fd138fa966dcaab6063dad",
+  "config": {
+    "active_latest_checkpoint_sealed": false,
+    "active_whole_metrics_sealed": false,
+    "group_size": 374,
+    "receipt_processed_examples": 640,
+    "receipt_step": 700,
+    "schema_version": 137,
+    "warm_step": 660
+  },
+  "controls": [
+    "Restart from sealed O1C-0134 step 660 rather than any O1C-0137 post-training checkpoint.",
+    "CPU anchor labels are checked against authoritative row labels before transfer.",
+    "Only the immutable metric prefix through checkpoint step 700 and first_trained.pt are sealed; active metrics/latest remain unsealed.",
+    "No reveal, target key, irreversible page, or recovery claim is consumed."
+  ],
+  "hypothesis": "A bounded synchronous transfer of temporary anchor tensors preserves exact anchor identities on MPS while keeping the shared reverse-core training path intact.",
+  "next_action": "Let O1C-0141 continue without a wall timeout; evaluate later checkpoints under the repaired anchor contract without touching this immutable handoff capsule.",
+  "prediction": "The repaired path reproduces the authoritative 0/1 contrast-coordinate pattern, yields finite shared-core gradients, loads the clean O1C-0134 model and optimizer exactly, and reaches a durable step-700 checkpoint.",
+  "publication_protocol": "manifested-prepared-state-v1",
+  "schema": "o1c-run-config-v1",
+  "source_hashes": {
+    "clean_o1c0134_checkpoint": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+    "first_trained_step700_checkpoint": "089ccfbe2cbc4da1fdf2d9281893b12475011bd3603d1253759d83897ef914e2",
+    "fixed_trainer_at_6b0b8cb": "13f9691b6b2879a19feee501febb33f5c455cc8110232a4775635fd977443097",
+    "mps_fix_receipt": "39c6d2dacdd3727e80ce9131a4a731c07f0e8edfbc98b06ac094fbebf60989ae",
+    "mps_fix_verifier": "cb1e77beb21f8c918b3ac973e4d6857c481cea1d6772e3630efc0f343a5d96cf",
+    "stable_metrics_prefix_lines_1_4": "3d0e476d9d0c10b44598a3df969cca1d58047c519ccd9f0e6e7aa0d13ea8568d",
+    "warm_handoff_result": "0adb0b00aef45cebf5bb0e2bac2fcc9efd55301b15c980fad043fab77390b12b"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "attempt_id": "O1C-0141-HANDOFF",
+  "claim_level": "VALIDATION",
+  "elapsed_seconds": 116.202405,
+  "ended_at": "2026-07-22T05:59:16.347594+02:00",
+  "next_action": "Let O1C-0141 continue without a wall timeout; evaluate later checkpoints under the repaired anchor contract without touching this immutable handoff capsule.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T05:57:20.145189+02:00",
+  "status": "completed",
+  "values": {
+    "active_latest_checkpoint_sealed": false,
+    "active_whole_metrics_sealed": false,
+    "classification": "FIXED_ANCHOR_PATH_CLEAN_WARM_HANDOFF_ACTIVE",
+    "continual_trainer_active_at_receipt": true,
+    "first_checkpoint_sha256": "089ccfbe2cbc4da1fdf2d9281893b12475011bd3603d1253759d83897ef914e2",
+    "first_durable_step": 700,
+    "first_logged_examples_per_second": 5.349162567713594,
+    "optimizer_loaded": true,
+    "post_fix_anchor_final_exact": true,
+    "post_fix_anchor_public_exact": true,
+    "processed_examples": 640,
+    "recovery_claim": false,
+    "stable_prefix_sha256": "3d0e476d9d0c10b44598a3df969cca1d58047c519ccd9f0e6e7aa0d13ea8568d",
+    "warm_model_tensors_loaded_exactly": 57
+  }
+}

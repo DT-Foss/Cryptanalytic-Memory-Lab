@@ -1,0 +1,20 @@
+{
+  "attempt_id": "O1C-0137-INVALIDATED",
+  "claim_level": "RETROSPECTIVE",
+  "elapsed_seconds": 996.002985,
+  "ended_at": "2026-07-22T05:51:08.063516+02:00",
+  "next_action": "Never resume the invalidated checkpoint; use O1C-0141 restarted from the clean O1C-0134 checkpoint and retain O1C-0137 only as a negative engineering breadcrumb.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T05:34:32.060531+02:00",
+  "status": "failed",
+  "values": {
+    "classification": "INVALIDATED_MPS_ANCHOR_TRANSFER_NEGATIVE_BREADCRUMB",
+    "clean_process_exit": true,
+    "final_step": 1050,
+    "processed_examples": 6240,
+    "recovery_claim": false,
+    "terminal_checkpoint_sha256": "04e1557669ad808e04ae9ab96cb0d0d3f1ae7fb2eb3ff137941ab172dd218c3d",
+    "terminal_metrics_sha256": "c777cfed8e14d7cb6b31c8b2efe48222c92b3d03e1008bc5d513be67cbeddaec",
+    "valid_checkpoint_for_continuation": false
+  }
+}

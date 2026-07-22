@@ -1,0 +1,208 @@
+{
+  "schema": "o1-256-invalidated-mps-anchor-run-result-v1",
+  "attempt_id": "O1C-0137",
+  "recorded_at": "2026-07-22T06:00:24+02:00",
+  "classification": "INVALIDATED_MPS_ANCHOR_TRANSFER_NEGATIVE_BREADCRUMB",
+  "status": "INVALIDATED",
+  "validity_boundary": {
+    "warm_load_provenance_valid": true,
+    "baseline_model_and_optimizer_state_valid": true,
+    "anchor_dependent_baseline_contrast_metrics_valid": false,
+    "training_steps_valid_for_intended_contrast_experiment": false,
+    "invalid_training_step_range_inclusive": [
+      661,
+      1050
+    ],
+    "post_training_checkpoint_valid_as_continuation_source": false,
+    "post_training_checkpoint_retained_as_negative_breadcrumb": true,
+    "final_only_metrics_after_contaminated_updates_valid_as_recovery_evidence": false,
+    "reason": "Temporary concatenated CPU anchor tensors were transferred to MPS with non_blocking=True and could outlive their backing storage. The resulting cached anchor inputs and contrast labels were zeroed or corrupted before contrast objectives updated the shared model."
+  },
+  "direct_failure_evidence": {
+    "source": "research/O1C0141_MPS_ANCHOR_TRANSFER_FIX_RESULT_20260722.json",
+    "source_sha256": "39c6d2dacdd3727e80ce9131a4a731c07f0e8edfbc98b06ac094fbebf60989ae",
+    "pre_fix_observation": {
+      "unique_anchor_key_sum_expected": 125.0,
+      "unique_anchor_key_sum_observed_on_mps": 0.0,
+      "member_vs_anchor_changed_counts": [
+        126,
+        126,
+        125,
+        127,
+        127,
+        125,
+        125,
+        125,
+        125
+      ],
+      "expected_changed_count_pattern_for_anchor_plus_single_flips": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "repair_validation": {
+      "anchor_public_exact": true,
+      "anchor_final_exact": true,
+      "member_vs_anchor_changed_counts_exact": true,
+      "shared_core_nonzero_finite_gradients": 34,
+      "status": "PASS"
+    }
+  },
+  "run_receipt": {
+    "trainer_pid": 78984,
+    "device": "mps",
+    "baseline": {
+      "event": "baseline",
+      "timestamp": 1784691272.060531,
+      "timestamp_europe_berlin": "2026-07-22T05:34:32.060531+02:00",
+      "step": 660,
+      "next_sample_index": 0,
+      "processed_examples": 0,
+      "raw_bytes_with_lf": 4766,
+      "raw_sha256": "4bd42dec60fe35bb0da3e0b1d7fbfee5265e9687e5feea714f087544c4a0c09a"
+    },
+    "first_contaminated_train_event": {
+      "metrics_line": 2,
+      "event": "train",
+      "timestamp": 1784691326.580169,
+      "step": 680,
+      "next_sample_index": 320,
+      "processed_examples": 320,
+      "raw_bytes_with_lf": 4197,
+      "raw_sha256": "c9fab0e7e3256382cfc18cc29ca303550df3a851a92d1da829e879126b104cc7"
+    },
+    "final_checkpoint_event": {
+      "metrics_line": 28,
+      "event": "checkpoint",
+      "timestamp": 1784692265.7763898,
+      "timestamp_europe_berlin": "2026-07-22T05:51:05.776390+02:00",
+      "step": 1050,
+      "next_sample_index": 6240,
+      "processed_examples": 6240,
+      "raw_bytes_with_lf": 293,
+      "raw_sha256": "0d4341c125d89ad977c8620db009323f12a69930e96101abf93846a936393763"
+    },
+    "shutdown": {
+      "metrics_line": 29,
+      "event": "shutdown",
+      "timestamp": 1784692268.063516,
+      "timestamp_europe_berlin": "2026-07-22T05:51:08.063516+02:00",
+      "step": 1050,
+      "next_sample_index": 6240,
+      "processed_examples": 6240,
+      "raw_bytes_with_lf": 1813,
+      "raw_sha256": "6fe261d639088cebbd05605e0c1c87fd39f2ab826196e3c244c0f8b40eacd43d"
+    },
+    "termination": {
+      "requested_signal": "SIGTERM",
+      "supervisor_exit_code": 0,
+      "clean_checkpointed_shutdown": true
+    },
+    "logged_wall_seconds": 996.0029850006104,
+    "mean_processed_examples_per_second": 6.265041464706229
+  },
+  "warm_origin": {
+    "checkpoint": "scratch/o1c0134_reverse_teacher/run/checkpoints/latest.pt",
+    "checkpoint_sha256": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+    "schema": 134,
+    "step": 660,
+    "next_o1c0125_sample_index": 10560,
+    "model_tensors_loaded_exactly": 57,
+    "optimizer_loaded": true,
+    "source_sha256": "9e2e85f004ef9da21b4f22053868397a51698124fb98f5ca7ef5de82d924d79e"
+  },
+  "invalidated_negative_breadcrumb": {
+    "population": {
+      "dev_keys": 41,
+      "dev_manifest_sha256": "d8c9cf4f70208c1a0e3dc42479ccd244773a8f0eddd20406d4d1dc0faed6f2fa"
+    },
+    "shutdown_values_not_valid_for_scientific_claim": {
+      "dev_teacher_reverse_bce": 0.5506800892876416,
+      "dev_final_reverse_bce": 0.7036809150765582,
+      "dev_final_key_bce_256": 0.6994305122189406,
+      "dev_final_key_bit_accuracy": 0.5187690548780488,
+      "dev_final_byte_accuracy": 0.019054878048780487,
+      "dev_final_exact_keys": 0,
+      "dev_final_exact_rate": 0.0,
+      "dev_contrast_one_bit_pivot_mean_rank": 119.75,
+      "dev_contrast_one_bit_pivot_sign_accuracy": 0.25,
+      "dev_contrast_single_flip_sign_accuracy": 0.5144278606965174,
+      "dev_contrast_gray_sign_accuracy": 0.5374625374625375,
+      "dev_contrast_local_sign_accuracy": 0.5412935323383085,
+      "dev_contrast_low_k_sign_accuracy": 0.5567164179104478,
+      "dev_contrast_uniform_sign_accuracy": 0.5469348659003831
+    },
+    "use": "Retain timings, lifecycle behavior, corruption signature and failure mechanism only. Do not use these model metrics for architecture selection, recovery scoring or warm continuation."
+  },
+  "artifacts": {
+    "pre_fix_source": {
+      "git_commit": "a96878cf918c976cc3984d42b4d54384d3fc6da8",
+      "path_at_commit": "scratch/o1c0137_contrast_reverse_teacher/train_contrast_reverse_teacher.py",
+      "sha256": "e8b1e582c2dbf55d34ee8216b561968b22bc025cfbd415987d00f7cd721a3288"
+    },
+    "fix_commit": "6b0b8cbdb1b8a8cc75fd138fa966dcaab6063dad",
+    "fixed_source_sha256": "13f9691b6b2879a19feee501febb33f5c455cc8110232a4775635fd977443097",
+    "metrics": {
+      "path": "scratch/o1c0137_contrast_reverse_teacher/run/metrics.jsonl",
+      "bytes": 89283,
+      "lines": 29,
+      "sha256": "c777cfed8e14d7cb6b31c8b2efe48222c92b3d03e1008bc5d513be67cbeddaec"
+    },
+    "final_checkpoint": {
+      "latest_path": "scratch/o1c0137_contrast_reverse_teacher/run/checkpoints/latest.pt",
+      "numbered_path": "scratch/o1c0137_contrast_reverse_teacher/run/checkpoints/step_000001050.pt",
+      "bytes": 2055463,
+      "sha256": "04e1557669ad808e04ae9ab96cb0d0d3f1ae7fb2eb3ff137941ab172dd218c3d",
+      "schema_version": 137,
+      "step": 1050,
+      "next_sample_index": 6240,
+      "processed_examples": 6240,
+      "model_tensors": 57,
+      "optimizer_state_entries": 57,
+      "latest_and_numbered_byte_identical": true
+    },
+    "first_trained_checkpoint": {
+      "path": "scratch/o1c0137_contrast_reverse_teacher/run/checkpoints/first_trained.pt",
+      "bytes": 2055463,
+      "sha256": "b3ec2380a699e3575d98b8a076b6269de1e2313591600c6a694b9e601896260e",
+      "status": "invalidated"
+    },
+    "fix_result": {
+      "path": "research/O1C0141_MPS_ANCHOR_TRANSFER_FIX_RESULT_20260722.json",
+      "bytes": 1990,
+      "sha256": "39c6d2dacdd3727e80ce9131a4a731c07f0e8edfbc98b06ac094fbebf60989ae"
+    },
+    "fix_verifier": {
+      "path": "scratch/o1c0141_mps_anchor_transfer_fix/verify_mps_anchor_fix.py",
+      "bytes": 9615,
+      "sha256": "cb1e77beb21f8c918b3ac973e4d6857c481cea1d6772e3630efc0f343a5d96cf"
+    }
+  },
+  "supersession": {
+    "prior_launch_receipt": "research/O1C0137_CONTRAST_REVERSE_TEACHER_WARM_HANDOFF_CHECKPOINT_20260722.json",
+    "prior_launch_receipt_sha256": "504db60afc45f8bd33a7b4670584524ab1828e7f3d98cb083a8be0b16124908a",
+    "preserved_from_prior_receipt": "Checkpoint provenance, warm-load exactness and process lifecycle facts remain valid.",
+    "superseded_from_prior_receipt": "Any implication that post-warm O1C-0137 contrast training or its resulting checkpoint was scientifically valid."
+  },
+  "claim_boundary": {
+    "recovery_claim": false,
+    "inverse_claim": false,
+    "distinguishing_claim": false,
+    "recovered_keys": 0,
+    "recovered_bits": 0,
+    "negative_result_claim": "A reproducible MPS transfer-lifetime failure invalidated the intended contrast experiment and directly motivated the synchronous bounded-anchor repair."
+  },
+  "mutation_boundary": {
+    "existing_run_files_modified": [],
+    "processes_stopped_or_signaled_while_recording": [],
+    "global_status_files_modified": [],
+    "commit_created": false
+  }
+}

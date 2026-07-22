@@ -1,0 +1,1 @@
+Retrospective capsule: trainer exited cleanly after SIGTERM at step 1050 / sample 6240. Scientific contrast outputs are invalidated by reproduced MPS anchor transfer corruption.

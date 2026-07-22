@@ -1,0 +1,212 @@
+{
+  "schema": "o1-256-contrast-reverse-teacher-warm-handoff-checkpoint-v1",
+  "attempt_id": "O1C-0137",
+  "recorded_at": "2026-07-22T05:43:14+02:00",
+  "classification": "CHECKPOINT_PRESERVING_O1C0134_WARM_HANDOFF_ACTIVE",
+  "parent_o1c0134": {
+    "final_result": {
+      "path": "research/O1C0134_REVERSE_TEACHER_FINAL_RESULT_20260722.json",
+      "sha256": "6d9bc42ec27a5c67b7831cf60c3d0d3c89a3b87acc6f7d0b805f5e6aebed0b43"
+    },
+    "source": {
+      "path": "scratch/o1c0134_reverse_teacher/train_reverse_teacher.py",
+      "sha256": "9e2e85f004ef9da21b4f22053868397a51698124fb98f5ca7ef5de82d924d79e"
+    },
+    "checkpoint": {
+      "path_at_handoff": "scratch/o1c0134_reverse_teacher/run/checkpoints/latest.pt",
+      "numbered_path": "scratch/o1c0134_reverse_teacher/run/checkpoints/step_000000660.pt",
+      "bytes": 2046323,
+      "sha256": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+      "schema_version": 134,
+      "step": 660,
+      "next_sample_index": 10560,
+      "model_tensors": 57,
+      "optimizer_state_entries": 57,
+      "dev_manifest_sha256": "c6385d27b1e9932764300cada915bedac43df30f44c41ddd6789740c380329b3"
+    },
+    "termination": {
+      "signal": "SIGTERM",
+      "exit_code": 0,
+      "shutdown_timestamp": 1784691236.178603,
+      "shutdown_timestamp_europe_berlin": "2026-07-22T05:33:56.178603+02:00",
+      "shutdown_event_raw_sha256": "f74ecb426cc58a61618b067da930c558d7d9a5a969d803f861e3561e30b28171"
+    }
+  },
+  "warm_compatibility": {
+    "load_mode": "strict state-dict compatibility",
+    "warm_origin_checkpoint_sha256": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+    "warm_origin_schema": 134,
+    "warm_origin_step": 660,
+    "warm_origin_next_o1c0125_sample_index": 10560,
+    "model_tensors_loaded_exactly": 57,
+    "optimizer_loaded": true,
+    "successor_state_dict_tensor_count": 57,
+    "successor_optimizer_state_entries_at_first_checkpoint": 57,
+    "parent_source_sha256_matched": true,
+    "embedded_in_baseline_event": true,
+    "embedded_in_first_durable_successor_checkpoint": true
+  },
+  "launch_timeline": {
+    "parent_shutdown": {
+      "timestamp": 1784691236.178603,
+      "timestamp_europe_berlin": "2026-07-22T05:33:56.178603+02:00",
+      "step": 660,
+      "next_sample_index": 10560
+    },
+    "successor_baseline": {
+      "metrics_line": 1,
+      "event": "baseline",
+      "timestamp": 1784691272.060531,
+      "timestamp_europe_berlin": "2026-07-22T05:34:32.060531+02:00",
+      "seconds_after_parent_shutdown": 35.88192796707153,
+      "pid": 78984,
+      "device": "mps",
+      "step": 660,
+      "next_sample_index": 0,
+      "processed_examples": 0,
+      "raw_bytes_with_lf": 4766,
+      "raw_sha256": "4bd42dec60fe35bb0da3e0b1d7fbfee5265e9687e5feea714f087544c4a0c09a"
+    },
+    "first_logged_train": {
+      "metrics_line": 2,
+      "event": "train",
+      "timestamp": 1784691326.580169,
+      "timestamp_europe_berlin": "2026-07-22T05:35:26.580169+02:00",
+      "pid": 78984,
+      "device": "mps",
+      "step": 680,
+      "next_sample_index": 320,
+      "processed_examples": 320,
+      "processed_groups": 0.8128342245989305,
+      "elapsed_seconds": 54.51595237501897,
+      "observed_examples_per_second": 5.869841506183329,
+      "teacher_forcing_ratio": 1.0,
+      "raw_bytes_with_lf": 4197,
+      "raw_sha256": "c9fab0e7e3256382cfc18cc29ca303550df3a851a92d1da829e879126b104cc7"
+    },
+    "first_durable_successor_checkpoint": {
+      "metrics_checkpoint_line": 4,
+      "checkpoint_event_timestamp": 1784691376.519552,
+      "checkpoint_event_timestamp_europe_berlin": "2026-07-22T05:36:16.519552+02:00",
+      "checkpoint_event_raw_bytes_with_lf": 289,
+      "checkpoint_event_raw_sha256": "5e2c3585dfdad120fbfc910f1ed24563bf4b031d972d93e9525b43de3e04c619",
+      "path": "scratch/o1c0137_contrast_reverse_teacher/run/checkpoints/first_trained.pt",
+      "bytes": 2055463,
+      "sha256": "b3ec2380a699e3575d98b8a076b6269de1e2313591600c6a694b9e601896260e",
+      "schema_version": 137,
+      "step": 700,
+      "next_sample_index": 640,
+      "processed_examples": 640,
+      "group_size": 374,
+      "model_tensors": 57,
+      "optimizer_state_entries": 57,
+      "dev_manifest_sha256": "d8c9cf4f70208c1a0e3dc42479ccd244773a8f0eddd20406d4d1dc0faed6f2fa"
+    }
+  },
+  "first_durable_metrics_prefix": {
+    "path": "scratch/o1c0137_contrast_reverse_teacher/run/metrics.jsonl",
+    "line_range_inclusive": [
+      1,
+      4
+    ],
+    "bytes_with_lf": 13548,
+    "prefix_sha256": "a27257d383537f7d110b854e184b590d152b71a82c45b09fd3a4e3565b3dac0a",
+    "ends_with": "checkpoint step 700 / processed_examples 640",
+    "whole_live_file_sha256_recorded": false,
+    "reason": "The JSONL file is append-only and active; only its already-written first durable checkpoint prefix is bound."
+  },
+  "launch_baseline_diagnostics": {
+    "population": {
+      "dev_keys": 41,
+      "dev_manifest_sha256": "d8c9cf4f70208c1a0e3dc42479ccd244773a8f0eddd20406d4d1dc0faed6f2fa"
+    },
+    "dev_teacher_reverse_bce": 0.6298362510960277,
+    "dev_final_reverse_bce": 0.6933967369358714,
+    "dev_final_key_bce_256": 0.6946220514250965,
+    "dev_final_key_bit_accuracy": 0.4721798780487805,
+    "dev_final_exact_keys": 0,
+    "dev_final_exact_rate": 0.0
+  },
+  "first_logged_train_diagnostics": {
+    "train_loss": 3.1092453002929688,
+    "train_teacher_reverse_bce": 0.6053627133369446,
+    "train_final_key_bce_256": 0.6440556049346924,
+    "dev_teacher_reverse_bce": 0.6087059291397653,
+    "dev_final_reverse_bce": 0.719986040417741,
+    "dev_final_key_bce_256": 0.7354303918233732,
+    "dev_final_key_bit_accuracy": 0.4922827743902439,
+    "dev_final_exact_keys": 0,
+    "dev_final_exact_rate": 0.0
+  },
+  "successor_provenance": {
+    "source": {
+      "path": "scratch/o1c0137_contrast_reverse_teacher/train_contrast_reverse_teacher.py",
+      "bytes": 91458,
+      "sha256": "e8b1e582c2dbf55d34ee8216b561968b22bc025cfbd415987d00f7cd721a3288"
+    },
+    "preflight": {
+      "path": "scratch/o1c0137_contrast_reverse_teacher/PREFLIGHT.json",
+      "bytes": 7902,
+      "sha256": "f168d049deabbd76bcbab631f6fc3cb1e00dd3d291b41f41e93bfc6fa2b454c4",
+      "scientific_payload_sha256": "c99be0a92386d973bbe558e72c0a8f99096e02f8a778e9d5c0fe731c97e91965",
+      "status": "PRELAUNCH_PASS"
+    },
+    "o1c0135_curriculum": {
+      "generator_sha256": "8c68ca6be7759d66fb342ab0c2a73d1bab8fde9e26e4acc9aeb8089104bfcb39",
+      "reader_sha256": "60cf601be1e3a23531b24edece14d969a58a2dd8115a75b1a44786d4375e20bc",
+      "preflight_path": "scratch/o1c0135_contrast_curriculum/PREFLIGHT.json",
+      "preflight_sha256": "d0acd8258f530dda30017742a9f4977b4d62d7ee75559ebf1b76281565ebefd0",
+      "active_native_binary_path": "scratch/o1c0137_contrast_reverse_teacher/run/native/chacha20-contrast-8c68ca6be7759d66",
+      "active_native_binary_sha256": "dc0f4203d8a1c88fca4a0155b7919034ecd837a2f304ae7b910ec977a39d3a10"
+    }
+  },
+  "live_process_observation": {
+    "observed_at": "2026-07-22T05:43:14+02:00",
+    "trainer": {
+      "pid": 78984,
+      "ppid": 8271,
+      "alive": true,
+      "state": "Rs+",
+      "command": "/Library/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python -u scratch/o1c0137_contrast_reverse_teacher/train_contrast_reverse_teacher.py --output-dir scratch/o1c0137_contrast_reverse_teacher/run --warm-start scratch/o1c0134_reverse_teacher/run/checkpoints/latest.pt"
+    },
+    "native_curriculum_producer": {
+      "pid": 79679,
+      "ppid": 78984,
+      "alive": true,
+      "state": "Ss",
+      "command": "scratch/o1c0137_contrast_reverse_teacher/run/native/chacha20-contrast-8c68ca6be7759d66 --count 0 --first-index 0 --seed 0x4f31432d30313337 --uniform-fraction 0.10 --threads 8 --ring-slots 16 --batch-records 64 --encoding delta --quiet"
+    },
+    "wall_clock_timeout": null,
+    "max_steps_argument_present": false,
+    "effective_default_max_steps": 0,
+    "continuous_run_contract": "max_steps=0 leaves the trainer loop unbounded until SIGINT or SIGTERM requests a checkpointed shutdown"
+  },
+  "attacker_contract": {
+    "visible_bits": 768,
+    "internal_visible_bits": 0,
+    "key_visible": false,
+    "internal_x1_to_x80_visible": false,
+    "inputs": [
+      "fixed_constants",
+      "counter_nonce",
+      "feedforward_final"
+    ]
+  },
+  "claim_boundary": {
+    "result_type": "verified live warm-handoff and launch receipt",
+    "inverse_claimed": false,
+    "key_recovery_claimed": false,
+    "recovered_keys_claimed": 0,
+    "recovered_bits_claimed": 0,
+    "interpretation": "This receipt proves exact checkpoint and optimizer continuation plus successful live training progress through the first durable successor checkpoint. Startup and first-train diagnostics are recorded without treating them as inversion or key-recovery evidence."
+  },
+  "mutation_boundary": {
+    "existing_files_modified": [],
+    "active_run_files_modified": [],
+    "active_latest_checkpoint_sha256_recorded": false,
+    "active_whole_metrics_sha256_recorded": false,
+    "active_processes_stopped_or_signaled": [],
+    "global_status_or_hypothesis_files_modified": [],
+    "commit_created": false
+  }
+}

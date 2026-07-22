@@ -1,0 +1,43 @@
+{
+  "attempt_id": "O1C-0137-INVALIDATED",
+  "budgets": {
+    "device": "mps",
+    "optimizer_steps_after_warm_start": 390,
+    "processed_examples": 6240,
+    "wall_clock_timeout": null
+  },
+  "claim_level": "RETROSPECTIVE",
+  "command": "/Library/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python -u scratch/o1c0137_contrast_reverse_teacher/train_contrast_reverse_teacher.py --output-dir scratch/o1c0137_contrast_reverse_teacher/run --warm-start scratch/o1c0134_reverse_teacher/run/checkpoints/latest.pt",
+  "commit": "a96878cf918c976cc3984d42b4d54384d3fc6da8",
+  "controls": [
+    "Warm origin is the sealed O1C-0134 step-660 checkpoint.",
+    "Keys and internal trajectories remain training labels and are absent from final-only inference.",
+    "The terminal log and checkpoints are retained but invalidated after the transfer-lifetime failure was reproduced.",
+    "No reveal, target key, irreversible page, or recovery claim is consumed."
+  ],
+  "ended_at": "2026-07-22T05:51:08.063516+02:00",
+  "final_name": "20260722_053432_O1C-0137-INVALIDATED_mps-anchor-transfer-invalidated",
+  "hypothesis": "Grouped member-anchor contrasts can train the shared reverse core from the clean O1C-0134 state when anchor labels and public inputs reach MPS exactly.",
+  "metrics_sha256": "fa1510d9561f22bfa220178365135831c448eeca96ea7341939a87eac43a9011",
+  "next_action": "Never resume the invalidated checkpoint; use O1C-0141 restarted from the clean O1C-0134 checkpoint and retain O1C-0137 only as a negative engineering breadcrumb.",
+  "prediction": "Anchor plus single-flip rows preserve a 0/1 changed-coordinate pattern on MPS and all contrast updates are computed from authoritative anchors.",
+  "prepared_content_files": 16,
+  "prepared_content_set_sha256": "191100a7eb1f6784470c186ae1fca2d1598aa10fe5981231e6a6184b6800decd",
+  "publication_phase": "prepared",
+  "run_markdown_sha256": "cec745878bc3b42a873423e37c59cbdcfc5807634eb89947d697a5f5b28b95df",
+  "run_token": "337436c4b86de0b5d382bc778c06e386",
+  "schema": "o1c-run-capsule-v1",
+  "slug": "mps-anchor-transfer-invalidated",
+  "source_hashes": {
+    "clean_o1c0134_checkpoint": "8d150f32996b7149336992c0ca137970739b8500c4a26985e63f5fdbda212cba",
+    "frozen_terminal_metrics": "c777cfed8e14d7cb6b31c8b2efe48222c92b3d03e1008bc5d513be67cbeddaec",
+    "invalidated_step1050_checkpoint": "04e1557669ad808e04ae9ab96cb0d0d3f1ae7fb2eb3ff137941ab172dd218c3d",
+    "invalidation_result": "3e182673497e095cb6f02c5d3208c300be54b61c7f969ec4ba3f82d3fcdd6e73",
+    "mps_fix_receipt": "39c6d2dacdd3727e80ce9131a4a731c07f0e8edfbc98b06ac094fbebf60989ae",
+    "pre_fix_trainer_at_a96878c": "e8b1e582c2dbf55d34ee8216b561968b22bc025cfbd415987d00f7cd721a3288"
+  },
+  "stage_name": ".O1C-0137-INVALIDATED.337436c4b86de0b5d382bc778c06e386.work",
+  "stage_parent": "runs",
+  "started_at": "2026-07-22T05:34:32.060531+02:00",
+  "status": "failed"
+}

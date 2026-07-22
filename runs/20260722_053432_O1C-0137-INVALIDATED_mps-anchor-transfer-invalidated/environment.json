@@ -1,0 +1,17 @@
+{
+  "attempt_id": "O1C-0137-INVALIDATED",
+  "captured": {
+    "cwd": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab",
+    "executable": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+    "python": "3.13.1",
+    "timezone": "Europe/Berlin"
+  },
+  "provided": {
+    "capsule_kind": "retrospective-invalidated-run",
+    "device": "mps",
+    "native_pid": 79679,
+    "trainer_pid": 78984
+  },
+  "schema": "o1c-run-environment-v1"
+}

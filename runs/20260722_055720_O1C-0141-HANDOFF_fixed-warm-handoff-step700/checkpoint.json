@@ -1,0 +1,13 @@
+{
+  "attempt_id": "O1C-0141-HANDOFF",
+  "payload": {
+    "checkpoint_sha256": "089ccfbe2cbc4da1fdf2d9281893b12475011bd3603d1253759d83897ef914e2",
+    "continual_trainer_remains_active": true,
+    "next_sample_index": 640,
+    "processed_examples": 640,
+    "step": 700
+  },
+  "schema": "o1c-run-checkpoint-v1",
+  "sequence": 1,
+  "updated_at": "2026-07-22T05:59:16.347594+02:00"
+}
