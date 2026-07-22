@@ -1049,27 +1049,31 @@ def anchors_for_batch(
     cache: GroupAnchorCache,
     source: ContrastTrajectorySource | None,
     device: torch.device,
-) -> tuple[FinalOnlyView, Tensor, Tensor]:
+) -> tuple[FinalOnlyView, Tensor]:
     unique_groups = list(dict.fromkeys(int(group) for group in batch.group_ids))
     records = [cache.get(group, source) for group in unique_groups]
     group_to_position = {
         group: position for position, group in enumerate(unique_groups)
     }
-    row_positions = torch.tensor(
+    row_positions_cpu = torch.tensor(
         [group_to_position[int(group)] for group in batch.group_ids],
         dtype=torch.long,
-        device=device,
     )
+    public_cpu = torch.cat([record.public for record in records])
+    final_cpu = torch.cat([record.final for record in records])
+    keys_cpu = torch.cat([record.key for record in records])
+    cached_row_keys = torch.index_select(keys_cpu, 0, row_positions_cpu)
+    if not torch.equal(cached_row_keys, batch.anchor_key):
+        raise RuntimeError("cached anchor keys differ from authoritative row labels")
+
+    # These concatenations are temporary CPU tensors. A non-blocking MPS copy can
+    # outlive their storage and silently yield zero/corrupt anchors, so this tiny
+    # bounded transfer is deliberately synchronous.
     view = FinalOnlyView(
-        public_counter_nonce=torch.cat([record.public for record in records]).to(
-            device, non_blocking=True
-        ),
-        feedforward_final=torch.cat([record.final for record in records]).to(
-            device, non_blocking=True
-        ),
+        public_counter_nonce=public_cpu.to(device),
+        feedforward_final=final_cpu.to(device),
     )
-    keys = torch.cat([record.key for record in records]).to(device, non_blocking=True)
-    return view, keys, row_positions
+    return view, row_positions_cpu.to(device)
 
 
 def contrast_objectives(
@@ -1295,18 +1299,18 @@ def train_step(
         public_counter_nonce=batch.public.to(device, non_blocking=True),
         feedforward_final=batch.final.to(device, non_blocking=True),
     )
-    anchor_view, unique_anchor_keys, row_positions = anchors_for_batch(
-        batch, cache, source, device
-    )
+    anchor_view, row_positions = anchors_for_batch(batch, cache, source, device)
     ratio = teacher_forcing_ratio(processed_examples, group_size)
     teacher = model.teacher_rollout(view, trajectory, ratio)
     final = model.final_only_rollout(view)
     anchor_final = model.final_only_rollout(anchor_view)
     member_logits = final.state_logits[-1, :, 0, 4:12].reshape(-1, 256)
-    anchor_logits = anchor_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256)[
-        row_positions
-    ]
-    anchor_keys = unique_anchor_keys[row_positions]
+    anchor_logits = torch.index_select(
+        anchor_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256),
+        0,
+        row_positions,
+    )
+    anchor_keys = batch.anchor_key.to(device, non_blocking=True)
     families = torch.from_numpy(batch.families.astype(np.int64)).to(device)
     primary = torch.from_numpy(batch.primary_coordinates.astype(np.int64)).to(device)
     base_total, losses = base_objectives(teacher, final, trajectory, key, config)
@@ -1364,9 +1368,7 @@ def evaluate(
         trajectory = batch.trajectory.to(device)
         key = batch.key.to(device)
         view = FinalOnlyView(batch.public.to(device), batch.final.to(device))
-        anchor_view, anchor_keys_unique, row_positions = anchors_for_batch(
-            batch, cache, None, device
-        )
+        anchor_view, row_positions = anchors_for_batch(batch, cache, None, device)
         teacher = model.teacher_rollout(view, trajectory, teacher_ratio=1.0)
         final = model.final_only_rollout(view)
         anchor_final = model.final_only_rollout(anchor_view)
@@ -1386,10 +1388,12 @@ def evaluate(
             * batch_rows
         )
         member_logits = final.state_logits[-1, :, 0, 4:12].reshape(-1, 256)
-        anchor_logits = anchor_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256)[
-            row_positions
-        ]
-        anchor_keys = anchor_keys_unique[row_positions]
+        anchor_logits = torch.index_select(
+            anchor_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256),
+            0,
+            row_positions,
+        )
+        anchor_keys = batch.anchor_key.to(device)
         element = F.binary_cross_entropy_with_logits(
             member_logits, key.reshape(-1, 256), reduction="none"
         )
@@ -1837,21 +1841,23 @@ def cpu_self_test(
 
     cache = GroupAnchorCache(2)
     cache.observe(batch)
-    anchor_view, anchor_keys_unique, row_positions = anchors_for_batch(
+    anchor_view, row_positions = anchors_for_batch(
         batch, cache, None, torch.device("cpu")
     )
     member_final = model.final_only_rollout(view)
     anchor_final = model.final_only_rollout(anchor_view)
     member_logits = member_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256)
-    anchor_logits = anchor_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256)[
-        row_positions
-    ]
+    anchor_logits = torch.index_select(
+        anchor_final.state_logits[-1, :, 0, 4:12].reshape(-1, 256),
+        0,
+        row_positions,
+    )
     families = torch.from_numpy(batch.families.astype(np.int64))
     orientation, consistency, component = contrast_objectives(
         member_logits,
         anchor_logits,
         batch.key,
-        anchor_keys_unique[row_positions],
+        batch.anchor_key,
         families,
     )
     shared = [
@@ -1866,7 +1872,7 @@ def cpu_self_test(
         member_logits,
         anchor_logits,
         batch.key,
-        anchor_keys_unique[row_positions],
+        batch.anchor_key,
         families,
         torch.from_numpy(batch.primary_coordinates.astype(np.int64)),
     )
@@ -1885,27 +1891,27 @@ def cpu_self_test(
     representative_cache = GroupAnchorCache(2)
     representative_cache.observe(representatives)
     representative_view = FinalOnlyView(representatives.public, representatives.final)
-    representative_anchor_view, representative_anchor_keys, representative_rows = (
-        anchors_for_batch(
-            representatives,
-            representative_cache,
-            None,
-            torch.device("cpu"),
-        )
+    representative_anchor_view, representative_rows = anchors_for_batch(
+        representatives,
+        representative_cache,
+        None,
+        torch.device("cpu"),
     )
     representative_final = model.final_only_rollout(representative_view)
     representative_anchor = model.final_only_rollout(representative_anchor_view)
     representative_logits = representative_final.state_logits[-1, :, 0, 4:12].reshape(
         -1, 256
     )
-    representative_anchor_logits = representative_anchor.state_logits[
-        -1, :, 0, 4:12
-    ].reshape(-1, 256)[representative_rows]
+    representative_anchor_logits = torch.index_select(
+        representative_anchor.state_logits[-1, :, 0, 4:12].reshape(-1, 256),
+        0,
+        representative_rows,
+    )
     representative_diagnostics = contrast_diagnostics(
         representative_logits,
         representative_anchor_logits,
         representatives.key,
-        representative_anchor_keys[representative_rows],
+        representatives.anchor_key,
         torch.from_numpy(representatives.families.astype(np.int64)),
         torch.from_numpy(representatives.primary_coordinates.astype(np.int64)),
     )
