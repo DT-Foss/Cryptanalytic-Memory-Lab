@@ -1,0 +1,1 @@
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 scratch/o1c0146_exact_gain/verify_and_capsule.py --write-capsule

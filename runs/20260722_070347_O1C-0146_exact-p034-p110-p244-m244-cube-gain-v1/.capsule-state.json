@@ -1,0 +1,44 @@
+{
+  "attempt_id": "O1C-0146",
+  "budgets": {
+    "maximum_additional_solver_calls": 0,
+    "maximum_enumerated_assignments": 16384,
+    "maximum_process_signals": 0,
+    "maximum_target_or_reveal_reads": 0
+  },
+  "claim_level": "VALIDATION",
+  "command": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 scratch/o1c0146_exact_gain/verify_and_capsule.py --write-capsule",
+  "commit": "9bc05092e996dbf509ffc6b319a36eb4fc46629f",
+  "controls": [
+    "zero solver calls and zero process signals during verification and finalization",
+    "verify all eight corners and all six pivot orders",
+    "enumerate every assignment in the exact 14-coordinate union",
+    "claim zero recovered bits and zero recovered keys"
+  ],
+  "ended_at": "2026-07-22T07:03:47.945694+02:00",
+  "final_name": "20260722_070347_O1C-0146_exact-p034-p110-p244-m244-cube-gain-v1",
+  "hypothesis": "The eighth exact M247 corner closes a confluent M244 cube and adds 512 exact complete keys.",
+  "metrics_sha256": "320bed4913d5f44e2185aa2afa1df573559ac9643e69bf3e39cf50d48fe4af6d",
+  "next_action": "Ingest the exact M244 cube and +512 reward into the continual router; pruning is not recovery.",
+  "prediction": "All six pivot orders yield e2470369..., with exact union 4608/3584/+512/5120.",
+  "prepared_content_files": 16,
+  "prepared_content_set_sha256": "cacdad04f6be1906b33bf3b9cd711dc2095a9f45106aca81c056739a35cd0d8a",
+  "publication_phase": "prepared",
+  "run_markdown_sha256": "7f1a51915818de3c6e5bafa582374429a9dad7d17c0bdf9eda793d2e9636635e",
+  "run_token": "97b8c2396a9da606c1c868f1b2a7c22c",
+  "schema": "o1c-run-capsule-v1",
+  "slug": "exact-p034-p110-p244-m244-cube-gain-v1",
+  "source_hashes": {
+    "base_verifier": "45e4cc357d2715f98183fc78f932d53ffc0ebb49492b8471f7ea58b6190e58a0",
+    "executor": "2cb5a5a0908124903ce244ccde96bdeb534863c5b9528a80173fa9bbbc4a9b92",
+    "o1c0145_preflight": "9d15da6abab41bb3d8e872f6a38454de4183d39010e395f1dfb45cd9954832d9",
+    "q0_result": "bdbcf6348a643eaaf871e7aa86ce54dbacfe090f1ae8d831aac26fd1a44243b3",
+    "q0_transcript": "972ca839a0ad921689bf8248ed32536dcc1d1cc5352c90ae4c5ec570664034e0",
+    "result": "dec706e862f0e79ba09ad3070b708840a01ebf4c6ada5f0af426a80392e58b72",
+    "verifier": "9b7e44722b49413db17765b75f4dab9ba91d931fe0008c9b900041fba7532e99"
+  },
+  "stage_name": ".O1C-0146.97b8c2396a9da606c1c868f1b2a7c22c.work",
+  "stage_parent": "runs",
+  "started_at": "2026-07-22T07:03:47.912926+02:00",
+  "status": "completed"
+}

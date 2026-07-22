@@ -1,0 +1,26 @@
+{
+  "attempt_id": "O1C-0146",
+  "claim_level": "VALIDATION",
+  "elapsed_seconds": 0.032768,
+  "ended_at": "2026-07-22T07:03:47.945694+02:00",
+  "next_action": "Ingest the exact M244 cube and +512 reward into the continual router; pruning is not recovery.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T07:03:47.912926+02:00",
+  "status": "completed",
+  "values": {
+    "additional_solver_calls": 0,
+    "combined_exact_union_keys": 5120,
+    "enumerated_assignments": 16384,
+    "final_width": 244,
+    "marginal_new_keys": 512,
+    "new_subcube_keys": 4096,
+    "old_exact_union_keys": 4608,
+    "overlap_keys": 3584,
+    "pivot_orders_verified": 6,
+    "process_signals": 0,
+    "q0_peak_rss_bytes": 351043584,
+    "q0_wall_microseconds": 43961938,
+    "recovered_bits": 0,
+    "recovered_keys": 0
+  }
+}
