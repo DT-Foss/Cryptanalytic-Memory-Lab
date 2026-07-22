@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T08:37:57+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T09:23:41+02:00 (`Europe/Berlin`)
 - **Latest exact-domain result:** O1C-0146 completed the router-selected
   `P034×P110×P244` cube. Its sole full-round q0 returned status 20 / exact
   M247 in `43.961938 s` (`44.547071 s` including load), peak RSS `351,043,584 B`;
@@ -43,23 +43,39 @@
   SHA `81aa91016de9a4a5a47dee4296853348457d743e50a26f47657a1cff0604cfd7`;
   [17/17 capsule](runs/20260722_075819_O1C-0152_persistent-m244-same-pid-m116-status0-v1/RUN.md)
   manifest `7005bb1875ff8affca5ca1fbc35f1d2e0d32b4d3ed121d4f5c7586d61bc9a291`.
-- **Active resident proof loop — immutable Q018 snapshot at
-  `2026-07-22T08:36:30+02:00`:** O1C-0154 is `GO` after `18/18` tests and
+- **Active resident proof loop — immutable Q030 snapshot at
+  `2026-07-22T08:51:20+02:00`:** O1C-0154 is `GO` after `18/18` tests and
   consumes O1C-0152 once as bounded update 12; selector state remains exactly
   `10,296 B` (SHA `3dd4cd64…`). O1C-0155 is now live in the same native PID
-  `74006`. Q000..Q018 completed under 19 boundary commands; query scheduler
-  generations rise strictly `1132..1183`, selector ACK reached 1189, and all 18
+  `74006`. Q000..Q030 completed under 31 boundary commands; query scheduler
+  generations rise strictly `1132..1242`, selector ACK reached 1251, and all 30
   deletion masks are unique with zero repeats. Statuses are one status-20 q0
-  plus 18 status-0 deletions across `2×128 / 4×64 / 8×32 / 4×16`. Aggregate
-  work is `73,742` conflicts, `667,618` decisions, `1,751,544,945`
-  propagations and `576.439974 s` query wall; peak RSS is `514,572,288 B`.
-  The same-PID and receipt-before-command invariants are achieved through Q018,
+  plus 30 status-0 deletions across `2×128 / 4×64 / 8×32 / 16×16`. Aggregate
+  work is `122,897` conflicts, `949,314` decisions, `4,208,495,428`
+  propagations and `1,442.191381 s` query wall; peak RSS is `514,572,288 B`.
+  The same-PID and receipt-before-command invariants are achieved through Q030,
   while the scientific endpoint remains active: no target/reveal, exact gain or
   recovered bit/key. Continue the live process and intervene only at a status20
   or SAT boundary. [Preflight](research/O1C0154_RESIDENT_PROOF_LOOP_PREFLIGHT_20260722.json)
-  SHA `1ed2cbeb…`; [immutable milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json)
-  SHA `7aaed5db048f05d9fe16ce72746c81a084accb804ca8322a0a616bfbcc2c2c92`,
-  commit `00da251`.
+  SHA `1ed2cbeb…`; [immutable milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q030_20260722.json)
+  SHA `f8a9d43307d90baf43e28acf0ad36f2f6362680c4e6a4cfb7930e6932c201773`,
+  commit `3ebe0e7`. Later mutable runtime ordinals may already be higher. The
+  per-query live scheduler is the O1C-0128 selector; O1C-0154's 10,296-B
+  operator state is its preflight/router state, not the driver of every live
+  command.
+- **Latest targeted transfer test:** four independent mature O1C-0131 streams
+  had accepted the `{9,10}` pair drop at q126, but the prospective cold
+  O1C-0157 M244-minus-`{9,10}` query returned status 0 at the fixed 4,096-
+  conflict boundary after `108.059198 s`, `13,586` decisions and
+  `260,149,743` propagations; peak RSS was `305,659,904 B`. Thus no M242 core,
+  exact-domain gain, recovered bit or key is claimed and the union remains
+  5,120. The exact closure is narrow: replicated late-run coordinate selection
+  does not transfer as a fresh one-shot at this horizon. The next discriminator
+  is an intentional same-PID cold/warm revisit under the explicit-mask resident
+  protocol, separating accumulated solver state from coordinate identity.
+  [Result](scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_RESULT_20260722.json)
+  SHA `c7b463cb21f5012abc9efd61e555e331266abcc0f6dc6341e8042919ecae844b`;
+  preflight SHA `354d9377…`; commits `41ba9ba` / `35c3265`.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is
@@ -2254,14 +2270,17 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the immutable [O1C-0155 Q018 milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json)
+Resume from the immutable [O1C-0155 Q030 milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q030_20260722.json)
 and [ranked actions](research/NEXT_ACTIONS.md). It snapshots the live process at
-`2026-07-22T08:36:30+02:00`; mutable runtime ordinals may already be later.
+`2026-07-22T08:51:20+02:00`; mutable runtime ordinals may already be later.
 Continue PID 74006 without restart or timeout. Every receipt must be fsynced and
 selector-ACKed before the next boundary command; status 0 continues. Stop normal
 progress only for status 20 exact-core/union handling or SAT public verification.
-Preserve the exact 5,120-key union until such a boundary proves new gain.
-O1C-0153 remains parked. Do not touch DEVELOPMENT, siblings or fresh Page 23.
+Preserve the exact 5,120-key union until such a boundary proves new gain. In
+parallel, finish O1C-0156's explicit intentional-revisit transaction and use it
+to compare the cold O1C-0157 `{9,10}` status 0 with the same mask after a sealed
+same-PID receipt history. O1C-0153 remains parked. Do not touch DEVELOPMENT,
+siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

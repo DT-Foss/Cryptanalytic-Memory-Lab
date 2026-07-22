@@ -2684,3 +2684,15 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   Build one A518B K4,4 formula and use assumption cores or checked resolution to
   remove the internal remainder. Promote only independently checked key clauses,
   exact domain cuts or a publicly verified key.
+
+## O1C-0157 — A mature repeated pair is not a cold context-free proof
+
+- **Evidence:** the exact M244-minus-`{9,10}` query returns status 0 at 4,096
+  conflicts after 108.059198 s, despite four independent mature streams having
+  accepted the same pair at q126. Exact gain/bits/keys are `0/0/0`.
+- **Do not repeat:** no second fresh solver, seed, cap or cold coordinate-pair
+  sweep. The q126 motif is not promoted as a context-free key-bit signal.
+- **Breadcrumb/reopen:** the material changed variable is accumulated same-PID
+  proof state. O1C-0156 may revisit the identical mask only through an explicit
+  prior-status0 receipt link after controlled intervening queries, with a
+  matched repeated-budget control before calling any improvement transfer.

@@ -1595,12 +1595,12 @@ The next exact mechanism is now genuinely continual rather than another
 one-shot wrapper. O1C-0154 passed `18/18` tests and consumed O1C-0152 once as
 bounded update 12; state remains exactly 10,296 B. O1C-0155 launched one
 resident native PID. At the immutable snapshot recorded
-`2026-07-22T08:36:30+02:00`, PID 74006 remained alive after Q000..Q018 and 19
-boundary commands. Query scheduler generations increase strictly `1132..1183`,
-selector ACK is 1189, and all 18 deletion masks are unique with zero repeats.
-The hierarchy covered `2×128`, `4×64`, `8×32` and `4×16`; status counts are one
-status-20 q0 and 18 status-0 deletions. Aggregate query work is 73,742 conflicts,
-667,618 decisions, 1,751,544,945 propagations and 576.439974 s, with
+`2026-07-22T08:51:20+02:00`, PID 74006 remained alive after Q000..Q030 and 31
+boundary commands. Query scheduler generations increase strictly `1132..1242`,
+selector ACK is 1251, and all 30 deletion masks are unique with zero repeats.
+The hierarchy covered `2×128`, `4×64`, `8×32` and `16×16`; status counts are one
+status-20 q0 and 30 status-0 deletions. Aggregate query work is 122,897 conflicts,
+949,314 decisions, 4,208,495,428 propagations and 1,442.191381 s, with
 514,572,288 B peak RSS.
 
 This achieves H130's intermediate same-PID, receipt-before-command,
@@ -1609,9 +1609,19 @@ cryptanalytic endpoint: there is no target/reveal use, new exact gain or
 recovered bit/key, and the run remains live. Every later receipt must still enter
 the bounded selector before the next command. Status 0 continues normally;
 status 20 holds the PID for subset and exact-union validation, while SAT holds it
-for independent public Full-Round verification. The immutable Q018 milestone
-SHA is `7aaed5db…` at commit `00da251`; mutable runtime artifacts may advance and
+for independent public Full-Round verification. The immutable resume milestone
+is Q030, SHA `f8a9d433…` at commit
+`3ebe0e7`; mutable runtime artifacts may advance and
 must never be overwritten by this documentation snapshot.
+
+O1C-0157 then separated coordinate choice from resident solver state. Four
+independent mature streams had accepted the `{9,10}` pair at q126, but one
+prospectively sealed fresh M244-minus-`{9,10}` query returned status 0 after
+4,096 conflicts / 108.059198 s. It adds no exact domain, bit or key and closes
+only context-free cold transfer at this horizon. H132 therefore tests the
+materially new variable: an explicit receipt-linked retry of the identical mask
+after controlled queries in one resident PID, with cumulative and intervening
+work reported separately from a matched repeated-budget continuation.
 
 O1C-0153 separately freezes a causal proof-receipt O1 preflight over 1,162
 honest query rows from 17 sources. Its current receipt is hidden from the current

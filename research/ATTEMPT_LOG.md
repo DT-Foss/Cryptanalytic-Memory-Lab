@@ -5098,3 +5098,45 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   milestone](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json), SHA
   `7aaed5db048f05d9fe16ce72746c81a084accb804ca8322a0a616bfbcc2c2c92`,
   commit `00da251`.
+
+## O1C-0155 — LIVE same-PID milestone through Q030
+
+- **Immutable snapshot:** at `2026-07-22T08:51:20+02:00`, PID `74006` remains
+  alive and nonterminal. Q000..Q030 completed under 31 boundary commands;
+  scheduler generations increase strictly `1132..1242`, selector ACK is 1251,
+  and later mutable runtime ordinals may be higher.
+- **Coverage/work:** 30 unique deletion masks, zero repeats, distributed as
+  `2×128 / 4×64 / 8×32 / 16×16`; statuses are one status-20 q0 and 30 status-0
+  deletions. Aggregate query work is 122,897 conflicts, 949,314 decisions,
+  4,208,495,428 propagations and 1,442.191381 s; peak RSS is 514,572,288 B.
+- **Boundary:** receipt-before-command and UNKNOWN-continues remain achieved;
+  no target/reveal, process signal, exact gain, bit or key occurred. The live
+  per-query scheduler is O1C-0128; the 10,296-B O1C-0154 state is the
+  preflight/router state rather than the driver of each query.
+- **Artifact:** [immutable Q030 milestone](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q030_20260722.json),
+  SHA `f8a9d43307d90baf43e28acf0ad36f2f6362680c4e6a4cfb7930e6932c201773`,
+  commit `3ebe0e7`.
+
+## O1C-0157 — cold `{9,10}` pair transfer is UNKNOWN
+
+- **Prospective choice:** four independent mature O1C-0131 streams accepted
+  the same `{9,10}` deletion at q126. Before the new call, O1C-0157 sealed one
+  fresh M244-injected M242 query, its exact candidate/masks, CaDiCaL 3.0.0,
+  seed zero, 4,096-conflict boundary and the conditional +12,288-key projection.
+  The four q126 receipts were selection evidence only, never logical
+  antecedents for M242.
+- **Outcome:** status 0 after 4,096 conflicts, 13,586 decisions, 260,149,743
+  propagations and 108.059198 s query work (108.557728 s including load), at
+  305,659,904 B peak. Raw stdout/stderr were persisted before validation;
+  stderr is empty. There is no failed core or SAT model.
+- **Boundary/breadcrumb:** exact union remains 5,120 and gain/bits/keys remain
+  `0/0/0`. Close only context-free cold transfer of this pair at this horizon.
+  The four late-run successes now motivate H132: repeat the exact mask only via
+  an explicit receipt-linked same-PID retry after controlled resident history,
+  and report cumulative/intervening work so extra budget is not confused with
+  cross-query proof-state transfer.
+- **Artifacts:** [result](../scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_RESULT_20260722.json)
+  SHA `c7b463cb21f5012abc9efd61e555e331266abcc0f6dc6341e8042919ecae844b`;
+  [preflight](../scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_PREFLIGHT_20260722.json)
+  SHA `354d9377ba758ee112f5b857f4fc52e1254aba7f12e1794079ea604650ea17b7`;
+  source/preflight commit `41ba9ba`, result commit `35c3265`.
