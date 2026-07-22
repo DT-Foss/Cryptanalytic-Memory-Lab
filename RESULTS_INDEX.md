@@ -7,6 +7,7 @@ listed at the strongest claim level actually supported by its retained artifact.
 
 | ID | Result | Claim level | Metrics | Artifact |
 |---|---|---|---|---|
+| `O1C-0120-CORE246` | Recursive exact Full256 failed-assumption core distillation | `EXACT_RECURSIVE_KEY_CORE_CHECKPOINT` | width `254→246`; free variables `1..8,143,256`; exact excluded subcube `2^10=1,024` keys, 256x predecessor; immediate status-20 re-feed; 301,428 conflicts; 670,285,824 B peak; no reveal | [Result](research/O1C0120_WIDTH246_CHECKPOINT_RESULT_20260722.json) / [Capsule](runs/20260722_032722_O1C-0120_recursive-core-width246-checkpoint-v1/RUN.md) |
 | `O1C-0000-MEM` | Closed-gate MQAR-256 storage ceilings | `INSTRUMENT` | Direct vault 100% with a no-op haystack path, not learned selection; equal-cell holography 83.5938%; under-capacity CountSketch 70.1562% at 65,536 distractors over five seeds | [Run JSON](runs/quick.json) |
 | `O1C-0000-EVID` | Synthetic weak-evidence accumulator | `INSTRUMENT` | Independent 55% stream reaches 99.8438% mean bit accuracy; chance and correlated controls do not accumulate | [Run JSON](runs/quick.json) |
 | `O1C-0000-FLOW` | Provenance-typed operator chain | `INSTRUMENT` | Legal public-to-confirmation chain exists; post-reveal laundering is rejected | [Run JSON](runs/quick.json) |

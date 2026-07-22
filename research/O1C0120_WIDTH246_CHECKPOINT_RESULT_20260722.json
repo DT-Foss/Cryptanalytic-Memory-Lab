@@ -1,0 +1,61 @@
+{
+  "schema": "o1-256-recursive-core-checkpoint-result-v1",
+  "attempt_id": "O1C-0120",
+  "created_at": "2026-07-22T03:31:26+02:00",
+  "classification": "EXACT_RECURSIVE_KEY_CORE_CHECKPOINT",
+  "scientific_gate": "SUPPORTED",
+  "full256_public_relation": true,
+  "attacker_visible_only": true,
+  "historical_target_reveal_opened": false,
+  "source": {
+    "runner_path": "scratch/full256_recursive_core_distillation_screen.py",
+    "runner_sha256": "34a808181ab6ed89bdc1f8a2563691187a033ee747045c91c8fc495a364b915e",
+    "native_path": "scratch/cadical_full256_core_shrinker.cpp",
+    "native_sha256": "3cbe8e519bd7d6386e38255fd993e14391be421e53cc25866ce3ef6e4a7eb858",
+    "formula_sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "predecessor_result_sha256": "98242739dc5e817087f08363154809a228bf7f87fc0ad1cb4e5ee6296d76a902"
+  },
+  "transcript": {
+    "path": "research/O1C0120_FULL256_RECURSIVE_CORE_DISTILLATION_RESULT_20260722_TIMEOUT_PARTIAL.jsonl",
+    "sha256": "1cacd7fbde275b19b5b685e2f7898b1841977fa81bcaab2ca28b83451a87eac2",
+    "bytes": 55508,
+    "lines": 77,
+    "query_rows": 76,
+    "status_20_rows": 3,
+    "status_0_rows": 73,
+    "accepted_shrinks": 1
+  },
+  "exact_core": {
+    "initial_width": 254,
+    "initial_free_variables": [143, 256],
+    "initial_excluded_subcube_log2": 2,
+    "final_width": 246,
+    "final_mask_hex": "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+    "final_free_variables": [1, 2, 3, 4, 5, 6, 7, 8, 143, 256],
+    "final_excluded_subcube_log2": 10,
+    "excluded_key_count": 1024,
+    "subcube_growth_factor": 256,
+    "accepted_query_ordinal": 31,
+    "accepted_block_size": 8,
+    "accepted_drop_mask_hex": "ff00000000000000000000000000000000000000000000000000000000000000",
+    "refeed_confirmation_query_ordinal": 32,
+    "refeed_confirmation_status": 20
+  },
+  "work": {
+    "sum_query_wall_seconds": 3572.04735,
+    "cumulative_conflicts": 301428,
+    "cumulative_decisions": 1173896,
+    "cumulative_propagations": 20491325749,
+    "peak_rss_bytes": 670285824
+  },
+  "termination": {
+    "reason": "OBSOLETE_3600_SECOND_WALL_CLOCK_WATCHDOG",
+    "scientific_transcript_preserved": true,
+    "final_schedule_stage_reached": 4,
+    "resume_policy": "continue from the exact width-246 mask with live fsynced output and no wall-clock timeout"
+  },
+  "recovered_key_bits": 0,
+  "recovered_keys": 0,
+  "claim": "The negated status-20 failed-assumption core is an exact key-only clause for the public Full256 eight-block relation. It excludes all 2^10 keys agreeing with the public wrong-key anchor on the retained 246 positions.",
+  "non_claim": "This checkpoint is exact domain pruning, not a recovered bit, recovered byte, full key, entropy estimate, or completed inclusion-minimal core."
+}

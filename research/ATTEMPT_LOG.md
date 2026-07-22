@@ -4769,3 +4769,23 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   passive representation layer first.
 - **Artifacts:** [result](SCRATCH_FULL256_K44_ASSUMPTION_CORE_RESULT_20260722.json)
   and [capsule](../runs/20260722_012724_O1C-0119_full256-k44-assumption-core-v1/RUN.md).
+
+## O1C-0120 — recursive Full256 core reaches width 246
+
+- **Time:** 2026-07-22 02:27–03:27 CEST; 3,600-second parent horizon.
+- **Source/result:** runner `34a80818…`, native `3cbe8e51…`, formula
+  `7ee69899…`; immutable partial transcript SHA `1cacd7fb…` and checkpoint
+  result `research/O1C0120_WIDTH246_CHECKPOINT_RESULT_20260722.json`.
+- **Outcome:** `EXACT_RECURSIVE_KEY_CORE_CHECKPOINT`. One accepted size-8
+  deletion frees variables `1..8` in addition to 143/256. The exact key-only
+  core shrinks `254→246`, is immediately re-fed at status 20, and excludes
+  `2^10=1,024` complete keys instead of four: a 256-fold exact-domain gain.
+- **Work:** 76 retained query rows, 301,428 conflicts, 1,173,896 decisions,
+  20,491,325,749 propagations and 670,285,824 B peak RSS. Zero recovered
+  bits/keys and no target reveal/Page.
+- **Operational boundary:** the obsolete parent watchdog killed the still-live
+  size-4 search. All preceding exact rows remain valid. Never replay this with
+  another wall timeout; continue from width 246 with live fsync checkpoints.
+- **Decision:** H123 supported. Start the no-timeout width-246 continuation and
+  feed exact transitions into O1's living provenance state.
+- **Capsule:** [run](../runs/20260722_032722_O1C-0120_recursive-core-width246-checkpoint-v1/RUN.md).

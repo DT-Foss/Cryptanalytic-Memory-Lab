@@ -1,32 +1,29 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22 after O1C-0119's positive exact key-domain export. C8
-and A518B-K4,4 each return `48/48` failed-assumption cores and the same 48
-width-255 clauses; the public top-1/one-bit star adds 16 globally distinct
-width-254 clauses. The internal-literal barrier is therefore crossed. The
-shortest next question is no longer another representation: feed each exact
-core back as the next partial assumption set and measure recursive proof
-distillation directly. Page 23 remains fresh and unused.
+Last ranked: 2026-07-22 after O1C-0120 recursively shrank the exact public
+Full256 key core from width 254 to width 246. The retained clause frees the
+complete first key byte plus variables 143/256 and excludes a `2^10` subcube,
+256 times the predecessor domain. The immediate next question is compounding:
+continue from width 246 in complementary orders and bind each exact transition
+into the living O1 selector. Page 23 remains fresh and unused.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Re-submit the public O1C-0057 top-1 failed core recursively in one persistent solver; accept only exact UNSAT shrinkage or a publicly verified SAT preimage, then test one fixed hierarchical deletion schedule | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Measures how many key dimensions one living proof state can free before the Full256 terminal frontier, and whether K4,4 changes that frontier |
+| 1 | Continue the exact width-246 core in live-fsynced, no-timeout deterministic order arms; accept only status-20 shrinkage or a publicly verified SAT preimage | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Compounds the first 256-fold exact-domain gain toward a terminal key |
 | 2 | Stream every accepted core transition into the bounded O1 provenance bridge and let its live selector rank the next coordinate group; keep formula/encoder/order identity in the state lineage | Adaptive exact-domain compounding | High | Extreme | Moderate | Replaces arbitrary assumption order with learned proof-progress scheduling while keeping every domain cut exact |
 | 3 | Replicate the winning fixed distiller on multiple attacker-generated anchors only after the single-anchor gate is positive | Search-frontier scaling | Extreme | High | Moderate | Tests whether exact excluded subcubes compound beyond one local candidate geometry without a blind parameter sweep |
 
 ## Current resume
 
-O1C-0119 is persisted at result SHA `98242739…` and attacker-freeze SHA
-`19212c6d…`. Its 64 globally distinct clauses are exact, target-satisfied and
-free of internal variables. The complete C8/K4,4 overlap means the next test
-must credit recursive assumption reduction, not Walsh representation. Start
-from the public top-1 candidate, use one target-independent coordinate order,
-retain learned clauses across queries, recursively replace the active set with
-every strictly smaller failed core, then make one fixed hierarchical deletion
-pass. Report final clause width, `256-width` exact excluded-subcube log2 size,
-calls/conflicts per excluded key, SAT preimage verification and C8/K4,4 delta.
-Freeze all attacker rows before reveal. Page 23 remains 245/245 certified with
-267 slots, attic 3,136 unique and logical registry 3,426; do not consume it.
+O1C-0120 is persisted at checkpoint-result SHA recorded in
+`research/O1C0120_WIDTH246_CHECKPOINT_RESULT_20260722.json`; its immutable
+transcript SHA is `1cacd7fb…`. Resume from exact mask
+`00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f`, not from
+the obsolete width-254 seed. Stream and fsync every row, use no wall-clock
+timeout, recursively replace state only after status 20, and independently
+verify every SAT model against all eight public blocks. Page 23 remains 245/245
+certified with 267 slots, attic 3,136 unique and logical registry 3,426; do not
+consume it.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing

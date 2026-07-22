@@ -1525,7 +1525,12 @@ evidence.
   itself as the next partial assumption set in one persistent solver, retain
   only terminal UNSAT shrinkage or a publicly verified SAT preimage, and measure
   excluded-subcube growth against conflicts and calls before adding another
-  representation layer.
+  representation layer. O1C-0120 now supplies the positive answer: natural-order
+  recursive deletion reaches and re-confirms an exact width-246 core, freeing
+  variables `1..8,143,256` and expanding the excluded subcube from four to
+  1,024 keys. Its parent watchdog terminates the later size-4 search but cannot
+  invalidate the sealed status-20 transition. All continuation therefore starts
+  from width 246, streams/fsyncs every query and has no wall-clock timeout.
 
   The architecture track is also made genuinely continuous. A fresh read-only
   audit of original O1 code confirms chunk-persistent bounded `Z` in
@@ -1542,6 +1547,16 @@ evidence.
   signatures, proof motifs and output segments. It must ingest the key-clause
   experiment immediately or be deferred rather than becoming isolated infra.
   Never replay Page 8 through Page 22.
+
+  O1C-0121 instantiates the parallel self-supervised conveyor arm: training may
+  stream exact internal ChaCha round trajectories, but the attacker head's type
+  boundary accepts only public counter/nonce and the standard feedforward
+  output. Next-state/delta prediction supplies feature-agnostic process learning;
+  masked reconstruction supplies inverse pressure. Internal pre-feedforward
+  state is prohibited at evaluation because subtraction with the final output
+  would reveal the initial key trivially. Exact-domain continuation remains the
+  primary recovery path until the public-only head shows transferable holdout
+  compression.
 
 ## Operating contract
 

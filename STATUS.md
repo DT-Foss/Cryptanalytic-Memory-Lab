@@ -1,36 +1,25 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T02:26:48+02:00 (`Europe/Berlin`)
-- **Latest exact-domain result:** O1C-0119 is
-  `EXACT_STRUCTURED_KEY_DOMAIN_CORE_EXPORT`. In `8.571290 s`, persistent C8 and
-  exact A518B-K4,4 each return `48/48` public wrong-key assumption cores. Their
-  direct clause populations are byte-identical: 48 globally distinct width-255
-  key clauses, each excluding an exact two-key subcube. Same-arm resolution of
-  the intended top-1/one-bit contrast star adds 16 globally distinct width-254
-  clauses, each excluding an exact four-key subcube; the combined set has 64
-  clauses and a 47-clause subsumption antichain. All direct cores omit variable
-  256 and each resolvent additionally omits its contrast pivot, sharply exposing
-  the recursive opportunity: feed an exact core back as the next smaller
-  assumption set and distill until the proof frontier stops. No bit/key is yet
-  recovered. The late target satisfies all 64 clauses and is SAT in both arms.
-  Result SHA is `98242739…`, attacker-freeze SHA `19212c6d…`, process peak RSS
-  `95,731,712 B`; no Page, fresh-target, sibling or GPU work occurred. H122 is
-  supported; K4,4 receives no differential credit because its exact clauses are
-  identical to C8. Page 23 remains untouched.
-- **Active exact-domain successor:** O1C-0120 / H123 is source-ready for one
-  A518B-K4,4 call. It starts from O1C-0119's exact top-1 width-254 resolvent
-  (variables 143 and 256 free), recursively feeds every status-20 failed subset
-  back into the same persistent solver, then runs one bounded natural-order
-  `128,64,32,16,8,4,2,1` deletion schedule. Seed, formula and 4,096-conflict
-  horizon are unchanged; only recursive proof feedback is new. UNKNOWN cannot
-  remove a bit; SAT must reproduce all eight public blocks. The real gate is
-  width at most 253 or a verified key. Native source `3cbe8e51…`, repaired
-  runner `34a80818…`; compile, synthetic self-feed, exact-core and SAT-model
-  tests, Ruff, Pyright and PyCompile pass. The first operational launch reached
-  the old 1,800-second process watchdog while healthy and produced no result or
-  reveal. The watchdog now matches the frozen query budget at 3,600 seconds and
-  preserves any future timeout transcript. No outcome-bearing reveal/Page call
-  has run.
+- **Last updated:** 2026-07-22T03:31:26+02:00 (`Europe/Berlin`)
+- **Latest exact-domain result:** O1C-0120 is an
+  `EXACT_RECURSIVE_KEY_CORE_CHECKPOINT`. Starting from O1C-0119's exact
+  width-254 key-only clause, query 31 removes the complete first key byte and
+  returns status 20 at width 246; the immediate recursive feed returns the same
+  status-20 mask. Variables `1..8,143,256` are free, so the exact excluded
+  subcube grows from four to `2^10 = 1,024` complete keys: a 256-fold expansion
+  on the unchanged public Full256 eight-block relation. This is exact domain
+  pruning, not a recovered bit/key. The immutable 76-query transcript SHA is
+  `1cacd7fb…`; it records 301,428 conflicts, 20,491,325,749 propagations and
+  670,285,824 B peak RSS. The historical target/reveal and Page 23 remain
+  untouched. H123 is supported.
+- **Active exact-domain successor:** continue directly from mask
+  `00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f`
+  in complementary deterministic orders, with every row streamed and fsynced
+  and **no wall-clock timeout**. The obsolete 3,600-second parent watchdog killed
+  O1C-0120 during the size-4 stage after the width-246 proof was already sealed;
+  it is removed rather than enlarged. O1C-0121 simultaneously runs the MPS
+  continual ChaCha trajectory learner, while exact continuation remains the
+  primary recovery path. Any SAT model must reproduce all eight public blocks.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and
