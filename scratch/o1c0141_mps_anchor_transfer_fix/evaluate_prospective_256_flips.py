@@ -728,9 +728,16 @@ def main() -> int:
             }
         description = describe_binary(binary, config.uniform_fraction)
         group_size = int(description["group_size"])
-        ratio = trainer.teacher_forcing_ratio(
-            int(target_payload.get("processed_examples", 0)), group_size
-        )
+        processed_examples = int(target_payload.get("processed_examples", 0))
+        if processed_examples >= 48 * group_size:
+            # The frozen boundary can contain the final partial batch beyond
+            # group 48.  The training schedule is constant at its 0.05 floor
+            # there; avoid invoking the historical helper's strict-zip edge.
+            ratio = BOUNDARY_TEACHER_RATIO
+            ratio_readout = "explicit_post_group48_floor"
+        else:
+            ratio = trainer.teacher_forcing_ratio(processed_examples, group_size)
+            ratio_readout = "sealed_trainer_helper"
         if not smoke and not math.isclose(ratio, BOUNDARY_TEACHER_RATIO, abs_tol=1e-12):
             raise EvaluationError(f"boundary teacher ratio differs: {ratio}")
         (
@@ -904,6 +911,7 @@ def main() -> int:
             "processed_groups": int(target_payload.get("processed_examples", 0))
             / group_size,
             "teacher_forcing_ratio": ratio,
+            "teacher_forcing_ratio_readout": ratio_readout,
             "encoded_target_step": BOUNDARY_STEP,
             "encoded_target_examples": BOUNDARY_EXAMPLES,
             "encoded_target_teacher_ratio": BOUNDARY_TEACHER_RATIO,
