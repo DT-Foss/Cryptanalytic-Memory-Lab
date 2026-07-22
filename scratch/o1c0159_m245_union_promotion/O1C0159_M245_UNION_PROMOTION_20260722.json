@@ -1,0 +1,450 @@
+{
+  "attempt_id": "O1C-0159",
+  "attic_before": {
+    "clause_count": 9,
+    "clause_sha256s": {
+      "CENTER_M246": "ccad4924f4a5d0dbca20a925cf71121cad2fa46e85f0a82acbcfeb829a8fd3e4",
+      "P034_M246": "a5cd502b3fd5b66b19fa45c0607fe215a69901a3d161617dd44f1afb9d1a9300",
+      "P034_P110_M245": "701ae0acffdbb8ed1d5075056a2d3b70f7e6504edfc03c50ade61f45c00cfb59",
+      "P034_P110_P244_M244": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+      "P034_P244_M245": "419c83f7853e795f7f05526540dbcd541a99af35a26ca7d649876197f112239d",
+      "P110_M246": "5458d1f126dc7e281739bd2072e0fb5281de780d387749ea20868165af204948",
+      "P110_P244_M245": "ef1938d5a69cf92d80e7f0965b655dda8a16a6a74735abc3897fbb5d02fbf722",
+      "P159_M246": "4f2ed1da1da79f158aeb3e417e7209de3bed87cca9f21eaff18a6eeb847bb60f",
+      "P244_M246": "e47a82dd4a22c79b364654a1f4e0861e51f8b0b8c36571fa3c67585fc4dfa064"
+    },
+    "exact_complete_keys": 5120,
+    "sealed_by": "O1C-0146"
+  },
+  "boundaries": {
+    "claim": "exact promotion of five already-paid same-formula M245 clauses: 5,120 -> 12,800 excluded complete keys (+7,680), not key recovery",
+    "historical_reveal_read": false,
+    "key_recovery_claimed": false,
+    "page_consumed": false,
+    "processes_started_stopped_or_signaled": [],
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "running_pids_or_logs_modified": [],
+    "scientific_full_round_calls": 0,
+    "solver_calls": 0,
+    "target_or_reveal_consumed": false
+  },
+  "classification": "PROVEN",
+  "exact_union": {
+    "baseline_attic_keys": 5120,
+    "baseline_promoted_overlap_keys": 2560,
+    "combined_exact_union_keys": 12800,
+    "coordinate_union": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      34,
+      110,
+      143,
+      159,
+      244,
+      256
+    ],
+    "enumerated_complete_keys": 65536,
+    "enumeration_uses_external_solver": false,
+    "factor_vs_o1c0119_four_key_subcube": 3200,
+    "fingerprint_contract": {
+      "full_keys": "lexicographically sorted lowercase 64-hex complete-key set",
+      "ordinals": "ascending integer order under coordinate_union"
+    },
+    "marginal_new_keys": 7680,
+    "membership_fingerprints": {
+      "baseline_full_keys_sha256": "4f4166309c68adf23a739acb6293ba5cf1e9aea1b753d50088285ae6d65d00fa",
+      "baseline_ordinals_sha256": "78c833091962d6036611da255c0c9a7b40c437fae319d72b3abaa754eddddb52",
+      "combined_full_keys_sha256": "2a726d32f6559f8bb20e566222d5392a48b94929f2367c44fb1f01ddb5579cf3",
+      "combined_ordinals_sha256": "34f7673e1e53cc781da5b4f2be050729a2b2a126a98ffdb686141c9957ecc357",
+      "promoted_full_keys_sha256": "54b998c69f10dc1634d1e04970e7162f73c4f3a8c5a5fa2769168dc94336ec45",
+      "promoted_ordinals_sha256": "d13fd474519f596adc1dd840d92f52a6af87c044e734b28cc29c0a60a4287192"
+    },
+    "method": "complete enumeration of every one of 2^16 full 256-bit keys in the exact coordinate union; membership evaluated against every clause",
+    "per_clause": [
+      {
+        "clause_sha256": "28bdf9a2d92154b66f14ff5b83667a655119318eeb47a01613b256f68d829c27",
+        "combined_union_keys_after_promotion": 6656,
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "incremental_marginal_new_keys": 1536,
+        "incremental_overlap_with_accumulated_union": 512,
+        "label": "P034_Q126",
+        "marginal_vs_baseline_attic": 1536,
+        "member_full_keys_sha256": "4885c9dfa8862ba0c298f791eeffb5b48a15b1ce4a888499c46830a6d300d2d7",
+        "member_ordinals_sha256": "6af9c4461fdc320f24c8b1928c03b36caa890807a6a188943205fbd502ba00fd",
+        "overlap_with_baseline_attic": 512,
+        "overlap_with_prior_promotions": 0,
+        "width": 245
+      },
+      {
+        "clause_sha256": "e67f242c04ea5870e34dee3f24dbbc873508d2d70e115ca92b16aa2cc562265e",
+        "combined_union_keys_after_promotion": 8192,
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "incremental_marginal_new_keys": 1536,
+        "incremental_overlap_with_accumulated_union": 512,
+        "label": "P110_Q126",
+        "marginal_vs_baseline_attic": 1536,
+        "member_full_keys_sha256": "ed43db7fe27f982154d552eb9692a148c08dd5122405580b89441744756489a6",
+        "member_ordinals_sha256": "2d40cc64db9316dda4b0b7bbbfba4b20c20f539b3f974c432bdb4aa2855a958f",
+        "overlap_with_baseline_attic": 512,
+        "overlap_with_prior_promotions": 0,
+        "width": 245
+      },
+      {
+        "clause_sha256": "641c85b274ebf4443456e178797a0b5d2710ac8308d6279cac1e72e616a93460",
+        "combined_union_keys_after_promotion": 9728,
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "incremental_marginal_new_keys": 1536,
+        "incremental_overlap_with_accumulated_union": 512,
+        "label": "P159_Q126",
+        "marginal_vs_baseline_attic": 1536,
+        "member_full_keys_sha256": "f011763edaf631389761a9f70954b3e04252c4d37ffc440c688df7390563b250",
+        "member_ordinals_sha256": "af01b8859e28b30a29552cc2e87e0f4d2527312331463dc7273ace186f5d58f7",
+        "overlap_with_baseline_attic": 512,
+        "overlap_with_prior_promotions": 0,
+        "width": 245
+      },
+      {
+        "clause_sha256": "71fc4a7be247bcbb0ea2c63a653a60dd3a219ce13471a180a5c2474c5a113663",
+        "combined_union_keys_after_promotion": 11264,
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "incremental_marginal_new_keys": 1536,
+        "incremental_overlap_with_accumulated_union": 512,
+        "label": "P244_Q126",
+        "marginal_vs_baseline_attic": 1536,
+        "member_full_keys_sha256": "d426de493946bdafe0baa9e541624261b171b1bd99d8e5f28a9acde44e42c206",
+        "member_ordinals_sha256": "8ab0260fc56e7ad24af01bf2097caf4dbd6dff86f0e5e7ec9c1653f75f191590",
+        "overlap_with_baseline_attic": 512,
+        "overlap_with_prior_promotions": 0,
+        "width": 245
+      },
+      {
+        "clause_sha256": "2ae507aa7ffbe943b1dee5295c5d1f51dc6a0bb7e2d7eb27046da80057d26be9",
+        "combined_union_keys_after_promotion": 12800,
+        "complete_key_coverage": 2048,
+        "free_variables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          256
+        ],
+        "incremental_marginal_new_keys": 1536,
+        "incremental_overlap_with_accumulated_union": 512,
+        "label": "P034_P110_Q124",
+        "marginal_vs_baseline_attic": 1536,
+        "member_full_keys_sha256": "dfb02c11224343e47ad12fedccac3b370cf6d02a49331e3e27c11e59bc8dfa00",
+        "member_ordinals_sha256": "c91f3a6765425cfdc9cd85b2913432b13a72e0865c275734655de66cd6060fbd",
+        "overlap_with_baseline_attic": 512,
+        "overlap_with_prior_promotions": 0,
+        "width": 245
+      }
+    ],
+    "promoted_clause_count": 5,
+    "promoted_clause_union_keys": 10240,
+    "promoted_pairwise_intersections": [
+      {
+        "intersection_complete_keys": 0,
+        "left": "P034_Q126",
+        "right": "P110_Q126"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P034_Q126",
+        "right": "P159_Q126"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P034_Q126",
+        "right": "P244_Q126"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P034_Q126",
+        "right": "P034_P110_Q124"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P110_Q126",
+        "right": "P159_Q126"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P110_Q126",
+        "right": "P244_Q126"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P110_Q126",
+        "right": "P034_P110_Q124"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P159_Q126",
+        "right": "P244_Q126"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P159_Q126",
+        "right": "P034_P110_Q124"
+      },
+      {
+        "intersection_complete_keys": 0,
+        "left": "P244_Q126",
+        "right": "P034_P110_Q124"
+      }
+    ]
+  },
+  "formula": {
+    "cnf_sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "name": "full256-eight-block-a518b-k44",
+    "same_formula_for_current_attic_and_all_paid_status20_rows": true
+  },
+  "generator": {
+    "path": "scratch/o1c0159_m245_union_promotion/generate_capsule.py",
+    "sha256": "f49a53b4bf76a09e2522998cbaacf48c86b0807876ccfc622b88807b824b625b",
+    "standard_library_only": true
+  },
+  "promotion": {
+    "clause_sha256s": {
+      "P034_P110_Q124": "2ae507aa7ffbe943b1dee5295c5d1f51dc6a0bb7e2d7eb27046da80057d26be9",
+      "P034_Q126": "28bdf9a2d92154b66f14ff5b83667a655119318eeb47a01613b256f68d829c27",
+      "P110_Q126": "e67f242c04ea5870e34dee3f24dbbc873508d2d70e115ca92b16aa2cc562265e",
+      "P159_Q126": "641c85b274ebf4443456e178797a0b5d2710ac8308d6279cac1e72e616a93460",
+      "P244_Q126": "71fc4a7be247bcbb0ea2c63a653a60dd3a219ce13471a180a5c2474c5a113663"
+    },
+    "free_variables": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      256
+    ],
+    "mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "q125_refeed_counted_as_new_clause": false,
+    "unique_exact_clauses": 5,
+    "width": 245
+  },
+  "recorded_at": "2026-07-22T10:10:56+02:00",
+  "result": "EXACT_M245_UNION_PROMOTION",
+  "schema": "o1-256-exact-m245-union-promotion-v1",
+  "scientific_gate": "SUPPORTED",
+  "source_boundary": {
+    "additional_provenance_rows_not_double_counted": 1,
+    "cnf_source_sha256s": {
+      "scratch/o1c0127_dual_order_width246/full256-eight-block-a518b-k44.cnf": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+      "scratch/o1c0131_contrast_core_ensemble/full256-eight-block-a518b-k44.cnf": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd"
+    },
+    "manifest_sha256s": {
+      "o1c0131": "3a58e6bd3424bd66cca2ed9b4a6c71c07aa7eb254395b17133004e0b47c5517b",
+      "o1c0136": "d4d1c1889bb790e6d7268bfe5240d7561510e56dd77e9adfd9087bdcf8100fa4"
+    },
+    "paid_promoting_rows": 5,
+    "paid_status20_rows": [
+      {
+        "accepted": true,
+        "candidate_key_hex": "3f28ee424bf1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "delta_conflicts": 3230,
+        "delta_decisions": 5328,
+        "delta_propagations": 298556487,
+        "header_line": 1,
+        "header_raw_bytes": 659,
+        "header_raw_sha256": "120c25ee8a1cc45fd039fc6c801649ae478915c82ce9ce9186a4210eb0ac075f",
+        "paid_line": 128,
+        "paid_row_raw_bytes": 726,
+        "paid_row_raw_sha256": "b8151ddd80c163b7821c991d402edc1e36cea641619b6a30ad5992947ecd3bf5",
+        "peak_rss_bytes": 506380288,
+        "query_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "query_ordinal": 126,
+        "query_width": 245,
+        "result_core_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "result_core_width": 245,
+        "status": 20,
+        "transcript": "research/O1C0131_P034_20260722_LIVE.jsonl",
+        "wall_microseconds": 96768127
+      },
+      {
+        "accepted": true,
+        "candidate_key_hex": "3f28ee4249f1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+        "delta_conflicts": 3202,
+        "delta_decisions": 5027,
+        "delta_propagations": 288219113,
+        "header_line": 1,
+        "header_raw_bytes": 659,
+        "header_raw_sha256": "55a295ca941423b9d7e4f519cbe6f5f712e6d059d52a6befc0ad655960cd87e4",
+        "paid_line": 128,
+        "paid_row_raw_bytes": 726,
+        "paid_row_raw_sha256": "3f51ac089f5836ddd9b9c29291ae70f558b74f1d258b1b62ced9a81b757c2583",
+        "peak_rss_bytes": 496254976,
+        "query_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "query_ordinal": 126,
+        "query_width": 245,
+        "result_core_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "result_core_width": 245,
+        "status": 20,
+        "transcript": "research/O1C0131_P110_20260722_LIVE.jsonl",
+        "wall_microseconds": 91021107
+      },
+      {
+        "accepted": true,
+        "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381893e553919b0a3600d746880ed92",
+        "delta_conflicts": 3424,
+        "delta_decisions": 6105,
+        "delta_propagations": 292509185,
+        "header_line": 1,
+        "header_raw_bytes": 659,
+        "header_raw_sha256": "06bdc9101dad3ca2842531f90d62acaef27d57b67383a51ea694c82a7f49afe5",
+        "paid_line": 128,
+        "paid_row_raw_bytes": 726,
+        "paid_row_raw_sha256": "cf9aa6e34c0e1ee8ce93a66ee850c4d16665368751e30001dcd1c2d58121e8ab",
+        "peak_rss_bytes": 489095168,
+        "query_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "query_ordinal": 126,
+        "query_width": 245,
+        "result_core_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "result_core_width": 245,
+        "status": 20,
+        "transcript": "research/O1C0131_P159_20260722_LIVE.jsonl",
+        "wall_microseconds": 91895224
+      },
+      {
+        "accepted": true,
+        "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880e592",
+        "delta_conflicts": 2758,
+        "delta_decisions": 4352,
+        "delta_propagations": 263802363,
+        "header_line": 1,
+        "header_raw_bytes": 659,
+        "header_raw_sha256": "eaf0e4d7c5f9313b28c5b291a21c8b56ac9e6d7c878691cb6e6f68f79915610a",
+        "paid_line": 128,
+        "paid_row_raw_bytes": 726,
+        "paid_row_raw_sha256": "e4966c4a084227c035d76af3275dc63cafb8ab9b2ba1bb6d1b3d0f2f812c71ef",
+        "peak_rss_bytes": 506331136,
+        "query_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "query_ordinal": 126,
+        "query_width": 245,
+        "result_core_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "result_core_width": 245,
+        "status": 20,
+        "transcript": "research/O1C0131_P244_20260722_LIVE.jsonl",
+        "wall_microseconds": 88016192
+      },
+      {
+        "accepted": true,
+        "candidate_key_hex": "3f28ee424bf1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+        "delta_conflicts": 3345,
+        "delta_decisions": 5361,
+        "delta_propagations": 298640571,
+        "header_line": 1,
+        "header_raw_bytes": 1038,
+        "header_raw_sha256": "fd78a77286d538d4c6730cb8d4f86b53e940489de2a8ab16b0a0ef3e7e7b7ece",
+        "paid_line": 126,
+        "paid_row_raw_bytes": 913,
+        "paid_row_raw_sha256": "cba7fe7aa5a0610a2ccd0812e33ab31e49936e4e4dd153908f11369b66e64030",
+        "peak_rss_bytes": 479543296,
+        "query_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "query_ordinal": 124,
+        "query_width": 245,
+        "result_core_mask_hex": "00fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+        "result_core_width": 245,
+        "status": 20,
+        "transcript": "research/O1C0136_ADAPTIVE_CONTRAST_SQUARE_20260722_LIVE.jsonl",
+        "wall_microseconds": 103060514
+      }
+    ],
+    "receipt_sha256s": {
+      "o1c0131": "db658fa68f3391ef602d788467e7af3153fe3bf38f0dd6713bd300842cecda3d",
+      "o1c0136": "8f3188bfe30fad5430f24e8792c50be716501ea7032822e3585bb963cedf6373",
+      "o1c0142": "406fb8c6a755987c9e03a1ff2e9caa00899849bda1649b044d7d8860b381bcd3",
+      "o1c0144": "f9bec3dd495eabd393eff0888d209a9629487d0cc4ccde8db1a743d7d8216599",
+      "o1c0146": "dec706e862f0e79ba09ad3070b708840a01ebf4c6ada5f0af426a80392e58b72"
+    },
+    "zero_conflict_refeed_provenance": {
+      "counted_as_additional_clause": false,
+      "delta_conflicts": 0,
+      "delta_decisions": 0,
+      "delta_propagations": 37786,
+      "line": 127,
+      "query_ordinal": 125,
+      "raw_bytes": 895,
+      "raw_sha256": "f2e43a410fc7abc34074d7548c14b6cfc7b6d3bb54d620e114c18390a4c600e3",
+      "role": "zero-conflict exact refeed provenance only",
+      "same_clause_sha256_as_q124": "2ae507aa7ffbe943b1dee5295c5d1f51dc6a0bb7e2d7eb27046da80057d26be9",
+      "status": 20,
+      "transcript": "research/O1C0136_ADAPTIVE_CONTRAST_SQUARE_20260722_LIVE.jsonl",
+      "wall_microseconds": 4597
+    }
+  }
+}
