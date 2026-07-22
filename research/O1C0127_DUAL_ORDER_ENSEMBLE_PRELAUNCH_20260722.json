@@ -1,0 +1,49 @@
+{
+  "schema": "o1-256-width246-dual-order-prelaunch-v1",
+  "attempt_id": "O1C-0127",
+  "launch_workdir": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab",
+  "launch_command": [
+    "env",
+    "PYTHONPATH=src:scratch",
+    "python3",
+    "scratch/o1c0127_dual_order_width246/launch_ensemble.py"
+  ],
+  "wall_clock_timeout_seconds": null,
+  "arm_count": 2,
+  "expected_peak_native_rss_bytes": 1200000000,
+  "initial_exact_core": {
+    "width": 246,
+    "mask_hex": "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+    "free_variables": [1, 2, 3, 4, 5, 6, 7, 8, 143, 256],
+    "accepted_query_ordinal": 31,
+    "refed_query_ordinal": 32
+  },
+  "order_contract": {
+    "feed_order": "natural and pinned for every solver assumption stream",
+    "feed_order_sha256": "f6953e92646551e7cd33d002e212da3f41b14d4e271b162921a1234ce417d15e",
+    "deletion_order_scope": "attempted-drop chunk construction only"
+  },
+  "arms": [
+    {
+      "name": "WORD_BITPLANE",
+      "deletion_order_kind": "word_bitplane",
+      "deletion_order_sha256": "b70f9be89d2e8167a3cd3e125fdb7ba9ce67c22fc5e3d814d43379fed914f746"
+    },
+    {
+      "name": "CORE_HASH",
+      "deletion_order_kind": "hash",
+      "deletion_order_sha256": "53964f6a944a03e09f44b66d779a7b33adb5710fcfdd0b735a9512a2485baddb"
+    }
+  ],
+  "sources": {
+    "runner_sha256": "54ff4b03f4fd75ff7d45b1f8ce801600d72eff4caf3723d05a58fb8389ef471b",
+    "predecessor_partial_sha256": "1cacd7fbde275b19b5b685e2f7898b1841977fa81bcaab2ca28b83451a87eac2",
+    "cnf_sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "native_source_sha256": "66e8dbca7cf103497b62fe0082c641778556864c4d5d00d3e7bd5050bf4eaf2d",
+    "native_executable_sha256": "2620ac124fdd0c3e6b72e3a5e5bca990493b9fa313fd4abf5f3fb6bed5136a81",
+    "public_view_sha256": "8c786b7a71425119a90089e4173b05f3628352b1ef9f1e4b4e3b66ab19686cfe"
+  },
+  "strict_public_sat_verification": true,
+  "historical_reveal_read": false,
+  "page_burns": 0
+}
