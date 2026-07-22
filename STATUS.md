@@ -125,21 +125,25 @@
 - **Active resident frontier:** O1C-0162 is the direct M240→M238 continuation. It
   injects exact M240 clause SHA `609fe7a5…`, drops the frozen-order pair
   `{251,252}` and repeats exact M238 mask `00fc…effd773` in native PID `33637`.
-  Receipts 0..63 are 64 status-0 windows in that same solver: `262,193`
-  conflicts, `810,598` decisions and `25,141,674,602` propagations. Last-eight
-  versus first-eight means are `10,783.375` vs `16,037.75` decisions
-  (`-32.762545%`) and `443,863,429.25` vs `309,502,539.125` propagations
-  (`+43.411886%`). Receipt 60 sets the `8,043`-decision minimum; receipt 58 sets
-  the `528,145,539`-propagation maximum. M238 remains OPEN, and later mutable
-  receipts may already exist.
+  Receipts 0..95 are 96 status-0 windows in that same solver: `393,286`
+  conflicts, `1,090,304` decisions and `39,460,614,884` propagations. Last-eight
+  versus first-eight means are `7,525.625` vs `16,037.75` decisions
+  (`-53.075556%`) and `449,826,120.375` vs `309,502,539.125` propagations
+  (`+45.338427%`); propagations per decision rise `+209.728607%`. Every one of
+  receipts 78..95 stays below 9,100 decisions, and all five global
+  lowest-decision receipts occur in that late regime; receipt 80 sets the
+  `6,168`-decision minimum while receipt 58 retains the
+  `528,145,539`-propagation maximum. This is a strong same-query resident regime
+  shift. M238 remains OPEN, and later mutable receipts may already exist.
   Complete enumeration fixes its conditional endpoint at 262,144 M238 keys,
   65,536 overlap with the current 68,096-key attic, **+196,608 marginal keys**
   and a projected **264,704-key union**. O1C-0164's Q171 fallback was conditional
   on a nonpositive M240 terminal; O1C-0161 status 20 disqualifies that branch,
   and it remains unused. The sealed GO preflight SHA is
   `687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6`.
-  [64-receipt milestone](research/O1C0162_RESIDENT_M238_COMPOUNDING_MILESTONE_R063_20260722.json)
-  is immutable. Fail-closed O1C-0165 M236 `{25,235}` is implementation-ready at
+  [96-receipt milestone](research/O1C0162_RESIDENT_M238_COMPOUNDING_MILESTONE_R095_20260722.json)
+  is the latest immutable prefix; the earlier R063 milestone remains immutable.
+  Fail-closed O1C-0165 M236 `{25,235}` is implementation-ready at
   commit `1227b3d` and waits for an exact positive M238 parent; its conditional
   next gain would be `+786,432` keys to a `1,051,136`-key union.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical

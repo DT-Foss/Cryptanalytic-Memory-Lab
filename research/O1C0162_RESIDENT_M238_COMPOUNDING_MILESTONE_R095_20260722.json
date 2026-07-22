@@ -1,0 +1,135 @@
+{
+  "aggregate": {
+    "conflicts": 393286,
+    "controller_observed_peak_rss_bytes": 374161408,
+    "decisions": 1090304,
+    "native_query_wall_microseconds": 17545834017,
+    "propagations": 39460614884
+  },
+  "artifacts": {
+    "acks_prefix_bytes": 60556,
+    "acks_prefix_lines": 96,
+    "acks_prefix_sha256": "0e7ca2791135caf3ad5c6bcd35c18a543b23a05509cf06657f38cfbafc9acf3c",
+    "commands_prefix_bytes": 68882,
+    "commands_prefix_lines": 96,
+    "commands_prefix_sha256": "70789b529602534fda7d546684038520f3498ee09523d4f756475928ec127d0e",
+    "live_prefix_bytes": 150740,
+    "live_prefix_lines": 97,
+    "live_prefix_sha256": "447fbff7e261d108b431c94722d832fbf49503bc812228bba7eaa4352cf59c5f",
+    "preflight_sha256": "687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6",
+    "stderr_bytes": 0
+  },
+  "attempt_id": "O1C-0162",
+  "best_five_decisions_receipts": [
+    {
+      "command_sequence": 80,
+      "delta_decisions": 6168,
+      "delta_propagations": 354714074
+    },
+    {
+      "command_sequence": 79,
+      "delta_decisions": 6242,
+      "delta_propagations": 471401208
+    },
+    {
+      "command_sequence": 95,
+      "delta_decisions": 6262,
+      "delta_propagations": 497745355
+    },
+    {
+      "command_sequence": 78,
+      "delta_decisions": 6479,
+      "delta_propagations": 329990481
+    },
+    {
+      "command_sequence": 86,
+      "delta_decisions": 6540,
+      "delta_propagations": 491636130
+    }
+  ],
+  "claim_boundary": {
+    "causal_performance_over_memory_off_claimed": false,
+    "key_recovery_claimed": false,
+    "native_process_signals_sent": 0,
+    "new_exact_gain_claimed": false,
+    "run_is_terminal": false,
+    "target_or_reveal_consumed": false
+  },
+  "controller_checkpoint_at_snapshot": {
+    "attempt_count": 96,
+    "controller_observed_peak_rss_bytes": 374161408,
+    "stage": "receipt_ACKed",
+    "terminal": null
+  },
+  "last_receipt": {
+    "command_sequence": 95,
+    "cumulative_conflicts": 393286,
+    "cumulative_decisions": 1090304,
+    "cumulative_propagations": 39460614884,
+    "delta_conflicts": 4096,
+    "delta_decisions": 6262,
+    "delta_propagations": 497745355,
+    "expected_selector_generation": 1793,
+    "native_pid": 33637,
+    "query_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd773",
+    "query_width": 238,
+    "status": 0,
+    "wall_microseconds": 203669661
+  },
+  "late_regime": {
+    "all_decisions_below_9100": true,
+    "first_command_sequence": 78,
+    "last_command_sequence": 95,
+    "mean_decisions": 7445.944444444444,
+    "mean_propagations": 423413919.7777778,
+    "receipt_count": 18
+  },
+  "native_pid": 33637,
+  "native_pid_alive_at_snapshot": true,
+  "next_action": "Continue the identical M238 {251,252} query in native PID 33637 without restart or timeout until its natural terminal.",
+  "previous_milestone": "O1C0162_RESIDENT_M238_COMPOUNDING_MILESTONE_R063_20260722.json",
+  "query": {
+    "attempted_drop_variables": [
+      251,
+      252
+    ],
+    "parent_M240_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f",
+    "target_M238_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd773"
+  },
+  "receipt_count": 96,
+  "recorded_at": "2026-07-22T22:00:37+02:00",
+  "schema": "o1c0162-resident-m238-live-milestone-v1",
+  "selector": {
+    "first_expected_generation": 1698,
+    "last_expected_generation": 1793,
+    "selector_generation_after_last_ACK": 1794,
+    "single_frozen_order_sha256": "878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751"
+  },
+  "status": "LIVE_RESIDENT_M238_COMPOUNDING",
+  "status_counts": {
+    "0": 96,
+    "10": 0,
+    "20": 0
+  },
+  "window_comparison": {
+    "first_8_mean_decisions": 16037.75,
+    "first_8_mean_propagations": 309502539.125,
+    "first_8_propagations_per_decision": 19298.37658805007,
+    "last_8_mean_decisions": 7525.625,
+    "last_8_mean_propagations": 449826120.375,
+    "last_8_propagations_per_decision": 59772.59302383523,
+    "last_8_vs_first_8_decisions_percent": -53.075556109803436,
+    "last_8_vs_first_8_propagations_percent": 45.33842651071982,
+    "last_8_vs_first_8_propagations_per_decision_percent": 209.72860722827633,
+    "maximum_propagations_receipt": {
+      "command_sequence": 58,
+      "delta_decisions": 9455,
+      "delta_propagations": 528145539
+    },
+    "minimum_decisions_receipt": {
+      "command_sequence": 80,
+      "delta_decisions": 6168,
+      "delta_propagations": 354714074
+    }
+  }
+}
