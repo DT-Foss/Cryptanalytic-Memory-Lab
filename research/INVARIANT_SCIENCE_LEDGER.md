@@ -12,7 +12,8 @@ subtest must not silently change another entry.
 | M242 / narrower exact core / new domain gain | `PROVEN` | O1C-0158 returns and adopts the full exact M242 core; O1C-0160 exhaustively promotes it from the 12,800-key attic to 18,944 complete excluded keys (`+6,144`) |
 | Causal performance benefit over memory-off | `OPEN` | Requires a matched memory-on/memory-off comparison; the existence of the living mechanism itself does not depend on this comparison |
 | M240 `{225,246}` next ladder rung | `PROVEN` | O1C-0161 keeps the identical M240 query in native PID 82070: attempts 0..105 return status 0 and attempt 106 returns status 20. Across 107 attempts it records 438,214 conflicts, 791,022 decisions, 53,855,841,732 propagations and 20,891.325370 s native query wall at 378,290,176 B peak; exhaustive projection promotes the exact attic 18,944→68,096 complete keys (`+49,152`). This is exact exclusion, not key recovery or an equal-budget memory-off speed claim |
-| M238 `{251,252}` next ladder rung | `OPEN` | O1C-0162 remains live in native PID 33637. Receipts 0..95 are 96 causally ACKed status-0 windows of the identical query in the same solver instance: 393,286 cumulative conflicts, 1,090,304 decisions and 39,460,614,884 propagations. The last eight windows average 7,525.625 decisions and 449,826,120.375 propagations versus 16,037.75 and 309,502,539.125 for the first eight (`-53.075556%` decisions, `+45.338427%` propagations and `+209.728607%` propagations per decision). All 18 receipts 78..95 stay below 9,100 decisions; the five lowest-decision receipts all occur in that regime, led by receipt 80 at 6,168 decisions. Receipt 58 retains the 528,145,539-propagation maximum. This is a same-query resident regime shift, while the exact M238 terminal and any matched memory-off speed attribution remain open. Its conditional exact endpoint remains a 262,144-key M238 cube, 65,536-key overlap with the 68,096-key attic, `+196,608` marginal keys and a 264,704-key union |
+| M238 `{251,252}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0162 ends naturally after 128 causally ACKed status-0 windows in native PID 33637: 524,380 conflicts, 1,298,853 decisions, 52,715,006,092 propagations and 23,981.684727 s native query wall at 453,443,584 B peak. The same-query resident regime shift is strong: all 50 receipts 78..127 stay below 9,100 decisions; the last eight average 7,192.75 decisions and 432,040,693.625 propagations versus 16,037.75 and 309,502,539.125 initially (`-55.151128%`, `+39.591971%`, and `+211.249679%` propagations per decision). Receipt 98 reaches 4,382 decisions. This terminal means only that this coordinate pair was not proved in this state and budget; it changes no prior exact rung and claims no new exact gain |
+| Alternative M238 `{25,235}` ladder rung | `OPEN` | O1C-0166 is the first fresh disjoint frozen-order pair after exhausted `{251,252}`. It starts from proven M240 in fresh native PID 42472, retains no O1C-0162 in-memory state, and may compound up to 512 identical windows without timeout. Its first receipt is status 0 at 19,270 decisions / 177,221,718 propagations and is causally ACKed before the process continues. The conditional exact endpoint is again a 262,144-key cube, 65,536-key overlap, `+196,608` marginal keys and a 264,704-key union |
 
 ## Interpretation rules
 
@@ -29,10 +30,8 @@ subtest must not silently change another entry.
 ## Active resume
 
 Continue O1C-0155 in PID 74006 without restart. Preserve terminal O1C-0158,
-PROVEN O1C-0160 and terminal O1C-0161 unchanged. O1C-0162 is already compounding
-the identical M238 `{251,252}` query in native PID 33637; continue that process
-without relaunch, restart or timeout. O1C-0164's Q171 fallback predicate was a nonpositive
-M240 terminal; status 20 makes that branch ineligible, and it remains unused.
-A fail-closed O1C-0165 M236 `{25,235}` continuation is implementation-ready at
-commit `1227b3d`, but cannot seal or launch before an exact positive M238 parent.
-A matched memory-off/control is still required before any causal speedup claim.
+PROVEN O1C-0160, terminal O1C-0161 and terminal O1C-0162 unchanged. O1C-0166 is
+already compounding the alternative M238 `{25,235}` query in native PID 42472;
+continue that process without relaunch, restart or timeout. O1C-0164 remains
+ineligible. O1C-0165 remains reserved for an exact positive M238 parent. A
+matched memory-off/control is still required before any causal speedup claim.

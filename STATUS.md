@@ -122,36 +122,27 @@
   [Result](scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_RESULT_20260722.json)
   SHA `c7b463cb21f5012abc9efd61e555e331266abcc0f6dc6341e8042919ecae844b`;
   preflight SHA `354d9377…`; commits `41ba9ba` / `35c3265`.
-- **Active resident frontier:** O1C-0162 is the direct M240→M238 continuation. It
-  injects exact M240 clause SHA `609fe7a5…`, drops the frozen-order pair
-  `{251,252}` and repeats exact M238 mask `00fc…effd773` in native PID `33637`.
-  Receipts 0..95 are 96 status-0 windows in that same solver: `393,286`
-  conflicts, `1,090,304` decisions and `39,460,614,884` propagations. Last-eight
-  versus first-eight means are `7,525.625` vs `16,037.75` decisions
-  (`-53.075556%`) and `449,826,120.375` vs `309,502,539.125` propagations
-  (`+45.338427%`); propagations per decision rise `+209.728607%`. Every one of
-  receipts 78..95 stays below 9,100 decisions, and all five global
-  lowest-decision receipts occur in that late regime; receipt 80 sets the
-  `6,168`-decision minimum while receipt 58 retains the
-  `528,145,539`-propagation maximum. This is a strong same-query resident regime
-  shift. M238 remains OPEN, and later mutable receipts may already exist.
-  Complete enumeration fixes its conditional endpoint at 262,144 M238 keys,
-  65,536 overlap with the current 68,096-key attic, **+196,608 marginal keys**
-  and a projected **264,704-key union**. O1C-0164's Q171 fallback was conditional
-  on a nonpositive M240 terminal; O1C-0161 status 20 disqualifies that branch,
-  and it remains unused. The sealed GO preflight SHA is
-  `687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6`.
-  [96-receipt milestone](research/O1C0162_RESIDENT_M238_COMPOUNDING_MILESTONE_R095_20260722.json)
-  is the latest immutable prefix; the earlier R063 milestone remains immutable.
-  Fail-closed O1C-0165 M236 `{25,235}` is implementation-ready at
-  commit `1227b3d` and waits for an exact positive M238 parent; its conditional
-  next gain would be `+786,432` keys to a `1,051,136`-key union. If and only if
-  O1C-0162 instead ends naturally with 128 status-0 receipts, fail-closed
-  O1C-0166 at commit `886899b` switches to the next disjoint frozen-order pair
-  `{25,235}` directly from proven M240 in one fresh cold PID with a 512-attempt
-  cap. It is currently `WAITING`, retains no O1C-0162 in-memory state and offers
-  the same conditional `+196,608` marginal keys without resweeping
-  `{251,252}`.
+- **Resident M238 transition:** O1C-0162 ends naturally as
+  `RESIDENT_128_ATTEMPTS_STATUS0`. Its identical `{251,252}` query accumulates
+  `524,380` conflicts, `1,298,853` decisions and `52,715,006,092` propagations
+  in native PID `33637`. All 50 receipts 78..127 remain below 9,100 decisions;
+  last-eight versus first-eight means are `7,192.75` vs `16,037.75` decisions
+  (`-55.151128%`) and `432,040,693.625` vs `309,502,539.125` propagations
+  (`+39.591971%`), with `+211.249679%` propagations per decision. Receipt 98
+  sets the `4,382`-decision minimum. This is a strong same-query resident regime
+  shift and a local `{251,252}` `UNKNOWN-AT-BUDGET`, with no new exact gain.
+  [Terminal summary](research/O1C0162_RESIDENT_M238_COMPOUNDING_TERMINAL_20260722.json)
+  seals result SHA `dcf80f18…`; the R095 and R063 prefixes remain immutable.
+- **Active resident frontier:** O1C-0166 at commit `886899b` uses the next
+  disjoint frozen-order pair `{25,235}` directly from proven M240. Its GO
+  preflight SHA is `5e978393…`, target mask `00fc…efbd77f`, controller PID
+  `42165`, and fresh native PID `42472`. Receipt 0 is causally ACKed status 0 at
+  `19,270` decisions / `177,221,718` propagations; the process continues and
+  later mutable receipts may already exist.
+  The fresh process retains no O1C-0162 in-memory state and may receive up to
+  512 identical windows without timeout. A positive exact endpoint would add
+  **196,608 marginal keys** to a **264,704-key union**. O1C-0165 remains reserved
+  for a positive exact M238 parent and would then target M236.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is

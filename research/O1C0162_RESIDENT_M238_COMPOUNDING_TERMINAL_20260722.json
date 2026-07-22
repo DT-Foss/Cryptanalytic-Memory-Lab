@@ -1,0 +1,173 @@
+{
+  "aggregate": {
+    "conflicts": 524380,
+    "controller_observed_peak_rss_bytes": 453443584,
+    "decisions": 1298853,
+    "native_query_wall_microseconds": 23981684727,
+    "propagations": 52715006092,
+    "total_wall_microseconds": 23984458663
+  },
+  "artifacts": {
+    "acks_bytes": 80804,
+    "acks_sha256": "8d5d0318c5ef5498fb3c705b1cc430608f6a51af7f6bd263cff2c8b94b1afa25",
+    "checkpoint_bytes": 233261,
+    "checkpoint_sha256": "1dcd62acbb06cfceb010542c9c5c92c810f0cab3396ebf7ba894f1fd4f1675cf",
+    "commands_bytes": 92120,
+    "commands_sha256": "300370c36a3c296b08d29d79b531def919f72c47eff69129823b3c34bf5de924",
+    "live_bytes": 201371,
+    "live_sha256": "ea06f62082aad738ea4ac56c4dcf4bc92eb14afe96a51701b0511afbe925c735",
+    "preflight_sha256": "687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6",
+    "result_bytes": 236946,
+    "result_sha256": "dcf80f18aaf0d8b543c5e46091dcdc17fe0a16fc4132b49b12e8c7c9bc8b764b",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "attempt_id": "O1C-0162",
+  "best_five_decisions_receipts": [
+    {
+      "command_sequence": 98,
+      "delta_decisions": 4382,
+      "delta_propagations": 259105763
+    },
+    {
+      "command_sequence": 103,
+      "delta_decisions": 4859,
+      "delta_propagations": 448895346
+    },
+    {
+      "command_sequence": 111,
+      "delta_decisions": 5244,
+      "delta_propagations": 468504794
+    },
+    {
+      "command_sequence": 112,
+      "delta_decisions": 5357,
+      "delta_propagations": 431887399
+    },
+    {
+      "command_sequence": 113,
+      "delta_decisions": 5595,
+      "delta_propagations": 451921097
+    }
+  ],
+  "claim_boundary": {
+    "causal_performance_over_memory_off_claimed": false,
+    "cross_query_transfer_claimed": false,
+    "key_recovery_claimed": false,
+    "new_exact_gain_claimed": false,
+    "same_query_resident_compounding_tested": true,
+    "target_or_reveal_consumed": false
+  },
+  "classification": "RESIDENT_128_ATTEMPTS_STATUS0",
+  "interpretation": {
+    "ledger_state": "UNKNOWN-AT-BUDGET",
+    "narrow_boundary": "The exact M238 {251,252} query was not decided in this one-PID 128-window state and budget.",
+    "prior_exact_results_changed": false,
+    "resident_mechanism_changed": false,
+    "same_query_regime_shift_observed": true
+  },
+  "last_receipt": {
+    "command_sequence": 127,
+    "cumulative_conflicts": 524380,
+    "cumulative_decisions": 1298853,
+    "cumulative_propagations": 52715006092,
+    "delta_conflicts": 4096,
+    "delta_decisions": 7617,
+    "delta_propagations": 417151694,
+    "expected_selector_generation": 1825,
+    "status": 0,
+    "wall_microseconds": 169835762
+  },
+  "late_regime": {
+    "all_decisions_below_9100": true,
+    "first_command_sequence": 78,
+    "last_command_sequence": 127,
+    "mean_decisions": 6851.52,
+    "mean_propagations": 417516835.28,
+    "receipt_count": 50
+  },
+  "maximum_propagations_receipt": {
+    "command_sequence": 58,
+    "delta_decisions": 9455,
+    "delta_propagations": 528145539
+  },
+  "native_footer": {
+    "native_pid": 33637,
+    "next_sequence": 129,
+    "query_count": 128,
+    "sat_count": 0,
+    "terminal_detail": "attempt_limit_128_status0",
+    "terminal_reason": "controller_stop",
+    "unknown_count": 128,
+    "unsat_count": 0
+  },
+  "next_action": "Continue the already-live O1C-0166 alternative-coordinate M238 {25,235} query in native PID 42472 without restart or timeout.",
+  "query": {
+    "attempted_drop_variables": [
+      251,
+      252
+    ],
+    "query_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd773",
+    "query_width": 238
+  },
+  "receipt_count": 128,
+  "recorded_at": "2026-07-22T23:48:58+02:00",
+  "schema": "o1c0162-resident-m238-terminal-summary-v1",
+  "selector": {
+    "first_expected_generation": 1698,
+    "last_expected_generation": 1825,
+    "selector_generation_after_last_ACK": 1826,
+    "single_frozen_order_sha256": "878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751"
+  },
+  "status": 0,
+  "status_counts": {
+    "0": 128,
+    "10": 0,
+    "20": 0
+  },
+  "successor": {
+    "attempt_id": "O1C-0166",
+    "classification": "LIVE_ALTERNATIVE_COORDINATE_M238_COLD_SUCCESSOR",
+    "controller_max_attempts": 512,
+    "controller_pid": 42165,
+    "first_receipt": {
+      "command_sequence": 0,
+      "delta_conflicts": 4097,
+      "delta_decisions": 19270,
+      "delta_propagations": 177221718,
+      "status": 0,
+      "wall_microseconds": 77958165
+    },
+    "first_receipt_ACK_generation": 1699,
+    "first_receipt_ACKed": true,
+    "fresh_native_pid": 42472,
+    "native_pid_alive_at_snapshot": true,
+    "o1c0162_in_memory_state_retained": false,
+    "preflight_bytes": 20016,
+    "preflight_sha256": "5e978393ece0017007f0275287530b605972b768cdb5a08a96c4cc29a8a32018",
+    "query": {
+      "attempted_drop_variables": [
+        25,
+        235
+      ],
+      "conditional_marginal_exact_keys": 196608,
+      "conditional_union_exact_keys": 264704,
+      "query_clause_sha256": "a79dd7b20e4ef232df1baa9b9b94692850f7af0fb7a9721ea64705812d68592d",
+      "query_mask_hex": "00fcfffefdffffffffffffffffdffffffffffffffffffffffffffffffefbd77f",
+      "query_width": 238
+    },
+    "scientific_payload_sha256": "006abcc85d6e8d34781851fd71a5fb9125eb893e6ddbf92c0a9f245d322dbe69",
+    "stderr_bytes_at_snapshot": 0
+  },
+  "window_comparison": {
+    "first_8_mean_decisions": 16037.75,
+    "first_8_mean_propagations": 309502539.125,
+    "first_8_propagations_per_decision": 19298.37658805007,
+    "last_8_mean_decisions": 7192.75,
+    "last_8_mean_propagations": 432040693.625,
+    "last_8_propagations_per_decision": 60066.13515345313,
+    "last_8_vs_first_8_decisions_percent": -55.1511278078284,
+    "last_8_vs_first_8_propagations_percent": 39.59197066571076,
+    "last_8_vs_first_8_propagations_per_decision_percent": 211.24967884939738
+  }
+}
