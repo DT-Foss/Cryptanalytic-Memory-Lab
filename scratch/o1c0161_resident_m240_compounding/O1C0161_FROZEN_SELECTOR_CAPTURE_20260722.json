@@ -1,0 +1,68 @@
+{
+  "schema": "o1c0161-frozen-selector-capture-v1",
+  "attempt_id": "O1C-0161",
+  "captured_at": "2026-07-22T10:50:48+02:00",
+  "selection_role": "strongest current O1 evidence frozen before preflight; immutable execution input",
+  "source_metadata": {
+    "path": "research/O1C0155_RESIDENT_SELECTOR_CURRENT_20260722.json",
+    "sha256_at_capture": "b20d2040531904db224a58a4f0989688832725948f71567a013c165b38539c14",
+    "bytes_at_capture": 56337,
+    "schema": "o1-256-living-core-selector-order-v1",
+    "generation": 1698,
+    "generated_at": "2026-07-22T10:50:48+02:00",
+    "query_rows_seen": 2000,
+    "stream_rows_seen": 2021,
+    "status_counts": {
+      "0": 1964,
+      "10": 0,
+      "20": 36
+    },
+    "exact_shrink_events": 10,
+    "exact_bits_freed_observations": 50
+  },
+  "source_order": {
+    "path": "research/O1C0155_RESIDENT_SELECTOR_ORDER_20260722.txt",
+    "sha256_at_capture": "878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751",
+    "bytes_at_capture": 916,
+    "lines": 256,
+    "full_permutation": true
+  },
+  "frozen_order": {
+    "path": "scratch/o1c0161_resident_m240_compounding/O1C0161_FROZEN_SELECTOR_ORDER_20260722.txt",
+    "sha256": "878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751",
+    "bytes": 916,
+    "lines": 256,
+    "generation": 1698,
+    "order_head32": [9, 10, 225, 251, 246, 252, 25, 235, 200, 18, 233, 220, 226, 21, 24, 243, 250, 248, 249, 230, 35, 232, 237, 32, 22, 16, 17, 254, 204, 247, 48, 23]
+  },
+  "selection_breadcrumb": {
+    "milestone_path": "research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json",
+    "milestone_sha256": "5294d896319560ab5e50cb0e319a453b1a031964b3b6d731434717e3c4935111",
+    "query_ordinal": 62,
+    "status": 0,
+    "query_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f",
+    "query_width": 240,
+    "attempted_drop_variables": [9, 10, 225, 246],
+    "attempted_drop_mask_hex": "0003000000000000000000000000000000000000000000000000000001002000",
+    "delta_conflicts": 4097,
+    "selector_generation_at_query": 1479,
+    "selector_order_sha256_at_query": "bb9a4ee5802952952c70f91cca231c6d8c8e9b30089d007b4aaf6045b2c1a407",
+    "rank_in_frozen_order_at_capture": {
+      "9": 1,
+      "10": 2,
+      "225": 3,
+      "246": 5
+    }
+  },
+  "o1c0161_selection": {
+    "injected_parent_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffffff77f",
+    "drop_variables": [225, 246],
+    "drop_mask_hex": "0000000000000000000000000000000000000000000000000000000001002000",
+    "target_mask_hex": "00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f",
+    "rank_in_frozen_order": {
+      "225": 3,
+      "246": 5
+    }
+  },
+  "mutable_source_required_at_execution": false
+}
