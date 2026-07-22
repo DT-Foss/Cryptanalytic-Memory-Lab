@@ -145,7 +145,13 @@
   is the latest immutable prefix; the earlier R063 milestone remains immutable.
   Fail-closed O1C-0165 M236 `{25,235}` is implementation-ready at
   commit `1227b3d` and waits for an exact positive M238 parent; its conditional
-  next gain would be `+786,432` keys to a `1,051,136`-key union.
+  next gain would be `+786,432` keys to a `1,051,136`-key union. If and only if
+  O1C-0162 instead ends naturally with 128 status-0 receipts, fail-closed
+  O1C-0166 at commit `886899b` switches to the next disjoint frozen-order pair
+  `{25,235}` directly from proven M240 in one fresh cold PID with a 512-attempt
+  cap. It is currently `WAITING`, retains no O1C-0162 in-memory state and offers
+  the same conditional `+196,608` marginal keys without resweeping
+  `{251,252}`.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is

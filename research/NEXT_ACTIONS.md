@@ -42,7 +42,11 @@ the positive M240 terminal and remains unused. O1C-0165 M236 `{25,235}` is
 fail-closed and implementation-ready at commit `1227b3d`; it waits for exact
 positive M238 and would then target `+786,432` further keys. Do not alter completed runners
 or results, and do not spend a call on the two zero-marginal M244 merges.
-O1C-0153 stays parked. Do not consume Page 23.
+If O1C-0162 instead reaches its natural 128-status0 cap, use the already-tested
+O1C-0166 alternative M238 `{25,235}` branch at commit `886899b`: it is
+fail-closed while O1C-0162 lives, begins from proven M240 in a fresh cold PID,
+permits up to 512 resident attempts and targets the same `+196,608` marginal
+keys. Do not relaunch `{251,252}`. O1C-0153 stays parked. Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing
