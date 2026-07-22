@@ -1,6 +1,11 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
 - **Last updated:** 2026-07-22T09:23:41+02:00 (`Europe/Berlin`)
+- **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
+  Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
+  `UNKNOWN-AT-BUDGET`; warm-state compounding and M242/domain gain remain
+  `OPEN`. These entries are independent and may change only through a concrete
+  new artifact. [Ledger](research/INVARIANT_SCIENCE_LEDGER.md)
 - **Latest exact-domain result:** O1C-0146 completed the router-selected
   `P034×P110×P244` cube. Its sole full-round q0 returned status 20 / exact
   M247 in `43.961938 s` (`44.547071 s` including load), peak RSS `351,043,584 B`;
@@ -70,7 +75,7 @@
   `260,149,743` propagations; peak RSS was `305,659,904 B`. Thus no M242 core,
   exact-domain gain, recovered bit or key is claimed and the union remains
   5,120. The exact closure is narrow: replicated late-run coordinate selection
-  does not transfer as a fresh one-shot at this horizon. The next discriminator
+  was not proved in this fresh state at this budget. The next discriminator
   is an intentional same-PID cold/warm revisit under the explicit-mask resident
   protocol, separating accumulated solver state from coordinate identity.
   [Result](scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_RESULT_20260722.json)

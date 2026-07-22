@@ -5130,7 +5130,8 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   305,659,904 B peak. Raw stdout/stderr were persisted before validation;
   stderr is empty. There is no failed core or SAT model.
 - **Boundary/breadcrumb:** exact union remains 5,120 and gain/bits/keys remain
-  `0/0/0`. Close only context-free cold transfer of this pair at this horizon.
+  `0/0/0`. Classify only this cold state and budget as `UNKNOWN-AT-BUDGET`;
+  M242 and any larger-budget context-free result remain open.
   The four late-run successes now motivate H132: repeat the exact mask only via
   an explicit receipt-linked same-PID retry after controlled resident history,
   and report cumulative/intervening work so extra budget is not confused with

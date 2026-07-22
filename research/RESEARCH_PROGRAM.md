@@ -1617,8 +1617,8 @@ must never be overwritten by this documentation snapshot.
 O1C-0157 then separated coordinate choice from resident solver state. Four
 independent mature streams had accepted the `{9,10}` pair at q126, but one
 prospectively sealed fresh M244-minus-`{9,10}` query returned status 0 after
-4,096 conflicts / 108.059198 s. It adds no exact domain, bit or key and closes
-only context-free cold transfer at this horizon. H132 therefore tests the
+4,096 conflicts / 108.059198 s. It adds no exact domain, bit or key and is
+`UNKNOWN-AT-BUDGET`; it does not decide M242 at a larger budget. H132 tests the
 materially new variable: an explicit receipt-linked retry of the identical mask
 after controlled queries in one resident PID, with cumulative and intervening
 work reported separately from a matched repeated-budget continuation.
