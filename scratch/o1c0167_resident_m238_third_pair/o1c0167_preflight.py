@@ -52,17 +52,23 @@ DROP_MASK_HEX = "000002000000000000000000000000000000000000000000800000000000000
 M238_MASK_HEX = "00fcfdfffdffffffffffffffffdfffffffffffffffffffff7ffffffffeffd77f"
 M238_CLAUSE_SHA256 = "b1d24bbe7674a4ffb44af016903d64b117c90be53caec99e7b44804da321be8a"
 M238_FREE = (*range(1, 11), 18, 34, 110, 200, 225, 244, 246, 256)
-EXPECTED_COORDINATES = (
+EXPECTED_COMBINED_FREE_VARIABLES = (
     *range(1, 11),
+    11,
     18,
+    33,
     34,
+    65,
+    94,
     110,
+    122,
     143,
     159,
     200,
     225,
     244,
     246,
+    255,
     256,
 )
 
@@ -184,6 +190,22 @@ O1C0160_GENERATOR_SHA256 = (
     "fd2ff6e3fd8736075c7b6c661ac7c2f2adfe1c562c27ae0b38131b0f7ef675f4"
 )
 
+O1C0171_DIR = ROOT / "scratch/o1c0171_live_m244_union_promotion"
+O1C0171_CAPSULE = O1C0171_DIR / "O1C0171_LIVE_M244_UNION_PROMOTION_20260723.json"
+O1C0171_CAPSULE_SHA256 = (
+    "60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f"
+)
+O1C0171_GENERATOR = O1C0171_DIR / "generate_capsule.py"
+O1C0171_GENERATOR_SHA256 = (
+    "621ea61f9b200d82aa439df23a4548dbe333906b169cc1f01c428313ee9b5c03"
+)
+O1C0171_SOURCE_COMMIT = "2628e53"
+O1C0171_SOURCE_COMMIT_FULL = "2628e53be92a6b5b368f424cb80388b39a6d3372"
+CURRENT_ATTIC_KEYS = 85_504
+CURRENT_ATTIC_FULL_KEYS_SHA256 = (
+    "b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b"
+)
+
 Q062_MILESTONE = (
     ROOT / "research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json"
 )
@@ -223,16 +245,11 @@ PRIVATE_METADATA = HERE / f"{PREFIX}_PRIVATE_SELECTOR_METADATA.json"
 RUN_LOCK = HERE / f".{PREFIX}_RUNNING"
 
 EXPECTED_PROJECTION_FINGERPRINTS = {
-    "current_attic_ordinals_sha256": "9e4ce5d5a3b2be5b5ae183a8d403e3b5a4e6d289eaad9934ccab728bdef47c5e",
-    "current_attic_full_keys_sha256": "4c22815082e5e42d9d12893312d81d6f503bad7cf94f0da49d332adbace294a0",
-    "target_clause_ordinals_sha256": "f33408ed7fea1b390d28d5bc564198b0987986fa95f349723dc7aa7230c651d3",
+    "current_attic_full_keys_sha256": CURRENT_ATTIC_FULL_KEYS_SHA256,
     "target_clause_full_keys_sha256": "1b4b47258b6d1b5649e1b84df81797276cfacbd2ba4fd3f6fdb10cb95dafb290",
-    "intersection_ordinals_sha256": "3018ad4976345836efd28a7c9139778e473a456b0932619c63b821138cc0a97b",
     "intersection_full_keys_sha256": "4984a1440268823653ad2f51baca206dfaca542a2b917bb3c4930754ac2e3e23",
-    "marginal_ordinals_sha256": "63a276f914afec6767152e77cf55fefbb31cba5763c7ea52c2a6d8359da8fa55",
     "marginal_full_keys_sha256": "1f3ebe9b1bc1c57de79781096802fc0411ef81e1be3f6fa3dd52bd9e4181b336",
-    "combined_ordinals_sha256": "b09eb0571824c8df44f386515a9adc6289ca493ebe71ee565b15deef68ad367a",
-    "combined_full_keys_sha256": "afc5a772c4eaec1b8495ab5a485a9ca9e4b8eb9dc8c5e548e580dfc53447359e",
+    "combined_full_keys_sha256": "f2366b8e37b00b1ee4a88095a3a0be7df6d780f1be6a7a3ce1cd03c9679e6659",
 }
 
 
@@ -454,29 +471,73 @@ def key_for_ordinal(anchor: bytes, coordinates: Sequence[int], ordinal: int) -> 
     return bytes(output)
 
 
-def member_fingerprints(members: set[int], keys: Sequence[str]) -> tuple[str, str]:
-    ordered = sorted(members)
-    return (
-        sha256_bytes(canonical(ordered)),
-        sha256_bytes(canonical(sorted(keys[index] for index in ordered))),
+def verify_o1c0171_source_commit() -> dict[str, object]:
+    revision = subprocess.run(
+        [
+            "/usr/bin/git",
+            "-C",
+            str(ROOT),
+            "rev-parse",
+            "--verify",
+            f"{O1C0171_SOURCE_COMMIT}^{{commit}}",
+        ],
+        stdin=subprocess.DEVNULL,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        check=False,
     )
-
-
-def load_union_module() -> types.ModuleType:
     if (
-        not O1C0160_GENERATOR.is_file()
-        or O1C0160_GENERATOR.is_symlink()
-        or sha256_path(O1C0160_GENERATOR) != O1C0160_GENERATOR_SHA256
+        revision.returncode != 0
+        or revision.stderr
+        or revision.stdout.decode("ascii", errors="replace").strip()
+        != O1C0171_SOURCE_COMMIT_FULL
     ):
-        raise PreflightError("O1C-0160 generator seal differs")
-    payload = O1C0160_GENERATOR.read_bytes()
-    name = "_o1c0167_pinned_o1c0160_generator"
+        raise PreflightError("O1C-0171 source commit identity differs")
+    committed: dict[str, str] = {}
+    for path, expected, label in (
+        (O1C0171_CAPSULE, O1C0171_CAPSULE_SHA256, "capsule"),
+        (O1C0171_GENERATOR, O1C0171_GENERATOR_SHA256, "generator"),
+    ):
+        relative = str(path.relative_to(ROOT))
+        blob = subprocess.run(
+            [
+                "/usr/bin/git",
+                "-C",
+                str(ROOT),
+                "show",
+                f"{O1C0171_SOURCE_COMMIT_FULL}:{relative}",
+            ],
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            check=False,
+        )
+        actual = sha256_bytes(blob.stdout)
+        if blob.returncode != 0 or blob.stderr or actual != expected:
+            raise PreflightError(f"O1C-0171 committed {label} identity differs")
+        committed[label] = actual
+    return {
+        "abbreviated": O1C0171_SOURCE_COMMIT,
+        "full": O1C0171_SOURCE_COMMIT_FULL,
+        "committed_blob_sha256": committed,
+    }
+
+
+def load_o1c0171_module() -> types.ModuleType:
+    if (
+        not O1C0171_GENERATOR.is_file()
+        or O1C0171_GENERATOR.is_symlink()
+        or sha256_path(O1C0171_GENERATOR) != O1C0171_GENERATOR_SHA256
+    ):
+        raise PreflightError("O1C-0171 generator seal differs")
+    payload = O1C0171_GENERATOR.read_bytes()
+    name = "_o1c0167_pinned_o1c0171_generator"
     module = types.ModuleType(name)
-    module.__file__ = str(O1C0160_GENERATOR)
+    module.__file__ = str(O1C0171_GENERATOR)
     module.__package__ = ""
     sys.modules[name] = module
     try:
-        exec(compile(payload, str(O1C0160_GENERATOR), "exec"), module.__dict__)
+        exec(compile(payload, str(O1C0171_GENERATOR), "exec"), module.__dict__)
     except BaseException:
         sys.modules.pop(name, None)
         raise
@@ -484,33 +545,55 @@ def load_union_module() -> types.ModuleType:
 
 
 def current_attic_clauses() -> tuple[
-    dict[str, tuple[int, ...]], Mapping[str, Any], types.ModuleType
+    dict[str, tuple[int, ...]], Mapping[str, Any], types.ModuleType, set[bytes]
 ]:
-    capsule = sealed_json(O1C0160_CAPSULE, O1C0160_CAPSULE_SHA256, "O1C-0160 capsule")
-    exact = object_(capsule.get("exact_union"), "O1C-0160 exact union")
-    promotion = object_(capsule.get("promotion"), "O1C-0160 promotion")
+    capsule = sealed_json(O1C0171_CAPSULE, O1C0171_CAPSULE_SHA256, "O1C-0171 capsule")
+    exact = object_(capsule.get("exact_union"), "O1C-0171 exact union")
+    promotion = object_(capsule.get("promotion"), "O1C-0171 promotion")
+    generator = object_(capsule.get("generator"), "O1C-0171 generator")
     if (
-        capsule.get("schema") != "o1-256-exact-m242-union-promotion-v1"
-        or capsule.get("attempt_id") != "O1C-0160"
+        capsule.get("schema") != "o1-256-live-m244-union-promotion-v1"
+        or capsule.get("attempt_id") != "O1C-0171"
         or capsule.get("classification") != "PROVEN"
-        or exact.get("combined_exact_union_keys") != 18_944
-        or exact.get("enumerated_complete_keys") != 65_536
-        or promotion.get("mask_hex") != EXACT_M242_MASK_HEX
-        or promotion.get("clause_sha256") != EXACT_M242_CLAUSE_SHA256
+        or capsule.get("scientific_gate") != "SUPPORTED"
+        or exact.get("baseline_exact_clause_count") != 18
+        or exact.get("promoted_exact_clause_count") != 6
+        or exact.get("combined_exact_union_keys") != CURRENT_ATTIC_KEYS
+        or exact.get("combined_full_keys_sha256") != CURRENT_ATTIC_FULL_KEYS_SHA256
+        or promotion.get("width") != 244
+        or promotion.get("total_exact_marginal_keys") != 13_824
+        or generator.get("sha256") != O1C0171_GENERATOR_SHA256
     ):
-        raise PreflightError("O1C-0160 exact Attic contract differs")
-    module = load_union_module()
+        raise PreflightError("O1C-0171 exact Attic contract differs")
+    verify_o1c0171_source_commit()
+    module = load_o1c0171_module()
     try:
-        prior, _, _ = module.load_current_attic()
-        parent, _ = module.load_m242_clause()
+        current, _baseline = module.load_o1c0170_baseline()
+        module.verify_identity_files()
+        for spec in module.PAID_ROWS:
+            header, row, _prefix = module.verify_pinned_prefix(
+                ROOT / "research" / spec.transcript, spec
+            )
+            if spec.label in current:
+                raise PreflightError("O1C-0171 promoted label collides with baseline")
+            current[spec.label] = tuple(
+                module.validate_header_and_row(spec, header, row)
+            )
+        current_keys = set().union(
+            *(module.complete_key_set(value) for value in current.values())
+        )
     except module.VerificationError as error:
-        raise PreflightError("O1C-0160 source reconstruction failed") from error
-    base = {**prior, "O1C0158_M242": tuple(parent)}
-    m240 = clause_from_key(CANDIDATE_HEX, PARENT_M240_MASK_HEX)
-    current = {**base, "O1C0161_M240": m240}
-    if len(current) != 16 or len(set(current.values())) != 16:
-        raise PreflightError("O1C-0160 current clause inventory differs")
-    return current, capsule, module
+        raise PreflightError("O1C-0171 source reconstruction failed") from error
+    expected_labels = tuple(spec.label for spec in module.PAID_ROWS)
+    if (
+        len(current) != 24
+        or len(set(current.values())) != 24
+        or tuple(promotion.get("sequential_order", ())) != expected_labels
+        or len(current_keys) != CURRENT_ATTIC_KEYS
+        or module.full_key_fingerprint(current_keys) != CURRENT_ATTIC_FULL_KEYS_SHA256
+    ):
+        raise PreflightError("O1C-0171 current clause/key-set inventory differs")
+    return current, capsule, module, current_keys
 
 
 def exact_projection(core_mask_hex: str) -> dict[str, object]:
@@ -521,32 +604,16 @@ def exact_projection(core_mask_hex: str) -> dict[str, object]:
         raise PreflightError("status20 core encoding differs") from error
     if not controller.mask_subset(core, query):
         raise PreflightError("status20 core is not a subset of the M238 query")
-    current, _capsule, module = current_attic_clauses()
-    current_coordinates = tuple(
-        sorted(
-            {
-                variable
-                for value in current.values()
-                for variable in free_variables(value)
-            }
-        )
-    )
-    current_compiled = {
-        label: compile_clause(value) for label, value in current.items()
-    }
+    current, _capsule, module, current_set = current_attic_clauses()
     core_clause = clause_from_key(CANDIDATE_HEX, core_mask_hex)
     core_compiled = compile_clause(core_clause)
-    anchor = bytes.fromhex(module.ANCHOR_HEX)
-    current_count = 0
-    intersection_count = 0
-    for ordinal in range(1 << len(current_coordinates)):
-        key = key_for_ordinal(anchor, current_coordinates, ordinal)
-        if any(falsifies(value, key) for value in current_compiled.values()):
-            current_count += 1
-            if falsifies(core_compiled, key):
-                intersection_count += 1
-    if current_count != 68_096:
-        raise PreflightError("independently enumerated current Attic differs")
+    current_count = len(current_set)
+    intersection_count = sum(1 for key in current_set if falsifies(core_compiled, key))
+    if (
+        current_count != CURRENT_ATTIC_KEYS
+        or module.full_key_fingerprint(current_set) != CURRENT_ATTIC_FULL_KEYS_SHA256
+    ):
+        raise PreflightError("independently enumerated O1C-0171 Attic differs")
     width = controller.mask_width(core_mask_hex, "status20 core")
     coverage = 1 << (256 - width)
     result: dict[str, object] = {
@@ -558,8 +625,10 @@ def exact_projection(core_mask_hex: str) -> dict[str, object]:
         "intersection_keys": intersection_count,
         "marginal_new_keys": coverage - intersection_count,
         "projected_union_keys": current_count + coverage - intersection_count,
-        "current_attic_assignments_enumerated": 1 << len(current_coordinates),
-        "method": "closed-form exact clause cardinality plus complete current-Attic key enumeration",
+        "current_exact_clause_count": len(current),
+        "current_attic_complete_keys_enumerated": current_count,
+        "current_attic_full_keys_sha256": CURRENT_ATTIC_FULL_KEYS_SHA256,
+        "method": "closed-form exact clause cardinality plus complete O1C-0171 Attic key-set membership",
     }
     if core_mask_hex != M238_MASK_HEX:
         return result
@@ -573,19 +642,12 @@ def exact_projection(core_mask_hex: str) -> dict[str, object]:
             }
         )
     )
-    if coordinates != EXPECTED_COORDINATES:
-        raise PreflightError("M238 combined coordinate universe differs")
-    all_compiled = {**current_compiled, "TARGET_M238": core_compiled}
-    members: dict[str, set[int]] = {label: set() for label in all_compiled}
-    keys: list[str] = []
-    for ordinal in range(1 << len(coordinates)):
-        key = key_for_ordinal(anchor, coordinates, ordinal)
-        keys.append(key.hex())
-        for label, value in all_compiled.items():
-            if falsifies(value, key):
-                members[label].add(ordinal)
-    current_set = set().union(*(members[label] for label in current))
-    target_set = members["TARGET_M238"]
+    if coordinates != EXPECTED_COMBINED_FREE_VARIABLES:
+        raise PreflightError("M238/O1C-0171 combined free-variable universe differs")
+    try:
+        target_set = module.complete_key_set(core_clause)
+    except module.VerificationError as error:
+        raise PreflightError("M238 complete-key reconstruction failed") from error
     intersection = current_set & target_set
     marginal = target_set - current_set
     combined = current_set | target_set
@@ -596,7 +658,7 @@ def exact_projection(core_mask_hex: str) -> dict[str, object]:
         len(marginal),
         len(combined),
     )
-    if counts != (68_096, 262_144, 65_536, 196_608, 264_704):
+    if counts != (85_504, 262_144, 65_536, 196_608, 282_112):
         raise PreflightError(f"independent M238 projection counts differ: {counts}")
     fingerprints: dict[str, str] = {}
     for label, values in (
@@ -606,16 +668,16 @@ def exact_projection(core_mask_hex: str) -> dict[str, object]:
         ("marginal", marginal),
         ("combined", combined),
     ):
-        ordinal_sha, key_sha = member_fingerprints(values, keys)
-        fingerprints[f"{label}_ordinals_sha256"] = ordinal_sha
-        fingerprints[f"{label}_full_keys_sha256"] = key_sha
+        fingerprints[f"{label}_full_keys_sha256"] = module.full_key_fingerprint(values)
     if fingerprints != EXPECTED_PROJECTION_FINGERPRINTS:
         raise PreflightError("independent M238 projection fingerprints differ")
     result.update(
         {
-            "method": "complete enumeration of all 2^20 combined assignments and every exact source clause",
-            "combined_coordinate_universe": list(coordinates),
-            "combined_assignments_enumerated": 1 << len(coordinates),
+            "method": "complete enumeration of all 24 exact Attic clauses and the target clause into literal complete-key sets",
+            "combined_free_variable_universe": list(coordinates),
+            "combined_free_variable_space_not_enumerated": 1 << len(coordinates),
+            "target_clause_complete_keys_enumerated": len(target_set),
+            "combined_complete_keys_materialized": len(combined),
             "membership_fingerprints": fingerprints,
         }
     )
@@ -1468,6 +1530,8 @@ def validate_static_inputs() -> dict[str, object]:
         (FEED_ORDER, FEED_ORDER_SHA256, "feed order"),
         (O1C0160_CAPSULE, O1C0160_CAPSULE_SHA256, "O1C-0160 capsule"),
         (O1C0160_GENERATOR, O1C0160_GENERATOR_SHA256, "O1C-0160 generator"),
+        (O1C0171_CAPSULE, O1C0171_CAPSULE_SHA256, "O1C-0171 capsule"),
+        (O1C0171_GENERATOR, O1C0171_GENERATOR_SHA256, "O1C-0171 generator"),
         (O1C0161_PREFLIGHT, O1C0161_PREFLIGHT_SHA256, "O1C-0161 preflight"),
     ):
         if not path.is_file() or path.is_symlink() or sha256_path(path) != seal:
@@ -1491,21 +1555,27 @@ def validate_static_inputs() -> dict[str, object]:
     ):
         raise PreflightError("sealed M240-minus-{200,18}=M238 identity differs")
     projection = exact_projection(M238_MASK_HEX)
-    expected = (68_096, 262_144, 65_536, 196_608, 264_704, 1_048_576)
+    expected = (85_504, 262_144, 65_536, 196_608, 282_112, 24)
     actual = (
         projection.get("current_attic_keys"),
         projection.get("projected_clause_keys"),
         projection.get("intersection_keys"),
         projection.get("marginal_new_keys"),
         projection.get("projected_union_keys"),
-        projection.get("combined_assignments_enumerated"),
+        projection.get("current_exact_clause_count"),
     )
     if actual != expected:
         raise PreflightError(f"independent expected M238 projection differs: {actual}")
     return {
-        "current_exact_attic": artifact(O1C0160_CAPSULE),
+        "current_exact_attic": artifact(O1C0171_CAPSULE),
+        "current_exact_attic_generator": artifact(O1C0171_GENERATOR),
+        "current_exact_attic_source_commit": verify_o1c0171_source_commit(),
         "conditional_parent_clause_mask_hex": PARENT_M240_MASK_HEX,
-        "conditional_current_exact_attic_keys": 68_096,
+        "conditional_current_exact_attic_clause_count": 24,
+        "conditional_current_exact_attic_keys": CURRENT_ATTIC_KEYS,
+        "conditional_current_exact_attic_full_keys_sha256": (
+            CURRENT_ATTIC_FULL_KEYS_SHA256
+        ),
         "selection": validate_selection(),
         "conditional_exact_M238_projection": projection,
     }
@@ -1576,6 +1646,8 @@ def build_payload() -> dict[str, object]:
         "o1c0166_private_metadata": O1C0166_PRIVATE_METADATA,
         "o1c0160_attic_capsule": O1C0160_CAPSULE,
         "o1c0160_attic_generator": O1C0160_GENERATOR,
+        "o1c0171_attic_capsule": O1C0171_CAPSULE,
+        "o1c0171_attic_generator": O1C0171_GENERATOR,
         "o1c0155_q062_milestone": Q062_MILESTONE,
         "frozen_selector_capture": FROZEN_SELECTOR_CAPTURE,
         "frozen_selector_order": FROZEN_SELECTOR_ORDER,
@@ -1690,7 +1762,7 @@ def build_payload() -> dict[str, object]:
             "event_history_inside_normalizer": 0,
         },
         "terminal_contract": {
-            "status20_attempt0": "direct exact M238-or-stronger, project against sealed 68,096-key conditional Attic, ACK then graceful stop",
+            "status20_attempt0": "direct exact M238-or-stronger, project against sealed O1C-0171 85,504-key conditional Attic, ACK then graceful stop",
             "status20_after_status0": "resident same-query compounding, exact projection, ACK then graceful stop",
             "status10": "ACK, independent public eight-block ChaCha20 recomputation, graceful stop only on PASS",
             "status0_before_512": "ACK then immediate identical same-mask retry in the fresh PID",

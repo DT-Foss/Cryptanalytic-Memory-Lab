@@ -40,17 +40,26 @@ ranks 4/6, and O1C-0166 exhausted `{25,235}` at ranks 7/8. The next disjoint
 active pair is `{200,18}` at ranks 9/10. Execution never reads the mutable
 research selector.
 
-The preflight reconstructs all 16 exact Attic clauses and completely
-enumerates the combined 20-coordinate universe (`2^20` assignments). The
-pinned projection is:
+The preflight pins the proven O1C-0171 capsule at
+`60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f`,
+its generator at
+`621ea61f9b200d82aa439df23a4548dbe333906b169cc1f01c428313ee9b5c03`,
+and both committed blobs at source commit `2628e53`. It reconstructs all 24
+current exact Attic clauses, completely enumerates each clause's falsifying
+complete-key subcube, and hard-gates the resulting literal set:
 
-- current exact Attic after proven M240: 68,096 assignments;
+- current exact Attic: 85,504 complete keys;
+- current full-key-set SHA-256:
+  `b806410c6392d19f2c092b8e7a3bbdbe3cbabdce3140dd124631f82e1036b25b`;
 - third-pair M238 target clause: 262,144 assignments;
 - overlap: 65,536 assignments;
 - target marginal: 196,608 assignments;
-- projected combined Attic: 264,704 assignments.
+- projected combined Attic: 282,112 assignments.
 
-Counts and both ordered-ordinal and full-key fingerprints for the current set,
+The 26-coordinate combined free-variable space is deliberately not swept as a
+`2^26` ambient cube. The proof reconstructs the actual complete-key set of each
+source clause and the target, then computes literal set intersection,
+difference, and union. Counts and full-key fingerprints for the current set,
 target, intersection, marginal, and union must all match. A status-20 result
 must pass the same exact projection. A status-10 result may claim recovery only
 after independent reproduction of all eight public ChaCha20 blocks.

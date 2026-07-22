@@ -64,12 +64,14 @@ def toy_projection(core_mask_hex: str) -> dict[str, object]:
         "core_mask_hex": core_mask_hex,
         "core_width": 238,
         "direct_clause_sha256": target.M238_CLAUSE_SHA256,
-        "current_attic_keys": 68_096,
+        "current_attic_keys": 85_504,
         "projected_clause_keys": 262_144,
         "intersection_keys": 65_536,
         "marginal_new_keys": 196_608,
-        "projected_union_keys": 264_704,
-        "combined_assignments_enumerated": 1_048_576,
+        "projected_union_keys": 282_112,
+        "current_exact_clause_count": 24,
+        "current_attic_complete_keys_enumerated": 85_504,
+        "current_attic_full_keys_sha256": target.CURRENT_ATTIC_FULL_KEYS_SHA256,
         "method": "zero-science injected projection fixture",
     }
 
@@ -167,6 +169,25 @@ class ResidentM238Tests(unittest.TestCase):
             target.controller.mask_width(target.M238_MASK_HEX, "M238"), 238
         )
         self.assertEqual(target.DROP_VARIABLES, (200, 18))
+
+    def test_o1c0171_rebase_reconstructs_24_clause_85504_key_attic(self) -> None:
+        projection = target.exact_projection(target.M238_MASK_HEX)
+        self.assertEqual(projection["current_exact_clause_count"], 24)
+        self.assertEqual(projection["current_attic_keys"], 85_504)
+        self.assertEqual(
+            projection["current_attic_full_keys_sha256"],
+            target.CURRENT_ATTIC_FULL_KEYS_SHA256,
+        )
+        self.assertEqual(projection["intersection_keys"], 65_536)
+        self.assertEqual(projection["marginal_new_keys"], 196_608)
+        self.assertEqual(projection["projected_union_keys"], 282_112)
+        self.assertEqual(
+            projection["membership_fingerprints"],
+            target.EXPECTED_PROJECTION_FINGERPRINTS,
+        )
+        commit = target.verify_o1c0171_source_commit()
+        self.assertEqual(commit["abbreviated"], "2628e53")
+        self.assertEqual(commit["full"], target.O1C0171_SOURCE_COMMIT_FULL)
 
     def test_native_header_separates_feed_and_private_selector_hashes(self) -> None:
         native_pid = 12345
@@ -646,11 +667,12 @@ class ResidentM238Tests(unittest.TestCase):
         projection = direct["conditional_exact_M238_projection"]
         self.assertIsInstance(projection, Mapping)
         assert isinstance(projection, Mapping)
-        self.assertEqual(projection["current_attic_keys"], 68_096)
+        self.assertEqual(projection["current_attic_keys"], 85_504)
         self.assertEqual(projection["projected_clause_keys"], 262_144)
         self.assertEqual(projection["intersection_keys"], 65_536)
         self.assertEqual(projection["marginal_new_keys"], 196_608)
-        self.assertEqual(projection["projected_union_keys"], 264_704)
+        self.assertEqual(projection["projected_union_keys"], 282_112)
+        self.assertEqual(projection["current_exact_clause_count"], 24)
 
         gate = payload["o1c0166_terminal_gate"]
         self.assertIsInstance(gate, Mapping)
