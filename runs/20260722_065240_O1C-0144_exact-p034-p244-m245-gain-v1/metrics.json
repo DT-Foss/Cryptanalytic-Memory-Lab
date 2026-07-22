@@ -1,0 +1,25 @@
+{
+  "attempt_id": "O1C-0144",
+  "claim_level": "VALIDATION",
+  "elapsed_seconds": 0.043848,
+  "ended_at": "2026-07-22T06:52:40.291748+02:00",
+  "next_action": "Ingest the new exact M245 clause and measured +512 semantic reward into the continual bounded router; do not reinterpret pruning as recovery.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T06:52:40.247900+02:00",
+  "status": "completed",
+  "values": {
+    "additional_solver_calls": 0,
+    "combined_exact_union_keys": 4608,
+    "enumerated_assignments": 16384,
+    "final_width": 245,
+    "marginal_new_keys": 512,
+    "new_subcube_keys": 2048,
+    "old_exact_union_keys": 4096,
+    "overlap_keys": 1536,
+    "process_signals": 0,
+    "q0_peak_rss_bytes": 319963136,
+    "q0_wall_microseconds": 45971402,
+    "recovered_bits": 0,
+    "recovered_keys": 0
+  }
+}

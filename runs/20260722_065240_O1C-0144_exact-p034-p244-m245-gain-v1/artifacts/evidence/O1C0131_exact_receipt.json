@@ -1,0 +1,103 @@
+{
+  "schema": "o1-256-exact-contrast-core-transfer-v1",
+  "experiment_id": "O1C-0131",
+  "recorded_at": "2026-07-22T04:45:13+02:00",
+  "classification": "EXACT_CONTRAST_CORE_TRANSFER",
+  "formula": {
+    "name": "full256-eight-block-a518b-k44",
+    "cnf_sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "same_formula_for_every_parent_and_resolvent": true
+  },
+  "center": {
+    "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+    "exact_mask_hex": "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+    "width": 246,
+    "free_variables": [1, 2, 3, 4, 5, 6, 7, 8, 143, 256],
+    "excluded_keys": 1024,
+    "parent_transcript_sha256": "1cacd7fbde275b19b5b685e2f7898b1841977fa81bcaab2ca28b83451a87eac2"
+  },
+  "contrast_shrink": {
+    "initial_width_each": 255,
+    "final_width_each": 247,
+    "shared_exact_mask_hex": "00ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "shared_free_variables": [1, 2, 3, 4, 5, 6, 7, 8, 256],
+    "query_ordinal_each": 31,
+    "block_size_each": 8,
+    "immediate_status20_refeed_each": true,
+    "arms": [
+      {
+        "id": "P034",
+        "pivot_variable": 34,
+        "candidate_key_hex": "3f28ee424bf1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+        "native_row_sha256": "8f1e00c6939fab3b88a3f19836a2733fa7ea4dd1d1b1290849365666178953e0",
+        "derived_width246_clause_sha256": "a5cd502b3fd5b66b19fa45c0607fe215a69901a3d161617dd44f1afb9d1a9300",
+        "wall_microseconds": 33047323
+      },
+      {
+        "id": "P110",
+        "pivot_variable": 110,
+        "candidate_key_hex": "3f28ee4249f1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+        "native_row_sha256": "eff7b8702ba718b5bab4a777c41074a5d4b5f3ec3c8e61d22dacd19a4c52b93d",
+        "derived_width246_clause_sha256": "5458d1f126dc7e281739bd2072e0fb5281de780d387749ea20868165af204948",
+        "wall_microseconds": 32090875
+      },
+      {
+        "id": "P159",
+        "pivot_variable": 159,
+        "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381893e553919b0a3600d746880ed92",
+        "native_row_sha256": "86e9b747bed3ae73e3efeaf6b5429eeca167ccf0a7cffe7d69c807c4a4b2d338",
+        "derived_width246_clause_sha256": "4f2ed1da1da79f158aeb3e417e7209de3bed87cca9f21eaff18a6eeb847bb60f",
+        "wall_microseconds": 30047414
+      },
+      {
+        "id": "P244",
+        "pivot_variable": 244,
+        "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880e592",
+        "native_row_sha256": "2493025fb66b01c8b18e12ba8de3f6cac992d81a47af4eeee50b717b18285cf8",
+        "derived_width246_clause_sha256": "e47a82dd4a22c79b364654a1f4e0861e51f8b0b8c36571fa3c67585fc4dfa064",
+        "wall_microseconds": 32464186
+      }
+    ]
+  },
+  "resolution": {
+    "rule": "sound same-formula one-complementary-pivot propositional resolution",
+    "derived_width_each": 246,
+    "derived_free_variables_by_arm": {
+      "P034": [1, 2, 3, 4, 5, 6, 7, 8, 34, 256],
+      "P110": [1, 2, 3, 4, 5, 6, 7, 8, 110, 256],
+      "P159": [1, 2, 3, 4, 5, 6, 7, 8, 159, 256],
+      "P244": [1, 2, 3, 4, 5, 6, 7, 8, 244, 256]
+    },
+    "excluded_keys_per_derived_subcube": 1024
+  },
+  "exact_union": {
+    "method": "exhaustive enumeration over the union of 14 free coordinates with every fixed literal checked against the five exact clauses",
+    "enumerated_assignments": 16384,
+    "free_coordinate_union": [1, 2, 3, 4, 5, 6, 7, 8, 34, 110, 143, 159, 244, 256],
+    "excluded_complete_keys": 3072,
+    "log2_excluded_complete_keys": 11.584962500721156,
+    "factor_vs_center_width246_subcube": 3,
+    "factor_vs_o1c0119_width254_subcube": 768,
+    "overlap_structure": {
+      "common_intersection_keys": 512,
+      "center_only_keys": 512,
+      "unique_wing_keys_per_contrast_resolvent": 512
+    }
+  },
+  "resources_at_acceptance": {
+    "sum_cumulative_conflicts": 496894,
+    "sum_cumulative_decisions": 2494066,
+    "sum_cumulative_propagations": 28346694316,
+    "max_arm_peak_rss_bytes": 475348992,
+    "sum_arm_peak_rss_bytes": 1825275904,
+    "sum_winning_query_wall_microseconds": 127649798
+  },
+  "boundaries": {
+    "historical_reveal_read": false,
+    "page_consumed": false,
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "claim": "exact repeated local core geometry and exact union domain pruning, not key recovery"
+  },
+  "next": "Complete a double-flip contrast square over pivots 34 and 110. If the fourth corner reaches the same width-247 mask, compose the four exact corner clauses into a width-245 two-pivot-free resolvent using the persistent live-adaptive O1C-0132 scheduler."
+}
