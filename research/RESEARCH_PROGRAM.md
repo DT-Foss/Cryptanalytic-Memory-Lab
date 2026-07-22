@@ -1558,22 +1558,41 @@ evidence.
   primary recovery path until the public-only head shows transferable holdout
   compression.
 
-O1C-0131 now supplies the first positive cross-center exact-core transfer: four
-single-bit contrast centers independently free the same first byte and bit 256
-at width 247. Checked one-pivot resolution produces four width-246 sibling
-subcubes; exact overlap enumeration gives a 3,072-key union. The next exact
-mechanism is a contrast square, not another unrelated order arm. O1C-0132 keeps
-one CaDiCaL proof state alive while O1 changes the query order between calls;
-O1C-0136 combines that scheduler with the `34×110` double-flip corner and may
-emit only a same-formula status-20 width-245 resolvent or a publicly verified
-preimage.
+O1C-0140 through O1C-0146 establish repeated bounded choice-to-exact-gain
+compounding. The same 10,296-B state first selected two exact faces and then the
+`P034×P110×P244` cube closure. O1C-0146's one full-round q0 returned exact
+M247 in `43.961938 s`; all six resolution orders converge byte-identically on
+M244 SHA `e2470369…`, freeing `1..8,34,110,244,256`. Exact accounting gives
+prior union 4,608, overlap 3,584, marginal +512 and combined union 5,120
+(`d6b4b745…`), with zero recovered bits/keys. Result SHA is `dec706e8…`; 17/17
+manifest `72d60790…`. H126 is supported: exact semantic receipts changed the
+bounded action and successive selected actions produced exact gain.
 
-O1C-0134 is the active continual inverse arm. It uses the exact 80-station
-quarter stream, but dense internal trajectories are training labels only. Its
-teacher and public final-only rollout share the same reverse recurrent weights;
-the target API remains constants + counter/nonce + standard feedforward output.
-The contrast curriculum is prepared separately and enters only after its exact
-stream/preflight contract passes.
+O1C-0147 then selected recursive M244 distillation rather than another lattice
+fill. Direct O1C-0148 q0 returned bounded status 0 after `115.967392 s`, 4,099
+conflicts, 12,470 decisions and 311,137,379 propagations, so it added no exact
+gain. O1C-0149 ingested that outcome as bounded update 10 and selected injection
+of the already-sealed M244 clause into a persistent native solver. O1C-0150
+reactivated the identical M244 at status 20 in `14,360 µs`, zero
+conflicts/decisions and 19,651 propagations (`0.447652 s` including load), about
+`8,075×` lower raw q wall and `15,833×` fewer propagations than O1C-0148.
+This supports exact persistent receipt memory at same-core reactivation only;
+the union stays 5,120 and no key or bit is recovered. Raw O1C-0150 entered the
+selector by generation 874 / status20 count 24. O1C-0151 must ingest that receipt
+as update 11 and issue one persistent narrower-deletion q1; never replay q0 as a
+new scientific result.
+
+The corrected O1C-0141 continual inverse arm is now complete. It ended naturally
+at step 1,784 / 17,968 examples and its pre-encoded prospective panel used four
+fresh disjoint anchors × all 256 flips under the strict public-output-only
+contract. Target sign was `502/1024 = 0.490234` (95% CI
+`[0.459193,0.521332]`, one-sided `p=0.744159`), pivot-rank mean `130.540`, BCE
+`0.705113`, bit accuracy `0.512569` and zero exact keys, worse than the sealed
+step-660 baseline on the paired headline metrics. Close only this raw
+public-output-only inverse head. The neural successor should learn
+attacker-visible exact solver/operator receipts, where the bounded loop has
+demonstrated causal efficacy, rather than continue training the same key-logit
+head.
 
 ## Operating contract
 

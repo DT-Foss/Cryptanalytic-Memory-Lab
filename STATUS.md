@@ -1,24 +1,46 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T04:45:13+02:00 (`Europe/Berlin`)
-- **Latest exact-domain result:** O1C-0131 is
-  `EXACT_CONTRAST_CORE_TRANSFER`. Four independent one-bit contrast centers at
-  variables `34/110/159/244` each shrink `255→247` at query 31 with the same
-  status-20 mask, freeing variables `1..8,256`; every accepted mask is
-  immediately status-20 re-fed. Sound one-pivot resolution against the sealed
-  O1C-0120 center yields four distinct width-246 clauses. Exhaustive enumeration
-  over their 14-coordinate union proves that the center plus four contrast
-  subcubes exclude exactly **3,072 complete keys**: 3× O1C-0120 and 768× the
-  O1C-0119 predecessor. This is exact transferable local core geometry and
-  domain pruning, not a recovered bit/key. Reveal and Page 23 remain untouched.
-  H124 is supported.
-- **Active exact-domain successor:** complete the `34×110` double-flip contrast
-  square with O1C-0132's same-PID live-adaptive scheduler. A matching exact
-  width-247 fourth corner permits sound two-stage resolution of all four corners
-  into a width-245 clause freeing both pivot variables. O1C-0126/0127 and the
-  four O1C-0131 arms continue without wall timeout; the obsolete frozen-order
-  O1C-0130 arm is the only arm eligible for replacement. Any SAT model must
-  reproduce all eight public blocks.
+- **Last updated:** 2026-07-22T07:27:46+02:00 (`Europe/Berlin`)
+- **Latest exact-domain result:** O1C-0146 completed the router-selected
+  `P034×P110×P244` cube. Its sole full-round q0 returned status 20 / exact
+  M247 in `43.961938 s` (`44.547071 s` including load), peak RSS `351,043,584 B`;
+  q1 never started. All six resolution orders converge byte-identically on M244
+  SHA `e2470369…`, freeing `1..8,34,110,244,256`. Exact enumeration gives prior
+  union 4,608, M244 subcube 4,096, overlap 3,584, marginal +512 and union
+  **5,120 complete keys** (`d6b4b745…`). Recovered bits/keys remain `0/0`.
+  [Result](research/O1C0146_P034_P110_P244_EXACT_GAIN_RESULT_20260722.json) SHA
+  `dec706e862f0e79ba09ad3070b708840a01ebf4c6ada5f0af426a80392e58b72`;
+  [17/17 capsule](runs/20260722_070347_O1C-0146_exact-p034-p110-p244-m244-cube-gain-v1/RUN.md)
+  manifest `72d607901a73a39a6ac59efec281f7beee36eb265d413500a9b3ace92bdd4206`.
+- **Latest exact-proof reuse:** O1C-0147's bounded update 9 selected recursive
+  M244 distillation. The direct O1C-0148 q0 exhausted its 4,096-conflict boundary
+  at status 0 after `115.967392 s` query work (`116.384158 s` including load),
+  `4,099` conflicts, `12,470` decisions, `311,137,379` propagations and
+  `411,779,072 B` peak: no exact gain. O1C-0149 ingested that UNKNOWN into the
+  same fixed `10,296 B` state (`update 10`) and selected injected persistent
+  reuse. O1C-0150 then reactivated the same exact M244 at status 20 in
+  `14,360 µs`, zero conflicts/decisions and `19,651` propagations, with
+  `204,210,176 B` peak and `0.447652 s` including load. This is an exact
+  same-core proof-work reduction—about `8,075×` raw query wall, `15,833×`
+  propagations and `260×` total wall—not new domain gain or recovery. Its raw
+  receipt entered the live selector by generation 874 / status-20 count 24.
+  H126 remains `SUPPORTED`; exact persistent receipt reuse is supported at
+  same-core reactivation only. Next: O1C-0151 state update 11, then one
+  persistent narrower-deletion q1; do not replay q0 as a scientific result.
+  [Result](research/O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json) SHA
+  `73529437…`; [17/17 capsule](runs/20260722_073031_O1C-0150_persistent-m244-reuse-proof-work-v1/RUN.md)
+  manifest `4d54acee6693349f3e758145f4fb7d49051dfeee387dd94f46333096e16abb46`.
+- **Completed prospective inverse:** corrected O1C-0141 ended naturally at step
+  1,784 / 17,968 examples and was scored once on four fresh disjoint anchors ×
+  all 256 flips. The output-only target gives sign `502/1024 = 0.490234`
+  (95% CI `[0.459193,0.521332]`, one-sided `p=0.744159`), pivot-rank mean
+  `130.540`, BCE `0.705113`, bit accuracy `0.512569` and zero exact keys, worse
+  than its sealed step-660 baseline on the paired headline metrics. This closes
+  only the corrected raw public-output-only inverse head; it does not close
+  proof-receipt learning or other attacker-valid O1 architectures. [Result](research/O1C0141_PROSPECTIVE_256_FLIPS_STEP1784_20260722.json)
+  SHA `9b3f2018d37d0089ccc7889507c81f4a7d5e6710723082d0d6f9a8daef73e413`;
+  [17/17 capsule](runs/20260722_071544_O1C-0141-PROSPECTIVE_prospective-256-flips-step1784-final-v1/RUN.md)
+  manifest `5285fe6b4d64d3c5d038ed5b4a969d9ad0dfe996e1ca1cbd3bed35adb5b33aa4`.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and
@@ -2195,18 +2217,14 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the terminal key-clause-export
-[result](research/SCRATCH_FULL256_KEY_CLAUSE_EXPORT_RESULT_20260722.json)
-and [ranked actions](research/NEXT_ACTIONS.md). The unchanged APPLE8 stream
-contains no complete key-only learned clause, despite mixed clauses reaching
-71/81 key literals. Do not tune or replay its seed, cap, Gray order, coordinates
-or registry, and never project a mixed clause by deleting internal literals.
-Materialize one exact A518B K4,4 proof population and use assumption cores or
-checked resolution to eliminate the internal remainder, scoring only checked
-key clauses, exact domain cuts or verified recovery. Keep the 24/7 O1 supervisor
-as the parallel architecture track, with hot readouts on one live state and
-explicit versioned replay/fork for cold formula, encoder or phase changes. Do
-not touch DEVELOPMENT, siblings or fresh Page 23.
+Resume from the exact [O1C-0150 result](research/O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json)
+and [ranked actions](research/NEXT_ACTIONS.md). Ingest its status-20 same-M244
+receipt as bounded update 11 in O1C-0151, then execute one persistent
+narrower-deletion q1. Never replay the already-measured q0 as another scientific
+result. Preserve the exact 5,120-key union and distinguish proof-work reuse from
+new domain gain or key recovery. O1C-0141 prospective is complete and closes
+only its raw output-only head. Do not touch DEVELOPMENT, siblings or fresh Page
+23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

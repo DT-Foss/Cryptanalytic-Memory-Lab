@@ -1,28 +1,29 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22 after O1C-0131 transferred the first-byte exact-core
-shrink across four independent one-bit contrast centers. Same-formula
-resolution yields four width-246 sibling clauses; their exact union with the
-center excludes 3,072 complete keys. The immediate compounding question is no
-longer another order sweep: close a `34×110` double-flip square and resolve two
-pivots at once. Page 23 remains fresh and unused.
+Last ranked: 2026-07-22T07:27:46+02:00 after the bounded selector extended the
+exact union `4,608→5,120` through O1C-0146/M244, consumed O1C-0148's direct
+status-0 receipt, and selected O1C-0150's injected persistent reuse. O1C-0150
+reactivated the identical M244 at status 20 with zero conflicts/decisions and
+19,651 propagations: about `8,075×` less raw q wall and `15,833×` fewer
+propagations than O1C-0148. H126 and same-core exact proof reuse are supported;
+strict-subset gain remains active.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Complete the exact `34×110` contrast square with the double-flip center under O1C-0132 live scheduling; compose only same-formula status-20 parents | Multi-pivot exact core compounding | Extreme | Extreme | Low | A matching corner yields a width-245 core and proves composable local inversion geometry |
-| 2 | Continue natural/dual/contrast persistent arms without timeout while every row updates the bounded selector; replace only the obsolete frozen-order O1C-0130 process | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Preserves independent routes to a narrower core while activating actual online learned scheduling |
-| 3 | Couple O1C-0134's shared reverse teacher to the deterministic contrast-key curriculum once its current random-stream checkpoint establishes the reverse-learning slope | Continual learned inversion | Extreme | Extreme | Moderate | Tests whether local contrast geometry transfers from exact proofs into a public-output-only key posterior |
+| 1 | O1C-0151: ingest O1C-0150's status-20 same-M244 receipt once as bounded update 11 and emit one persistent narrower-deletion q1 | Continual exact-proof learning | Extreme | Extreme | Low | Converts measured same-core reuse into a strict-subset attempt without replaying q0 |
+| 2 | Execute only O1C-0151's selected persistent q1 and enumerate the exact union before promoting any width/gain | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Tests whether retained M244 proof state can reach M243 or narrower |
+| 3 | Redirect the completed O1C-0141 neural arm from raw output-only key logits to prediction of exact solver/operator gain from attacker-visible receipts | Continual learned operator selection | High | High | Medium | Reuses the demonstrated causal surface; do not train the closed output-only head longer |
 
 ## Current resume
 
-O1C-0131's authoritative transfer result is
-`research/O1C0131_CONTRAST_CORE_TRANSFER_RESULT_20260722.json`. Preserve the
-four native width-247 cores and derived width-246 clauses by their recorded row
-and clause hashes. The next paid exact process is the double-flip `34×110`
-corner under O1C-0132, replacing only O1C-0130 after a graceful query boundary.
-Use no wall timeout; status 20 alone may update an exact core, while SAT must
-verify all eight public blocks. Page 23 remains 245/245 certified with 267
-slots, attic 3,136 unique and logical registry 3,426; do not consume it.
+Resume from [O1C-0150](O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json),
+SHA `73529437…`. Preserve its exact boundary: same M244 SHA `e2470369…`, status
+20, `14,360 µs`, zero conflicts/decisions, 19,651 propagations, exact union
+unchanged at 5,120 and 0 recovered bits/keys. Ingest the receipt as O1C-0151
+update 11, then pay one persistent narrower-deletion q1. Do not replay the same
+q0 as science, call proof-work reduction key recovery, or add an assurance
+branch. O1C-0141 prospective is sealed and closes only its raw output-only head.
+Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing

@@ -4812,3 +4812,192 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   exact square and enables a width-245 two-pivot resolvent.
 - **Artifacts:** [result](O1C0131_CONTRAST_CORE_TRANSFER_RESULT_20260722.json)
   and [capsule](../runs/20260722_044513_O1C-0131_contrast-core-transfer-v1/RUN.md).
+
+## O1C-0136 — exact two-pivot contrast square reaches M245
+
+- **Milestone time:** 2026-07-22 05:16:42–05:23:26 CEST; the live adaptive arm
+  remains running and was not stopped or signaled for this receipt.
+- **Protocol:** start the `34×110` double-flip candidate directly from the
+  sealed common M247 mask on unchanged A518B-K4,4. Accept only the native q0
+  status-20 failed-assumption clause, bind it to C11 by raw row SHA, then resolve
+  `C00/C10/C01/C11` independently in both pivot orders. Enumerate the complete
+  14-coordinate union against the sealed O1C-0131 clauses.
+- **Outcome:** `EXACT_TWO_PIVOT_CONTRAST_SQUARE_M245`. q0 returns exact status
+  20 on M247 in 1,385 conflicts / 36.542522 s; row SHA `7c5ff4d1…`. Both paths
+  yield byte-identical M245 SHA `701ae0ac…`, freeing `1..8,34,110,256` and
+  excluding 2,048 keys. Enumeration proves overlap 1,536, incremental +512 and
+  combined union 3,584 keys: 896× O1C-0119.
+- **Boundary:** zero reveal/Page/recovered bits/recovered keys. The q0 prefix and
+  first DERIVED row are sealed; the active LIVE/CHECKPOINT were not modified or
+  whole-file sealed. This is exact domain pruning, not recovery.
+- **Architecture breadcrumb:** current O1C-0128 does not register the
+  live-adaptive O1C-0136 header/source; q0 frees no coordinate and the derived
+  square/domain gain is never ingested. Next version a generic stream registry
+  plus bounded contrast/operator receipt state without restarting the live
+  lineage.
+- **Artifacts:** [result](O1C0136_EXACT_CONTRAST_SQUARE_MILESTONE_RESULT_20260722.json),
+  [verifier](../scratch/o1c0136_adaptive_contrast_square/verify_exact_union.py)
+  and [capsule](../runs/20260722_052326_O1C-0136_exact-contrast-square-m245-v1/RUN.md).
+
+### O1C-0136 post-milestone selector handoff
+
+- **Temporal correction:** the architecture breadcrumb above records the state
+  at milestone seal. Immediately afterward, selector source SHA `cc6016fc…`
+  deployed the generic source registry with registry SHA `d16cf11d…`.
+- **Contemporaneous handoff observation:** the session recorded old selector
+  PID 13495 exiting 0, PID 44201 resuming from checkpoint generation 396 / 632
+  stream rows, and the then-present 18 O1C-0136 lines emitting generation 397.
+  No separate immutable transition receipt was emitted, so these operational
+  details are not treated as independently reconstructed scientific evidence.
+- **Durable live receipt:** the process record names PID 44201, the current
+  checkpoint contains the O1C-0136 source cursor, and native q18 independently
+  records generation 398 with scheduler status `updated` and order SHA
+  `4fae809a…`; its raw row SHA is `b7c29c33…`. Thus raw O1C-0136 LIVE ingestion
+  is closed and the source cursor remains live.
+- **Remaining H126 gap:** O1C-0136 DERIVED C11/resolution/union semantics and
+  the exact M245 / incremental +512 domain-gain reward are not yet represented
+  in bounded contrast/operator state. That is the next architecture test; the
+  immutable milestone result and capsule remain historical and unchanged.
+- **Handoff artifact:** [O1C-0139 result](O1C0139_LIVE_SOURCE_REGISTRY_HANDOFF_RESULT_20260722.json),
+  SHA `0804fdb4…`, and [capsule](../runs/20260722_052919_O1C-0139_live-source-registry-handoff-v1/RUN.md).
+
+## O1C-0140 — bounded exact operator router selects P110×P244
+
+- **Outcome:** `GO_BOUNDED_EXACT_OPERATOR_ROUTER`. A 10,296-B
+  stream-length-independent state consumed sealed exact receipts, made zero
+  solver calls and selected `P110×P244`; exhaustive conditional accounting was
+  old union 3,584, overlap 1,536, marginal +512, projected union 4,096.
+- **Boundary/next:** this was a preflight, not a gain. Its one-query successor
+  became O1C-0142. [Preflight](O1C0140_EXACT_OPERATOR_ROUTER_PREFLIGHT_20260722.json),
+  SHA `1ec18ada…`.
+
+## O1C-0141 — MPS anchor-transfer correction and live warm handoff
+
+- **Correction:** O1C-0137's post-transfer observations are invalid: temporary
+  CPU anchor tensors used non-blocking MPS transfers and could outlive their
+  backing storage. The repaired path verifies authoritative labels on CPU and
+  uses a bounded synchronous transfer.
+- **Outcome:** clean O1C-0134 step-660 model/optimizer state loaded exactly;
+  anchor checks and all 34 shared-core gradients pass, and the durable step-700
+  checkpoint was sealed. The corrected continual learner remains live through
+  its natural schedule point. This is validation, with 0 recovered bits/keys.
+- **Artifacts:** [fix](O1C0141_MPS_ANCHOR_TRANSFER_FIX_RESULT_20260722.json),
+  [handoff](O1C0141_FIXED_WARM_HANDOFF_RESULT_20260722.json), and
+  [capsule](../runs/20260722_055720_O1C-0141-HANDOFF_fixed-warm-handoff-step700/RUN.md).
+
+## O1C-0142 — exact P110×P244 face adds 512 keys
+
+- **Outcome:** `EXACT_P110_P244_TWO_PIVOT_M245_GAIN`. The actual full-round q0
+  took `47.549142 s`, returned status 20 and M247, and both exact composition
+  paths converged on M245 with free variables `1..8,110,244,256`.
+- **Exact accounting:** old union 3,584; new subcube 2,048; overlap 1,536;
+  marginal +512; combined union 4,096. Recovered bits/keys are `0/0`.
+- **Feedback/boundary:** raw q0 was reingested by the live selector at generation
+  616. H126 remains active while O1C-0143 builds semantic state conditioning and
+  emits the one-query O1C-0144 action.
+- **Artifacts:** [result](O1C0142_P110_P244_EXACT_GAIN_RESULT_20260722.json), SHA
+  `406fb8c6a755987c9e03a1ff2e9caa00899849bda1649b044d7d8860b381bcd3`,
+  and [17/17 capsule](../runs/20260722_062550_O1C-0142_exact-p110-p244-m245-gain-v1/RUN.md),
+  manifest SHA `e5d5d156f83be4ebf7edbce9c71af5ed2dfae1a03b27993235c1b4b22d5f4fd2`.
+
+## O1C-0143 — semantic receipt changes the bounded next action
+
+- **Outcome:** `GO_CONTINUAL_EXACT_OPERATOR_ROUTER`. At commit `2795694`, the
+  same 10,296-B state ingested O1C-0142's exact +512 receipt once, advanced
+  `update 6→7`, reproduced the 4,096-key attic and selected
+  `COMPLETE_SQUARE_P034_P244` at probability `0.424921` versus `0.244427` next.
+  Zero solver calls or recovery claims were made.
+- **Artifact:** [preflight](O1C0143_CONTINUAL_EXACT_ROUTER_PREFLIGHT_20260722.json),
+  SHA `079651ca5c0917370af9f3a477070da554991dec6faa1de6b209269aee9f5ed0`.
+
+## O1C-0144 — selected P034×P244 face adds 512 keys
+
+- **Outcome:** `EXACT_P034_P244_TWO_PIVOT_M245_GAIN`. The sole q0 returned
+  status 20 / exact M247 in `45.971402 s` (`46.406 s` including load), peak RSS
+  `319,963,136 B`, direct SHA `36e372d7…`; q1 never started. Both resolution
+  paths yield M245 SHA `419c83f7…`, freeing `1..8,34,244,256`.
+- **Exact accounting:** prior union 4,096; overlap 1,536; marginal +512; union
+  4,608, fingerprint `d8f1b4e1…`; recovered bits/keys `0/0`. Raw q0 was
+  registered and ingested into the same live selector by generation 722, with
+  status-20 count 22. H126 is supported.
+- **Artifacts:** [result](O1C0144_P034_P244_EXACT_GAIN_RESULT_20260722.json), SHA
+  `f9bec3dd495eabd393eff0888d209a9629487d0cc4ccde8db1a743d7d8216599`,
+  and [17/17 capsule](../runs/20260722_065240_O1C-0144_exact-p034-p244-m245-gain-v1/RUN.md),
+  manifest SHA `f45d791d9e98131c6742dc133b05f847f184e4905742f7f016a567f987ab4b46`.
+
+## O1C-0141 prospective finalization — corrected output-only head does not transfer
+
+- **Outcome:** `PROSPECTIVE_COMPLETE`, with no recovery or inverse claim. The
+  corrected continual run ended naturally at step 1,784 after 17,968 examples.
+  A fresh, pre-encoded and disjoint panel of four anchors × all 256 coordinate
+  flips was scored using only public counter/nonce and final output.
+- **Result:** target sign is `502/1024 = 0.490234375`, exact 95% CI
+  `[0.4591931739,0.5213318592]`, one-sided `p=0.744158554`; mean pivot rank is
+  `130.540039` versus uniform `128.5`, flip BCE `0.705113173`, bit accuracy
+  `0.512569427`, and exact keys `0`. The sealed step-660 baseline is better on
+  the paired headline metrics (sign `493/1024`, rank `128.172852`, BCE
+  `0.693021953`, bit accuracy `0.522251129`); target-minus-baseline BCE is
+  `+0.012091219` and bit accuracy is `-0.009681702`.
+- **Boundary:** this closes only the corrected raw public-output-only inverse
+  head. It does not close proof-receipt learning or other attacker-valid O1
+  architectures. Runtime was `36.244835 s`, peak RSS `369,115,136 B`.
+- **Artifacts:** [result](O1C0141_PROSPECTIVE_256_FLIPS_STEP1784_20260722.json),
+  SHA `9b3f2018d37d0089ccc7889507c81f4a7d5e6710723082d0d6f9a8daef73e413`,
+  scientific payload `bef48dc029e3e297cf13d7d04d021f3d425ed4a5e6398881d07f1af791f02e84`,
+  and [17/17 capsule](../runs/20260722_071544_O1C-0141-PROSPECTIVE_prospective-256-flips-step1784-final-v1/RUN.md),
+  manifest `5285fe6b4d64d3c5d038ed5b4a969d9ad0dfe996e1ca1cbd3bed35adb5b33aa4`.
+
+## O1C-0146 — selected three-pivot cube adds 512 exact keys
+
+- **Outcome:** `EXACT_P034_P110_P244_THREE_PIVOT_M244_GAIN`. O1C-0145's
+  bounded update 8 selected the unique missing `P034×P110×P244` cube corner.
+  The sole full-round q0 returned status 20 / exact M247 in `43.961938 s`
+  (`44.547071 s` including load), peak RSS `351,043,584 B`; q1 never started.
+- **Exact accounting:** all six pivot orders converge byte-identically on M244
+  SHA `e2470369…`, freeing `1..8,34,110,244,256`. The prior 4,608-key union and
+  new 4,096-key subcube overlap in 3,584 keys, so the marginal is +512 and the
+  exact combined union is 5,120 (`d6b4b745…`). Recovered bits/keys are `0/0`.
+- **Artifacts:** [result](O1C0146_P034_P110_P244_EXACT_GAIN_RESULT_20260722.json),
+  SHA `dec706e862f0e79ba09ad3070b708840a01ebf4c6ada5f0af426a80392e58b72`,
+  and [17/17 capsule](../runs/20260722_070347_O1C-0146_exact-p034-p110-p244-m244-cube-gain-v1/RUN.md),
+  manifest `72d607901a73a39a6ac59efec281f7beee36eb265d413500a9b3ace92bdd4206`.
+
+## O1C-0147/0148 — recursive M244 q0 returns bounded UNKNOWN
+
+- **Selection:** O1C-0147 ingested the cube's +512 receipt into the same
+  `10,296 B` state at update 9 and selected `RECURSIVE_DISTILL_M244`, querying
+  the sealed M244 falsifying mask itself instead of filling another lattice
+  face. [Preflight](O1C0147_RECURSIVE_M244_ROUTER_PREFLIGHT_20260722.json) SHA
+  `18be532d96203f9939507503a2a67ebd72117233df373aca11ce5dffdecbcb0e`.
+- **O1C-0148 result:** the direct one-query run returned status 0 after
+  `115.967392 s` q0 work / `116.384158 s` including load, `4,099` conflicts,
+  `12,470` decisions, `311,137,379` propagations and `411,779,072 B` peak.
+  There is no strict subset, same-M244 confirmation, new domain gain, recovered
+  bit or key. Do not replay the identical uninjected q0.
+- **Artifacts:** [result](O1C0148_RECURSIVE_M244_Q0_RESULT_20260722.json), SHA
+  `3209caae59f78a385793e5bcef4de3ed3700d28de6ba8533b79e544040ea7932`,
+  and [17/17 capsule](../runs/20260722_072039_O1C-0148_recursive-m244-q0-status0-finalization-v1/RUN.md),
+  manifest `67b1496c30b302d8bcdace844afd77a46f5a5ed57336b8514f4c89dc875ac329`.
+
+## O1C-0149/0150 — bounded receipt memory reactivates M244 immediately
+
+- **Selection:** O1C-0149 ingested O1C-0148 status 0 into the bounded state,
+  which remains exactly `10,296 B` at update 10 with a 5,120-key external exact
+  attic, and selected `PERSISTENT_REUSE_INJECT_M244`. The preflight made zero
+  scientific solver calls. [Preflight](O1C0149_PERSISTENT_M244_REUSE_PREFLIGHT_20260722.json)
+  SHA `33eec814624b0123320ab36deea5ea5656137e634c11523919b2f427cf157134`.
+- **O1C-0150 outcome:** the same full-round M244 query returns status 20 and the
+  byte-identical M244 SHA `e2470369…` in `14,360 µs`, with zero conflicts,
+  zero decisions, `19,651` propagations, `204,210,176 B` peak and `0.447651541 s`
+  total including load. Against O1C-0148 this is about `8,075×` less raw q
+  wall, `15,833×` fewer propagations and `260×` less total wall.
+- **Boundary/next:** this supports exact persistent receipt reuse at same-core
+  reactivation, not a strict subset, domain gain, bit/key recovery or global
+  novelty. Exact union stays 5,120. Raw receipt was ingested by the live selector
+  at generation 874 / status-20 count 24. O1C-0151 should ingest it as bounded
+  update 11, then issue one persistent narrower-deletion q1; q0 is not another
+  scientific result.
+- **Artifact:** [result](O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json),
+  SHA `73529437e2a77ae9a1f15638e8e6589f923dece2e5ca3295463d6b24590892c6`,
+  and [17/17 capsule](../runs/20260722_073031_O1C-0150_persistent-m244-reuse-proof-work-v1/RUN.md),
+  manifest `4d54acee6693349f3e758145f4fb7d49051dfeee387dd94f46333096e16abb46`.
