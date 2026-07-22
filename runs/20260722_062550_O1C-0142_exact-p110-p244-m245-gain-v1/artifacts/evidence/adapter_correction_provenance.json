@@ -1,0 +1,30 @@
+{
+  "accepted_q0_adapter": {
+    "executor_path": "scratch/o1c0142_exact_q0_boundary/execute_q0.py",
+    "executor_sha256": "b091bb26c2f45e0e7ccfb77976a03b2abdae551b960888c7efb5c0c5f1c56f0a",
+    "query_count": 1,
+    "query_one_started": false,
+    "stderr_bytes": 0,
+    "stderr_path": "research/O1C0142_P110_P244_Q0_STDERR_20260722.log",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "correction": {
+    "native_frozen_value": 512,
+    "operator_candidate_mask_or_solver_budget_changed": false,
+    "preflight_launch_spec_sha256": "d57a06a145fecd1769011e7bd2743ff13102bc26cb90f57ef7432fc3c7034f54",
+    "rejected_attempt_entered_solver": false,
+    "rejected_field": "native --query-limit 1",
+    "replacement": "query-limit 512 plus boundary-control block and termination after emitted q0"
+  },
+  "rejected_pre_solver_launch": {
+    "entered_solver": false,
+    "stderr_bytes": 89,
+    "stderr_path": "scratch/o1c0142_exact_q0_boundary/rejected_launch/query_limit_1_stderr.log",
+    "stderr_sha256": "944b0734cd4c1a26cd25823279508d6ecda366df1b41472eea669ed88a0b14c3",
+    "stderr_utf8": "cadical_live_adaptive_core_shrinker: frozen conflict limit, query limit, or seed differs\n",
+    "stdout_bytes": 0,
+    "stdout_path": "scratch/o1c0142_exact_q0_boundary/rejected_launch/query_limit_1_stdout.empty",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "schema": "o1c0142-adapter-correction-provenance-v1"
+}

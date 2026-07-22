@@ -1,0 +1,1 @@
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 scratch/o1c0142_exact_q0_boundary/verify_exact_gain.py --write-capsule
