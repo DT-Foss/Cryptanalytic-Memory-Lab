@@ -1,0 +1,19 @@
+{
+  "attempt_id": "O1C-0152",
+  "captured": {
+    "cwd": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab",
+    "executable": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/.venv/bin/python",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "python": "3.12.7",
+    "timezone": "Europe/Berlin"
+  },
+  "provided": {
+    "process_signals": 0,
+    "scientific_q0_status": 20,
+    "scientific_q1_status": 0,
+    "scientific_query_replays": 0,
+    "scientific_solver_calls": 0,
+    "target_or_reveal_reads": 0
+  },
+  "schema": "o1c-run-environment-v1"
+}
