@@ -13,7 +13,7 @@ status-0 retries in the same PID and raises the exact attic to 68,096 keys.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue the already-live O1C-0162 native PID 33637 unchanged: exact M240 is injected and the `{251,252}` M238 query repeats at 4,096 conflicts per receipt window | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Attempt0 is local status0; continued resident compounding can add 196,608 exact keys to a 264,704-key union or return a public SAT model |
+| 1 | Continue the already-live O1C-0162 native PID 33637 unchanged: exact M240 is injected and the `{251,252}` M238 query repeats at 4,096 conflicts per receipt window | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipts 0..63 are local status0 but last-eight vs first-eight means improve by -32.76% decisions and +43.41% propagations; continued compounding can add 196,608 exact keys to a 264,704-key union or return a public SAT model |
 | 2 | Continue the existing O1C-0155 PID 74006 through its preflighted hierarchy; fsync and selector-ACK every receipt before the next command | Continual exact-proof learning | Extreme | Extreme | Low | Preserves accumulated proof state and advances beyond Q062 without restart |
 | 3 | Preserve O1C-0158/O1C-0160/O1C-0161 as frozen exact rungs; after O1C-0162 status20 enumerate against 68,096, and after SAT publicly verify all eight blocks | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts the next terminal boundary into correctly deduplicated exact gain or verified recovery |
 | 4 | Keep O1C-0153 parked until its resource gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact processes |
@@ -30,11 +30,14 @@ SAT public verification holds the PID.
 O1C-0158/O1C-0160/O1C-0161 are terminal and immutable. O1C-0161 proves exact
 M240 after 106 status-0 retries in one PID and promotes the attic from 18,944 to
 **68,096 keys** (`+49,152`). O1C-0162 is already live in native PID 33637;
-attempt0 is status0 after 4,098 conflicts and the same M238 query continues.
+receipts 0..63 are status0 in the same instance, with an 8,043-decision minimum,
+a 528,145,539-propagation maximum and a strongly improved last-eight window.
 Do not relaunch or restart it. Complete enumeration fixes M238
 coverage at 262,144 keys, overlap at 65,536, **+196,608 marginal keys** and a
 projected **264,704-key union**. O1C-0164's Q171 fallback is ineligible after
-the positive M240 terminal and remains unused. Do not alter completed runners
+the positive M240 terminal and remains unused. O1C-0165 M236 `{25,235}` is
+fail-closed and implementation-ready at commit `1227b3d`; it waits for exact
+positive M238 and would then target `+786,432` further keys. Do not alter completed runners
 or results, and do not spend a call on the two zero-marginal M244 merges.
 O1C-0153 stays parked. Do not consume Page 23.
 

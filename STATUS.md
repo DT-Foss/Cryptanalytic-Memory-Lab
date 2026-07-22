@@ -125,15 +125,23 @@
 - **Active resident frontier:** O1C-0162 is the direct M240→M238 continuation. It
   injects exact M240 clause SHA `609fe7a5…`, drops the frozen-order pair
   `{251,252}` and repeats exact M238 mask `00fc…effd773` in native PID `33637`.
-  Attempt 0 returned status 0 at `4,098` conflicts, `17,917` decisions,
-  `188,955,356` propagations, `77.489122 s` and `217,579,520 B`; the resident
-  process continues, and mutable receipt ordinals may already be later.
+  Receipts 0..63 are 64 status-0 windows in that same solver: `262,193`
+  conflicts, `810,598` decisions and `25,141,674,602` propagations. Last-eight
+  versus first-eight means are `10,783.375` vs `16,037.75` decisions
+  (`-32.762545%`) and `443,863,429.25` vs `309,502,539.125` propagations
+  (`+43.411886%`). Receipt 60 sets the `8,043`-decision minimum; receipt 58 sets
+  the `528,145,539`-propagation maximum. M238 remains OPEN, and later mutable
+  receipts may already exist.
   Complete enumeration fixes its conditional endpoint at 262,144 M238 keys,
   65,536 overlap with the current 68,096-key attic, **+196,608 marginal keys**
   and a projected **264,704-key union**. O1C-0164's Q171 fallback was conditional
   on a nonpositive M240 terminal; O1C-0161 status 20 disqualifies that branch,
   and it remains unused. The sealed GO preflight SHA is
   `687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6`.
+  [64-receipt milestone](research/O1C0162_RESIDENT_M238_COMPOUNDING_MILESTONE_R063_20260722.json)
+  is immutable. Fail-closed O1C-0165 M236 `{25,235}` is implementation-ready at
+  commit `1227b3d` and waits for an exact positive M238 parent; its conditional
+  next gain would be `+786,432` keys to a `1,051,136`-key union.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is

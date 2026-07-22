@@ -12,7 +12,7 @@ subtest must not silently change another entry.
 | M242 / narrower exact core / new domain gain | `PROVEN` | O1C-0158 returns and adopts the full exact M242 core; O1C-0160 exhaustively promotes it from the 12,800-key attic to 18,944 complete excluded keys (`+6,144`) |
 | Causal performance benefit over memory-off | `OPEN` | Requires a matched memory-on/memory-off comparison; the existence of the living mechanism itself does not depend on this comparison |
 | M240 `{225,246}` next ladder rung | `PROVEN` | O1C-0161 keeps the identical M240 query in native PID 82070: attempts 0..105 return status 0 and attempt 106 returns status 20. Across 107 attempts it records 438,214 conflicts, 791,022 decisions, 53,855,841,732 propagations and 20,891.325370 s native query wall at 378,290,176 B peak; exhaustive projection promotes the exact attic 18,944→68,096 complete keys (`+49,152`). This is exact exclusion, not key recovery or an equal-budget memory-off speed claim |
-| M238 `{251,252}` next ladder rung | `OPEN` | O1C-0162 is live in native PID 33637. Attempt 0 returned status 0 at 4,098 conflicts, 17,917 decisions, 188,955,356 propagations, 77.489122 s and 217,579,520 B; this is local `UNKNOWN-AT-BUDGET`, not a terminal M238 result. Its conditional exact endpoint remains a 262,144-key M238 cube, 65,536-key overlap with the 68,096-key attic, `+196,608` marginal keys and a 264,704-key union |
+| M238 `{251,252}` next ladder rung | `OPEN` | O1C-0162 remains live in native PID 33637. Receipts 0..63 are 64 causally ACKed status-0 windows in the same solver instance: 262,193 cumulative conflicts, 810,598 decisions and 25,141,674,602 propagations. The last eight windows average 10,783.375 decisions and 443,863,429.25 propagations versus 16,037.75 and 309,502,539.125 for the first eight (`-32.762545%` decisions, `+43.411886%` propagations); receipt 60 reaches the 8,043-decision minimum and receipt 58 the 528,145,539-propagation maximum. This is still local `UNKNOWN-AT-BUDGET`, not a terminal M238 result or a memory-off comparison. Its conditional exact endpoint remains a 262,144-key M238 cube, 65,536-key overlap with the 68,096-key attic, `+196,608` marginal keys and a 264,704-key union |
 
 ## Interpretation rules
 
@@ -33,4 +33,6 @@ PROVEN O1C-0160 and terminal O1C-0161 unchanged. O1C-0162 is already compounding
 the identical M238 `{251,252}` query in native PID 33637; continue that process
 without relaunch, restart or timeout. O1C-0164's Q171 fallback predicate was a nonpositive
 M240 terminal; status 20 makes that branch ineligible, and it remains unused.
+A fail-closed O1C-0165 M236 `{25,235}` continuation is implementation-ready at
+commit `1227b3d`, but cannot seal or launch before an exact positive M238 parent.
 A matched memory-off/control is still required before any causal speedup claim.
