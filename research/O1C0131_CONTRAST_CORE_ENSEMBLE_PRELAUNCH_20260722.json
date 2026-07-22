@@ -1,0 +1,77 @@
+{
+  "schema": "o1-256-contrast-core-compounding-prelaunch-v1",
+  "attempt_id": "O1C-0131",
+  "launch_workdir": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab",
+  "launch_command": [
+    "env",
+    "PYTHONPATH=src:scratch",
+    "python3",
+    "scratch/o1c0131_contrast_core_ensemble/launch_ensemble.py"
+  ],
+  "wall_clock_timeout_seconds": null,
+  "arm_count": 4,
+  "expected_peak_native_rss_bytes": 2400000000,
+  "natural_order_sha256": "f6953e92646551e7cd33d002e212da3f41b14d4e271b162921a1234ce417d15e",
+  "center_parent": {
+    "attempt_id": "O1C-0120",
+    "width": 246,
+    "mask_hex": "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+    "free_variables": [1, 2, 3, 4, 5, 6, 7, 8, 143, 256],
+    "query_ordinal": 31,
+    "refeed_query_ordinal": 32
+  },
+  "start_contract": "Each width-254 O1C-0119 center/contrast resolvent is sealed. Its sealed direct contrast parent retains the complementary pivot at exact width 255 and is the executable start core required for later one-pivot resolution.",
+  "arms": [
+    {
+      "name": "P034",
+      "pivot": 34,
+      "contrast_ordinal": 34,
+      "candidate_key_hex": "3f28ee424bf1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+      "direct_width255_clause_sha256": "5693d031a638b1d05238dd7e9995e020d8cdd7e7207a637a6931e06046a2b6f1",
+      "source_width254_clause_sha256": "2c52a646db46cb309db89ca9e33e818620eeb04a8d51fc400cd9c22e83f62f59"
+    },
+    {
+      "name": "P110",
+      "pivot": 110,
+      "contrast_ordinal": 25,
+      "candidate_key_hex": "3f28ee4249f1c1b82f71187b482b06937381897e553919b0a3600d746880ed92",
+      "direct_width255_clause_sha256": "f72635f942c37169e5ec24b4fe30e896c922cede583b6038cfc6a9c057d8ed7a",
+      "source_width254_clause_sha256": "1d4ea28082fa39606c5f58c1caedb86eb3aacc30467ff1fadafa6aabde984a8b"
+    },
+    {
+      "name": "P159",
+      "pivot": 159,
+      "contrast_ordinal": 7,
+      "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381893e553919b0a3600d746880ed92",
+      "direct_width255_clause_sha256": "e66ec1bc062b29e1c221f96719eed997c6c012de28205f34e6608c61ac72d0f6",
+      "source_width254_clause_sha256": "687b88e186c84c615634964b0c13956924561406d7a6c27c4ff140c365081fc0"
+    },
+    {
+      "name": "P244",
+      "pivot": 244,
+      "contrast_ordinal": 4,
+      "candidate_key_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880e592",
+      "direct_width255_clause_sha256": "5015a61b72877ad412d97c14e6717c311b192080a7314cd5292e3f7e9204e8cd",
+      "source_width254_clause_sha256": "5b26e7840de74b25d960430328dc79259071e5912d6a265ea61548342668229d"
+    }
+  ],
+  "compounding_contract": {
+    "formula_arm": "a518b_k44",
+    "rule": "one-pivot propositional resolution only when both exact parent clauses contain complementary pivot literals",
+    "on_each_accepted_status20_shrink": true,
+    "derived_clauses_live_fsynced": true,
+    "unsound_or_tautological_resolution_emitted": false
+  },
+  "sources": {
+    "runner_sha256": "ec59044f606eeac856fb746c1f365771da803d213a46115b6c344b514029c600",
+    "o1c0119_result_sha256": "98242739dc5e817087f08363154809a228bf7f87fc0ad1cb4e5ee6296d76a902",
+    "center_partial_sha256": "1cacd7fbde275b19b5b685e2f7898b1841977fa81bcaab2ca28b83451a87eac2",
+    "cnf_sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "native_source_sha256": "3cbe8e519bd7d6386e38255fd993e14391be421e53cc25866ce3ef6e4a7eb858",
+    "native_executable_sha256": "cc6a172d1254ec3d59b56fc53e2035bf28a6d0418619bcca4a1b1ab288a04ba4",
+    "public_view_sha256": "8c786b7a71425119a90089e4173b05f3628352b1ef9f1e4b4e3b66ab19686cfe"
+  },
+  "strict_public_sat_verification": true,
+  "historical_reveal_read": false,
+  "page_burns": 0
+}
