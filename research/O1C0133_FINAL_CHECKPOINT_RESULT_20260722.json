@@ -1,0 +1,49 @@
+{
+  "schema": "o1-256-mechanism-checkpoint-v1",
+  "experiment_id": "O1C-0133-POLYPHASE",
+  "recorded_at": "2026-07-22T04:39:00+02:00",
+  "status": "MECHANISM_CHECKPOINT",
+  "transition_reason": "The structured state learned active ChaCha transitions, while the separate final-only reverse path remained at the uniform-key baseline. O1C-0134 directly couples dense reverse-operator supervision into the same recurrent weights used by final-only inference.",
+  "training": {
+    "device": "mps",
+    "steps": 261,
+    "examples": 8352,
+    "elapsed_wall_seconds": 972.9018456935883,
+    "trainable_parameters": 269248,
+    "persistent_state_scalars_per_layer": 1536
+  },
+  "attacker_contract": {
+    "visible_bits": 768,
+    "internal_visible_bits": 0,
+    "key_visible": false,
+    "inputs": [
+      "fixed_constants",
+      "counter_nonce",
+      "feedforward_final"
+    ]
+  },
+  "fixed_dev_final": {
+    "keys": 256,
+    "inverse_bce": 0.6934618279337883,
+    "inverse_bit_accuracy": 0.4995574951171875,
+    "inverse_exact_keys": 0,
+    "active_next_bce": 0.7208266598837716,
+    "active_delta_bce": 0.6957450253622872,
+    "weighted_next_bce": 0.4709317154354519,
+    "weighted_delta_bce": 0.4061358869075775
+  },
+  "baseline_to_final": {
+    "inverse_bce": [0.6974415481090546, 0.6934618279337883],
+    "active_next_bce": [1.1307582741691953, 0.7208266598837716],
+    "active_delta_bce": [0.6973421233040946, 0.6957450253622872]
+  },
+  "artifacts": {
+    "source": "scratch/o1c0133_polyphase_quarter_inverse/train_polyphase_quarter_inverse.py",
+    "source_sha256": "96f03feb46ad7802617a67df16034cb5c1e3262a415456159ccaee2a286ce543",
+    "checkpoint": "scratch/o1c0133_polyphase_quarter_inverse/run/checkpoints/latest.pt",
+    "checkpoint_sha256": "01998f64052935daa7c664def3e3bda299b73836034f7a9f8b25be96a7cf4a9e",
+    "metrics": "scratch/o1c0133_polyphase_quarter_inverse/run/metrics.jsonl",
+    "metrics_sha256": "a3b23a5021b3c7545efe0279b17b0420bf885984dc73cb977f55b60bf998b677"
+  },
+  "interpretation": "The 16-slot polyphase state can learn the public full-round quarter-station dynamics under a bounded state, but forward/delta auxiliary learning alone does not materially train a distinct reverse GSSM for uniform-key inversion. The complete checkpoint is retained; the result motivates shared reverse-core supervision rather than rejecting structured polyphase recurrence."
+}

@@ -1,0 +1,126 @@
+{
+  "artifact": "O1C0134_REVERSE_TEACHER_PREFLIGHT",
+  "created_utc": "2026-07-22T02:36:38Z",
+  "status": "PREPARED_CPU_PREFLIGHT_PASS_NOT_LAUNCHED",
+  "mechanism_gap": {
+    "o1c0133_step": 200,
+    "o1c0133_dev_active_next_bce": 0.7925,
+    "o1c0133_dev_active_delta_bce": 0.69876,
+    "o1c0133_dev_inverse_key_bce": 0.69357,
+    "diagnosis": "O1C0133 forward/delta auxiliaries train a separate forward GSSM; its reverse GSSM receives only the final key objective. Aggregate transition losses also permit inactive-lane copying to dominate."
+  },
+  "successor_design": {
+    "shared_reverse_core": true,
+    "structured_word_slots": 16,
+    "default_slot_size": 96,
+    "default_depth": 2,
+    "persistent_state_scalars_per_layer": 1536,
+    "persistent_state_independent_of_stream_length": true,
+    "polyphase_complex_pair_binding": true,
+    "teacher_rollout": "final -> x80 -> ... -> x0 with scheduled truth/prediction inputs",
+    "final_only_rollout": "final -> predicted x80 -> ... -> predicted x0",
+    "teacher_forcing_schedule": {
+      "kind": "cosine",
+      "start": 1.0,
+      "end": 0.05,
+      "decay_steps": 20000
+    },
+    "direct_objectives": [
+      "teacher_active_state_bce",
+      "teacher_active_delta_bce",
+      "final_active_state_bce",
+      "teacher_inactive_state_bce_low_weight",
+      "teacher_inactive_delta_bce_low_weight",
+      "final_inactive_state_bce_low_weight",
+      "final_key_bce_256"
+    ],
+    "evaluation": [
+      "teacher_reverse_bce",
+      "teacher_reverse_bce_by_depth_station_x0_to_x80",
+      "final_state_bce_by_depth_station_x0_to_x80",
+      "final_internal_bce_x1_to_x80_by_depth",
+      "final_key_bce_256",
+      "final_key_bit_accuracy",
+      "final_byte_accuracy",
+      "final_exact_keys"
+    ]
+  },
+  "attacker_contract": {
+    "visible_bits": 768,
+    "fixed_constant_bits": 128,
+    "public_counter_nonce_bits": 128,
+    "standard_feedforward_final_bits": 512,
+    "key_bits_visible": 0,
+    "internal_x1_to_x80_bits_visible": 0,
+    "final_only_api_parameters": [
+      "view"
+    ]
+  },
+  "cpu_preflight": {
+    "status": "PASS",
+    "wall_seconds": 3.63,
+    "maximum_resident_set_bytes": 353255424,
+    "trajectory_shape": [
+      2,
+      82,
+      16,
+      32
+    ],
+    "rollout_shape": [
+      1,
+      2,
+      81,
+      16,
+      32
+    ],
+    "final_only_poison_invariance": true,
+    "final_only_internal_gradient_path": false,
+    "teacher_final_shared_core_identity": true,
+    "shared_reverse_parameters": 17,
+    "shared_nonzero_gradient_parameters": 17,
+    "all_component_losses_finite": true,
+    "python_compile": "PASS",
+    "diff_check": "PASS"
+  },
+  "cpu_checkpoint_resume_smoke": {
+    "status": "PASS",
+    "first_shutdown_step": 1,
+    "first_next_sample_index": 2,
+    "resumed_shutdown_step": 2,
+    "resumed_next_sample_index": 4,
+    "atomic_numbered_latest_first_checkpoints_present": true
+  },
+  "default_resource_estimate": {
+    "trainable_parameters": 164128,
+    "parameter_plus_adam_mib": 2.50439453125,
+    "one_slot_sequence_mib": 7.59375,
+    "stored_teacher_plus_final_logits_mib": 20.25,
+    "conservative_peak_training_mib": 280.94189453125,
+    "recommended_batch_size": 16
+  },
+  "stream_contract": {
+    "source": "O1C0125",
+    "granularity": "quarter",
+    "encoding": "delta",
+    "stations": 80,
+    "record_bytes": 5304,
+    "deterministic_indexed_resume": true,
+    "bounded_producer_ring": true
+  },
+  "runtime_contract": {
+    "mps_launched": false,
+    "wall_clock_timeout": false,
+    "continuous_default_max_steps": 0,
+    "atomic_checkpoint": true,
+    "fsynced_jsonl": true,
+    "signal_checkpoint_after_current_step": true,
+    "single_writer_lock": true
+  },
+  "sha256": {
+    "source": "9e2e85f004ef9da21b4f22053868397a51698124fb98f5ca7ef5de82d924d79e",
+    "readme": "09425c1892321c1265befcd0fa0532343413d5b43436a964d57128f4dba77573",
+    "o1c0133_dependency": "96f03feb46ad7802617a67df16034cb5c1e3262a415456159ccaee2a286ce543",
+    "o1c0125_stream_binary": "68fba98cdfd33643b4b244cddfc80b6b4bac2a6a68c5849b8a76491c717cfffa",
+    "o1c0125_reader": "9778dd51e61653062f50feadb9cbffa115a1ca0bc806b8fdfb564e58a5d2cad0"
+  }
+}
