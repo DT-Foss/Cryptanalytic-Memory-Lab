@@ -1,32 +1,37 @@
 # Ranked Next Actions
 
-Last ranked from the immutable O1C-0155 Q030 snapshot recorded
-`2026-07-22T08:51:20+02:00` plus the completed O1C-0157 cold pair probe;
-mutable runtime ordinals may already be later.
-O1C-0154 is GO (`18/18`, update 12, 10,296 B). O1C-0155 has completed
-Q000..Q030 in live PID 74006 with strictly increasing scheduler generations
-`1132..1242`, selector ACK 1251, 30 unique deletion masks and zero repeats.
-The continual mechanism invariant is achieved; exact gain/recovery remains open.
-O1C-0157 establishes the cold M242 `{9,10}` baseline at status 0 after 4,096
-conflicts. It does not justify another cold coordinate guess.
+Last ranked from the immutable O1C-0155 Q062 snapshot recorded
+`2026-07-22T09:56:29+02:00`, active O1C-0158 warm-state discriminator and
+PROVEN O1C-0159 exact-attic promotion; mutable runtime ordinals may already be
+later. O1C-0155 has completed Q000..Q062 in live PID 74006 with strictly
+increasing scheduler generations `1132..1479`, selector ACK 1488, 62 unique
+deletion masks and zero repeats. The continual mechanism is `PROVEN`; its
+exact-gain/recovery endpoint remains open. O1C-0157 remains the sealed cold
+M242 `{9,10}` `UNKNOWN-AT-BUDGET` baseline. O1C-0159 raises the current exact
+attic from 5,120 to 12,800 complete keys without a new science call.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue the existing O1C-0155 PID 74006 through its preflighted hierarchy; fsync and selector-ACK every receipt before the next command | Continual exact-proof learning | Extreme | Extreme | Low | Preserves accumulated proof state and advances beyond Q030 without restart |
-| 2 | Finish O1C-0156's explicit receipt-linked retry protocol, then test the exact `{9,10}` M242 mask cold and after a controlled same-PID receipt history; retain identical 4,096-conflict per-query budget and report cumulative/intervening work | Living exact-search state transition | Extreme | Extreme | Low | Directly discriminates coordinate identity from accumulated proof-state transfer using O1C-0157 as the frozen cold baseline |
-| 3 | On status20, hold the relevant PID and validate subset/exact union before promotion; on SAT, hold and publicly verify all eight blocks; otherwise status0 continues | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts the first terminal boundary into exact domain gain or verified recovery without contaminating the live loop |
+| 1 | Continue active O1C-0158 unchanged: exact same M242 query, immediate receipt-linked retry, one resident PID and fixed 4,096-conflict per-attempt boundary | Living exact-search state transition | Extreme | Extreme | Low | Tests warm proof-state compounding directly; status0 continues and is not a falsification |
+| 2 | Continue the existing O1C-0155 PID 74006 through its preflighted hierarchy; fsync and selector-ACK every receipt before the next command | Continual exact-proof learning | Extreme | Extreme | Low | Preserves accumulated proof state and advances beyond Q062 without restart |
+| 3 | On O1C-0158 status20, leave the sealed live runner/result untouched and then enumerate the M242 marginal against O1C-0159's current 12,800-key attic; on SAT, publicly verify all eight blocks | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts a terminal boundary into correctly deduplicated exact gain or verified recovery without changing the running discriminator |
 | 4 | Keep O1C-0153 parked until its resource gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact processes |
 
 ## Current resume
 
-Resume from [O1C-0155 Q030](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q030_20260722.json),
-SHA `f8a9d433…`, commit `3ebe0e7`. It is an immutable snapshot, not a stop point:
-PID 74006 was alive, Q000..Q030 complete, exact union still 5,120 and 0
-gain/bits/keys. Continue the existing resident loop; never restart merely because
-the document ordinal is stale. Status0 continues after receipt ingestion. Only
-status20 exact-core/union handling or SAT public verification holds the PID.
-In parallel, resume O1C-0156 from its explicit-mask implementation and the
-O1C-0157 cold status-0 receipt, SHA `c7b463cb…`; do not repeat a cold one-shot.
+Resume O1C-0155 from [Q062](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json),
+SHA `5294d896…`, commit `a28be4a`. It is an immutable snapshot, not a stop point:
+PID 74006 was alive and Q000..Q062 complete. Continue the existing resident
+loop; never restart merely because the document ordinal is stale. Status0
+continues after receipt ingestion. Only status20 exact-core/union handling or
+SAT public verification holds the PID.
+
+In parallel, O1C-0158 remains unchanged and pinned to its sealed **5,120-key
+cold discriminator** from O1C-0157. O1C-0159's later 12,800-key attic does not
+alter that live query, preflight or claim. If O1C-0158 reaches status20, first
+seal its result under the original discriminator; afterward, outside the live
+runner, re-enumerate the M242 marginal exactly against the new 12,800-key attic.
+This creates no claim conflict. Do not freeze a transient status0/retry ordinal.
 O1C-0153 stays parked. Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive

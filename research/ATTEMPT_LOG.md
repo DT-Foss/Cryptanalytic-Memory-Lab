@@ -5141,3 +5141,63 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   [preflight](../scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_PREFLIGHT_20260722.json)
   SHA `354d9377ba758ee112f5b857f4fc52e1254aba7f12e1794079ea604650ea17b7`;
   source/preflight commit `41ba9ba`, result commit `35c3265`.
+
+## O1C-0155 — LIVE same-PID milestone through Q062
+
+- **Immutable snapshot:** at `2026-07-22T09:56:29+02:00`, PID `74006` remains
+  alive and nonterminal. Q000..Q062 completed under 63 boundary commands;
+  scheduler generations increase strictly `1132..1479`, selector ACK is 1488,
+  and later mutable runtime ordinals may be higher.
+- **Coverage/work:** all 62 deletion masks are unique, with zero repeats,
+  distributed as `2×128 / 4×64 / 8×32 / 16×16 / 31×8 / 1×4`; statuses
+  are one status-20 q0 and 62 status-0 deletion queries. Aggregate query work is
+  `253,987` conflicts, `1,448,099` decisions, `14,078,476,409` propagations and
+  `4,988.544298 s`; peak RSS is `514,572,288 B`.
+- **Boundary:** the resident O1 Living Exact Search mechanism remains `PROVEN`:
+  same PID, receipt-before-command, strictly advancing generations and
+  UNKNOWN-continues all hold through Q062. The run and its exact-gain/SAT
+  endpoint remain active; no process signal, target/reveal, new exact gain,
+  recovered bit or recovered key occurred at this snapshot.
+- **Artifact:** [immutable Q062 milestone](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json),
+  SHA `5294d896319560ab5e50cb0e319a453b1a031964b3b6d731434717e3c4935111`,
+  commit `a28be4a`.
+
+## O1C-0158 — resident same-M242 compounding is ACTIVE
+
+- **Experiment:** the sealed explicit-mask protocol issues the exact
+  M244-minus-`{9,10}` M242 query as immediate receipt-linked retries inside one
+  resident CaDiCaL instance. The query identity and `4,096`-conflict
+  per-attempt boundary stay fixed while surviving proof state compounds; there
+  is no scientific wall timeout.
+- **Interpretation:** `ACTIVE` / `OPEN`. A status-0 receipt advances the living
+  stream and does not falsify M242 or warm-state compounding. No mutable retry
+  ordinal is promoted into this ledger. A future status20 requires exact
+  marginal accounting against the current attic; SAT requires independent
+  eight-block public verification.
+- **Artifact:** [sealed preflight](../scratch/o1c0158_resident_m242_compounding/O1C0158_RESIDENT_M242_COMPOUNDING_20260722_PREFLIGHT.json),
+  SHA `b81b07b11fde3e52521a7d24512acbf7f85712e6996d289144092dba7c843618`,
+  source/preflight commit `7170d62`. This entry makes no terminal result,
+  exact-gain, causal-speedup, bit or key claim.
+
+## O1C-0159 — paid M245 clauses expand the exact attic 2.5×
+
+- **Sources:** five unique, already-paid status-20 rows on the byte-identical
+  Full-Round A518B K4,4 formula are promoted: `P034_Q126`
+  (`28bdf9a2…`), `P110_Q126` (`e67f242c…`), `P159_Q126`
+  (`641c85b2…`), `P244_Q126` (`71fc4a7b…`) and `P034_P110_Q124`
+  (`2ae507aa…`). The q125 zero-conflict refeed is provenance for the last
+  clause, not a sixth clause.
+- **Exact result:** complete enumeration of every one of the `2^16 = 65,536`
+  full 256-bit keys in the coordinate union proves the old 5,120-key attic and
+  the five M245 subcubes exclude **12,800 distinct complete keys**. This is
+  `+7,680` and `2.5×`; each promoted clause contributes 1,536 keys beyond the
+  old attic, and the promoted clause subcubes are pairwise disjoint. Combined
+  full-key fingerprint is
+  `2a726d32f6559f8bb20e566222d5392a48b94929f2367c44fb1f01ddb5579cf3`.
+- **Classification/boundary:** `PROVEN` exact domain exclusion, not key
+  recovery. The promotion consumed zero new solver or Full-Round calls, pages,
+  target/reveal reads, process interventions, recovered bits or recovered keys.
+- **Capsule:** [O1C-0159 exact union](../scratch/o1c0159_m245_union_promotion/O1C0159_M245_UNION_PROMOTION_20260722.json),
+  SHA `f2ebb17b6fe87e87dcc4ec0ae0bba0a73c115dfc8ef0ba06ac0550d4937f9206`;
+  generator SHA `f49a53b4bf76a09e2522998cbaacf48c86b0807876ccfc622b88807b824b625b`;
+  commit `88d6f8b`.
