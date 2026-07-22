@@ -1,0 +1,31 @@
+CADICAL_PREFIX ?= /opt/homebrew/opt/cadical
+CXX ?= clang++
+CXXFLAGS ?= -std=c++20 -O3 -Wall -Wextra -Wpedantic -Werror
+PYTHON := python3
+
+SOURCE := explicit_mask_resident_v2.cpp
+BINARY := explicit-mask-resident-v2
+V2_PYTHON := explicit_mask_controller_v2.py explicit_mask_preflight_v2.py \
+	test_explicit_mask_resident_v2.py
+
+.PHONY: all check test clean
+
+all: $(BINARY)
+
+$(BINARY): $(SOURCE) explicit_mask_resident.cpp \
+		../o1c0132_live_adaptive_core/cadical_live_adaptive_core_shrinker.cpp
+	$(CXX) $(CXXFLAGS) -I$(CADICAL_PREFIX)/include $(SOURCE) \
+		$(CADICAL_PREFIX)/lib/libcadical.a -o $(BINARY)
+
+check: $(BINARY)
+	PYTHONPYCACHEPREFIX=/tmp/o1c0156-v2-pycache $(PYTHON) -m py_compile $(V2_PYTHON)
+	@if command -v ruff >/dev/null 2>&1; then ruff format --check --no-cache $(V2_PYTHON); fi
+	@if command -v ruff >/dev/null 2>&1; then ruff check --no-cache $(V2_PYTHON); fi
+	@if command -v pyright >/dev/null 2>&1; then pyright $(V2_PYTHON); fi
+
+test: check
+	PYTHONPYCACHEPREFIX=/tmp/o1c0156-v2-pycache $(PYTHON) test_explicit_mask_resident.py
+	PYTHONPYCACHEPREFIX=/tmp/o1c0156-v2-pycache $(PYTHON) test_explicit_mask_resident_v2.py
+
+clean:
+	find . -maxdepth 1 -name 'explicit-mask-resident-v2' -delete
