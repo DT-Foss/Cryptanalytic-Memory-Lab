@@ -1,0 +1,53 @@
+{
+  "schema": "o1-256-mechanism-checkpoint-v1",
+  "experiment_id": "O1C-0129-INVERSE",
+  "recorded_at": "2026-07-22T04:19:50+02:00",
+  "status": "MECHANISM_CHECKPOINT",
+  "transition_reason": "The flat final-only inverse reader remained at the random-key baseline while the forward and delta auxiliaries continued learning; its successor O1C-0133 replaces the representation with structured polyphase quarter-round slots.",
+  "training": {
+    "device": "mps",
+    "steps": 22377,
+    "examples": 2864256,
+    "elapsed_seconds": 1768.8231856822968,
+    "warm_start_source_step": 14439,
+    "warm_start_mapped_tensors": 47,
+    "warm_start_target_tensors": 47
+  },
+  "attacker_contract": {
+    "visible_bits": 768,
+    "internal_visible_bits": 0,
+    "x0_key_visible": false,
+    "inputs": [
+      "fixed_x0_constants_128",
+      "public_counter_nonce_128",
+      "feedforward_final_512"
+    ]
+  },
+  "fixed_dev": {
+    "keys": 256,
+    "inverse_bce": 0.6931416988372803,
+    "inverse_bit_accuracy": 0.5014801025390625,
+    "inverse_exact_keys": 0,
+    "next_bce": 0.6857798099517822,
+    "delta_bce": 0.6790906732732599,
+    "forbidden_x20_subtraction_exact_rate": 1.0
+  },
+  "one_shot_holdout_at_step_14450": {
+    "keys": 4096,
+    "selected_coordinates": 8,
+    "transferable_coordinates": 0,
+    "aggregate_bit_accuracy": 0.4999561309814453,
+    "full_key_nll_bits": 256.0022,
+    "exact_keys": 0,
+    "artifact": "research/O1C0129_HOLDOUT_ONESHOT.json"
+  },
+  "artifacts": {
+    "source": "scratch/o1c0129_inverse_conveyor/train_inverse_conveyor.py",
+    "source_sha256": "a0cd0088f3b0e8d751c4abd05f99a7dcc5bc40a8ef2271347586b2dedec4e0a2",
+    "checkpoint": "scratch/o1c0129_inverse_conveyor/run/checkpoints/latest.pt",
+    "checkpoint_sha256": "67d75a6a612e197389edd0d177f7fd63449912fbdf215d6a477ee82ce6d98bbf",
+    "metrics": "scratch/o1c0129_inverse_conveyor/run/metrics.jsonl",
+    "metrics_sha256": "e408cea1b13d4a0349ecf74a56952f3e370ccca51767406f71dcb5ddd8d29d31"
+  },
+  "interpretation": "O1C-0129 preserved and improved reusable ChaCha transition dynamics but did not show a transferable inverse-key signal under its strictly final-only input contract. The checkpoint is retained as a reproducible architecture breadcrumb and potential forward-dynamics teacher, not as a recovery claim."
+}

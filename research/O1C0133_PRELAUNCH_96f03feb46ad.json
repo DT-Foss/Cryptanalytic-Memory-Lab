@@ -1,0 +1,176 @@
+{
+  "schema": "O1C0133-prelaunch-v1",
+  "immutable": true,
+  "prepared_date": "2026-07-22",
+  "launch_performed": false,
+  "protected_o1c0129_pid_untouched": 86420,
+  "artifacts": {
+    "source": {
+      "path": "scratch/o1c0133_polyphase_quarter_inverse/train_polyphase_quarter_inverse.py",
+      "sha256": "96f03feb46ad7802617a67df16034cb5c1e3262a415456159ccaee2a286ce543"
+    },
+    "readme": {
+      "path": "scratch/o1c0133_polyphase_quarter_inverse/README.md",
+      "sha256": "4594f4d050a10f8fde8a1c46a019ad18cd9566506b8a2693e18df808ef06165a"
+    },
+    "o1c0125_binary": {
+      "path": "scratch/o1c0125_trajectory_stream/chacha20_trajectory_stream",
+      "sha256": "68fba98cdfd33643b4b244cddfc80b6b4bac2a6a68c5849b8a76491c717cfffa"
+    },
+    "o1c0125_reader": {
+      "path": "scratch/o1c0125_trajectory_stream/trajectory_reader.py",
+      "sha256": "9778dd51e61653062f50feadb9cbffa115a1ca0bc806b8fdfb564e58a5d2cad0"
+    }
+  },
+  "stream_contract": {
+    "format_version": 1,
+    "granularity": "quarter",
+    "encoding": "delta",
+    "checkpoint_count": 80,
+    "record_bytes": 5304,
+    "learner_trajectory": "x0..x80 plus absolute feedforward",
+    "producer_threads": 8,
+    "producer_ring_slots": 16,
+    "producer_batch_records": 64,
+    "learner_batch_records": 32,
+    "resume_unit": "next deterministic uint64 sample_index"
+  },
+  "attacker_schema": {
+    "visible_bits": 768,
+    "visible": [
+      "x0 fixed constants: 128 bits",
+      "x0 public counter and nonce: 128 bits",
+      "standard feedforward output: 512 bits"
+    ],
+    "x0_key_visible_bits": 0,
+    "internal_x1_through_x80_visible_bits": 0,
+    "forbidden_x80_visible_bits": 0,
+    "inverse_api_arguments": [
+      "public_counter_nonce",
+      "feedforward_final"
+    ],
+    "leakage_sentinel": "feedforward minus forbidden x80 recovers x0 exactly; x80 is diagnostic-only and never enters the inverse model"
+  },
+  "architecture": {
+    "trainable_parameters": 269248,
+    "slot_size": 96,
+    "word_slots": 16,
+    "gssm_depth": 2,
+    "persistent_state_scalars_per_layer": 1536,
+    "state_capacity_multiple_vs_o1c0129_flat160": 9.6,
+    "binding": "MPS-safe float real/imag channel pairs conditioned by operation, double-round phase, lane role, and evolving key-slot context",
+    "objectives": [
+      "weighted next-state prediction",
+      "weighted XOR-delta prediction",
+      "active-word next/delta reporting",
+      "reverse final-only 256-bit key reconstruction"
+    ]
+  },
+  "resources": {
+    "default_batch_size": 32,
+    "sequence_stations": 82,
+    "one_sequence_tensor_mib": 15.375,
+    "parameter_plus_adam_estimate_mib": 4.1083984375,
+    "conservative_peak_training_mib": 280.8583984375,
+    "recommended_mps_budget_gib": [
+      0.5,
+      0.8
+    ],
+    "producer_ring_approx_mib": 5.2
+  },
+  "tests": {
+    "py_compile": "passed",
+    "self_test_only": {
+      "status": "passed",
+      "device": "cpu",
+      "command": "python3 -u scratch/o1c0133_polyphase_quarter_inverse/train_polyphase_quarter_inverse.py --self-test-only",
+      "trajectory_shape": [
+        4,
+        82,
+        16,
+        32
+      ],
+      "forward_logits_shape": [
+        4,
+        81,
+        16,
+        32
+      ],
+      "inverse_logits_shape": [
+        4,
+        8,
+        32
+      ],
+      "finite_gradients": true,
+      "stream_header_validated": true,
+      "station_and_inactive_lane_invariants_validated": true,
+      "feedforward_sentinel_validated": true,
+      "inverse_mask_validated": true
+    },
+    "cpu_step_resume": {
+      "status": "passed",
+      "output_dir": "scratch/o1c0133_polyphase_quarter_inverse/cpu_prelaunch_smoke_final",
+      "first_run_final_step": 1,
+      "first_run_next_sample_index": 2,
+      "resume_start_step": 1,
+      "resume_final_step": 2,
+      "resume_final_next_sample_index": 4,
+      "final_checkpoint": "scratch/o1c0133_polyphase_quarter_inverse/cpu_prelaunch_smoke_final/checkpoints/latest.pt",
+      "final_checkpoint_sha256": "8ab922ef08c38c827cc3ef8d5cd2f8e325bca77875189d29f0d39b7c69901619",
+      "checkpoint_source_sha256": "96f03feb46ad7802617a67df16034cb5c1e3262a415456159ccaee2a286ce543",
+      "smoke_dev_manifest_sha256": "215062168dacd54974aa1950e29be16d544910c728985e3bd5116b6ec5ac6126",
+      "atomic_checkpoint_and_shutdown_records": true,
+      "sample_index_continuity": "0 -> 2 -> 4"
+    }
+  },
+  "start_contract": {
+    "working_directory": "repository root",
+    "command": "env PYTORCH_ENABLE_MPS_FALLBACK=0 python3 -u scratch/o1c0133_polyphase_quarter_inverse/train_polyphase_quarter_inverse.py --output-dir scratch/o1c0133_polyphase_quarter_inverse/run",
+    "default_max_steps": 0,
+    "wall_clock_timeout": null,
+    "metrics_fsync_interval_steps": 20,
+    "fixed_dev_interval_steps": 20,
+    "atomic_checkpoint_interval_steps": 50,
+    "single_writer_lock": "scratch/o1c0133_polyphase_quarter_inverse/run/trainer.lock"
+  },
+  "resume_contract": {
+    "command": "same as start command",
+    "checkpoint": "scratch/o1c0133_polyphase_quarter_inverse/run/checkpoints/latest.pt",
+    "validates": [
+      "schema version",
+      "complete configuration",
+      "fixed dev manifest SHA-256"
+    ],
+    "restores": [
+      "model",
+      "optimizer",
+      "Torch CPU RNG",
+      "Torch MPS RNG",
+      "global optimizer step",
+      "next exact O1C0125 sample index"
+    ]
+  },
+  "graceful_stop_contract": {
+    "command": "kill -TERM \"$(cat scratch/o1c0133_polyphase_quarter_inverse/run/trainer.lock)\"",
+    "signals": [
+      "SIGTERM",
+      "SIGINT"
+    ],
+    "sequence": [
+      "set stop flag",
+      "complete current optimizer step",
+      "close bounded O1C0125 child stream",
+      "evaluate fixed dev",
+      "write and fsync atomic final checkpoint",
+      "append and fsync shutdown JSONL record",
+      "release lock and exit"
+    ],
+    "checkpoint_atomicity": "same-directory temporary file, file fsync, os.replace, directory fsync"
+  },
+  "warm_transfer": {
+    "o1c0129_direct_state_transfer": false,
+    "reason": "flat 160-state double-round representation is shape-incompatible with 16x96 quarter/operator slots",
+    "functional_distillation_enabled": false,
+    "reason_not_enabled": "O1C0129 inverse coordinates did not transfer on its frozen holdout; exact O1C0125 operator data is the sound training prior"
+  }
+}
