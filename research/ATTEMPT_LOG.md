@@ -4789,3 +4789,26 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
 - **Decision:** H123 supported. Start the no-timeout width-246 continuation and
   feed exact transitions into O1's living provenance state.
 - **Capsule:** [run](../runs/20260722_032722_O1C-0120_recursive-core-width246-checkpoint-v1/RUN.md).
+
+## O1C-0131 — exact core geometry transfers across four contrast centers
+
+- **Time:** 2026-07-22 04:04:05–04:45:13 CEST; four persistent no-timeout
+  CaDiCaL arms remain live after the milestone.
+- **Protocol:** flip center coordinates `34/110/159/244` independently, begin
+  from exact width-255 cores on the unchanged A518B-K4,4 formula, recursively
+  accept only status-20 failed subsets, then resolve each exact contrast core
+  with the sealed O1C-0120 center on exactly one complementary pivot.
+- **Outcome:** `EXACT_CONTRAST_CORE_TRANSFER`. All four arms accept the same
+  first-byte deletion at query 31 and reach width 247 with free variables
+  `1..8,256`; all four immediate re-feeds return status 20. Resolution yields
+  four distinct width-246 clauses. Exact enumeration proves their union with
+  the center excludes 3,072 complete keys, 3× the prior center and 768× the
+  original four-key subcube.
+- **Resources at acceptance:** 496,894 summed conflicts, 2,494,066 decisions,
+  28,346,694,316 propagations; 475,348,992 B maximum per-arm peak RSS and
+  1,825,275,904 B summed arm peaks. No reveal, Page, recovered bit or key.
+- **Decision:** H124 supported. Complete the `34×110` double-flip corner with
+  the live-adaptive O1C-0132 scheduler; a matching width-247 core closes the
+  exact square and enables a width-245 two-pivot resolvent.
+- **Artifacts:** [result](O1C0131_CONTRAST_CORE_TRANSFER_RESULT_20260722.json)
+  and [capsule](../runs/20260722_044513_O1C-0131_contrast-core-transfer-v1/RUN.md).

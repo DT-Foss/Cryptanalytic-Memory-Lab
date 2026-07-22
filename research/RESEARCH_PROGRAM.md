@@ -1558,6 +1558,23 @@ evidence.
   primary recovery path until the public-only head shows transferable holdout
   compression.
 
+O1C-0131 now supplies the first positive cross-center exact-core transfer: four
+single-bit contrast centers independently free the same first byte and bit 256
+at width 247. Checked one-pivot resolution produces four width-246 sibling
+subcubes; exact overlap enumeration gives a 3,072-key union. The next exact
+mechanism is a contrast square, not another unrelated order arm. O1C-0132 keeps
+one CaDiCaL proof state alive while O1 changes the query order between calls;
+O1C-0136 combines that scheduler with the `34×110` double-flip corner and may
+emit only a same-formula status-20 width-245 resolvent or a publicly verified
+preimage.
+
+O1C-0134 is the active continual inverse arm. It uses the exact 80-station
+quarter stream, but dense internal trajectories are training labels only. Its
+teacher and public final-only rollout share the same reverse recurrent weights;
+the target API remains constants + counter/nonce + standard feedforward output.
+The contrast curriculum is prepared separately and enters only after its exact
+stream/preflight contract passes.
+
 ## Operating contract
 
 - Work only inside this lab; sibling projects are read-only.

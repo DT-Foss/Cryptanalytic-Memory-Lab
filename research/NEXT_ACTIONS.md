@@ -1,29 +1,28 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22 after O1C-0120 recursively shrank the exact public
-Full256 key core from width 254 to width 246. The retained clause frees the
-complete first key byte plus variables 143/256 and excludes a `2^10` subcube,
-256 times the predecessor domain. The immediate next question is compounding:
-continue from width 246 in complementary orders and bind each exact transition
-into the living O1 selector. Page 23 remains fresh and unused.
+Last ranked: 2026-07-22 after O1C-0131 transferred the first-byte exact-core
+shrink across four independent one-bit contrast centers. Same-formula
+resolution yields four width-246 sibling clauses; their exact union with the
+center excludes 3,072 complete keys. The immediate compounding question is no
+longer another order sweep: close a `34×110` double-flip square and resolve two
+pivots at once. Page 23 remains fresh and unused.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue the exact width-246 core in live-fsynced, no-timeout deterministic order arms; accept only status-20 shrinkage or a publicly verified SAT preimage | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Compounds the first 256-fold exact-domain gain toward a terminal key |
-| 2 | Stream every accepted core transition into the bounded O1 provenance bridge and let its live selector rank the next coordinate group; keep formula/encoder/order identity in the state lineage | Adaptive exact-domain compounding | High | Extreme | Moderate | Replaces arbitrary assumption order with learned proof-progress scheduling while keeping every domain cut exact |
-| 3 | Replicate the winning fixed distiller on multiple attacker-generated anchors only after the single-anchor gate is positive | Search-frontier scaling | Extreme | High | Moderate | Tests whether exact excluded subcubes compound beyond one local candidate geometry without a blind parameter sweep |
+| 1 | Complete the exact `34×110` contrast square with the double-flip center under O1C-0132 live scheduling; compose only same-formula status-20 parents | Multi-pivot exact core compounding | Extreme | Extreme | Low | A matching corner yields a width-245 core and proves composable local inversion geometry |
+| 2 | Continue natural/dual/contrast persistent arms without timeout while every row updates the bounded selector; replace only the obsolete frozen-order O1C-0130 process | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Preserves independent routes to a narrower core while activating actual online learned scheduling |
+| 3 | Couple O1C-0134's shared reverse teacher to the deterministic contrast-key curriculum once its current random-stream checkpoint establishes the reverse-learning slope | Continual learned inversion | Extreme | Extreme | Moderate | Tests whether local contrast geometry transfers from exact proofs into a public-output-only key posterior |
 
 ## Current resume
 
-O1C-0120 is persisted at checkpoint-result SHA recorded in
-`research/O1C0120_WIDTH246_CHECKPOINT_RESULT_20260722.json`; its immutable
-transcript SHA is `1cacd7fb…`. Resume from exact mask
-`00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f`, not from
-the obsolete width-254 seed. Stream and fsync every row, use no wall-clock
-timeout, recursively replace state only after status 20, and independently
-verify every SAT model against all eight public blocks. Page 23 remains 245/245
-certified with 267 slots, attic 3,136 unique and logical registry 3,426; do not
-consume it.
+O1C-0131's authoritative transfer result is
+`research/O1C0131_CONTRAST_CORE_TRANSFER_RESULT_20260722.json`. Preserve the
+four native width-247 cores and derived width-246 clauses by their recorded row
+and clause hashes. The next paid exact process is the double-flip `34×110`
+corner under O1C-0132, replacing only O1C-0130 after a graceful query boundary.
+Use no wall timeout; status 20 alone may update an exact core, while SAT must
+verify all eight public blocks. Page 23 remains 245/245 certified with 267
+slots, attic 3,136 unique and logical registry 3,426; do not consume it.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing

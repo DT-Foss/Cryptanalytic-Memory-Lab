@@ -1,25 +1,24 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T03:31:26+02:00 (`Europe/Berlin`)
-- **Latest exact-domain result:** O1C-0120 is an
-  `EXACT_RECURSIVE_KEY_CORE_CHECKPOINT`. Starting from O1C-0119's exact
-  width-254 key-only clause, query 31 removes the complete first key byte and
-  returns status 20 at width 246; the immediate recursive feed returns the same
-  status-20 mask. Variables `1..8,143,256` are free, so the exact excluded
-  subcube grows from four to `2^10 = 1,024` complete keys: a 256-fold expansion
-  on the unchanged public Full256 eight-block relation. This is exact domain
-  pruning, not a recovered bit/key. The immutable 76-query transcript SHA is
-  `1cacd7fb…`; it records 301,428 conflicts, 20,491,325,749 propagations and
-  670,285,824 B peak RSS. The historical target/reveal and Page 23 remain
-  untouched. H123 is supported.
-- **Active exact-domain successor:** continue directly from mask
-  `00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f`
-  in complementary deterministic orders, with every row streamed and fsynced
-  and **no wall-clock timeout**. The obsolete 3,600-second parent watchdog killed
-  O1C-0120 during the size-4 stage after the width-246 proof was already sealed;
-  it is removed rather than enlarged. O1C-0121 simultaneously runs the MPS
-  continual ChaCha trajectory learner, while exact continuation remains the
-  primary recovery path. Any SAT model must reproduce all eight public blocks.
+- **Last updated:** 2026-07-22T04:45:13+02:00 (`Europe/Berlin`)
+- **Latest exact-domain result:** O1C-0131 is
+  `EXACT_CONTRAST_CORE_TRANSFER`. Four independent one-bit contrast centers at
+  variables `34/110/159/244` each shrink `255→247` at query 31 with the same
+  status-20 mask, freeing variables `1..8,256`; every accepted mask is
+  immediately status-20 re-fed. Sound one-pivot resolution against the sealed
+  O1C-0120 center yields four distinct width-246 clauses. Exhaustive enumeration
+  over their 14-coordinate union proves that the center plus four contrast
+  subcubes exclude exactly **3,072 complete keys**: 3× O1C-0120 and 768× the
+  O1C-0119 predecessor. This is exact transferable local core geometry and
+  domain pruning, not a recovered bit/key. Reveal and Page 23 remain untouched.
+  H124 is supported.
+- **Active exact-domain successor:** complete the `34×110` double-flip contrast
+  square with O1C-0132's same-PID live-adaptive scheduler. A matching exact
+  width-247 fourth corner permits sound two-stage resolution of all four corners
+  into a width-245 clause freeing both pivot variables. O1C-0126/0127 and the
+  four O1C-0131 arms continue without wall timeout; the obsolete frozen-order
+  O1C-0130 arm is the only arm eligible for replacement. Any SAT model must
+  reproduce all eight public blocks.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and

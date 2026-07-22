@@ -1,0 +1,204 @@
+{
+  "schema": "O1C0132-prelaunch-v1",
+  "attempt_id": "O1C-0132",
+  "immutable": true,
+  "prepared_at": "2026-07-22T04:43:51+02:00",
+  "launch_performed": false,
+  "paid_or_full_cnf_queries_performed": 0,
+  "existing_processes_signaled_or_stopped": [],
+  "artifacts": {
+    "source": {
+      "path": "scratch/o1c0132_live_adaptive_core/cadical_live_adaptive_core_shrinker.cpp",
+      "sha256": "c78471c0f7d7871dbea397d4386cd389a21136317706f2d8136be199af19cb2c",
+      "bytes": 54087
+    },
+    "binary": {
+      "path": "scratch/o1c0132_live_adaptive_core/cadical-live-adaptive-core-shrinker",
+      "sha256": "a9ee656ca02314f166fd3d4d87289bc025a6011fd756ff453a23093dbb6f0ade",
+      "bytes": 1288800
+    },
+    "test": {
+      "path": "scratch/o1c0132_live_adaptive_core/test_live_reload.py",
+      "sha256": "458679efcd2d00b359f88f29489e52a7ce4171d2dbd107f3db9e7824a51bc840",
+      "bytes": 21313
+    },
+    "makefile": {
+      "path": "scratch/o1c0132_live_adaptive_core/Makefile",
+      "sha256": "0804ef09d35eea85c909737318334b8cc34ec712421dace8136837af208c5d81",
+      "bytes": 557
+    },
+    "readme": {
+      "path": "scratch/o1c0132_live_adaptive_core/README.md",
+      "sha256": "501896d073277ed2f494d43975d356fabaaf66bbcb08f71cfeb7b9df74a7f745",
+      "bytes": 4288
+    },
+    "toy_result": {
+      "path": "scratch/o1c0132_live_adaptive_core/toy_integration_result.json",
+      "sha256": "b66d2d6c0f72ea8d49c42678314a87efa229f55db6182b129b51659b131f5887",
+      "bytes": 4943
+    },
+    "toy_native_transcript": {
+      "path": "scratch/o1c0132_live_adaptive_core/toy_integration_transcript.jsonl",
+      "sha256": "8cbf09676623e4687c68bb5bab82d6507342d17700c7c667581e4eac21b4fcde",
+      "bytes": 4023,
+      "rows": 5
+    },
+    "stale_generation_transcript": {
+      "path": "scratch/o1c0132_live_adaptive_core/toy_stale_generation_transcript.jsonl",
+      "sha256": "cc2ec9d980476ac012b3582ce8e416d312e59ee74203a29784740865f5b3fc09",
+      "bytes": 4043,
+      "rows": 5
+    },
+    "generation_collision_transcript": {
+      "path": "scratch/o1c0132_live_adaptive_core/toy_generation_collision_transcript.jsonl",
+      "sha256": "6c455aa4538199d4440e4e156fe650f2806420d8a0c2f3dc46e81c1274270ed5",
+      "bytes": 4050,
+      "rows": 5
+    },
+    "metadata_advanced_transcript": {
+      "path": "scratch/o1c0132_live_adaptive_core/toy_metadata_advanced_transcript.jsonl",
+      "sha256": "be5ae6adc7424550ba49612601acd99adbca7d094506ab685fba2f65ad75f7ee",
+      "bytes": 4020,
+      "rows": 5
+    }
+  },
+  "derivation": {
+    "predecessor_source": "scratch/o1c0127_dual_order_width246/cadical_dual_order_core_shrinker.cpp",
+    "predecessor_source_sha256": "66e8dbca7cf103497b62fe0082c641778556864c4d5d00d3e7bd5050bf4eaf2d",
+    "exact_width246_transcript": "research/O1C0120_FULL256_RECURSIVE_CORE_DISTILLATION_RESULT_20260722_TIMEOUT_PARTIAL.jsonl",
+    "exact_width246_transcript_sha256": "1cacd7fbde275b19b5b685e2f7898b1841977fa81bcaab2ca28b83451a87eac2",
+    "initial_exact_core_mask_hex": "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+    "initial_exact_core_width": 246,
+    "anchor_candidate_hex": "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92"
+  },
+  "toolchain": {
+    "compiler": "Apple clang 21.0.0 arm64",
+    "language": "C++20",
+    "compile_flags": "-O3 -Wall -Wextra -Wpedantic -Werror",
+    "cadical_version": "3.0.0",
+    "cadical_static_library": "/opt/homebrew/opt/cadical/lib/libcadical.a",
+    "cadical_static_library_sha256": "44cae3728485b4fd5736ce7cb986021236652daeda9cca227a2c4ac17d3a8a7f"
+  },
+  "mechanism_contract": {
+    "solver_instances": 1,
+    "solver_restart_between_queries": false,
+    "learned_clauses_preserved": true,
+    "active_exact_core_preserved": true,
+    "immutable_assumption_feed_order": true,
+    "live_selector_order_role": "choose the next not-yet-scheduled active deletion chunk only",
+    "reload_boundary": "immediately before every core-feed or deletion query",
+    "shrink_acceptance": "CaDiCaL status 20 only; active core becomes exactly the returned failed-assumption set",
+    "sat_or_unknown_changes_active_core": false,
+    "target_or_reveal_consumed": false,
+    "scientific_wall_clock_timeout": null
+  },
+  "atomic_reload_contract": {
+    "selector_order": "research/O1C0128_LIVING_CORE_SELECTOR_ORDER_20260722.txt",
+    "selector_metadata": "research/O1C0128_LIVING_CORE_SELECTOR_CURRENT_20260722.json",
+    "selector_files_are_live_and_not_prelaunch_sealed": true,
+    "read_sequence": [
+      "metadata before",
+      "order",
+      "metadata after"
+    ],
+    "acceptance": [
+      "both metadata byte snapshots identical",
+      "one complete strict JSON document with no duplicate keys or trailing bytes",
+      "schema equals o1-256-living-core-selector-order-v1",
+      "generation is unsigned uint64 and monotone",
+      "order contains each 1-based variable 1..256 exactly once",
+      "SHA-256 of exact order bytes equals metadata order_sha256"
+    ],
+    "fallback": "retain the last-good generation/order without restarting or mutating the solver",
+    "per_query_provenance": [
+      "scheduler_generation",
+      "scheduler_local_epoch",
+      "scheduler_order_sha256",
+      "scheduler_reload_status"
+    ]
+  },
+  "tests": {
+    "strict_werror_rebuild": "passed",
+    "python_py_compile": "passed",
+    "clang_static_analyzer": "passed with no findings",
+    "repeat_schedule_signature": {
+      "runs": 2,
+      "equal": true,
+      "sha256": "d6bfe9a96a50b7fcd224ca851ecb8c2068ba2770ebbedf0f295c55517f73137c"
+    },
+    "same_pid_live_update": {
+      "passed": true,
+      "queries": 3,
+      "exact_initial_status": 20,
+      "exact_initial_core_width": 200,
+      "generation_transition": "1 -> 2",
+      "order_transition": "natural -> reverse",
+      "subsequent_block128_used_reverse_active_prefix": true
+    },
+    "partial_order_last_good": "passed",
+    "stale_generation_last_good": "passed",
+    "same_generation_different_sha_last_good": "passed",
+    "metadata_advanced_same_order": "passed",
+    "trailing_json_garbage_rejected_before_header": "passed",
+    "malformed_generation_rejected_before_header": "passed",
+    "metadata_only_sha_corruption_rejected_before_header": "passed",
+    "actual_native_transcripts_retained_and_hash_verified": true
+  },
+  "resources": {
+    "cpu_threads_per_solver": 1,
+    "gpu_or_mps_required": false,
+    "toy_peak_rss_bytes": 2359296,
+    "predecessor_full_cnf_observed_peak_rss_bytes": 670285824,
+    "conservative_full_arm_ram_budget_bytes": 1073741824,
+    "full_cnf_bytes_external_not_copied": 39905696,
+    "binary_bytes": 1288800,
+    "maximum_query_rows": 512
+  },
+  "full_launch_contract": {
+    "authorized_by_this_preflight": false,
+    "working_directory": "repository root",
+    "required_cnf": {
+      "path": "scratch/o1c0127_dual_order_width246/full256-eight-block-a518b-k44.cnf",
+      "sha256": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+      "bytes": 39905696
+    },
+    "required_feed_order": {
+      "path": "scratch/o1c0127_dual_order_width246/feed_order_natural.txt",
+      "sha256": "f6953e92646551e7cd33d002e212da3f41b14d4e271b162921a1234ce417d15e",
+      "bytes": 916
+    },
+    "argument_vector": [
+      "scratch/o1c0132_live_adaptive_core/cadical-live-adaptive-core-shrinker",
+      "--cnf",
+      "scratch/o1c0127_dual_order_width246/full256-eight-block-a518b-k44.cnf",
+      "--candidate-hex",
+      "3f28ee4249f1c1b82f71187b480b06937381897e553919b0a3600d746880ed92",
+      "--initial-mask-hex",
+      "00ffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffff7f",
+      "--feed-order",
+      "scratch/o1c0127_dual_order_width246/feed_order_natural.txt",
+      "--live-order",
+      "research/O1C0128_LIVING_CORE_SELECTOR_ORDER_20260722.txt",
+      "--order-metadata",
+      "research/O1C0128_LIVING_CORE_SELECTOR_CURRENT_20260722.json",
+      "--conflict-limit",
+      "4096",
+      "--query-limit",
+      "512",
+      "--seed",
+      "0"
+    ],
+    "forbidden_scientific_argument": "--boundary-control-fd",
+    "stdout_contract": "append each native write_all JSON row to a dedicated O1C0132 LIVE JSONL",
+    "stderr_contract": "dedicated O1C0132 stderr log",
+    "external_runner_must_verify_before_exec": [
+      "prelaunch binary SHA-256",
+      "full CNF SHA-256",
+      "feed-order SHA-256",
+      "exact width-246 predecessor transcript SHA-256",
+      "no existing O1C0132 output or PID ownership collision"
+    ],
+    "external_runner_must_verify_on_sat": "recompute the public eight-block ChaCha20 relation before any promotion",
+    "wall_clock_timeout": null
+  }
+}
