@@ -1,0 +1,37 @@
+{
+  "schema": "o1-256-continual-conveyor-checkpoint-result-v1",
+  "attempt_id": "O1C-0121",
+  "created_at": "2026-07-22T03:51:00+02:00",
+  "classification": "CONTINUAL_FORWARD_DYNAMICS_LEARNED_NO_PUBLIC_INVERSE_YET",
+  "device": "mps",
+  "source": {
+    "path": "scratch/o1c0121_gpu_living_stream/train_living_stream.py",
+    "sha256": "64dc860cf382bf7ec7f17d2416756b650adbc2b572aa61b180d8a999d822d973"
+  },
+  "stream": {
+    "final_step": 14439,
+    "final_checkpoint_path": "scratch/o1c0121_gpu_living_stream/run/checkpoints/step_000014439.pt",
+    "final_checkpoint_sha256": "f85d1975b4c0f3754875318c5e1c274227c79016b6dd48386322bd21997aacb4",
+    "metrics_path": "scratch/o1c0121_gpu_living_stream/run/metrics.jsonl",
+    "metrics_sha256": "07b3b7a1b738359dcb8e30f96964ab7ea2ccd1b86fdb207da4ac7c49e842d6c1",
+    "graceful_checkpoint_shutdown": true
+  },
+  "fixed_dev": {
+    "keys": 256,
+    "next_bce_initial": 0.7073969,
+    "next_bce_final": 0.6895519928498701,
+    "delta_bce_initial": 0.7074083,
+    "delta_bce_final": 0.6818556785583496,
+    "public_attacker_bce_final": 0.693116620182991,
+    "public_attacker_bit_accuracy_final": 0.5021514892578125,
+    "public_attacker_exact_keys_final": 0
+  },
+  "attacker_schema": {
+    "visible": ["counter_nonce_128_bits", "feedforward_final_512_bits"],
+    "internal_x20_allowed": false,
+    "forbidden_x20_subtraction_exact_rate": 1.0
+  },
+  "decision": "Preserve all 47 compatible conveyor tensors and continue as O1C-0129, where the same backward recurrence performs final-only inverse reconstruction instead of an independent attacker MLP.",
+  "claim": "The continual MPS state learned transferable forward/delta trajectory structure on its fixed development stream.",
+  "non_claim": "The public-only attacker head remained at chance; O1C-0121 recovered no bit or key."
+}
