@@ -1,0 +1,32 @@
+{
+  "attempt_id": "O1C-0150",
+  "claim_level": "VALIDATION",
+  "elapsed_seconds": 0.005812,
+  "ended_at": "2026-07-22T07:30:31.659833+02:00",
+  "next_action": "Continue persistent deletion from the confirmed M244 while retaining the injected proof clause; do not count same-M244 reuse as new gain.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T07:30:31.654021+02:00",
+  "status": "completed",
+  "values": {
+    "additional_solver_calls": 0,
+    "baseline_q0_conflicts": 4099,
+    "baseline_q0_decisions": 12470,
+    "baseline_q0_peak_rss_bytes": 411779072,
+    "baseline_q0_propagations": 311137379,
+    "baseline_q0_wall_microseconds": 115967392,
+    "baseline_wall_seconds_including_load": 116.38415833300678,
+    "new_exact_domain_gain": 0,
+    "q0_conflicts": 0,
+    "q0_decisions": 0,
+    "q0_peak_rss_bytes": 204210176,
+    "q0_propagations": 19651,
+    "q0_status": 20,
+    "q0_wall_microseconds": 14360,
+    "query_width": 244,
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "same_exact_m244": true,
+    "scientific_query_replays": 0,
+    "wall_seconds_including_load": 0.4476515410351567
+  }
+}

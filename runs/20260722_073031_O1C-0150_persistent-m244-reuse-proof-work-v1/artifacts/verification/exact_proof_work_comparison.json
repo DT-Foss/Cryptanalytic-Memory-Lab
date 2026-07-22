@@ -1,0 +1,130 @@
+{
+  "baseline_attempt_id": "O1C-0148",
+  "claim_boundary": {
+    "not_supported": [
+      "new exact clause",
+      "new exact domain gain",
+      "strict-subset core",
+      "recovered bit",
+      "recovered key"
+    ],
+    "supported": "injecting the already-proven M244 clause into the same persistent solver makes q0 return the same exact status20 M244 with sharply reduced proof work"
+  },
+  "classification": "EXACT_SAME_M244_PERSISTENT_REUSE_WORK_COLLAPSE",
+  "exact_proof_identity": {
+    "injected_clause_sha256": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+    "mask_width": 244,
+    "new_exact_domain_gain": 0,
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "result_clause_sha256": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+    "same_exact_clause": true,
+    "status": 20,
+    "strict_subset": false
+  },
+  "finalization_environment": {
+    "cwd": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "process_signals": 0,
+    "python_executable": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/.venv/bin/python",
+    "python_version": "3.12.7",
+    "scientific_query_replays": 0,
+    "scientific_solver_calls": 0,
+    "target_or_reveal_reads": 0
+  },
+  "independent_assertions": {
+    "additional_solver_calls_during_finalization": 0,
+    "all_source_and_binary_seals_verified": true,
+    "baseline_receipt_seal_verified": true,
+    "injected_receipt_seal_verified": true,
+    "m244_width_and_clause_sha256_recomputed": true,
+    "preflight_payload_hash_recomputed": true,
+    "q1_not_started": true,
+    "recorded_four_metric_comparison_recomputed": true,
+    "rss_and_end_to_end_reductions_added_independently": true,
+    "scientific_query_replays": 0,
+    "target_or_reveal_consumed": false,
+    "transcript_is_exactly_header_plus_q0": true,
+    "transcript_q0_equals_result_q0": true
+  },
+  "injected_attempt_id": "O1C-0150",
+  "raw_line_sha256s": {
+    "header": "9bd138f698d1b68e7ba526c4f25a25a40b50b729e9e5a49cebd378a5f3196d62",
+    "q0": "9b4bb9bb34aa10af1ca3cf41ae07b340a16a8ea3704cd83346b15bf61958bf6e"
+  },
+  "recomputed_reductions": {
+    "conflicts": {
+      "absolute_reduction": 4099,
+      "baseline": 4099,
+      "baseline_over_injected": null,
+      "complete_elimination": true,
+      "fractional_reduction": 1.0,
+      "injected": 0,
+      "percent_reduction": 100.0,
+      "ratio_injected_over_baseline": 0.0
+    },
+    "decisions": {
+      "absolute_reduction": 12470,
+      "baseline": 12470,
+      "baseline_over_injected": null,
+      "complete_elimination": true,
+      "fractional_reduction": 1.0,
+      "injected": 0,
+      "percent_reduction": 100.0,
+      "ratio_injected_over_baseline": 0.0
+    },
+    "peak_rss_bytes": {
+      "absolute_reduction": 207568896,
+      "baseline": 411779072,
+      "baseline_over_injected": 2.0164473684210527,
+      "complete_elimination": false,
+      "fractional_reduction": 0.5040783034257749,
+      "injected": 204210176,
+      "percent_reduction": 50.40783034257748,
+      "ratio_injected_over_baseline": 0.49592169657422513
+    },
+    "propagations": {
+      "absolute_reduction": 311117728,
+      "baseline": 311137379,
+      "baseline_over_injected": 15833.157549234136,
+      "complete_elimination": false,
+      "fractional_reduction": 0.9999368414040667,
+      "injected": 19651,
+      "percent_reduction": 99.99368414040667,
+      "ratio_injected_over_baseline": 6.315859593327744e-05
+    },
+    "wall_microseconds": {
+      "absolute_reduction": 115953032,
+      "baseline": 115967392,
+      "baseline_over_injected": 8075.723676880223,
+      "complete_elimination": false,
+      "fractional_reduction": 0.9998761720880986,
+      "injected": 14360,
+      "percent_reduction": 99.98761720880987,
+      "ratio_injected_over_baseline": 0.0001238279119013041
+    },
+    "wall_seconds_including_load": {
+      "absolute_reduction": 115.93650679197162,
+      "baseline": 116.38415833300678,
+      "baseline_over_injected": 259.9882892481017,
+      "complete_elimination": false,
+      "fractional_reduction": 0.9961536729100682,
+      "injected": 0.4476515410351567,
+      "percent_reduction": 99.61536729100682,
+      "ratio_injected_over_baseline": 0.0038463270899318073
+    }
+  },
+  "schema": "o1c0150-independent-exact-proof-work-comparison-v1",
+  "source_sha256s": {
+    "base_source": "c78471c0f7d7871dbea397d4386cd389a21136317706f2d8136be199af19cb2c",
+    "binary": "47ad805471f8d6fe5d69675094fb1278ee19a50096ef9978bbf20a3d6108b97c",
+    "cnf": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "executor": "36081a24c72742c0bd011f353eb738bec7ada5a6e35aa77bb3cb3ff23dc52775",
+    "o1c0148_result": "3209caae59f78a385793e5bcef4de3ed3700d28de6ba8533b79e544040ea7932",
+    "preflight": "33eec814624b0123320ab36deea5ea5656137e634c11523919b2f427cf157134",
+    "result": "73529437e2a77ae9a1f15638e8e6589f923dece2e5ca3295463d6b24590892c6",
+    "source": "aa914033411420a2433ab8ed41936bfa74809e58bc566a2c20dbeb0575ea933b",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transcript": "f09d49df88380d0a8dc02fdf5793ce9cfbd9316b9e963d208f42ec3923b40cd5"
+  }
+}

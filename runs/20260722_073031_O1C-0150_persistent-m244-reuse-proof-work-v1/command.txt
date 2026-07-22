@@ -1,0 +1,1 @@
+'/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/.venv/bin/python' scratch/o1c0150_persistent_reuse_finalization/finalize_o1c0150.py --write-capsule
