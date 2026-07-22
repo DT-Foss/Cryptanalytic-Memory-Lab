@@ -1,0 +1,50 @@
+{
+  "attempt_id": "O1C-0148",
+  "budgets": {
+    "expected_capsule_manifest_entries": 17,
+    "maximum_additional_solver_calls": 0,
+    "maximum_process_signals": 0,
+    "maximum_scientific_query_replays": 0,
+    "maximum_target_or_reveal_reads": 0
+  },
+  "claim_level": "VALIDATION",
+  "command": "'/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/.venv/bin/python' scratch/o1c0148_recursive_m244_finalization/finalize_o1c0148.py --write-capsule",
+  "commit": "9520a2e890bb9248a2d00b46de060637c4d5e97c",
+  "controls": [
+    "zero additional scientific solver calls and zero q0 replay",
+    "verify the sealed transcript as exactly header plus q0",
+    "recompute the 244-bit clause identity independently",
+    "status0 cannot support UNSAT, SAT, exact-gain, key, or bit claims",
+    "zero target or reveal reads during scientific execution and finalization"
+  ],
+  "ended_at": "2026-07-22T07:20:39.019435+02:00",
+  "final_name": "20260722_072039_O1C-0148_recursive-m244-q0-status0-finalization-v1",
+  "hypothesis": "A proven exact M244 clause reused in the persistent core can produce an exact same-or-stricter core within the frozen one-query horizon.",
+  "metrics_sha256": "2cd1bbe018e3f87e12de2b83270d41b5112d9414d200d8028b61ed057f5befb1",
+  "next_action": "Reuse or inject the already-proven M244 clause persistently; do not repeat this exact q0 tuple or promote status0 as exact gain.",
+  "prediction": "The predeclared q0 outcome table is binding: status0 is telemetry only and pivots to clause injection or persistent proof reuse.",
+  "prepared_content_files": 16,
+  "prepared_content_set_sha256": "c84c07db7c574768a22030d8554da3d4acff812bacd70266b50d7122d42e4579",
+  "publication_phase": "prepared",
+  "run_markdown_sha256": "bb6c7d8b1e9c953616cb652810f2a7ed85ce398a4d7a841227ab31cc59728734",
+  "run_token": "5f95fb7bc55cb3a5b9f2d62060846b14",
+  "schema": "o1c-run-capsule-v1",
+  "slug": "recursive-m244-q0-status0-finalization-v1",
+  "source_hashes": {
+    "cnf": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "environment_resource_receipt": "a5b208f35fdde3b8ea146273245de8084a0e062dd975c9093b04f730839acfce",
+    "executor": "2819220836c55c0ef3a82dc6f4313f3ecdc036a362b721ef81cfea586254cf83",
+    "finalizer": "695937dfb329e899715196c832fa0a38315ec8b4eb05e65f616835cf8e496a88",
+    "native": "a9ee656ca02314f166fd3d4d87289bc025a6011fd756ff453a23093dbb6f0ade",
+    "native_source": "c78471c0f7d7871dbea397d4386cd389a21136317706f2d8136be199af19cb2c",
+    "preflight": "18be532d96203f9939507503a2a67ebd72117233df373aca11ce5dffdecbcb0e",
+    "result": "3209caae59f78a385793e5bcef4de3ed3700d28de6ba8533b79e544040ea7932",
+    "semantic_assertions": "9a5f8cb8df7b01f2f432d48363699628af8c520d10a7f9187326f6ce943bc33f",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transcript": "b7a32800a991b092e47e626243c9ce9c7acfb69aa9b3dc449d4dcfab4a437c41"
+  },
+  "stage_name": ".O1C-0148.5f95fb7bc55cb3a5b9f2d62060846b14.work",
+  "stage_parent": "runs",
+  "started_at": "2026-07-22T07:20:39.012108+02:00",
+  "status": "completed"
+}

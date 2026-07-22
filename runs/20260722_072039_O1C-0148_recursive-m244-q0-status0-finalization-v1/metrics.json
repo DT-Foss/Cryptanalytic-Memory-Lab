@@ -1,0 +1,28 @@
+{
+  "attempt_id": "O1C-0148",
+  "claim_level": "VALIDATION",
+  "elapsed_seconds": 0.007327,
+  "ended_at": "2026-07-22T07:20:39.019435+02:00",
+  "next_action": "Reuse or inject the already-proven M244 clause persistently; do not repeat this exact q0 tuple or promote status0 as exact gain.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T07:20:39.012108+02:00",
+  "status": "completed",
+  "values": {
+    "additional_solver_calls": 0,
+    "new_exact_gain": 0,
+    "process_signals": 0,
+    "q0_conflicts": 4099,
+    "q0_decisions": 12470,
+    "q0_peak_rss_bytes": 411779072,
+    "q0_propagations": 311137379,
+    "q0_status": 0,
+    "q0_wall_microseconds": 115967392,
+    "query_one_started": false,
+    "query_width": 244,
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "scientific_query_replays": 0,
+    "target_or_reveal_reads": 0,
+    "wall_seconds_including_native_load": 116.38415833300678
+  }
+}

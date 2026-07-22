@@ -1,0 +1,82 @@
+{
+  "attempt_id": "O1C-0148",
+  "claim_boundary": {
+    "excluded_claims": [
+      "UNSAT",
+      "SAT preimage",
+      "new exact clause",
+      "exact domain gain",
+      "recovered key",
+      "recovered bit"
+    ],
+    "positive_mechanism_claim": "the proven M244 clause was reused as q0 in the native persistent single-process state",
+    "predeclared_next_pivot": "clause injection or persistent proof reuse",
+    "same_tuple_retry_authorized": false,
+    "scientific_outcome": "status0 after the fixed 4096-conflict horizon; telemetry only"
+  },
+  "classification": "PERSISTENT_M244_REUSE_STATUS0_NO_NEW_EXACT_GAIN",
+  "execution": {
+    "delta_conflicts": 4099,
+    "delta_decisions": 12470,
+    "delta_propagations": 311137379,
+    "exact_status20_core": false,
+    "interpretation": "UNKNOWN_AT_FIXED_Q0_HORIZON",
+    "key_model": null,
+    "new_exact_gain": false,
+    "peak_rss_bytes": 411779072,
+    "persistent_state_lifecycle": "single-process-persistent-core-and-learned-clauses",
+    "query_clause_sha256": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+    "query_one_started": false,
+    "query_ordinal": 0,
+    "query_wall_microseconds": 115967392,
+    "query_width": 244,
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "status": 0,
+    "wall_seconds_including_native_load": 116.38415833300678
+  },
+  "independent_assertions": {
+    "additional_solver_calls_during_finalization": 0,
+    "all_source_seals_match": true,
+    "m244_clause_sha256_recomputed": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+    "m244_mask_width_recomputed": 244,
+    "no_direct_clause_emitted": true,
+    "no_exact_core_promotable": true,
+    "no_exact_domain_gain_claimed": true,
+    "no_key_or_bit_recovery_claimed": true,
+    "persistent_solver_lifecycle_observed": true,
+    "preflight_scientific_payload_hash_recomputed": true,
+    "q1_not_started": true,
+    "status0_is_not_sat": true,
+    "status0_is_not_unsat": true,
+    "target_or_reveal_consumed": false,
+    "transcript_is_exactly_header_plus_q0": true,
+    "transcript_q0_equals_result_q0": true
+  },
+  "preflight": {
+    "action_id": "RECURSIVE_DISTILL_M244",
+    "attempt_id": "O1C-0147",
+    "decision": "GO",
+    "launch_spec_sha256": "11534765eb021386d2f1adcb75cd3fc3c894ff876fb8a164e5790c735ae88672",
+    "predeclared_status0_pivot": "clause injection or persistent proof reuse",
+    "query_clause_sha256": "e2470369e36237350babe5031f4a8e7d539c3c2c8e37964c73710453f9bad047",
+    "query_width": 244,
+    "status0_was_predeclared_as": "telemetry only"
+  },
+  "raw_line_sha256s": {
+    "header": "7a4a11bdd9b008877e37400c39f3b29ed165a7ea7087ddd4163dfd6305da116e",
+    "q0": "b09672592420375638dadfd24821fc67534a5914f1921c82c77d017684a8e939"
+  },
+  "schema": "o1c0148-recursive-m244-independent-semantic-assertions-v1",
+  "scientific_gate": "NO_NEW_EXACT_GAIN_AT_FIXED_Q0_HORIZON",
+  "source_sha256s": {
+    "cnf": "7ee6989927b425806658200cb615b590e70e71eaa9e89181b9de1c1bb63730cd",
+    "executor": "2819220836c55c0ef3a82dc6f4313f3ecdc036a362b721ef81cfea586254cf83",
+    "native": "a9ee656ca02314f166fd3d4d87289bc025a6011fd756ff453a23093dbb6f0ade",
+    "native_source": "c78471c0f7d7871dbea397d4386cd389a21136317706f2d8136be199af19cb2c",
+    "preflight": "18be532d96203f9939507503a2a67ebd72117233df373aca11ce5dffdecbcb0e",
+    "result": "3209caae59f78a385793e5bcef4de3ed3700d28de6ba8533b79e544040ea7932",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transcript": "b7a32800a991b092e47e626243c9ce9c7acfb69aa9b3dc449d4dcfab4a437c41"
+  }
+}

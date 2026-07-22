@@ -1,0 +1,33 @@
+{
+  "attempt_id": "O1C-0148",
+  "finalization_boundary": {
+    "existing_research_artifacts_modified": 0,
+    "process_signals": 0,
+    "scientific_query_replays": 0,
+    "scientific_solver_calls": 0,
+    "shared_documents_modified": 0,
+    "target_or_reveal_reads": 0
+  },
+  "finalization_environment": {
+    "cwd": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "python_executable": "/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/.venv/bin/python",
+    "python_version": "3.12.7"
+  },
+  "schema": "o1c0148-recursive-m244-environment-resource-receipt-v1",
+  "scientific_environment": {
+    "cadical_version": "3.0.0",
+    "cpu_threads": 1,
+    "gpu_or_mps": false,
+    "scientific_wall_timeout_seconds": null,
+    "target_or_reveal_consumed": false
+  },
+  "scientific_resources": {
+    "actual_conflicts": 4099,
+    "conflict_limit": 4096,
+    "native_load_and_boundary_overhead_seconds": 0.4167663330067768,
+    "peak_rss_bytes": 411779072,
+    "query_wall_microseconds": 115967392,
+    "wall_seconds_including_native_load": 116.38415833300678
+  }
+}
