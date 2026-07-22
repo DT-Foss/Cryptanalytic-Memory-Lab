@@ -37,7 +37,7 @@ additional architecture reread precedes the real call.
 ### Frozen O1C-0120 recursive core-distillation contract
 
 - Runner `scratch/full256_recursive_core_distillation_screen.py` has SHA-256
-  `c333e04de38bee585af5a55d9e3c56565e9d5b2470e9d2c5b0dec8cc3b0711e8`;
+  `34a808181ab6ed89bdc1f8a2563691187a033ee747045c91c8fc495a364b915e`;
   native source `scratch/cadical_full256_core_shrinker.cpp` has SHA-256
   `3cbe8e519bd7d6386e38255fd993e14391be421e53cc25866ce3ef6e4a7eb858`.
   Compile with pinned CaDiCaL 3.0.0. Run once to
@@ -48,7 +48,9 @@ additional architecture reread precedes the real call.
   predecessor result/freeze SHAs are `98242739…` / `19212c6d…`; the new runner
   does not read the reveal-bearing predecessor result.
 - Use natural variables 1..256, seed zero, 4,096 conflicts/query, at most 512
-  queries and one persistent learned-clause state. Every status-20 failed subset
+  queries, a matching 3,600-second process watchdog and one persistent
+  learned-clause state. A future timeout must persist its exact partial JSONL
+  transcript. Every status-20 failed subset
   strictly replaces the active state and feeds back immediately. At its fixed
   point, make one per-stage snapshot deletion pass at scheduled sizes
   `128,64,32,16,8,4,2,1`; do not retry prior chunks or claim inclusion

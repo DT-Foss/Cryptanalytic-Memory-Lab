@@ -67,7 +67,7 @@ BLOCK_SCHEDULE = (128, 64, 32, 16, 8, 4, 2, 1)
 SOURCE_PIVOT_VARIABLE = 143
 SOURCE_OMITTED_VARIABLE = 256
 MAXIMUM_NATIVE_OUTPUT_BYTES = 8 * 1024 * 1024
-NATIVE_TIMEOUT_SECONDS = 1_800.0
+NATIVE_TIMEOUT_SECONDS = 3_600.0
 MAXIMUM_NATIVE_RSS_BYTES = 1_610_612_736
 MAXIMUM_PROCESS_RSS_BYTES = 805_306_368
 
@@ -283,6 +283,7 @@ def _run_native(
     order_payload: bytes,
     *,
     variables: int,
+    timeout_diagnostic: Path | None = None,
 ) -> dict[str, object]:
     started = time.perf_counter()
     try:
@@ -308,7 +309,31 @@ def _run_native(
             timeout=NATIVE_TIMEOUT_SECONDS,
             check=False,
         )
-    except (OSError, subprocess.TimeoutExpired) as exc:
+    except subprocess.TimeoutExpired as exc:
+        raw_stdout = exc.stdout or b""
+        if isinstance(raw_stdout, str):
+            raw_stdout = raw_stdout.encode("utf-8")
+        if timeout_diagnostic is not None:
+            try:
+                descriptor = os.open(
+                    timeout_diagnostic,
+                    os.O_WRONLY | os.O_CREAT | os.O_EXCL,
+                    0o444,
+                )
+                with os.fdopen(descriptor, "wb") as handle:
+                    handle.write(raw_stdout)
+                    handle.flush()
+                    os.fsync(handle.fileno())
+            except OSError as write_error:
+                raise RecursiveCoreDistillationError(
+                    "native timeout transcript persistence failed"
+                ) from write_error
+        raise RecursiveCoreDistillationError(
+            "native core distillation exceeded its 3600-second watchdog; "
+            f"partial_stdout_bytes={len(raw_stdout)} "
+            f"partial_stdout_sha256={hashlib.sha256(raw_stdout).hexdigest()}"
+        ) from exc
+    except OSError as exc:
         raise RecursiveCoreDistillationError("native core distillation failed") from exc
     wall_seconds = time.perf_counter() - started
     if completed.returncode:
@@ -642,6 +667,9 @@ def _science(output: Path) -> dict[str, object]:
             order_payload,
             variables=predecessor._integer(  # noqa: SLF001
                 k44_formula["variable_count"], "K4,4 variable count"
+            ),
+            timeout_diagnostic=output.with_name(
+                f"{output.stem}_TIMEOUT_PARTIAL.jsonl"
             ),
         )
         rows = cast(list[Mapping[str, object]], native["rows"])

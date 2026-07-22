@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T01:53:39+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T02:26:48+02:00 (`Europe/Berlin`)
 - **Latest exact-domain result:** O1C-0119 is
   `EXACT_STRUCTURED_KEY_DOMAIN_CORE_EXPORT`. In `8.571290 s`, persistent C8 and
   exact A518B-K4,4 each return `48/48` public wrong-key assumption cores. Their
@@ -24,9 +24,13 @@
   `128,64,32,16,8,4,2,1` deletion schedule. Seed, formula and 4,096-conflict
   horizon are unchanged; only recursive proof feedback is new. UNKNOWN cannot
   remove a bit; SAT must reproduce all eight public blocks. The real gate is
-  width at most 253 or a verified key. Native source `3cbe8e51…`, runner
-  `c333e04d…`; compile, synthetic self-feed, exact-core and SAT-model tests,
-  Ruff, Pyright and PyCompile pass. No science/reveal/Page call has run.
+  width at most 253 or a verified key. Native source `3cbe8e51…`, repaired
+  runner `34a80818…`; compile, synthetic self-feed, exact-core and SAT-model
+  tests, Ruff, Pyright and PyCompile pass. The first operational launch reached
+  the old 1,800-second process watchdog while healthy and produced no result or
+  reveal. The watchdog now matches the frozen query budget at 3,600 seconds and
+  preserves any future timeout transcript. No outcome-bearing reveal/Page call
+  has run.
 - **Latest proof-population result:** `SCRATCH-FULL256-KEY-CLAUSE-EXPORT-A` is
   terminal `RETROSPECTIVE_NO_KEY_ONLY_LEARNED_CLAUSE_EXPORT`. The byte-identical
   `C8` and `C8 AND G3426` streams reproduce transcript SHAs `21480e2c…` and
