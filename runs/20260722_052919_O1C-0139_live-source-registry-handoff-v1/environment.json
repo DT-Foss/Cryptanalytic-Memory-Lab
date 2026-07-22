@@ -1,0 +1,9 @@
+{
+  "capture_provenance": "retrospective capsule-completion host observation; not asserted as the original handoff environment",
+  "captured_on": "2026-07-22",
+  "machine": "arm64",
+  "operating_system": "macOS 26.5 (25F71)",
+  "python": "3.13.1",
+  "schema": "o1c-run-environment-v1",
+  "timezone": "Europe/Berlin"
+}

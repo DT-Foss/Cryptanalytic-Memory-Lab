@@ -1,0 +1,24 @@
+{
+  "attempt_id": "O1C-0139",
+  "claim_level": "VALIDATION",
+  "elapsed_seconds": 379.0,
+  "ended_at": "2026-07-22T05:29:19+02:00",
+  "next_action": "Add bounded DERIVED square/domain operator receipts.",
+  "schema": "o1c-run-metrics-v1",
+  "started_at": "2026-07-22T05:23:00+02:00",
+  "status": "completed",
+  "values": {
+    "classification": "CHECKPOINT_PRESERVING_NATIVE_SELF_FEEDBACK_CLOSED",
+    "derived_square_and_domain_gain_feedback": "open",
+    "full_cnf_calls_during_capsule_completion": 0,
+    "key_recovery_claimed": false,
+    "native_q18_raw_sha256": "b7c29c33f321ec8ca36253b196fe79b4a592684177bd5dbf4b1d9b43a02286db",
+    "native_q18_scheduler_generation": 398,
+    "native_q18_scheduler_order_sha256": "4fae809a6aa930f88974bcbea4dff8d5c1de0c6e11f2bf7ea3214cb82c81d59d",
+    "processes_stopped_or_signaled_during_capsule_completion": [],
+    "raw_native_self_feedback": "closed",
+    "recovered_bits": 0,
+    "recovered_keys": 0,
+    "result_sha256": "0804fdb4b7cdfe5b1950ee427f48b01ae84c1b13bc033c8bb2f3e56e1dac13d7"
+  }
+}

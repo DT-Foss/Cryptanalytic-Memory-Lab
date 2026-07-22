@@ -1,0 +1,35 @@
+{
+  "attempt_id": "O1C-0139",
+  "budgets": {
+    "maximum_full_cnf_calls_during_capsule_completion": 0,
+    "maximum_historical_reveal_reads": 0,
+    "maximum_page_consumption": 0,
+    "maximum_process_signals_during_capsule_completion": 0
+  },
+  "claim_level": "VALIDATION",
+  "commit": "fc8322f5c202db7005d5c90a01415bef17b43d62",
+  "config": {
+    "active_checkpoint_whole_file_sealed": false,
+    "active_live_whole_file_sealed": false,
+    "attempt_id": "O1C-0139",
+    "immutable_result": "research/O1C0139_LIVE_SOURCE_REGISTRY_HANDOFF_RESULT_20260722.json",
+    "native_receipt": "O1C-0136 q18 raw line only",
+    "schema": "o1-256-historical-capsule-completion-v1"
+  },
+  "controls": [
+    "bind the immutable O1C-0139 result, selector source, source registry and native q18 raw line without whole-file sealing mutable LIVE/CHECKPOINT state",
+    "retain the pre/post PID and generation transition as contemporaneous handoff observation rather than independently replayed proof",
+    "perform zero solver calls, reveals, Page burns, process signals, or scientific state mutations"
+  ],
+  "hypothesis": "The O1C-0139 native self-feedback handoff can be represented by a standard immutable run capsule while preserving its narrow observation boundary.",
+  "next_action": "Ingest DERIVED exact square/domain receipts into bounded operator state; raw native self-feedback is already closed.",
+  "prediction": "RunCapsuleManager verification is exact and the capsule claims no exact clause, recovered bit, or recovered key from the handoff.",
+  "publication_protocol": "manifested-prepared-state-v1",
+  "schema": "o1c-run-config-v1",
+  "source_hashes": {
+    "native_q18_row": "b7c29c33f321ec8ca36253b196fe79b4a592684177bd5dbf4b1d9b43a02286db",
+    "registry": "d16cf11df180cd6454c2181819fbc05fcd1a0995f850b3a7b7becf2f55d49ff7",
+    "result": "0804fdb4b7cdfe5b1950ee427f48b01ae84c1b13bc033c8bb2f3e56e1dac13d7",
+    "selector": "cc6016fcc7fcec3fab9773e48a1a9d6d4c019dce4d18ebfb96cdd0d88cd34a0e"
+  }
+}

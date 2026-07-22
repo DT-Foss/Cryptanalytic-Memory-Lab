@@ -1,0 +1,1 @@
+shasum -a 256 research/O1C0139_LIVE_SOURCE_REGISTRY_HANDOFF_RESULT_20260722.json scratch/o1c0128_living_core_selector/living_core_selector.py research/O1C0128_LIVING_CORE_SELECTOR_SOURCE_REGISTRY_20260722.json

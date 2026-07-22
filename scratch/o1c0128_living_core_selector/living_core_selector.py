@@ -37,6 +37,10 @@ CURRENT = RESEARCH / f"O1C0128_LIVING_CORE_SELECTOR_CURRENT_{RUN_DATE}.json"
 FIRST = RESEARCH / f"O1C0128_LIVING_CORE_SELECTOR_FIRST_ORDER_{RUN_DATE}.json"
 PID_RECORD = RESEARCH / f"O1C0128_LIVING_CORE_SELECTOR_PID_{RUN_DATE}.json"
 LOCK = WORK / "selector.lock"
+SOURCE_REGISTRY = (
+    RESEARCH / f"O1C0128_LIVING_CORE_SELECTOR_SOURCE_REGISTRY_{RUN_DATE}.json"
+)
+SOURCE_REGISTRY_SCHEMA = "o1-256-living-core-selector-source-registry-v1"
 
 IMMUTABLE_SOURCE = (
     RESEARCH
@@ -61,6 +65,7 @@ QUERY_SCHEMA = "o1-256-cadical-core-shrinker-query-v1"
 HEADER_SCHEMAS = {
     "o1-256-cadical-core-shrinker-header-v1",
     "o1-256-cadical-dual-order-core-shrinker-header-v1",
+    "o1-256-cadical-live-adaptive-core-shrinker-header-v1",
 }
 FOOTER_SCHEMA = "o1-256-cadical-core-shrinker-footer-v1"
 
@@ -304,6 +309,34 @@ def _source_paths() -> list[Path]:
         paths.add(IMMUTABLE_SOURCE)
     for pattern in LIVE_PATTERNS:
         paths.update(path for path in RESEARCH.glob(pattern) if path.is_file())
+    if SOURCE_REGISTRY.is_file():
+        registry = _strict_object(SOURCE_REGISTRY.read_bytes(), str(SOURCE_REGISTRY))
+        if registry.get("schema") != SOURCE_REGISTRY_SCHEMA:
+            raise SelectorError("live source registry schema differs")
+        _int(registry.get("generation"), "source registry generation", minimum=1)
+        registered = registry.get("sources")
+        if not isinstance(registered, list):
+            raise SelectorError("live source registry sources differ")
+        seen: set[str] = set()
+        for index, value in enumerate(registered):
+            if not isinstance(value, str) or value in seen:
+                raise SelectorError(f"invalid registered source at index {index}")
+            seen.add(value)
+            relative = Path(value)
+            candidate = ROOT / relative
+            if (
+                relative.is_absolute()
+                or relative.parent != Path("research")
+                or not relative.name.endswith("_LIVE.jsonl")
+                or candidate.parent != RESEARCH
+            ):
+                raise SelectorError(f"registered source escapes research: {value!r}")
+            if candidate.is_symlink():
+                raise SelectorError(f"registered source is a symlink: {value!r}")
+            # Registration may intentionally precede process launch.  The next
+            # poll discovers the inode as soon as the atomic producer creates it.
+            if candidate.is_file():
+                paths.add(candidate)
     return sorted(paths, key=lambda path: path.name)
 
 

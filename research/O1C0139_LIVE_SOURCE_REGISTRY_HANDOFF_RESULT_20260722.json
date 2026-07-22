@@ -1,0 +1,96 @@
+{
+  "schema": "o1-256-live-source-registry-handoff-result-v1",
+  "attempt_id": "O1C-0139",
+  "completed_at": "2026-07-22T05:29:19+02:00",
+  "classification": "CHECKPOINT_PRESERVING_NATIVE_SELF_FEEDBACK_CLOSED",
+  "trigger": {
+    "finding": "O1C-0136 consumed O1C-0128 orders but its native LIVE stream was absent from O1C-0128 source cursors",
+    "cause": "the original selector used a closed LIVE_PATTERNS tuple and did not accept the live-adaptive native header schema",
+    "scientific_effect_before_handoff": "O1C-0136 could receive global learned orders, but its own q0 and deletion telemetry could not update that living state"
+  },
+  "implementation": {
+    "selector_path": "scratch/o1c0128_living_core_selector/living_core_selector.py",
+    "selector_sha256": "cc6016fcc7fcec3fab9773e48a1a9d6d4c019dce4d18ebfb96cdd0d88cd34a0e",
+    "registry_path": "research/O1C0128_LIVING_CORE_SELECTOR_SOURCE_REGISTRY_20260722.json",
+    "registry_sha256": "d16cf11df180cd6454c2181819fbc05fcd1a0995f850b3a7b7becf2f55d49ff7",
+    "registry_generation": 1,
+    "registered_sources": [
+      "research/O1C0136_ADAPTIVE_CONTRAST_SQUARE_20260722_LIVE.jsonl"
+    ],
+    "discovery_contract": "the registry is re-read on every poll; a registered source may appear after registration; absolute paths, traversal, duplicate entries, non-LIVE names and symlinks are rejected",
+    "new_native_header_schema": "o1-256-cadical-live-adaptive-core-shrinker-header-v1"
+  },
+  "validation": {
+    "python_py_compile": "passed",
+    "ruff": "passed",
+    "selector_self_test": "passed",
+    "read_only_checkpoint_copy_ingest": {
+      "passed": true,
+      "rows_consumed": 18,
+      "query_rows_consumed": 17,
+      "scientific_files_written": 0
+    },
+    "initial_o1c0136_prefix": {
+      "lines": 18,
+      "sha256": "bc9a74a4e2dea33da652bdc8c4e6562f052a8fbfcba516156605889bd7ce1fdc"
+    }
+  },
+  "checkpoint_preserving_handoff": {
+    "before": {
+      "selector_pid": 13495,
+      "generation": 396,
+      "query_rows_seen": 619,
+      "stream_rows_seen": 632,
+      "status_counts": {
+        "0": 600,
+        "10": 0,
+        "20": 19
+      },
+      "source_count": 11,
+      "checkpoint_sha256": "17dc6842f30c262488f7f2df28bbb71a84a4739da925e5d40e2a66a96f641b1a"
+    },
+    "transition": {
+      "signal": "SIGTERM",
+      "old_selector_exit_code": 0,
+      "full_round_solver_processes_stopped_or_signaled": [],
+      "trainer_processes_stopped_or_signaled": [],
+      "native_solver_state_restarted": false,
+      "fallback_during_selector_gap": "native consumers retained their last-good generation and order"
+    },
+    "after": {
+      "selector_pid": 44201,
+      "started_at": "2026-07-22T05:26:08+02:00",
+      "loaded_existing_checkpoint": true,
+      "first_emission_generation": 397,
+      "first_emission_processed_rows": 18,
+      "first_emission_stream_rows_seen": 650,
+      "first_emission_order_sha256": "6e0af54dd7c2780ae193829e0b8eb8a305a847f8e2ad38fef75c2e8c9aa68c25",
+      "state_reset_to_zero": false
+    }
+  },
+  "native_self_feedback_confirmation": {
+    "native_arm": "O1C-0136",
+    "query_ordinal": 18,
+    "raw_row_sha256": "b7c29c33f321ec8ca36253b196fe79b4a592684177bd5dbf4b1d9b43a02286db",
+    "status": 0,
+    "scheduler_generation_loaded": 398,
+    "scheduler_local_epoch": 17,
+    "scheduler_order_sha256": "4fae809a6aa930f88974bcbea4dff8d5c1de0c6e11f2bf7ea3214cb82c81d59d",
+    "scheduler_reload_status": "updated",
+    "wall_microseconds": 69405381,
+    "proof": "generation 398 descends from generation 397, whose state had already consumed the first 18 O1C-0136 rows; q18 therefore used an order produced after its own arm entered the living state"
+  },
+  "boundaries": {
+    "o1c0136_exact_m245_milestone_changed": false,
+    "key_recovery_claimed": false,
+    "reveal_or_target_key_read": false,
+    "page_consumed": false,
+    "scientific_wall_clock_timeout": null
+  },
+  "remaining_gap": {
+    "raw_native_self_feedback": "closed",
+    "derived_square_and_domain_gain_feedback": "open",
+    "reason": "the coordinate selector consumes native query rows, but not the O1C-0136 DERIVED two-pivot receipt or its incremental +512-key union gain",
+    "next": "add a bounded contrast/operator-addressed receipt state and let it choose the next contrast corner"
+  }
+}
