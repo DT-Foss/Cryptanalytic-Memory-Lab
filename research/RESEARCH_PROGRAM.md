@@ -1623,6 +1623,23 @@ materially new variable: an explicit receipt-linked retry of the identical mask
 after controlled queries in one resident PID, with cumulative and intervening
 work reported separately from a matched repeated-budget continuation.
 
+That ladder is now constructive. O1C-0158 proves exact M242 after 16 status-0
+retries in one PID, and O1C-0160 promotes the exact attic to 18,944 keys.
+O1C-0161 then keeps the identical M240 `{225,246}` query in PID 82070: attempts
+0..105 return status 0 and attempt 106 returns status 20. Across 107 attempts it
+uses 438,214 conflicts, 791,022 decisions, 53,855,841,732 propagations and
+20,891.325370 s native query wall at 378,290,176 B peak. Exact enumeration
+promotes the attic **18,944→68,096** (`+49,152`). This proves exact M240 and
+same-query resident compounding, not key recovery or equal-budget memory-off
+speedup; the matched performance comparison remains open.
+
+The highest-ROI continuation O1C-0162 is live in native PID 33637: exact M240 is
+injected, `{251,252}` defines one repeated M238 query, and attempt0 returned
+status0 at 4,098 conflicts / 17,917 decisions / 188,955,356 propagations /
+77.489122 s / 217,579,520 B. The loop continues; its conditional projection is
+`+196,608` marginal keys and a 264,704-key union. O1C-0164 Q171 was only a nonpositive-M240 fallback;
+the status-20 M240 terminal makes it ineligible, and it remains unused.
+
 O1C-0153 separately freezes a causal proof-receipt O1 preflight over 1,162
 honest query rows from 17 sources. Its current receipt is hidden from the current
 proposal; only afterward does the receipt update future state. State is 320 B,

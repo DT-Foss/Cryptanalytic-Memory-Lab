@@ -1,13 +1,24 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T10:52:21+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T17:10:29+02:00 (`Europe/Berlin`)
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 now proves same-query resident proof-state
-  compounding and the exact M242 core; equal-total-budget memory-off performance
-  remains `OPEN`. These entries are independent and may change only through a
-  concrete new artifact. [Ledger](research/INVARIANT_SCIENCE_LEDGER.md)
-- **Latest exact-domain result:** O1C-0158 changed the byte-identical M242
+  compounding and the exact M242 core. O1C-0161 proves the next exact M240 rung;
+  equal-total-budget memory-off performance remains `OPEN`. These entries are
+  independent and may change only through a concrete new artifact.
+  [Ledger](research/INVARIANT_SCIENCE_LEDGER.md)
+- **Latest exact-domain result:** O1C-0161 held one byte-identical M240 query in
+  native PID `82070`: attempts 0..105 returned status 0 and attempt 106 returned
+  status 20. Total work was 107 attempts, `438,214` conflicts, `791,022`
+  decisions, `53,855,841,732` propagations and `20,891.325370 s` native query
+  wall at `378,290,176 B` peak. Complete projection proves 65,536 M240 keys,
+  16,384 overlap with the prior 18,944-key attic, **+49,152 marginal keys** and
+  an exact **68,096-key union**. This is `PROVEN` exact Full-Round domain
+  exclusion and same-query resident compounding, not key recovery or an
+  equal-total-budget memory-off speed claim. [O1C-0161 result](scratch/o1c0161_resident_m240_compounding/O1C0161_RESIDENT_M240_COMPOUNDING_20260722_RESULT.json)
+  SHA `d13bcbfc84f5a896b765910bb33164e80f122c3e09b4609d88d9b21a762c7259`.
+- **Prior resident rung:** O1C-0158 changed the byte-identical M242
   query from a cold `status 0` boundary into exact `status 20` after 16
   immediate receipt-linked warm retries in one native PID. The terminal
   attempt needed 1,588 conflicts / 1,877 decisions / 198,223,433 propagations
@@ -111,14 +122,18 @@
   [Result](scratch/o1c0157_m244_p009_p010/O1C0157_M244_P009_P010_RESULT_20260722.json)
   SHA `c7b463cb21f5012abc9efd61e555e331266abcc0f6dc6341e8042919ecae844b`;
   preflight SHA `354d9377…`; commits `41ba9ba` / `35c3265`.
-- **Next resident frontier:** O1C-0161 is preparing the direct M242→M240
-  continuation. It injects the proven M242 clause SHA `5a756681…`, drops the
-  O1-selected pair `{225,246}` and repeats exact mask `00fc…effd77f` in one
-  resident PID. Full enumeration of the 18-coordinate universe fixes the
-  conditional endpoint at 65,536 M240 keys, 16,384 overlap with the current
-  18,944-key attic, **+49,152 marginal keys** and a projected **68,096-key
-  union**. Selection is backed by the live O1 order, O1C-0136 pair evidence and
-  the O1C-0155 Q062 status-0 breadcrumb; no M240 science call has started yet.
+- **Active resident frontier:** O1C-0162 is the direct M240→M238 continuation. It
+  injects exact M240 clause SHA `609fe7a5…`, drops the frozen-order pair
+  `{251,252}` and repeats exact M238 mask `00fc…effd773` in native PID `33637`.
+  Attempt 0 returned status 0 at `4,098` conflicts, `17,917` decisions,
+  `188,955,356` propagations, `77.489122 s` and `217,579,520 B`; the resident
+  process continues, and mutable receipt ordinals may already be later.
+  Complete enumeration fixes its conditional endpoint at 262,144 M238 keys,
+  65,536 overlap with the current 68,096-key attic, **+196,608 marginal keys**
+  and a projected **264,704-key union**. O1C-0164's Q171 fallback was conditional
+  on a nonpositive M240 terminal; O1C-0161 status 20 disqualifies that branch,
+  and it remains unused. The sealed GO preflight SHA is
+  `687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6`.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is
@@ -2322,11 +2337,13 @@ and [ranked actions](research/NEXT_ACTIONS.md). It snapshots the live process at
 Continue PID 74006 without restart or timeout. Every receipt must be fsynced and
 selector-ACKed before the next boundary command; status 0 continues. Stop normal
 progress only for status 20 exact-core/union handling or SAT public verification.
-The current exact attic is the O1C-0160-proven 18,944-key union. Preserve
-terminal O1C-0158 unchanged. In parallel with PID 74006, finish the zero-science
-O1C-0161 gates and then launch its resident M242→M240 `{225,246}` ladder rung;
-the conditional exact endpoint is 68,096 keys. O1C-0153 remains parked. Do not
-touch DEVELOPMENT, siblings or fresh Page 23.
+The current exact attic is the O1C-0161-proven 68,096-key union. Preserve
+terminal O1C-0158/O1C-0160/O1C-0161 unchanged. In parallel with PID 74006, the
+next highest-ROI rung is the already-live O1C-0162 resident M240→M238
+`{251,252}` continuation in native PID 33637; continue it without restart. Its
+conditional endpoint is 264,704 keys (`+196,608`). Do not launch the unused
+O1C-0164 Q171 fallback after the positive M240 terminal. O1C-0153 remains
+parked. Do not touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

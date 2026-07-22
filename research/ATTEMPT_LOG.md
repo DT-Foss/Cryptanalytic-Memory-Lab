@@ -5234,16 +5234,31 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   SHA `7cb942c3cb55274294d5098a9db249552dd7cafd05b8e889b67f66473e4ec2bb`;
   commit `a920f5c`.
 
-## O1C-0161 — resident M242-to-M240 ladder is PREPARING
+## O1C-0161 — resident M242-to-M240 ladder proves exact M240
 
 - **Target:** inject the proven M242 clause, drop O1-selected coordinates
   `{225,246}` and repeat exact M240 mask
   `00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f`
   (clause SHA `609fe7a522ee3e520fe5b89af004224c01d4cdc7cce61edeaf5209a3debe8558`)
   in one resident PID after each status-0 receipt.
-- **Conditional exact endpoint:** exhaustive enumeration of 262,144 complete
-  assignments gives 65,536 M240 keys, 16,384 overlap with the 18,944-key attic,
-  **+49,152 marginal keys** and a projected **68,096-key union**.
-- **Status:** runner/preflight implementation is in progress; no M240 science
-  call, exact result, recovered bit or key exists yet. Selection is backed by
-  the live O1 order, O1C-0136 pair evidence and O1C-0155 Q062.
+- **Outcome:** attempts 0..105 returned status 0 in the same native PID `82070`;
+  attempt 106 returned status 20 with the exact M240 core. All 107 receipts used
+  the same query and retained the resident solver state.
+- **Work:** `438,214` cumulative conflicts, `791,022` decisions,
+  `53,855,841,732` propagations and `20,891.325370 s` native query wall at
+  `378,290,176 B` peak.
+- **Exact result:** exhaustive enumeration of 262,144 complete assignments gives
+  65,536 M240 keys, 16,384 overlap with the 18,944-key attic, **+49,152 marginal
+  keys** and an exact **68,096-key union**.
+- **Classification/boundary:** exact M240 and its domain gain are `PROVEN`. No
+  key was recovered and no equal-total-budget memory-off speedup is claimed.
+- **Artifact:** [result](../scratch/o1c0161_resident_m240_compounding/O1C0161_RESIDENT_M240_COMPOUNDING_20260722_RESULT.json)
+  SHA `d13bcbfc84f5a896b765910bb33164e80f122c3e09b4609d88d9b21a762c7259`.
+- **Next/live:** O1C-0162 is now running in controller/native PIDs
+  `33578/33637`: exact M240 is injected and `{251,252}` defines the repeated
+  M238 query. Attempt 0 returned status 0 at 4,098 conflicts, 17,917 decisions,
+  188,955,356 propagations, `77.489122 s` and `217,579,520 B`; this is local
+  `UNKNOWN-AT-BUDGET`, and the resident loop continues. Its conditional endpoint
+  is `+196,608` marginal keys / a 264,704-key union. Sealed GO preflight SHA is
+  `687679a87cdc3f8b970fab9584dcecb41d7379565ba06b9cf1317f4dad814dc6`.
+  O1C-0164 Q171 is disqualified by the positive M240 terminal and remains unused.
