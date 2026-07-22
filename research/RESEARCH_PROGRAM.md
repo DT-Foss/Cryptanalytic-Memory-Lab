@@ -1591,14 +1591,27 @@ There is no strict subset, exact-domain gain, bit or key; the union remains
 exact-gain action at this boundary. It does not close persistent narrower
 deletion.
 
-The next exact mechanism is explicitly continual rather than another one-shot
-wrapper. O1C-0154 must preflight one resident native PID; O1C-0155 then tests a
-complementary M128 q2 followed by a block-64 hierarchy. Every emitted receipt
-must enter the bounded selector before the next boundary command. Status 0 is a
-navigation/update event and continues the resident loop; status 20 alone may
-replace the active exact core, and SAT still requires independent public
-Full-Round verification. This resident receipt-before-command invariant is the
-active H130 test.
+The next exact mechanism is now genuinely continual rather than another
+one-shot wrapper. O1C-0154 passed `18/18` tests and consumed O1C-0152 once as
+bounded update 12; state remains exactly 10,296 B. O1C-0155 launched one
+resident native PID. At the immutable snapshot recorded
+`2026-07-22T08:36:30+02:00`, PID 74006 remained alive after Q000..Q018 and 19
+boundary commands. Query scheduler generations increase strictly `1132..1183`,
+selector ACK is 1189, and all 18 deletion masks are unique with zero repeats.
+The hierarchy covered `2×128`, `4×64`, `8×32` and `4×16`; status counts are one
+status-20 q0 and 18 status-0 deletions. Aggregate query work is 73,742 conflicts,
+667,618 decisions, 1,751,544,945 propagations and 576.439974 s, with
+514,572,288 B peak RSS.
+
+This achieves H130's intermediate same-PID, receipt-before-command,
+monotone-generation and UNKNOWN-continues invariant, but not its terminal
+cryptanalytic endpoint: there is no target/reveal use, new exact gain or
+recovered bit/key, and the run remains live. Every later receipt must still enter
+the bounded selector before the next command. Status 0 continues normally;
+status 20 holds the PID for subset and exact-union validation, while SAT holds it
+for independent public Full-Round verification. The immutable Q018 milestone
+SHA is `7aaed5db…` at commit `00da251`; mutable runtime artifacts may advance and
+must never be overwritten by this documentation snapshot.
 
 O1C-0153 separately freezes a causal proof-receipt O1 preflight over 1,162
 honest query rows from 17 sources. Its current receipt is hidden from the current

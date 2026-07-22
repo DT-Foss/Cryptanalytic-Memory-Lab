@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T08:09:32+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T08:37:57+02:00 (`Europe/Berlin`)
 - **Latest exact-domain result:** O1C-0146 completed the router-selected
   `P034×P110×P244` cube. Its sole full-round q0 returned status 20 / exact
   M247 in `43.961938 s` (`44.547071 s` including load), peak RSS `351,043,584 B`;
@@ -43,13 +43,23 @@
   SHA `81aa91016de9a4a5a47dee4296853348457d743e50a26f47657a1cff0604cfd7`;
   [17/17 capsule](runs/20260722_075819_O1C-0152_persistent-m244-same-pid-m116-status0-v1/RUN.md)
   manifest `7005bb1875ff8affca5ca1fbc35f1d2e0d32b4d3ed121d4f5c7586d61bc9a291`.
-- **Active resident-loop pivot:** O1C-0154 is the preflight for a single
-  resident Full-Round solver process that continues after status 0 instead of
-  terminating. Its first new boundary is q2 on the complementary M128 half,
-  followed by a block-64 hierarchy. Every exact/UNKNOWN receipt must enter the
-  bounded selector before the next boundary command. O1C-0155 is the eventual
-  resident launch. This keeps persistent narrower deletion active while closing
-  only O1C-0152's one-shot 128-drop choice.
+- **Active resident proof loop — immutable Q018 snapshot at
+  `2026-07-22T08:36:30+02:00`:** O1C-0154 is `GO` after `18/18` tests and
+  consumes O1C-0152 once as bounded update 12; selector state remains exactly
+  `10,296 B` (SHA `3dd4cd64…`). O1C-0155 is now live in the same native PID
+  `74006`. Q000..Q018 completed under 19 boundary commands; query scheduler
+  generations rise strictly `1132..1183`, selector ACK reached 1189, and all 18
+  deletion masks are unique with zero repeats. Statuses are one status-20 q0
+  plus 18 status-0 deletions across `2×128 / 4×64 / 8×32 / 4×16`. Aggregate
+  work is `73,742` conflicts, `667,618` decisions, `1,751,544,945`
+  propagations and `576.439974 s` query wall; peak RSS is `514,572,288 B`.
+  The same-PID and receipt-before-command invariants are achieved through Q018,
+  while the scientific endpoint remains active: no target/reveal, exact gain or
+  recovered bit/key. Continue the live process and intervene only at a status20
+  or SAT boundary. [Preflight](research/O1C0154_RESIDENT_PROOF_LOOP_PREFLIGHT_20260722.json)
+  SHA `1ed2cbeb…`; [immutable milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json)
+  SHA `7aaed5db048f05d9fe16ce72746c81a084accb804ca8322a0a616bfbcc2c2c92`,
+  commit `00da251`.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is
@@ -2244,14 +2254,14 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the exact [O1C-0152 result](research/O1C0152_PERSISTENT_M244_DELETION_Q1_RESULT_20260722.json)
-and [ranked actions](research/NEXT_ACTIONS.md). Complete O1C-0154's resident-loop
-preflight, then launch O1C-0155 as one continuing PID: q2 complementary M128,
-then block-64 hierarchy, with every receipt ingested before the next boundary
-command and status 0 continuing rather than terminating. Preserve the exact
-5,120-key union and distinguish telemetry/proof reuse from domain gain or key
-recovery. O1C-0153 remains resource-deferred with no result. Do not touch
-DEVELOPMENT, siblings or fresh Page 23.
+Resume from the immutable [O1C-0155 Q018 milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json)
+and [ranked actions](research/NEXT_ACTIONS.md). It snapshots the live process at
+`2026-07-22T08:36:30+02:00`; mutable runtime ordinals may already be later.
+Continue PID 74006 without restart or timeout. Every receipt must be fsynced and
+selector-ACKed before the next boundary command; status 0 continues. Stop normal
+progress only for status 20 exact-core/union handling or SAT public verification.
+Preserve the exact 5,120-key union until such a boundary proves new gain.
+O1C-0153 remains parked. Do not touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

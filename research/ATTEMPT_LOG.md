@@ -5061,3 +5061,40 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   verification before any recovery claim.
 - **Next:** complete O1C-0154 preflight, then launch O1C-0155. No result, new
   exact gain, key/bit recovery or global novelty is claimed at preflight time.
+
+## O1C-0154 — resident receipt-before-command loop preflight passes
+
+- **Outcome:** `GO_ONE_PID_RECEIPT_BEFORE_COMMAND_PROOF_LOOP`. All `18/18`
+  focused tests pass. O1C-0152's M116/status-0 event is consumed exactly once as
+  bounded update 12; serialized selector state remains exactly `10,296 B`, SHA
+  `3dd4cd64847f692e3a1d94f0c275c51cbbec05b76894489f8b07e464bb5ff8b0`.
+- **Contract:** one native PID; status 0 continues; every receipt is fsynced and
+  selector-ACKed before exactly one next boundary command; a status-20 gain or
+  SAT holds the live PID for exact-union accounting or public verification.
+  There is no scientific wall timeout.
+- **Boundary/artifact:** zero scientific solver calls, target/reveal reads, new
+  exact gain or recovered bits/keys. [Preflight](O1C0154_RESIDENT_PROOF_LOOP_PREFLIGHT_20260722.json),
+  SHA `1ed2cbeb8c112ece251fd81403161356ea7db198f146882dd4841aee8164359c`.
+
+## O1C-0155 — LIVE same-PID milestone through Q018
+
+- **Immutable snapshot:** at `2026-07-22T08:36:30+02:00`, native PID `74006`
+  is alive and the run is nonterminal. Q000..Q018 completed under 19 boundary
+  commands. Query scheduler generations are strictly increasing from 1132 to
+  1183; selector ACK is 1189. Later mutable runtime ordinals may be higher.
+- **Coverage/invariant:** all 18 deletion masks are unique, with zero repeats.
+  The hierarchy contains `2×128`, `4×64`, `8×32` and `4×16` masks. Status
+  counts are one status-20 q0 plus 18 status-0 deletion queries. Thus the
+  same-PID, receipt-before-command, strictly advancing-generation and
+  UNKNOWN-continues mechanisms are achieved through Q018.
+- **Work/boundary:** aggregate query work is `73,742` conflicts, `667,618`
+  decisions, `1,751,544,945` propagations and `576.439974 s`; peak RSS is
+  `514,572,288 B`. No process signal, target/reveal read, new exact gain or
+  recovered bit/key occurred. Exact union remains 5,120. H130 stays `ACTIVE`:
+  its intermediate mechanism invariant is achieved, but its terminal status20
+  subset/SAT endpoint is not.
+- **Next/artifact:** continue the existing PID and handle only a status20/SAT
+  boundary specially; do not relaunch or call Q018 terminal. [Immutable Q018
+  milestone](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json), SHA
+  `7aaed5db048f05d9fe16ce72746c81a084accb804ca8322a0a616bfbcc2c2c92`,
+  commit `00da251`.

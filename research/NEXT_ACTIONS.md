@@ -1,28 +1,27 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22T08:09:32+02:00 after O1C-0152 retained one native PID
-across exact M244 q0 and an M116 q1. q0 reactivated in 11,414 µs; q1 returned
-status 0 after 4.496016 s / 4,096 conflicts, so the first 128-drop is too
-aggressive but persistent deletion is not closed. Its raw transcript was
-observed ingested by selector generation 990. The highest-ROI next move is a
-resident continual loop that tests the complementary M128 half and then block64
-hierarchy without restarting or treating UNKNOWN as terminal.
+Last ranked from the immutable O1C-0155 Q018 snapshot recorded
+`2026-07-22T08:36:30+02:00`; mutable runtime ordinals may already be later.
+O1C-0154 is GO (`18/18`, update 12, 10,296 B). O1C-0155 has completed
+Q000..Q018 in live PID 74006 with strictly increasing scheduler generations
+`1132..1183`, selector ACK 1189, 18 unique deletion masks and zero repeats.
+The continual mechanism invariant is achieved; exact gain/recovery remains open.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Complete O1C-0154 resident-loop preflight: one PID, q2 complementary M128, then block64 hierarchy, receipt ingestion before every next command | Continual exact-proof learning | Extreme | Extreme | Low | Removes wrapper/restart loss and makes status0 a live navigation event |
-| 2 | Launch O1C-0155 and keep the resident process advancing through its preflighted hierarchy; promote only status20 exact subsets after union accounting or publicly verified SAT | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Tests whether complementary/hierarchical cuts reach M243 or narrower while preserving learned proof state |
-| 3 | Run O1C-0153's 320-B/13,373-parameter proof-receipt O1 learner only after its resource gate clears | Continual learned operator selection | High | High | Medium | Tests predictive receipt learning on the demonstrated causal surface without delaying the resident exact loop |
+| 1 | Continue the existing O1C-0155 PID 74006 through its preflighted hierarchy; fsync and selector-ACK every receipt before the next command | Continual exact-proof learning | Extreme | Extreme | Low | Preserves accumulated proof state and advances beyond Q018 without restart |
+| 2 | On status20, hold the PID and validate subset/exact union before promotion; on SAT, hold and publicly verify all eight blocks; otherwise status0 continues | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts the first terminal boundary into exact domain gain or verified recovery without contaminating the live loop |
+| 3 | Keep O1C-0153 parked until its resource gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
 ## Current resume
 
-Resume from [O1C-0152](O1C0152_PERSISTENT_M244_DELETION_Q1_RESULT_20260722.json),
-SHA `81aa9101…`, and its 17/17 manifest `7005bb18…`. Preserve same-PID q0 M244
-status20 / 11,414 µs and q1 M116 status0 / 4.496016 s / 4,096 conflicts; the
-exact union remains 5,120 with 0 gain/bits/keys. Finish O1C-0154, then launch
-O1C-0155: complementary M128 q2 followed by block64 hierarchy, every receipt
-ingested before the next boundary command, status0 continues. O1C-0153 remains
-resource-deferred and has no scientific result. Do not consume Page 23.
+Resume from [O1C-0155 Q018](O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q018_20260722.json),
+SHA `7aaed5db…`, commit `00da251`. It is an immutable snapshot, not a stop point:
+PID 74006 was alive, Q000..Q018 complete, exact union still 5,120 and 0
+gain/bits/keys. Continue the existing resident loop; never restart merely because
+the document ordinal is stale. Status0 continues after receipt ingestion. Only
+status20 exact-core/union handling or SAT public verification holds the PID.
+O1C-0153 stays parked. Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing
