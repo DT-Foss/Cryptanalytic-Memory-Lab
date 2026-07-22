@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-22T07:27:46+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-22T08:09:32+02:00 (`Europe/Berlin`)
 - **Latest exact-domain result:** O1C-0146 completed the router-selected
   `P034×P110×P244` cube. Its sole full-round q0 returned status 20 / exact
   M247 in `43.961938 s` (`44.547071 s` including load), peak RSS `351,043,584 B`;
@@ -25,11 +25,38 @@
   propagations and `260×` total wall—not new domain gain or recovery. Its raw
   receipt entered the live selector by generation 874 / status-20 count 24.
   H126 remains `SUPPORTED`; exact persistent receipt reuse is supported at
-  same-core reactivation only. Next: O1C-0151 state update 11, then one
-  persistent narrower-deletion q1; do not replay q0 as a scientific result.
+  same-core reactivation only.
   [Result](research/O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json) SHA
   `73529437…`; [17/17 capsule](runs/20260722_073031_O1C-0150_persistent-m244-reuse-proof-work-v1/RUN.md)
   manifest `4d54acee6693349f3e758145f4fb7d49051dfeee387dd94f46333096e16abb46`.
+- **Latest persistent-deletion result:** O1C-0151 consumed the O1C-0150 reward
+  as bounded update 11 while state remained exactly `10,296 B`, then selected
+  one same-PID 128-variable deletion. O1C-0152 reactivated the injected M244 at
+  q0/status 20 in `11,414 µs`, then q1 queried M116 and returned status 0 in
+  `4.496016 s` at the 4,096-conflict boundary (`49,560` decisions,
+  `12,219,113` propagations); total wall was `5.098147 s`, peak RSS
+  `412,729,344 B`. Thus this first 128-drop is too aggressive as an exact-gain
+  action at this boundary: union remains 5,120 and recovered gain/bits/keys are
+  `0/0/0`. The same-PID proof state and UNKNOWN receipt are retained. Raw
+  transcript ingestion was observed at selector generation 990; later live
+  generations may advance. [Result](research/O1C0152_PERSISTENT_M244_DELETION_Q1_RESULT_20260722.json)
+  SHA `81aa91016de9a4a5a47dee4296853348457d743e50a26f47657a1cff0604cfd7`;
+  [17/17 capsule](runs/20260722_075819_O1C-0152_persistent-m244-same-pid-m116-status0-v1/RUN.md)
+  manifest `7005bb1875ff8affca5ca1fbc35f1d2e0d32b4d3ed121d4f5c7586d61bc9a291`.
+- **Active resident-loop pivot:** O1C-0154 is the preflight for a single
+  resident Full-Round solver process that continues after status 0 instead of
+  terminating. Its first new boundary is q2 on the complementary M128 half,
+  followed by a block-64 hierarchy. Every exact/UNKNOWN receipt must enter the
+  bounded selector before the next boundary command. O1C-0155 is the eventual
+  resident launch. This keeps persistent narrower deletion active while closing
+  only O1C-0152's one-shot 128-drop choice.
+- **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
+  query rows across 17 sources and a causal O1 proposal/update contract with a
+  320-B stream-length-independent state and 13,373 trainable parameters. It is
+  `GO_IMPLEMENTATION_READY_SCIENTIFIC_RUN_DEFERRED_RESOURCE_GATE`: no scientific
+  training, test result, solver speedup, exact core or recovery is claimed.
+  [Preflight](research/O1C0153_PROOF_RECEIPT_STREAM_PREFLIGHT_20260722.json) SHA
+  `b98574409be7c21fdbbe6c5733001c5ec2c3e85840f167265481e00108925384`.
 - **Completed prospective inverse:** corrected O1C-0141 ended naturally at step
   1,784 / 17,968 examples and was scored once on four fresh disjoint anchors ×
   all 256 flips. The output-only target gives sign `502/1024 = 0.490234`
@@ -2217,14 +2244,14 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the exact [O1C-0150 result](research/O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json)
-and [ranked actions](research/NEXT_ACTIONS.md). Ingest its status-20 same-M244
-receipt as bounded update 11 in O1C-0151, then execute one persistent
-narrower-deletion q1. Never replay the already-measured q0 as another scientific
-result. Preserve the exact 5,120-key union and distinguish proof-work reuse from
-new domain gain or key recovery. O1C-0141 prospective is complete and closes
-only its raw output-only head. Do not touch DEVELOPMENT, siblings or fresh Page
-23.
+Resume from the exact [O1C-0152 result](research/O1C0152_PERSISTENT_M244_DELETION_Q1_RESULT_20260722.json)
+and [ranked actions](research/NEXT_ACTIONS.md). Complete O1C-0154's resident-loop
+preflight, then launch O1C-0155 as one continuing PID: q2 complementary M128,
+then block-64 hierarchy, with every receipt ingested before the next boundary
+command and status 0 continuing rather than terminating. Preserve the exact
+5,120-key union and distinguish telemetry/proof reuse from domain gain or key
+recovery. O1C-0153 remains resource-deferred with no result. Do not touch
+DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
 [O1C-0081 bound-differential census](research/O1C0081_BOUND_DIFFERENTIAL_CENSUS_20260720.json),

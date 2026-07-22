@@ -5001,3 +5001,63 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   SHA `73529437e2a77ae9a1f15638e8e6589f923dece2e5ca3295463d6b24590892c6`,
   and [17/17 capsule](../runs/20260722_073031_O1C-0150_persistent-m244-reuse-proof-work-v1/RUN.md),
   manifest `4d54acee6693349f3e758145f4fb7d49051dfeee387dd94f46333096e16abb46`.
+
+## O1C-0151/0152 — first same-PID persistent deletion returns status 0
+
+- **Selection:** O1C-0151 ingested O1C-0150's measured exact-reuse reward once.
+  The bounded state remains exactly `10,296 B` at update 11, SHA `f9e158be…`,
+  with the external exact attic unchanged at 5,120 keys. It selected
+  `PERSISTENT_M244_FIRST_128_DELETION`: reactivate M244 at q0 and issue one
+  genuinely narrower 128-variable drop as q1 in the same native PID. The
+  preflight made zero scientific solver calls.
+- **O1C-0152 q0:** injected M244 reactivates again at status 20 in `11,414 µs`,
+  with zero conflicts/decisions and `19,651` propagations. The result is the
+  byte-identical M244; this repeats the required within-transaction starting
+  state and is not promoted as another proof-reuse experiment.
+- **O1C-0152 q1:** the 128-variable drop leaves an M116 query and returns status
+  0 after `4.496016 s`, `4,096` conflicts, `49,560` decisions and `12,219,113`
+  delta propagations. The complete two-query same-PID transaction takes
+  `5.098146916 s`, peaks at `412,729,344 B`, writes exactly one boundary command
+  and never starts q2.
+- **Boundary:** q1 provides telemetry only: no status-20 subset, new exact
+  domain gain, recovered bit or key. The exact union remains 5,120. This refutes
+  only the first 128-drop as an exact-gain action at this boundary; it does not
+  close persistent hierarchical deletion. The raw two-row transcript was
+  observed ingested by the living selector at generation 990; later live
+  generations may advance.
+- **Artifacts:** [O1C-0151 preflight](O1C0151_PERSISTENT_M244_DELETION_PREFLIGHT_20260722.json),
+  SHA `a677584446c99462bc69013041f9cab78a190fb2cc27e05031c7674981df260a`;
+  [O1C-0152 result](O1C0152_PERSISTENT_M244_DELETION_Q1_RESULT_20260722.json),
+  SHA `81aa91016de9a4a5a47dee4296853348457d743e50a26f47657a1cff0604cfd7`;
+  [17/17 capsule](../runs/20260722_075819_O1C-0152_persistent-m244-same-pid-m116-status0-v1/RUN.md),
+  manifest `7005bb1875ff8affca5ca1fbc35f1d2e0d32b4d3ed121d4f5c7586d61bc9a291`.
+
+## O1C-0153 — causal proof-receipt O1 arm is ready but resource-deferred
+
+- **Outcome:** `GO_IMPLEMENTATION_READY_SCIENTIFIC_RUN_DEFERRED_RESOURCE_GATE`.
+  Seventeen frozen sources contribute 1,162 honest query rows: 482 train, 591
+  development, 84 test and five late diagnostics. No source crosses splits and
+  the late diagnostic rows are excluded from model/hyperparameter selection.
+- **Causal contract:** the proposal reads prior state without update, the
+  current receipt is hidden from its current prediction, and only afterward does
+  that receipt update future state. Batch-1 state is exactly `320 B`, independent
+  of stream length; the model has `13,373` trainable parameters.
+- **Boundary:** this is a preflight, not a learned result. Scientific training,
+  test evaluation and deployment have not run; there are zero scientific solver
+  calls and no speedup, exact core, domain, bit, key or global-novelty claim.
+- **Artifact:** [preflight](O1C0153_PROOF_RECEIPT_STREAM_PREFLIGHT_20260722.json),
+  SHA `b98574409be7c21fdbbe6c5733001c5ec2c3e85840f167265481e00108925384`.
+
+## O1C-0154/0155 — active resident continual-proof-loop pivot
+
+- **Active design:** O1C-0154 preflights one resident native PID rather than a
+  succession of one-shot wrappers. After reactivated M244 q0 and the retained
+  M116/status-0 q1 receipt, q2 tests the complementary M128 half. Later commands
+  follow a block-64 hierarchy.
+- **Causal boundary:** every emitted status-20 or status-0 receipt must be fully
+  ingested into the bounded selector before the next boundary command is issued.
+  Status 0 records telemetry and continues the resident process; it no longer
+  terminates the scientific loop. SAT still requires public Full-Round
+  verification before any recovery claim.
+- **Next:** complete O1C-0154 preflight, then launch O1C-0155. No result, new
+  exact gain, key/bit recovery or global novelty is claimed at preflight time.

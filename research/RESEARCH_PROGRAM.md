@@ -1578,9 +1578,35 @@ conflicts/decisions and 19,651 propagations (`0.447652 s` including load), about
 `8,075×` lower raw q wall and `15,833×` fewer propagations than O1C-0148.
 This supports exact persistent receipt memory at same-core reactivation only;
 the union stays 5,120 and no key or bit is recovered. Raw O1C-0150 entered the
-selector by generation 874 / status20 count 24. O1C-0151 must ingest that receipt
-as update 11 and issue one persistent narrower-deletion q1; never replay q0 as a
-new scientific result.
+selector by generation 874 / status20 count 24.
+
+O1C-0151 consumed that measured reward once as bounded update 11; state remained
+exactly 10,296 B and selected a same-PID 128-variable deletion. O1C-0152 then
+reactivated M244 at q0/status 20 in `11,414 µs` before q1 queried M116 and
+returned status 0 in `4.496016 s` at 4,096 conflicts, 49,560 decisions and
+12,219,113 propagations. Total wall was `5.098147 s`, peak RSS `412,729,344 B`.
+There is no strict subset, exact-domain gain, bit or key; the union remains
+5,120. The raw transcript was observed ingested at selector generation 990
+(later live generations may advance). This refutes only the first 128-drop as an
+exact-gain action at this boundary. It does not close persistent narrower
+deletion.
+
+The next exact mechanism is explicitly continual rather than another one-shot
+wrapper. O1C-0154 must preflight one resident native PID; O1C-0155 then tests a
+complementary M128 q2 followed by a block-64 hierarchy. Every emitted receipt
+must enter the bounded selector before the next boundary command. Status 0 is a
+navigation/update event and continues the resident loop; status 20 alone may
+replace the active exact core, and SAT still requires independent public
+Full-Round verification. This resident receipt-before-command invariant is the
+active H130 test.
+
+O1C-0153 separately freezes a causal proof-receipt O1 preflight over 1,162
+honest query rows from 17 sources. Its current receipt is hidden from the current
+proposal; only afterward does the receipt update future state. State is 320 B,
+independent of stream length, with 13,373 trainable parameters. The scientific
+run is resource-deferred: no training/test result, solver speedup, exact core,
+domain gain, recovered bit/key or global novelty is claimed. It must not delay
+O1C-0154/0155's resident exact loop.
 
 The corrected O1C-0141 continual inverse arm is now complete. It ended naturally
 at step 1,784 / 17,968 examples and its pre-encoded prospective panel used four

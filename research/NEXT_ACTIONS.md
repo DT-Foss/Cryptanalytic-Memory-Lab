@@ -1,29 +1,28 @@
 # Ranked Next Actions
 
-Last ranked: 2026-07-22T07:27:46+02:00 after the bounded selector extended the
-exact union `4,608→5,120` through O1C-0146/M244, consumed O1C-0148's direct
-status-0 receipt, and selected O1C-0150's injected persistent reuse. O1C-0150
-reactivated the identical M244 at status 20 with zero conflicts/decisions and
-19,651 propagations: about `8,075×` less raw q wall and `15,833×` fewer
-propagations than O1C-0148. H126 and same-core exact proof reuse are supported;
-strict-subset gain remains active.
+Last ranked: 2026-07-22T08:09:32+02:00 after O1C-0152 retained one native PID
+across exact M244 q0 and an M116 q1. q0 reactivated in 11,414 µs; q1 returned
+status 0 after 4.496016 s / 4,096 conflicts, so the first 128-drop is too
+aggressive but persistent deletion is not closed. Its raw transcript was
+observed ingested by selector generation 990. The highest-ROI next move is a
+resident continual loop that tests the complementary M128 half and then block64
+hierarchy without restarting or treating UNKNOWN as terminal.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | O1C-0151: ingest O1C-0150's status-20 same-M244 receipt once as bounded update 11 and emit one persistent narrower-deletion q1 | Continual exact-proof learning | Extreme | Extreme | Low | Converts measured same-core reuse into a strict-subset attempt without replaying q0 |
-| 2 | Execute only O1C-0151's selected persistent q1 and enumerate the exact union before promoting any width/gain | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Tests whether retained M244 proof state can reach M243 or narrower |
-| 3 | Redirect the completed O1C-0141 neural arm from raw output-only key logits to prediction of exact solver/operator gain from attacker-visible receipts | Continual learned operator selection | High | High | Medium | Reuses the demonstrated causal surface; do not train the closed output-only head longer |
+| 1 | Complete O1C-0154 resident-loop preflight: one PID, q2 complementary M128, then block64 hierarchy, receipt ingestion before every next command | Continual exact-proof learning | Extreme | Extreme | Low | Removes wrapper/restart loss and makes status0 a live navigation event |
+| 2 | Launch O1C-0155 and keep the resident process advancing through its preflighted hierarchy; promote only status20 exact subsets after union accounting or publicly verified SAT | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Tests whether complementary/hierarchical cuts reach M243 or narrower while preserving learned proof state |
+| 3 | Run O1C-0153's 320-B/13,373-parameter proof-receipt O1 learner only after its resource gate clears | Continual learned operator selection | High | High | Medium | Tests predictive receipt learning on the demonstrated causal surface without delaying the resident exact loop |
 
 ## Current resume
 
-Resume from [O1C-0150](O1C0150_PERSISTENT_M244_REUSE_Q0_RESULT_20260722.json),
-SHA `73529437…`. Preserve its exact boundary: same M244 SHA `e2470369…`, status
-20, `14,360 µs`, zero conflicts/decisions, 19,651 propagations, exact union
-unchanged at 5,120 and 0 recovered bits/keys. Ingest the receipt as O1C-0151
-update 11, then pay one persistent narrower-deletion q1. Do not replay the same
-q0 as science, call proof-work reduction key recovery, or add an assurance
-branch. O1C-0141 prospective is sealed and closes only its raw output-only head.
-Do not consume Page 23.
+Resume from [O1C-0152](O1C0152_PERSISTENT_M244_DELETION_Q1_RESULT_20260722.json),
+SHA `81aa9101…`, and its 17/17 manifest `7005bb18…`. Preserve same-PID q0 M244
+status20 / 11,414 µs and q1 M116 status0 / 4.496016 s / 4,096 conflicts; the
+exact union remains 5,120 with 0 gain/bits/keys. Finish O1C-0154, then launch
+O1C-0155: complementary M128 q2 followed by block64 hierarchy, every receipt
+ingested before the next boundary command, status0 continues. O1C-0153 remains
+resource-deferred and has no scientific result. Do not consume Page 23.
 
 The O1 repository audit is complete and must not restart. After a positive
 distillation result, wire its exact transition receipts into the existing
