@@ -5162,22 +5162,22 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   SHA `5294d896319560ab5e50cb0e319a453b1a031964b3b6d731434717e3c4935111`,
   commit `a28be4a`.
 
-## O1C-0158 — resident same-M242 compounding is ACTIVE
+## O1C-0158 — launch-state record (superseded by the terminal result below)
 
 - **Experiment:** the sealed explicit-mask protocol issues the exact
   M244-minus-`{9,10}` M242 query as immediate receipt-linked retries inside one
   resident CaDiCaL instance. The query identity and `4,096`-conflict
   per-attempt boundary stay fixed while surviving proof state compounds; there
   is no scientific wall timeout.
-- **Interpretation:** `ACTIVE` / `OPEN`. A status-0 receipt advances the living
+- **Interpretation at launch:** `ACTIVE` / `OPEN`. A status-0 receipt advances the living
   stream and does not falsify M242 or warm-state compounding. No mutable retry
   ordinal is promoted into this ledger. A future status20 requires exact
   marginal accounting against the current attic; SAT requires independent
   eight-block public verification.
 - **Artifact:** [sealed preflight](../scratch/o1c0158_resident_m242_compounding/O1C0158_RESIDENT_M242_COMPOUNDING_20260722_PREFLIGHT.json),
   SHA `b81b07b11fde3e52521a7d24512acbf7f85712e6996d289144092dba7c843618`,
-  source/preflight commit `7170d62`. This entry makes no terminal result,
-  exact-gain, causal-speedup, bit or key claim.
+  source/preflight commit `7170d62`. This was the pre-result boundary; the
+  later terminal O1C-0158 entry below is authoritative.
 
 ## O1C-0159 — paid M245 clauses expand the exact attic 2.5×
 
@@ -5201,3 +5201,49 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   SHA `f2ebb17b6fe87e87dcc4ec0ae0bba0a73c115dfc8ef0ba06ac0550d4937f9206`;
   generator SHA `f49a53b4bf76a09e2522998cbaacf48c86b0807876ccfc622b88807b824b625b`;
   commit `88d6f8b`.
+
+## O1C-0158 — resident same-M242 compounding proves the exact core
+
+- **Outcome:** the exact M242 query that was cold `UNKNOWN-AT-BUDGET` in
+  O1C-0157 and again at resident attempt 0 stayed in one native PID through 16
+  status-0 receipts, each fsynced, ingested and ACKed before the next identical
+  command. Attempt 16 returned status 20 and adopted the full M242 core.
+- **Work:** 17 attempts, 67,132 conflicts, 153,747 decisions,
+  6,971,710,669 propagations, `2,689.590083 s` native query wall and
+  `2,690.513704 s` total wall at `279,117,824 B` peak. The terminal proof used
+  1,588 conflicts, 1,877 decisions, 198,223,433 propagations and `73.190318 s`.
+- **Classification:** same-query resident proof-state compounding, the M242
+  core and new exact domain gain are `PROVEN`. This is not a key-recovery or
+  equal-total-budget memory-off speed claim; cold O1C-0157 remains locally
+  `UNKNOWN-AT-BUDGET`.
+- **Artifacts:** [result](../scratch/o1c0158_resident_m242_compounding/O1C0158_RESIDENT_M242_COMPOUNDING_20260722_RESULT.json)
+  SHA `611b19f5ecf0f1de09b2adca8016ec062e72eb4209329ebcecb814cf4a1881f5`;
+  live SHA `dd33d4b49c267011d592371475405c58980331fc4c867004a1163b3140129639`;
+  clause SHA `5a7566818d50b77a20880eaf0074168c9c86cfa40b02b6f62aefaab78c85e71f`;
+  commit `86fb155`.
+
+## O1C-0160 — resident M242 expands the exact attic to 18,944
+
+- **Exact result:** exhaustive enumeration of all 65,536 assignments in the
+  sealed coordinate universe reproduces the O1C-0159 12,800-key attic and the
+  16,384-key M242 cube. Their intersection is 10,240; the marginal gain is
+  **+6,144** and the exact union is **18,944 complete keys**.
+- **Boundary:** `PROVEN` exact Full-Round domain exclusion with zero new solver
+  or Full-Round calls, pages, target/reveal reads, recovered bits or keys.
+- **Artifact:** [capsule](../scratch/o1c0160_m242_union_promotion/O1C0160_M242_UNION_PROMOTION_20260722.json)
+  SHA `7cb942c3cb55274294d5098a9db249552dd7cafd05b8e889b67f66473e4ec2bb`;
+  commit `a920f5c`.
+
+## O1C-0161 — resident M242-to-M240 ladder is PREPARING
+
+- **Target:** inject the proven M242 clause, drop O1-selected coordinates
+  `{225,246}` and repeat exact M240 mask
+  `00fcfffffdffffffffffffffffdffffffffffffffffffffffffffffffeffd77f`
+  (clause SHA `609fe7a522ee3e520fe5b89af004224c01d4cdc7cce61edeaf5209a3debe8558`)
+  in one resident PID after each status-0 receipt.
+- **Conditional exact endpoint:** exhaustive enumeration of 262,144 complete
+  assignments gives 65,536 M240 keys, 16,384 overlap with the 18,944-key attic,
+  **+49,152 marginal keys** and a projected **68,096-key union**.
+- **Status:** runner/preflight implementation is in progress; no M240 science
+  call, exact result, recovered bit or key exists yet. Selection is backed by
+  the live O1 order, O1C-0136 pair evidence and O1C-0155 Q062.
