@@ -6642,3 +6642,36 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   not an exact/core/key/causal/route/process claim. Continue to fixed r319,
   scoring r304..311/r312..319, or stop earlier only on a true/new-K event.
   O1C-0213 remains resource-gated and unlaunched.
+
+## O1C-0220 — fifth GREEN and new overall K maximum through r319
+
+- **Strongest current score milestone:** r304..311 is RP-only NOT_GREEN at
+  K/RP/RD/RW
+  `1.8117773430368234`/`1.2380438596695615`/`2.9127561441241334`/
+  `1.0481302479166885`. r312..319 then passes all four guards at
+  `2.1309093524400176`/`1.5059736260670447`/`3.079752950925651`/
+  `1.010652018257881`. It is the fifth GREEN and a strict new overall K
+  maximum: `+1.7977714409268097%` over r303, `+6.96893671835257%` over r287,
+  `+15.481386750089609%` over r223 and `+20.9175161079866%` over the first
+  GREEN. The last six blocks r272..319 alternate NOT_GREEN/GREEN; all three
+  GREENs therein are successive overall maxima. GREEN set is exactly
+  {r192..199, r216..223, r280..287, r296..303, r312..319}.
+- **Boundary and provenance:** r0..319 contains 320 contiguous status0
+  receipts, ACKs and checkpoint attempts in PID50123/generation0, full
+  320/320/320 parity PASS and no status10/status20/core/model/terminal. LIVE
+  prefix is 498,385 bytes / SHA `8489008b…`; ACK prefix is 205,860 bytes /
+  `87a90b0f…`. Exact physical prefix is 576,621 bytes / `08f0cf6d…`, stable
+  projection 576,569 bytes / `61065a62…`, and the independent exact full
+  checkpoint is 580,972 bytes / `b91b964f…`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0220_o1c0167_seq319_fifth_green_kmax/O1C0220_O1C0167_SEQ319_FIFTH_GREEN_KMAX_20260723.json)
+  is 9,508 bytes with SHA
+  `40a6953524895d17dae5ffdb5757ac1933c07437b6fb172b36e04cc348b8834d`,
+  commit `7fccc89806d341ac4321e02a48c15ca96aa0014e`, recorded at
+  `2026-07-23T18:55:50+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R319_FIFTH_GREEN_NEW_K_MAX_EVENT`. O1C-0167 remains
+  `OPEN`, unchanged and static-natural. This is descriptive score progress,
+  not exact M238/core/key/bit recovery, causality, routing or process authority.
+  Never touch PID50123; continue observation at fixed r335, scoring
+  r320..327/r328..335, or stop earlier only on a true/new-K event. O1C-0213
+  remains resource-gated and unlaunched.
