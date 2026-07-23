@@ -18,11 +18,16 @@ import o1c0213_preflight as target
 
 
 MAXIMUM_LINE_BYTES = 1 << 20
-RESOURCE_GATE_SCHEMA = "o1c0213-future-resource-gate-v1"
+RESOURCE_GATE_SCHEMA = "o1c0213-parallel-resource-gate-v2"
 ACK_SCHEMA = "o1c0213-assumption-crossover-selector-ack-v1"
 RESULT_SCHEMA = "o1c0213-assumption-crossover-result-v1"
 CHECKPOINT_SCHEMA = "o1c0213-assumption-crossover-checkpoint-v1"
 PID_SCHEMA = "o1c0213-assumption-crossover-pid-v1"
+REQUIRED_NICE = 10
+RESOURCE_CHECK_INTERVAL = 8
+MEMORY_PRESSURE_FLOOR_PERCENT = 20
+MEMORY_PRESSURE_RECHECK_SECONDS = 5
+MEMORY_PRESSURE_COMMAND = Path("/usr/bin/memory_pressure")
 
 
 class ExecutionError(RuntimeError):
@@ -31,6 +36,67 @@ class ExecutionError(RuntimeError):
 
 def now() -> str:
     return datetime.now().astimezone().isoformat(timespec="seconds")
+
+
+def enforce_low_priority() -> int:
+    """Lower this controller and all subsequently inherited children to nice 10."""
+    current = os.getpriority(os.PRIO_PROCESS, 0)
+    if current < REQUIRED_NICE:
+        os.setpriority(os.PRIO_PROCESS, 0, REQUIRED_NICE)
+    observed = os.getpriority(os.PRIO_PROCESS, 0)
+    if observed < REQUIRED_NICE:
+        raise ExecutionError("controller low-priority policy was not applied")
+    return observed
+
+
+def child_environment() -> dict[str, str]:
+    """Pin library fan-out to one CPU thread and disable accelerator discovery."""
+    environment = dict(os.environ)
+    environment.update(
+        {
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "CUDA_VISIBLE_DEVICES": "-1",
+        }
+    )
+    return environment
+
+
+def memory_pressure_free_percent() -> int:
+    """Read macOS' system-wide pressure headroom without touching another PID."""
+    try:
+        completed = subprocess.run(
+            [str(MEMORY_PRESSURE_COMMAND), "-Q"],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+    except (OSError, subprocess.CalledProcessError) as exc:
+        raise ExecutionError("memory-pressure resource check failed") from exc
+    prefix = "System-wide memory free percentage:"
+    for line in completed.stdout.splitlines():
+        if line.startswith(prefix):
+            value = line.removeprefix(prefix).strip()
+            if value.endswith("%"):
+                value = value[:-1]
+            try:
+                percentage = int(value)
+            except ValueError as exc:
+                raise ExecutionError("memory-pressure percentage is malformed") from exc
+            if 0 <= percentage <= 100:
+                return percentage
+    raise ExecutionError("memory-pressure percentage is absent")
+
+
+def wait_for_resource_headroom() -> int:
+    """Wait between query blocks while memory pressure is below the frozen floor."""
+    while True:
+        percentage = memory_pressure_free_percent()
+        if percentage >= MEMORY_PRESSURE_FLOOR_PERCENT:
+            return percentage
+        time.sleep(MEMORY_PRESSURE_RECHECK_SECONDS)
 
 
 def object_(value: object, label: str) -> Mapping[str, object]:
@@ -74,8 +140,7 @@ def load_preflight() -> tuple[Path, Mapping[str, object], Mapping[str, object]]:
     payload = object_(envelope.get("preflight_payload"), "preflight payload")
     payload_hash = target.sha256_bytes(target.canonical(payload))
     if (
-        envelope.get("schema")
-        != "o1c0213-assumption-crossover-arm-preflight-capsule-v1"
+        envelope.get("schema") != target.CAPSULE_SCHEMA
         or envelope.get("attempt_id") != target.ATTEMPT_ID
         or envelope.get("decision") != target.DECISION
         or envelope.get("immutable") is not True
@@ -105,6 +170,19 @@ def parse_timestamp(value: object, label: str) -> datetime:
     return parsed.astimezone(timezone.utc)
 
 
+def validate_protected_live_arms(value: object) -> None:
+    if not isinstance(value, list) or len(value) != 1:
+        raise ExecutionError("resource gate must name exactly protected O1C-0167")
+    arm = object_(value[0], "protected live arm")
+    if (
+        arm.get("attempt_id") != "O1C-0167"
+        or integer(arm.get("controller_pid"), "protected controller PID", 1) < 1
+        or integer(arm.get("native_pid"), "protected native PID", 1) < 1
+        or arm.get("required_untouched") is not True
+    ):
+        raise ExecutionError("protected O1C-0167 coexistence contract differs")
+
+
 def validate_resource_gate(
     path: Path,
     *,
@@ -117,6 +195,7 @@ def validate_resource_gate(
     if path.stat().st_mode & 0o777 != 0o444:
         raise ExecutionError("future resource gate mode differs from 0444")
     resource = object_(gate.get("resource_snapshot"), "resource snapshot")
+    validate_protected_live_arms(resource.get("protected_live_arms"))
     launch = object_(payload.get("launch"), "sealed launch")
     captured = parse_timestamp(gate.get("captured_at"), "resource gate captured_at")
     expires = parse_timestamp(gate.get("expires_at"), "resource gate expires_at")
@@ -133,13 +212,17 @@ def validate_resource_gate(
         or gate.get("semantic_argv_sha256") != launch.get("semantic_argv_sha256")
         or gate.get("native_binary_sha256") != target.NATIVE_BINARY_SHA256
         or gate.get("resource_gate_bypass") is not False
-        or resource.get("existing_scientific_native_pids") != []
-        or resource.get("existing_live_arm_paths_clear") is not True
+        or resource.get("conflicting_scientific_native_pids") != []
+        or resource.get("o1c0213_runtime_paths_clear") is not True
         or resource.get("same_repository") is not True
+        or resource.get("controller_nice") != REQUIRED_NICE
+        or resource.get("solver_threads") != 1
+        or resource.get("gpu_mps_metal_enabled") is not False
+        or resource.get("resource_wait_enabled") is not True
         or integer(resource.get("available_logical_cpus"), "available logical CPUs", 1)
         < 1
         or integer(resource.get("available_memory_bytes"), "available memory", 1)
-        < 268_435_456
+        < 1_073_741_824
         or expires <= captured
         or observed_now < captured
         or observed_now > expires
@@ -315,11 +398,12 @@ def validate_footer(
     if (
         footer.get("schema") != controller.FOOTER_SCHEMA
         or footer.get("native_pid") != native_pid
+        or footer.get("append_only") is not True
+        or footer.get("explicit_terminal") is not True
         or footer.get("query_count") != expected_queries
-        or footer.get("next_sequence") != expected_queries
-        or footer.get("reason") != "controller_stop"
-        or footer.get("detail") != expected_reason
-        or footer.get("target_or_reveal_consumed") is not False
+        or footer.get("next_sequence") != expected_queries + 1
+        or footer.get("terminal_reason") != "controller_stop"
+        or footer.get("terminal_detail") != expected_reason
     ):
         raise ExecutionError("native crossover footer contract differs")
 
@@ -428,8 +512,14 @@ def drive(
                 "attempt_id": target.ATTEMPT_ID,
                 "recorded_at": now(),
                 "controller_pid": os.getpid(),
+                "controller_nice": os.getpriority(os.PRIO_PROCESS, 0),
                 "native_pid": process.pid,
+                "native_nice": os.getpriority(os.PRIO_PROCESS, process.pid),
                 "single_cold_native_pid": True,
+                "solver_threads": 1,
+                "gpu_mps_metal_enabled": False,
+                "resource_check_interval_queries": RESOURCE_CHECK_INTERVAL,
+                "memory_pressure_floor_percent": MEMORY_PRESSURE_FLOOR_PERCENT,
                 "semantic_argv": target.semantic_argv(),
                 "preflight_capsule_sha256": target.sha256_path(preflight_capsule),
                 "resource_gate_sha256": target.sha256_path(resource_gate),
@@ -441,6 +531,9 @@ def drive(
     attempts: list[Mapping[str, object]] = []
     terminal: dict[str, object] | None = None
     for sequence in range(controller.MAX_ATTEMPTS):
+        memory_headroom = None
+        if sequence % RESOURCE_CHECK_INTERVAL == 0:
+            memory_headroom = wait_for_resource_headroom()
         send_command(process, command_payload(state, sequence))
         receipt = read_preserve(process.stdout, f"native receipt {sequence}")
         try:
@@ -460,6 +553,7 @@ def drive(
             "delta_conflicts": receipt.get("delta_conflicts"),
             "delta_decisions": receipt.get("delta_decisions"),
             "delta_propagations": receipt.get("delta_propagations"),
+            "memory_pressure_free_percent_at_boundary": memory_headroom,
             "controller_ingest": ingest,
             "selector_ack": ack,
         }
@@ -526,6 +620,11 @@ def drive(
             "all_counts_equal_query_width": all(
                 row["assumption_count"] == row["query_width"] for row in attempts
             ),
+            "controller_nice": os.getpriority(os.PRIO_PROCESS, 0),
+            "solver_threads": 1,
+            "gpu_mps_metal_enabled": False,
+            "resource_check_interval_queries": RESOURCE_CHECK_INTERVAL,
+            "memory_pressure_floor_percent": MEMORY_PRESSURE_FLOOR_PERCENT,
         },
         "artifacts": {
             "preflight_capsule_sha256": target.sha256_path(preflight_capsule),
@@ -550,6 +649,8 @@ def drive(
 def execute(resource_gate_path: Path) -> Mapping[str, object]:
     capsule, _envelope, payload = load_preflight()
     validate_resource_gate(resource_gate_path, capsule=capsule, payload=payload)
+    enforce_low_priority()
+    wait_for_resource_headroom()
     reserve_outputs()
     process: subprocess.Popen[bytes] | None = None
     try:
@@ -561,6 +662,7 @@ def execute(resource_gate_path: Path) -> Mapping[str, object]:
                 stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE,
                 stderr=stderr_handle,
+                env=child_environment(),
                 start_new_session=True,
             )
             result = drive(

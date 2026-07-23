@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-science seal for the future O1C-0213 assumption-crossover arm."""
+"""Zero-science seal for the parallel O1C-0213 assumption-crossover arm."""
 
 from __future__ import annotations
 
@@ -19,7 +19,8 @@ import assumption_crossover_controller as controller
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 ATTEMPT_ID = "O1C-0213"
-DECISION = "READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE"
+DECISION = "READY_FOR_PARALLEL_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE"
+CAPSULE_SCHEMA = "o1c0213-assumption-crossover-parallel-preflight-capsule-v2"
 SOURCE_COMMIT = "51c04b218ee7cb35e57c664b80c9ae2382664e5b"
 
 O1C0210_DIR = ROOT / "scratch/o1c0210_assumption_feed_crossover"
@@ -63,8 +64,9 @@ RESULT = RUNTIME_DIR / "O1C0213_ASSUMPTION_CROSSOVER_RESULT.json"
 RUN_LOCK = RUNTIME_DIR / ".O1C0213_ASSUMPTION_CROSSOVER_RUNNING"
 PID_MANIFEST = RUNTIME_DIR / "O1C0213_ASSUMPTION_CROSSOVER_PID.json"
 
-RESOURCE_GATE = HERE / "O1C0213_FUTURE_RESOURCE_GATE.json"
-CAPSULE_GLOB = "O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_*.json"
+RESOURCE_GATE = HERE / "O1C0213_PARALLEL_RESOURCE_GATE.json"
+CAPSULE_GLOB = "O1C0213_ASSUMPTION_CROSSOVER_PARALLEL_PREFLIGHT_CAPSULE_*.json"
+CAPSULE_PREFIX = "O1C0213_ASSUMPTION_CROSSOVER_PARALLEL_PREFLIGHT_CAPSULE"
 
 NATIVE_SOURCE_SHA256 = (
     "79fcd00c9aa224351058f717c7759055f607050d8d4b2ecd9180b5f199f747b4"
@@ -493,10 +495,10 @@ def wire_contract() -> dict[str, object]:
 
 def build_payload() -> dict[str, object]:
     return {
-        "schema": "o1c0213-assumption-crossover-arm-preflight-payload-v1",
+        "schema": "o1c0213-assumption-crossover-parallel-preflight-payload-v2",
         "attempt_id": ATTEMPT_ID,
         "decision": DECISION,
-        "classification": "ZERO_SCIENCE_ARM_PRIVATE_FUTURE_RUN_PACKAGE",
+        "classification": "ZERO_SCIENCE_ARM_PRIVATE_PARALLEL_RUN_PACKAGE",
         "captured_science_calls": 0,
         "scientific_identity": validate_scientific_identity(),
         "wire_contract": wire_contract(),
@@ -511,6 +513,10 @@ def build_payload() -> dict[str, object]:
             "validated_in_this_preflight": False,
             "launch_authorized": False,
             "bypass_rejected_by_executor": True,
+            "parallel_protected_arm_coexistence": True,
+            "required_nice": 10,
+            "memory_pressure_floor_percent": 20,
+            "resource_check_interval_queries": 8,
         },
         "authorization": {
             "go_envelope_created": False,
@@ -543,7 +549,7 @@ def write_capsule() -> dict[str, object]:
     payload = build_payload()
     payload_sha256 = sha256_bytes(canonical(payload))
     envelope = {
-        "schema": "o1c0213-assumption-crossover-arm-preflight-capsule-v1",
+        "schema": CAPSULE_SCHEMA,
         "attempt_id": ATTEMPT_ID,
         "captured_at": captured.isoformat(),
         "decision": DECISION,
@@ -553,7 +559,7 @@ def write_capsule() -> dict[str, object]:
     }
     encoded = canonical(envelope) + b"\n"
     stamp = captured.strftime("%Y%m%dT%H%M%S%z")
-    path = HERE / f"O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_{stamp}.json"
+    path = HERE / f"{CAPSULE_PREFIX}_{stamp}.json"
     flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_NOFOLLOW", 0)
     descriptor = os.open(path, flags, 0o444)
     try:

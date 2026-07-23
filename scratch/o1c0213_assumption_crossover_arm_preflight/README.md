@@ -1,15 +1,22 @@
-# O1C-0213 assumption-crossover future arm
+# O1C-0213 assumption-crossover parallel arm
 
-O1C-0213 is an isolated, zero-science future-run package for one cold M238
+O1C-0213 is an isolated, zero-science preflight package for one cold M238
 resident experiment. It combines the exact O1C-0167 scientific identity with
 the O1C-0210 native actuator and changes exactly one mechanism at sequence 192:
 the order in which the unchanged M238 assumptions reach `solver.assume()`.
 
 This directory is preparation only. Its immutable preflight decision is
-`READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE`. Creating the package,
-running its checks, and writing its capsule execute neither the native nor a
-solver. They create no GO envelope, runtime directory, PID record, command,
-receipt, ACK, checkpoint, or result.
+`READY_FOR_PARALLEL_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE`. Creating the package
+and writing its capsule execute no solver query and create no GO envelope,
+runtime directory, PID record, command, receipt, ACK, checkpoint, or result.
+The focused test suite starts the real native once and immediately sends a
+zero-query stop solely to verify its actual footer wire contract.
+
+The historical v1 capsule remains immutable. Its executor expected retired
+footer field names and therefore was never launch-safe; the attempted outer
+launch on 2026-07-23 created no PID, runtime, or science call. The parallel v2
+capsule supersedes that launch contract without changing the scientific
+identity, actuator, query sequence, or frozen orders.
 
 ## Frozen scientific identity
 
@@ -62,7 +69,7 @@ receipt→ACK→command state machine and adds fail-closed validation of those
 actuator fields. Wrong schemas, cutoff, order source, order hash, count, limits,
 candidate, parent, or query identity are rejected.
 
-## Isolation and future launch gate
+## Isolation and parallel launch gate
 
 Every mutable future artifact is mapped below this directory's absent
 `runtime/` path. The preflight rejects duplicate paths, symlink ancestry,
@@ -76,14 +83,21 @@ controller, origins, copies, and its own implementation.
 2. received a canonical mode-`0444` resource gate with a matching capsule,
    payload, argv, and binary identity;
 3. verified that the gate is at most five minutes wide, currently live, names
-   no existing scientific native PID, reports the live-arm paths clear, and
-   contains at least one logical CPU plus 256 MiB available memory;
+   no conflicting science PID, explicitly names protected O1C-0167 as
+   read-only/untouched, reports O1C-0213's own paths clear, and contains at
+   least one logical CPU plus 1 GiB available memory;
 4. revalidated all arm-private output paths.
 
+The executor then lowers itself to nice `10`; the single-threaded CPU CaDiCaL
+child inherits that priority and receives one-thread library limits with
+accelerator discovery disabled. Before launch and every eight queries it reads
+macOS memory pressure and waits in five-second intervals while free headroom is
+below 20%. It never signals, pauses, restarts, or writes into O1C-0167.
+
 No resource-gate file is supplied here. That omission is intentional and is
-the final launch interlock, not an incomplete implementation. A future explicit
-launch decision must create it separately after the current scientific arm has
-naturally terminated.
+the final launch interlock, not an incomplete implementation. A fresh explicit
+parallel-launch decision must create it separately after a read-only
+CPU/RAM/PID/path snapshot.
 
 ## Zero-science checks
 
@@ -96,4 +110,5 @@ make capsule
 
 `make capsule` runs the focused checks first, then exclusively creates one
 canonical timestamped mode-`0444` preflight capsule. A second capsule write is
-rejected. None of these targets invokes the native binary or solver.
+rejected. The checks consume zero solver queries; only the zero-query footer
+smoke starts the native process.

@@ -4,8 +4,10 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
+import json
 import os
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest import mock
@@ -230,6 +232,115 @@ class PackageTests(unittest.TestCase):
             ],
         )
 
+    def test_real_native_zero_query_stop_footer_contract(self) -> None:
+        with tempfile.TemporaryDirectory(prefix="o1c0213-footer-") as temporary:
+            root = Path(temporary)
+            cnf = root / "wire-smoke.cnf"
+            cnf.write_text("p cnf 256 0\n", encoding="ascii")
+            order = root / "selector.txt"
+            order.write_bytes(target.FROZEN_O1_ORDER.read_bytes())
+            metadata = root / "selector.json"
+            metadata.write_bytes(
+                target.canonical(
+                    {
+                        "schema": "o1-256-living-core-selector-order-v1",
+                        "generation": target.INITIAL_SELECTOR_GENERATION,
+                        "order_sha256": target.O1_ORDER_SHA256,
+                    }
+                )
+                + b"\n"
+            )
+            argv = executor.absolute_command(target.semantic_argv())
+            replacements = {
+                "--cnf": cnf,
+                "--live-order": order,
+                "--order-metadata": metadata,
+            }
+            for option, path in replacements.items():
+                argv[argv.index(option) + 1] = str(path)
+            process = subprocess.Popen(
+                argv,
+                cwd=target.ROOT,
+                stdin=subprocess.PIPE,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+            )
+            try:
+                assert process.stdout is not None
+                assert process.stdin is not None
+                assert process.stderr is not None
+                header = json.loads(process.stdout.readline())
+                state = controller.AssumptionCrossoverController(header)
+                reason = "zero_query_footer_smoke"
+                process.stdin.write(state.stop_command(reason))
+                process.stdin.flush()
+                process.stdin.close()
+                footer = json.loads(process.stdout.readline())
+                executor.validate_footer(
+                    footer,
+                    native_pid=process.pid,
+                    expected_queries=0,
+                    expected_reason=reason,
+                )
+                self.assertEqual(process.wait(timeout=30), 0)
+                self.assertEqual(process.stderr.read(), b"")
+            finally:
+                if process.poll() is None:
+                    process.terminate()
+                    process.wait(timeout=10)
+                for stream in (process.stdin, process.stdout, process.stderr):
+                    if stream is not None and not stream.closed:
+                        stream.close()
+
+    def test_footer_rejects_the_retired_field_contract(self) -> None:
+        valid = {
+            "schema": controller.FOOTER_SCHEMA,
+            "native_pid": 12345,
+            "append_only": True,
+            "explicit_terminal": True,
+            "query_count": 7,
+            "next_sequence": 8,
+            "terminal_reason": "controller_stop",
+            "terminal_detail": "done",
+        }
+        executor.validate_footer(
+            valid,
+            native_pid=12345,
+            expected_queries=7,
+            expected_reason="done",
+        )
+        for field, value in {
+            "next_sequence": 7,
+            "terminal_reason": None,
+            "terminal_detail": None,
+            "append_only": False,
+            "explicit_terminal": False,
+        }.items():
+            with self.subTest(field=field):
+                malformed = dict(valid)
+                malformed[field] = value
+                with self.assertRaises(executor.ExecutionError):
+                    executor.validate_footer(
+                        malformed,
+                        native_pid=12345,
+                        expected_queries=7,
+                        expected_reason="done",
+                    )
+
+    def test_resource_wait_and_child_environment_are_bounded(self) -> None:
+        with (
+            mock.patch.object(
+                executor, "memory_pressure_free_percent", side_effect=[19, 20]
+            ),
+            mock.patch.object(executor.time, "sleep") as sleep,
+        ):
+            self.assertEqual(executor.wait_for_resource_headroom(), 20)
+            sleep.assert_called_once_with(executor.MEMORY_PRESSURE_RECHECK_SECONDS)
+        environment = executor.child_environment()
+        self.assertEqual(environment["OMP_NUM_THREADS"], "1")
+        self.assertEqual(environment["VECLIB_MAXIMUM_THREADS"], "1")
+        self.assertEqual(environment["CUDA_VISIBLE_DEVICES"], "-1")
+
     def test_output_paths_reject_existing_live_arm_alias(self) -> None:
         evidence = target.validate_output_paths()
         self.assertTrue(evidence["all_paths_arm_private"])
@@ -301,11 +412,23 @@ class PackageTests(unittest.TestCase):
                 "native_binary_sha256": target.NATIVE_BINARY_SHA256,
                 "resource_gate_bypass": False,
                 "resource_snapshot": {
-                    "existing_scientific_native_pids": [],
-                    "existing_live_arm_paths_clear": True,
+                    "conflicting_scientific_native_pids": [],
+                    "o1c0213_runtime_paths_clear": True,
                     "same_repository": True,
                     "available_logical_cpus": 1,
-                    "available_memory_bytes": 268_435_456,
+                    "available_memory_bytes": 1_073_741_824,
+                    "controller_nice": executor.REQUIRED_NICE,
+                    "solver_threads": 1,
+                    "gpu_mps_metal_enabled": False,
+                    "resource_wait_enabled": True,
+                    "protected_live_arms": [
+                        {
+                            "attempt_id": "O1C-0167",
+                            "controller_pid": 49928,
+                            "native_pid": 50123,
+                            "required_untouched": True,
+                        }
+                    ],
                 },
             }
 
