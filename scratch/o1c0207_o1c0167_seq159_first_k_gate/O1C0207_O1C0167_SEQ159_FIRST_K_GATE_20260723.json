@@ -1,0 +1,173 @@
+{
+  "schema": "o1c0207-o1c0167-seq159-first-k-gate-capsule-v1",
+  "attempt_id": "O1C-0207",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T15:32:00+02:00",
+  "classification": "IMMUTABLE_O1C0167_R159_FIXED_BOUNDARY_FIRST_K_GATE_PASS_RP_ONLY_FAIL",
+  "pinned_parent": {
+    "o1c0206_commit": "5dbd623401f109c76eceefc6ac687f7ed9366de7",
+    "ledger_commit_before_this_capsule": "c57445502b8a851a6968a72fe9d5057b8e5c1615",
+    "o1c0206_capsule_bytes": 6214,
+    "o1c0206_capsule_sha256": "6901c7cdafe017062a1387c9aae05ede1ebb4ee1273548655e762ae1a67fcd81",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 159,
+    "receipt_count": 160,
+    "ack_count": 160,
+    "checkpoint_attempt_count": 160,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 160,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "physical_stop_contract": "The scanner stopped at LIVE receipt 159, ACK 159 and the closing brace of checkpoint attempt 159; no r160-or-later payload was read.",
+    "live_header_and_receipts_0_through_159": {
+      "bytes": 249446,
+      "lines": 161,
+      "sha256": "ea095bcd9b2634dd522d2339eea0901177c14dc1b57b2cd69d81084efb741266"
+    },
+    "acks_0_through_159": {
+      "bytes": 102820,
+      "lines": 160,
+      "sha256": "4d76fd06565610a47c6a0554dcfd49878c776ec9e9cf5a22139c3a1a5d377f51"
+    },
+    "checkpoint_projection_attempts_0_through_159": {
+      "bytes": 287758,
+      "record_count": 1,
+      "attempt_count": 160,
+      "sha256": "c6c4d74433bb7af886040ab352d6678789a376d5c4bad19a500c068a5d03d22d"
+    },
+    "receipt_159": {
+      "bytes": 1555,
+      "sha256": "7792c816c545dfb0e9dd48e9bd724798a687658e7b428b866f7914f26f5bd814",
+      "selector_generation": 1857
+    },
+    "ack_159": {
+      "bytes": 644,
+      "sha256": "cd9088b2acf2dbaaadef41e69b5f963aa5f695c7f3a7543f81e68519fd407baf",
+      "recorded_at": "2026-07-23T15:30:22+02:00",
+      "selector_generation_after": 1858
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "new_blocks_since_o1c0206": [
+    {
+      "receipts": "r144..151",
+      "classification": "NOT_GREEN",
+      "best_block_through_r159": true,
+      "first_k_gate_pass_for_o1c0167": true,
+      "K": 1.7522379130081038,
+      "K_squared": "3482936152234220987736057743748688453709413858049901926321952420313074941448212635648/1134382106549015320063554582111675474744350346572944125450235818825386041842685004137",
+      "RP": "3505054023876/2396122010321",
+      "RD": "29379305472/12695664787",
+      "RW": "1579750280985355562493371984985138/1504511741354535221184747180239579",
+      "relative_to_r143_K_percent": 1.973469876548,
+      "distance_above_green_K_threshold": 0.002237913008104,
+      "RP_float": 1.462802815874,
+      "RP_distance_below_threshold": 0.037197184126,
+      "RP_relative_increase_needed_percent": 2.54287069467,
+      "guard_state": {
+        "K_at_least_1_75": true,
+        "RP_at_least_1_5": false,
+        "RD_at_least_2": true,
+        "RW_at_most_1_25": true
+      },
+      "canonical_score_document": {
+        "bytes": 1321,
+        "sha256": "e9ddd312cc2aab3c700116acf2ce22962397774c4615b802e402bc6bef3332ec"
+      }
+    },
+    {
+      "receipts": "r152..159",
+      "classification": "NOT_GREEN",
+      "K": 1.5973679657988227,
+      "K_squared": "48584307813180844704751621007766179397529358027325703345176851899155081756675739648/19040838887161283652904324659812769967955150777647624986995818520505903170255237937",
+      "RP": "6043577212033024/4909653999147729",
+      "RD": "7172682/3265423",
+      "RW": "363267378725864826385646259044589/352889480208259080820915606040161",
+      "relative_to_r151_K_percent": -8.838408646427,
+      "relative_to_o1c0202_best_percent": 14.189906773175,
+      "canonical_score_document": {
+        "bytes": 1322,
+        "sha256": "745dc22dd3d13831b5e6895ef62395647db55234b13ff476a44a230e929ce977"
+      }
+    }
+  ],
+  "trajectory": {
+    "strict_new_K_chain": [
+      {
+        "block": "r120..127",
+        "K": 1.5634132857444332
+      },
+      {
+        "block": "r128..135",
+        "K": 1.5870841602114252
+      },
+      {
+        "block": "r136..143",
+        "K": 1.718327242496907
+      },
+      {
+        "block": "r144..151",
+        "K": 1.7522379130081038
+      }
+    ],
+    "best_block_through_r159": "r144..151",
+    "best_K_through_r159": 1.7522379130081038,
+    "four_consecutive_strict_K_maxima": true,
+    "first_k_gate_pass_found": true,
+    "first_green_block_found": false,
+    "tail_adjacent_both_green_flags": {
+      "r136_r151": false,
+      "r144_r159": false
+    }
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "UNKNOWN_AT_R159",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0,
+    "descriptive_compounding_signal": "FIRST_K_GATE_PASS_AND_FIRST_THREE_OF_FOUR_GUARD_BLOCK_RP_ONLY_FAIL"
+  },
+  "claim_boundary": {
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "green_routing_event_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "negative_scope": "No O1C0169 GREEN block or terminal cryptanalytic event exists through O1C0167 r159.",
+    "positive_scope": "The r144..151 block is O1C0167's first K>=1.75 block and first three-of-four guard block. K, RD and RW pass; RP alone remains 0.037197184126 below its threshold."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 175,
+    "blocks_to_score": [
+      "r160..167",
+      "r168..175"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model",
+      "first O1C0169 GREEN block"
+    ]
+  }
+}
