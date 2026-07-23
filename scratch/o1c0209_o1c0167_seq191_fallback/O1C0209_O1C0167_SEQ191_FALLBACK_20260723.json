@@ -1,0 +1,182 @@
+{
+  "schema": "o1c0209-o1c0167-seq191-fallback-capsule-v1",
+  "attempt_id": "O1C-0209",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T16:09:53+02:00",
+  "classification": "IMMUTABLE_O1C0167_R191_FIXED_BOUNDARY_POST_KMAX_FALLBACK",
+  "pinned_parent": {
+    "o1c0208_commit": "e2d6350e5da961a11aa2e7a5ef7b7a8200834a24",
+    "ledger_commit_before_this_capsule": "4041f56ab4a03996f9b7c9603a5d6d0c32c4df06",
+    "o1c0208_capsule_bytes": 7642,
+    "o1c0208_capsule_sha256": "902718bb1f32ef4c1cbf8cf0569e5357cb72676bfa09314b5649029a1651e3a0",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 191,
+    "receipt_count": 192,
+    "ack_count": 192,
+    "checkpoint_attempt_count": 192,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 192,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "physical_stop_contract": "The scanner stopped at LIVE receipt 191, ACK 191 and the closing brace of checkpoint attempt 191; no r192-or-later payload was read.",
+    "live_header_and_receipts_0_through_191": {
+      "bytes": 299206,
+      "lines": 193,
+      "sha256": "712665c38567f214caf5f0e503f0217f05655b4efa7968a495bda285bfd1d980"
+    },
+    "acks_0_through_191": {
+      "bytes": 123428,
+      "lines": 192,
+      "sha256": "befa6bec665eb2bc947e0235a6aee64471779f92c7fa10281910934d5c27001c"
+    },
+    "checkpoint_physical_prefix_through_attempt_191": {
+      "bytes": 345564,
+      "sha256": "261241013dc2901f3e4aaa5af90848a381b0cbcd0f322d15bba59443a41e5742"
+    },
+    "checkpoint_projection_attempts_0_through_191": {
+      "bytes": 345512,
+      "record_count": 1,
+      "attempt_count": 192,
+      "sha256": "5364e42adb87ecd5cc0c8eacf8a7f28f11562758e6a69644af97fa1fa35c1f1d"
+    },
+    "receipt_191": {
+      "bytes": 1555,
+      "sha256": "827fd371d41452f9fe04d0891ea90f0effb0f55d9784c79d1dcf485a5525a238",
+      "selector_generation": 1889
+    },
+    "ack_191": {
+      "bytes": 644,
+      "sha256": "e7781bdc8669dbc6705f1e9175c7db3e0bcd03eddf1b2c718c4fbeb7ba3be41d",
+      "recorded_at": "2026-07-23T16:08:04+02:00",
+      "selector_generation_after": 1890
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "new_blocks_since_o1c0208": [
+    {
+      "receipts": "r176..183",
+      "classification": "NOT_GREEN",
+      "K": 1.690867969795826,
+      "K_float_hex": "0x1.b0dcb92820825p+0",
+      "K_squared": "28676149589308810180854723073568091820580560435659516984799356326036036383561220096/10030011766824039207404555314827510588496826286324257335063837007323462391699447225",
+      "RP": "6352371934134272/4909653999147729",
+      "RD": "14689652736/5682330053",
+      "RW": "25137592286204286652068445125095/23240652815177659181368093382662",
+      "relative_to_r175_best_K_percent": -5.06272868676067,
+      "RP_float": 1.2938532807478869,
+      "guard_state": {
+        "K_at_least_1_75": false,
+        "RP_at_least_1_5": false,
+        "RD_at_least_2": true,
+        "RW_at_most_1_25": true
+      },
+      "canonical_score_document": {
+        "bytes": 1321,
+        "sha256": "02d60b57e28f31166bb5751b6fa547b69dae151a1124e7209a5267f96c707a61"
+      }
+    },
+    {
+      "receipts": "r184..191",
+      "classification": "NOT_GREEN",
+      "K": 1.560288054523439,
+      "K_float_hex": "0x1.8f6f09b68483cp+0",
+      "K_squared": "31325589819447530376434538381029889956047264128038514633405932003194760393615664/12867367053552255593072161228591371569867298754850785785212029320195429239998277",
+      "RP": "2940770565331/2396122010321",
+      "RD": "10759023/4393739",
+      "RW": "13220298824748125879708744977337/11898731314904896495679389944252",
+      "relative_to_r183_K_percent": -7.722655914296765,
+      "relative_to_r175_best_K_percent": -12.394407484704514,
+      "RP_float": 1.2273041826184115,
+      "RP_distance_below_threshold": 0.2726958173815885,
+      "RP_relative_increase_needed_percent": 22.219089712527607,
+      "guard_state": {
+        "K_at_least_1_75": false,
+        "RP_at_least_1_5": false,
+        "RD_at_least_2": true,
+        "RW_at_most_1_25": true
+      },
+      "canonical_score_document": {
+        "bytes": 1291,
+        "sha256": "4040f9f34b78b21be0b00ebd011c16ec0b2056a0680c9e554ff888d460d6dddd"
+      }
+    }
+  ],
+  "trajectory": {
+    "post_peak_blocks": [
+      {
+        "block": "r168..175",
+        "K": 1.7810370430986135,
+        "overall_maximum": true
+      },
+      {
+        "block": "r176..183",
+        "K": 1.690867969795826,
+        "overall_maximum": false
+      },
+      {
+        "block": "r184..191",
+        "K": 1.560288054523439,
+        "overall_maximum": false
+      }
+    ],
+    "best_block_through_r191": "r168..175",
+    "best_K_through_r191": 1.7810370430986135,
+    "two_post_peak_cooling_blocks": true,
+    "first_green_block_found": false,
+    "tail_adjacent_both_green_flags": {
+      "r168_r183": false,
+      "r176_r191": false
+    }
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "UNKNOWN_AT_R191",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0,
+    "descriptive_compounding_signal": "POST_PEAK_TWO_BLOCK_COOLING_K_AND_RP_FAIL_RD_AND_RW_PASS"
+  },
+  "claim_boundary": {
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "green_routing_event_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "negative_scope": "No O1C0169 GREEN block or terminal cryptanalytic event exists through O1C0167 r191.",
+    "positive_scope": "The bounded r191 checkpoint cleanly localizes the current peak at r168..175. Both subsequent disjoint blocks retain RD and RW but lose K and RP."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 207,
+    "blocks_to_score": [
+      "r192..199",
+      "r200..207"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model",
+      "first O1C0169 GREEN block"
+    ],
+    "parallel_non_scientific_development": "Complete the isolated O1C-0210 assumption-feed crossover actuator without touching or competing with O1C-0167; no new scientific arm is authorized by this capsule."
+  }
+}
