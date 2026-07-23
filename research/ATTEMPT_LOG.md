@@ -6089,6 +6089,152 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `IMMUTABLE_ZERO_SCIENCE_R415_FIXED_FALLBACK_AND_NEW_K_MAXIMUM_COEVENT`.
 - **Verification and advance:** 21/21 tests PASS. Full regeneration uses
   twenty-two bounded preads totaling 7,269,690 bytes, validates 3,288 ACK
-  occurrences and confirms 416 unique receipts. O1C-0166 remains `OPEN` in
-  unchanged native PID 42472. Observe next at fixed fallback r447 or an earlier
-  terminal/SAT/new-K event.
+  occurrences and confirms 416 unique receipts. At this historical seal
+  O1C-0166 remains `OPEN`; O1C-0196 later consumes r447 and O1C-0200 ultimately
+  freezes its natural 512-status0 terminal.
+
+## O1C-0196 — immutable r447 fixed-fallback/new-K co-event checkpoint
+
+- **Sealed boundary:** all 448 receipts through r447 are contiguous status0.
+  The fixed r447 fallback and first strict new K maximum since r415 fire
+  together; neither is the sole trigger. There is no terminal, SAT, core,
+  public model or recovery co-event.
+- **Trajectory:** block `440..447` raises K to `2.463399808900144`, exact
+  K-squared `255181887777173288960/42051359329170343059`, from retained r415 K
+  `2.4132442581270843`. The co-event remains descriptive and authorizes no
+  endpoint, stop, switch or process action.
+- **Artifact:** [capsule](../scratch/o1c0196_o1c0166_seq447_fallback_kmax/O1C0196_O1C0166_SEQ447_FALLBACK_KMAX_20260723.json)
+  is 34,968 bytes with SHA `94f400576e74dca215777607a6da6f77aaa321ab1e888d891aa06fbc04266a63`;
+  [generator](../scratch/o1c0196_o1c0166_seq447_fallback_kmax/generate_checkpoint.py)
+  SHA `2a755c9d13ab07aaf1b1a1780bafd0060d33037d1e918edbd33cd6c3e1157ab4`;
+  commit `084281996291b8880edc99ef9d8b0c1c6a28ba3c`, recorded at
+  `2026-07-23T11:00:03+02:00`. Full lineage uses 24 LIVE/ACK preads totaling
+  8,260,195 bytes. The next fixed fallback is r479.
+
+## O1C-0197 — discovery-only baseline-dominance envelope
+
+- **Frozen filter:** baseline r0..7 defines exact medians `BP` and `BD`.
+  Evaluation r8..15 passes only when the running propagation floor stays
+  `L15>1` and the running decision ceiling stays `U15<1`. The joint
+  per-receipt worst-case envelope is stricter than O1C-0169's separate window
+  medians.
+- **Validation boundary:** O1C-0161 passes retrospectively; O1C-0162 and the
+  bounded O1C-0166 prefix fail. O1C-0166's later natural r511 status0 result is
+  the predeclared first endpoint-consistent confirmation. It does not make the
+  filter endpoint-predictive, causal or routing-valid.
+- **Artifact and action:** [capsule](../scratch/o1c0197_baseline_dominance_envelope/O1C0197_BASELINE_DOMINANCE_ENVELOPE_20260723.json)
+  is 12,317 bytes with SHA
+  `65d13697937ce7d8091dd6df03342fb0fc3f0f6f8236d9c4602ca065eeee044f`,
+  commit `87eba005e8880f9bca3737336a1a72ec42420bc4`, recorded at
+  `2026-07-23T11:31:56+02:00`. Classification is
+  `DISCOVERY_ONLY_PROSPECTIVE_PILOT_FILTER`; it authorizes no action on
+  O1C-0166 and only a separately frozen 16-receipt pilot.
+
+## O1C-0198 — immutable r463 predefined new-K checkpoint
+
+- **Sealed boundary:** all 464 receipts through r463 are contiguous status0.
+  Block `456..463` is the sole sealing trigger and raises K from the retained
+  r447 maximum `2.463399808900144` to `2.5278320875425995`, exact K-squared
+  `548851196195577490324480/85893078849884279259183`.
+- **Boundary:** no fixed fallback, terminal, SAT, core, model or recovery fires
+  at r463. The absolute r479 fallback remains unchanged and no process action is
+  authorized.
+- **Artifact:** [capsule](../scratch/o1c0198_o1c0166_seq463_kmax/O1C0198_O1C0166_SEQ463_KMAX_20260723.json)
+  is 24,014 bytes with SHA
+  `9be5d8c3181e4e44a3d7f95dd016617c4c1641d48b4cfc205dd232d1f37f6455`;
+  [generator](../scratch/o1c0198_o1c0166_seq463_kmax/generate_checkpoint.py)
+  SHA `ad02e92859a0fd530e7213f891ae2758b99180708f7f4e46e4d5ed2738f8823b`;
+  commit `26a51025edf8a3ec5dbcda3b58099d7a530591cd`, recorded at
+  `2026-07-23T11:24:05+02:00`. Full lineage uses 26 LIVE/ACK preads totaling
+  9,286,076 bytes.
+
+## O1C-0199 — immutable r479 fixed-fallback checkpoint
+
+- **Sealed boundary:** all 480 receipts through r479 are contiguous status0.
+  The r479 fixed fallback is the sole trigger. Blocks `464..471` and
+  `472..479` have K `2.4538273464447293` and `2.4274541842779676`, both below
+  retained r463 maximum `2.5278320875425995`.
+- **Boundary:** there is no strict new K, terminal, SAT, core, model, recovery
+  or process action. The next fixed-or-terminal boundary is r511.
+- **Artifact:** [capsule](../scratch/o1c0199_o1c0166_seq479_fallback/O1C0199_O1C0166_SEQ479_FALLBACK_20260723.json)
+  is 24,627 bytes with SHA
+  `be7b04e922e3f7c04bd00fec63bcc6f1cf0b4adfc467ab59f5ea60d224ecad65`;
+  [generator](../scratch/o1c0199_o1c0166_seq479_fallback/generate_checkpoint.py)
+  SHA `6f9a5dbd3697c8436514d55fcf5b25cf3bf40f4ddfa0ff3be3efa92df318ace5`;
+  commit `f4191f56b7c837bf6b34bae151ccfbbaaaba994f`, recorded at
+  `2026-07-23T11:47:33+02:00`. Full lineage uses 28 LIVE/ACK preads totaling
+  10,347,333 bytes.
+
+## O1C-0200 — immutable O1C-0166 natural terminal capsule
+
+- **Terminal:** O1C-0166 ends naturally at r511 with exactly 512 status0
+  receipts, zero status10/status20, no exact core, public model, recovery or new
+  gain, final width240 and graceful `attempt_limit_512_status0`. The narrow
+  ledger result is `UNKNOWN-AT-NATURAL-BUDGET`; it does not change any prior
+  `PROVEN` rung.
+- **Resources:** aggregate work is 2,097,476 conflicts, 3,181,258 decisions,
+  221,505,270,521 propagations, 45,899.900906 s native query wall,
+  45,905.992947 s total wall and 709,820,416 B peak RSS. The conditional
+  O1C-0172 `+196,608` / 282,112-key union is not realized.
+- **Routing boundary:** the natural status0 terminal opens only O1C-0167's
+  independent preflight. It does not directly authorize that run, a positive
+  M236 branch or any endpoint-prediction claim. O1C-0197 becomes
+  endpoint-consistent only.
+- **Artifact:** [capsule](../scratch/o1c0200_o1c0166_terminal_capsule/O1C0200_O1C0166_TERMINAL_CAPSULE_20260723.json)
+  is 21,474 bytes with SHA
+  `dc52c1d9db73b0f5ead750c2baad6f7d6b9b5b8cba82e4891d11116498d96c81`;
+  [generator](../scratch/o1c0200_o1c0166_terminal_capsule/generate_capsule.py)
+  SHA `3bd55a228b86b0b00726be2ae7f0e8e42184747f4c34db96e917e8bf020eb901`;
+  frozen result SHA
+  `f53ad3eb28d8bf1bd4d0b62a108c1fb5ef7cb73375b4bfd7734c80bb399852b8`;
+  commit `b5bdd3f259e2bee3d36b4ebba3c34eabc361079e`, recorded at
+  `2026-07-23T12:32:17+02:00`.
+
+## O1C-0201 — immutable O1C-0167 r15 strict-pilot failure
+
+- **Independent launch:** after its own frozen terminal-evidence, lock and
+  historical-liveness checks, O1C-0167 records
+  `GO_THIRD_PAIR_M238_COLD_SUCCESSOR` for `{200,18}`. This ladder authority is
+  independent of O1C-0197.
+- **Sealed pilot:** r0..15 contains 16 contiguous status0 receipts, zero
+  status10/status20/core/model and no terminal event. Exact envelope values are
+  `L15=2479337529190/2396122010321 > 1` and
+  `U15=44657287709/44068958208 > 1`; decision violations r8/r9 make the required
+  `L15>1 && U15<1` false. O1C-0169 block8..15 is NOT_GREEN at K
+  `1.1447460951622164`.
+- **Claim boundary:** classification
+  `IMMUTABLE_ZERO_SCIENCE_O1C0167_R15_STRICT_PILOT_FAIL` applies only to the
+  frozen 16-receipt filter. It claims no endpoint, causal advantage, route,
+  key/core gain or process action and does not revoke the independently frozen
+  O1C-0167 ladder.
+- **Artifact:** [capsule](../scratch/o1c0201_o1c0167_seq015_pilot/O1C0201_O1C0167_SEQ015_PILOT_20260723.json)
+  is 6,139 bytes with SHA
+  `75722db4ee496c2edbe177ab5de6994ae9901c79d73792c3a834fdc2204ade7e`,
+  commit `41e224caac483a84a4fae41dbe5ca5adf804e5e1`, recorded at
+  `2026-07-23T13:32:46+02:00`. Bounded LIVE/ACK/checkpoint projection SHAs are
+  `198fdb1e…`/`a9f61d68…`/`120fcc31…`; receipt16 is explicitly outside the
+  capsule.
+
+## O1C-0202 — immutable O1C-0167 r63 fixed boundary
+
+- **Boundary:** r0..63 contains 64 contiguous status0 receipts and ACKs, zero
+  status10/status20/nonempty cores/models and no terminal event. LIVE, ACK and
+  checkpoint parity passes.
+- **Trajectory:** blocks r8..15 through r56..63 are all NOT_GREEN at K
+  `1.1447460952`/`1.1805944302`/`1.2653396106`/`1.2571678406`/
+  `1.3872393191`/`1.3988696645`/`1.2821928096`. Best is r48..55; the closing
+  block regresses and every adjacent-GREEN flag is false.
+- **Provenance note:** the capsule records
+  `AUDITOR_READ_BOUNDARY_PROVENANCE_DEFECT`: one broad read-only audit traversed
+  checkpoint bytes beyond r63 before bounded reconstruction. No mutation,
+  target/reveal read, process/PID action or science/run contamination occurred;
+  every published value was recomputed with physical stops at receipt/ACK/
+  checkpoint attempt63.
+- **Artifact and advance:** [capsule](../scratch/o1c0202_o1c0167_seq063_fallback/O1C0202_O1C0167_SEQ063_FALLBACK_20260723.json)
+  is 6,542 bytes with SHA
+  `86ec8166b4c259dd1fa4ab858b2acbb4421684d134479bdb66cec26ec3219632`,
+  commit `7f5d86b12f197516a362a498b9bd230667b0e961`, recorded at
+  `2026-07-23T13:49:28+02:00`. Classification is
+  `IMMUTABLE_ZERO_SCIENCE_O1C0167_R63_FIXED_BOUNDARY_NO_GREEN`; local boundary
+  `UNKNOWN_AT_R63`, ladder `OPEN`. Continue unchanged to r95 or an earlier
+  terminal/SAT/core/model/first-GREEN event.

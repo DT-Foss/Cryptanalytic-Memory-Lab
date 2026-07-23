@@ -17,12 +17,16 @@ subtest must not silently change another entry.
 | Paid exact-core inventory at O1C-0178 snapshot | `PROVEN` | O1C-0178 exhaustively scans the frozen 2,299-path project JSON/JSONL boundary and boundedly replays exactly 21 qualifying candidate paths. Canonical deduplication yields M245=`9`, M244=`10`, M242=`1`, M240=`1` from `41` authoritative, `3` byte-copy and `8` toy occurrences (`52` total); the frozen inventory/current-chain difference is empty. The exact attic independently remains 85,504 keys / SHA `b806410c…`, with zero new exact keys. This proves snapshot completeness under the frozen qualification contract only; future artifacts are outside the claim. Authoritative repaired capsule/generator are `3086503f…`/`41ae22cc…`, repair commit `594a1da` |
 | Current O1C-0166 M238 union accounting | `PROVEN` | O1C-0172 reads only immutable O1C-0171/O1C-0166 inputs and independently reconstructs 24 clauses / 85,504 keys. The unchanged `{25,235}` target covers 262,144 keys, overlaps 65,536, contributes a conditional `+196,608`, and would produce 282,112 keys with fingerprint `25ecda69…`. This is zero-call conditional accounting, not an O1C-0166 exact endpoint; the launch-time 68,096/264,704 artifact remains immutable provenance |
 | M238 `{251,252}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0162 ends naturally after 128 causally ACKed status-0 windows in native PID 33637: 524,380 conflicts, 1,298,853 decisions, 52,715,006,092 propagations and 23,981.684727 s native query wall at 453,443,584 B peak. The same-query resident regime shift is strong: all 50 receipts 78..127 stay below 9,100 decisions; the last eight average 7,192.75 decisions and 432,040,693.625 propagations versus 16,037.75 and 309,502,539.125 initially (`-55.151128%`, `+39.591971%`, and `+211.249679%` propagations per decision). Receipt 98 reaches 4,382 decisions. This terminal means only that this coordinate pair was not proved in this state and budget; it changes no prior exact rung and claims no new exact gain |
-| Alternative M238 `{25,235}` ladder rung | `OPEN` | O1C-0166 is the first fresh disjoint frozen-order pair after exhausted `{251,252}`. It starts from proven M240 in native PID 42472 and may compound up to 512 identical windows. O1C-0191 consumes r319 under capsule/generator `1b47f885…`/`d86a056c…`, commit `837026a03b6f3935829e8a7c02dc19d8d23c2ce0`, with full regeneration 14 preads / 3,820,630 bytes / 1,728 ACK validations. O1C-0192 consumes r351 under `c8b9fa4e…`/`6827f421…`, commit `f1b1d847fad129a6404d6c0b86a978afd4bab124`, at 16 preads / 4,598,874 bytes / 2,080 ACK validations. O1C-0193 consumes r383 under `4ff7a252…`/`41f2a7b9…`, commit `3d71c6de67e302aebab725d0b042003cf1cff83a`, at 18 preads / 5,447,874 bytes / 2,464 ACK validations. Each fixed fallback is the sole sealing trigger. GREEN blocks384..391/392..399 reach K `2.3646125710450447`/`2.3356921261642576`, both below r247. O1C-0194 seals r407's strict new-K event at K `2.3888807614847307` under capsule/generator `f733263b…`/`79681399…`, commit `30ab5de`, with 20 preads / 6,349,938 bytes / 2,872 ACK validations and 21/21 tests. O1C-0195 then seals the r415 fixed-fallback/new-K co-event: all-GREEN block408..415 reaches K `2.4132442581270843`, exact K-squared `711774902629044014609981440/122219388791774615347207253`, with exact positive delta `530250664581001450512260448122880/4532190340661712456319739141170501` over r407. K rises `+1.019870771%` versus r407 and `+1.544565168%` versus old r247. Evidence through r415 confirms 416 contiguous status0 receipts and ten consecutive disjoint GREEN blocks336..415. No terminal/SAT/core/model/recovery co-event occurs. O1C-0162 remains a valid comparator only through terminal r127; no post-r127 comparator is fabricated. Status0 and the GREEN streak authorize no endpoint, causal, predictive, stop or switch claim; only the fixed fallback and strict K increase trigger sealing. Observe next at fixed fallback r447 or an earlier terminal/SAT/new-K event. Against the unchanged 85,504-key attic, the conditional endpoint remains a 262,144-key cube, 65,536-key overlap, `+196,608` marginal keys and a 282,112-key union |
+| Alternative M238 `{25,235}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0166 completes its natural 512-window budget with 512 status0 receipts, zero status10/status20/core/model/recovery, final width240 and graceful `attempt_limit_512_status0`. O1C-0196 seals r447's fixed-fallback/new-K co-event at K `2.463399808900144`; O1C-0198 seals r463's sole new maximum `2.5278320875425995`; O1C-0199 seals r479 below it. O1C-0200 freezes the self-contained terminal evidence in capsule `dc52c1d9…`, commit `b5bdd3f259`, whose machine ledger field is `UNKNOWN_AT_NATURAL_BUDGET`. This is local to the exact identity/state/budget and changes no prior `PROVEN` entry. The conditional O1C-0172 262,144-key cube / 65,536 overlap / `+196,608` marginal / 282,112 union is not realized; the exact attic remains 85,504. O1C-0166 must not restart |
+| Third M238 `{200,18}` ladder rung | `OPEN` | O1C-0167 independently records `GO_THIRD_PAIR_M238_COLD_SUCCESSOR`. O1C-0201 freezes r15 strict-filter FAIL. O1C-0202 seals r0..63 as 64×status0 with zero core/model/terminal/GREEN, seven NOT_GREEN blocks and best K `1.3988696645` at r48..55. Local boundary is `UNKNOWN_AT_R63`; ladder authority is unchanged and the next fixed boundary is r95. No exact M238 gain, SAT key, recovery or M236 route has occurred |
+| O1C-0197 prospective pilot-filter routing validity | `OPEN` | O1C-0166's natural r511 status0 terminal supplies the predeclared first endpoint-consistent confirmation only. O1C-0201 then records a strict fail on O1C-0167 r0..15. The filter remains discovery-only: no causal, endpoint-predictive, routing, stop/switch or process-action claim is established |
 
-O1C-0195's ledger anchor is capsule/generator `cb9715ce…`/`bd4f0b68…`,
-commit `cafe25c5dbc57af6b7f7e23ec3f93d019c32cfdb`, 21/21 tests and exact
-22-pread / 7,269,690-byte / 3,288-ACK / 416-unique-receipt regeneration. Its
-fixed fallback and strict new maximum are sealing co-events; neither is sole.
+The current ledger anchors are O1C-0200 capsule `dc52c1d9…`, commit
+`b5bdd3f259e2bee3d36b4ebba3c34eabc361079e`, for the O1C-0166 natural
+terminal, and O1C-0201 capsule `75722db4…`, commit
+`41e224caac483a84a4fae41dbe5ca5adf804e5e1`, for the bounded O1C-0167 strict
+pilot failure, and O1C-0202 capsule `86ec8166…`, commit `7f5d86b12f`, for the
+r63 no-GREEN boundary. None changes the established `PROVEN` entries.
 
 ## Interpretation rules
 
@@ -47,34 +51,22 @@ PROVEN O1C-0160, terminal O1C-0161, terminal O1C-0162 and PROVEN
 O1C-0170/O1C-0171/O1C-0178 unchanged. The current exact attic is 85,504
 complete keys; O1C-0178 proves only frozen-snapshot inventory completeness and
 adds zero keys.
-O1C-0166 is already compounding the alternative M238 `{25,235}` query in
-native PID 42472; continue that process without relaunch, restart or timeout.
-O1C-0191/O1C-0192/O1C-0193 commits
-`837026a03b6f3935829e8a7c02dc19d8d23c2ce0` /
-`f1b1d847fad129a6404d6c0b86a978afd4bab124` /
-`3d71c6de67e302aebab725d0b042003cf1cff83a` consume the r319/r351/r383 fixed
-fallbacks as sole triggers. O1C-0194 seals r407's strict new maximum K
-`2.3888807614847307` under capsule/generator/commit
-`f733263b…`/`79681399…`/`30ab5de`; the preceding r391/r399 GREEN values
-`2.3646125710450447`/`2.3356921261642576` remain below r247. O1C-0195 then
-seals r415's fixed-fallback/new-K co-event: block408..415 is GREEN at K
-`2.4132442581270843`, exact K-squared
-`711774902629044014609981440/122219388791774615347207253`, with exact
-positive delta
-`530250664581001450512260448122880/4532190340661712456319739141170501`
-from r407. Capsule/generator/commit are `cb9715ce…`/`bd4f0b68…`/
-`cafe25c5dbc57af6b7f7e23ec3f93d019c32cfdb`; 21/21 tests and exact
-22-pread / 7,269,690-byte / 3,288-ACK / 416-unique-receipt regeneration pass.
-Evidence through r415 confirms 416 contiguous
-status0/ACK/checkpoint entries and ten consecutive GREEN blocks336..415. No
-terminal/SAT/core/model/recovery co-event occurs, and no longer-streak routing
-policy exists. The fixed fallback and strict K increase seal r415 as co-events,
-neither sole, but authorize no endpoint or process action. Observe next at
-absolute fixed fallback r447 or
-an earlier natural endpoint/SAT/new-K event.
+O1C-0166 is terminal and must not restart. O1C-0200 freezes 512 contiguous
+status0 receipts through r511, final width240, zero status10/status20/core/model/
+recovery and the local `UNKNOWN-AT-BUDGET` result. O1C-0196/0198/0199 preserve
+the historical r447 co-event, r463 K maximum and r479 fallback; they authorize
+no process action. The conditional 282,112-key endpoint was not realized.
+O1C-0197 is endpoint-consistent on this completed identity only.
+
+Resume O1C-0167 `{200,18}` under its independent GO preflight. O1C-0201 seals
+r0..15 as 16×status0 and strict-filter FAIL (`L15>1`, `U15>1`) without revoking
+the ladder. O1C-0202 seals r63 as 64×status0 with no GREEN or terminal event.
+Continue unchanged to fixed r95 or an earlier terminal/SAT/core/model/
+first-GREEN event; a pilot score is not a stop/switch gate. Preserve the current
+85,504-key exact attic until an actual status20 core or public SAT model changes it.
 O1C-0164 remains
 ineligible. O1C-0165 remains reserved for an exact positive M238 parent.
-O1C-0167 at commit `995e354` is the fail-closed `{200,18}` successor only after
-a natural 512-status0 O1C-0166 terminal. O1C-0168's one-call control is consumed
+O1C-0167 source commit remains `995e354`; O1C-0201/O1C-0202 seal r15/r63 at
+commits `41e224caac`/`7f5d86b12f`. O1C-0168's one-call control is consumed
 and proves the narrow frozen-M240 causal bridge; never rerun it or extend the
-claim across query identities, especially to M242. O1C-0166 remains live.
+claim across query identities, especially to M242.

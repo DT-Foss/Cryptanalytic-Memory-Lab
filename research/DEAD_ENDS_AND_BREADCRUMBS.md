@@ -2764,7 +2764,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   can change its marginal accounting; the clause's logical validity itself is
   already settled.
 
-## O1C-0177/0179/0180/0181/0182/0183/0185/0186/0187/0188/0189/0190/0191/0192/0193/0194/0195 — cooling is a phase, not a permanent arm verdict
+## O1C-0177/0179/0180/0181/0182/0183/0185/0186/0187/0188/0189/0190/0191/0192/0193/0194/0195/0196/0198/0199/0200 — cooling is a phase, not an endpoint oracle
 
 - **Evidence:** O1C-0177's three post-r71 blocks cool monotonically to K
   `1.641923` at r95 and are all NOT_GREEN. Under the unchanged PID and frozen
@@ -2823,26 +2823,29 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `711774902629044014609981440/122219388791774615347207253`, with exact
   positive delta
   `530250664581001450512260448122880/4532190340661712456319739141170501`
-  over r407. K rises `+1.019870771%` versus r407 and `+1.544565168%` versus
-  old r247. The descriptive GREEN streak reaches ten disjoint blocks336..415
-  while the exact maximum advances to r415.
+  over r407. O1C-0196 later seals r447's fixed-fallback/new-K co-event at K
+  `2.463399808900144`. O1C-0198 raises the sole retained maximum again at r463
+  to `2.5278320875425995`; O1C-0199 consumes r479 while blocks464..471/
+  472..479 remain below that maximum at K `2.4538273464447293`/
+  `2.4274541842779676`. O1C-0200 finally freezes r511 as a natural 512×status0
+  terminal with no exact gain. The descriptive GREEN history therefore
+  coexists with a locally `UNKNOWN-AT-NATURAL-BUDGET` endpoint.
 - **Breadcrumb:** a negative window at one resident state is not a permanent
   negative for the same mechanism after further causal compounding. The useful
   retained object is the complete trajectory with immutable event thresholds,
   not a one-block verdict.
-- **Boundary:** r415 remains status0, as do all 416 bounded receipts. GREEN, an
+- **Boundary:** all 512 receipts through r511 are status0. GREEN, an
   adjacent pair or a longer streak is a descriptive
   mechanism event, not exact M238, recovery, endpoint prediction, causal proof
   or permission to stop/switch. Same-horizon O1C-0162 remains NOT_GREEN only
   through r127 because its immutable run ends there; no comparator is fabricated
-  after that horizon, and one live identity is insufficient to promote the score
+  after that horizon, and one completed identity is insufficient to promote the score
   into a general router. The committed score policy declares only the
   adjacent-double-GREEN breadcrumb; there is no predeclared triple-or-longer
   routing branch.
-- **Advance:** first-GREEN, fixed fallbacks through r415 and strict maxima
-  through r415 are consumed scientifically; r399 remains a historical bounded
-  no-event sub-boundary. Observe next at absolute fixed fallback r447 or an
-  earlier terminal/SAT/new-K event. O1C-0188 is sealed under capsule/generator
+- **Advance:** first-GREEN, fixed fallbacks through r479 and strict maxima
+  through r463 are consumed scientifically; r399 remains a historical bounded
+  no-event sub-boundary. O1C-0188 is sealed under capsule/generator
   `337a5c1e…`/`1b667939…`, 18/18 tests, commit
   `f24b89f0355fedf2787dd1af166bed26097fac5d`. O1C-0189 is sealed under
   `97f6f0f4…`/`aee22c13…`, 16/16 tests, commit
@@ -2862,8 +2865,36 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   under `cb9715ce…`/`bd4f0b68…`, 21/21 tests, 22 preads / 7,269,690 bytes /
   3,288 ACK validations / 416 unique receipts, commit
   `cafe25c5dbc57af6b7f7e23ec3f93d019c32cfdb`; it seals the r415
-  fixed-fallback/new-K co-event and likewise adds zero exact keys/bits. All
-  fixed-fallback and new-K checkpoints authorize no process action.
+  fixed-fallback/new-K co-event and likewise adds zero exact keys/bits.
+  O1C-0196/0198/0199 are sealed by capsules `94f40057…`/`9be5d8c3…`/
+  `be7b04e9…` at commits `0842819962`/`26a51025ed`/`f4191f56b7`.
+  O1C-0200 freezes the terminal evidence in capsule `dc52c1d9…`, commit
+  `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
+  action, and O1C-0166 must not be restarted.
+
+## O1C-0197/0201/0202 — endpoint consistency does not make a pilot filter a router
+
+- **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
+  pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
+  exactly the predeclared first endpoint-consistent confirmation. On the
+  independently authorized O1C-0167 pilot, O1C-0201 freezes
+  `L15=2479337529190/2396122010321 > 1` and
+  `U15=44657287709/44068958208 > 1`; decision violations r8/r9 make the strict
+  filter fail.
+- **R63 continuation:** O1C-0202 seals 64×status0 with no SAT/core/model/GREEN.
+  All seven blocks are NOT_GREEN, best K `1.3988696645` at r48..55, and every
+  adjacent-GREEN flag is false. This extends the local negative score boundary
+  without closing the independently authorized ladder.
+- **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
+  correctly remains discovery-only, and a strict fail is local to its frozen
+  16-receipt pilot. O1C-0167's first O1C-0169 block is also NOT_GREEN at K
+  `1.1447460951622164`, but neither negative description changes the
+  independently frozen ladder authority.
+- **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
+  routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
+  the envelope against later receipts. O1C-0197/0201/0202 capsules are
+  `65d13697…`/`75722db4…`/`86ec8166…`, commits
+  `87eba005e8`/`41e224caac`/`7f5d86b12f`.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 
