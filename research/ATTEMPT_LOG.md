@@ -6316,3 +6316,21 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   commit `5dbd623`, recorded at `2026-07-23T15:13:20+02:00`. Local boundary
   `UNKNOWN_AT_R143`, ladder `OPEN`. Continue same PID unchanged to r159 or an
   earlier terminal/SAT/core/model/first-GREEN event.
+
+## O1C-0207 — immutable O1C-0167 r159 first-K-gate checkpoint
+
+- **Boundary:** r0..159 contains 160 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models/GREEN and no terminal event;
+  LIVE/ACK/checkpoint parity passes.
+- **Trajectory:** r144..151 K `1.7522379130` is O1C-0167's fourth consecutive
+  strict maximum, first K≥1.75 and first 3/4-guard block. K/RD/RW pass; RP
+  `1.462802815874` alone fails by `0.037197184126` (`+2.54287069467%`
+  relative). r152..159 is NOT_GREEN at K `1.5973679658`, cooling
+  `-8.838408646427%` from the peak but remaining `+14.189906773175%` above
+  O1C-0202's best. Tail adjacent flags remain false.
+- **Artifact and advance:** [capsule](../scratch/o1c0207_o1c0167_seq159_first_k_gate/O1C0207_O1C0167_SEQ159_FIRST_K_GATE_20260723.json)
+  is 6,190 bytes with SHA
+  `4d5b7d1610b27915b50cbda06987e9d5d47d506f44116ed1cab049bfd1983281`,
+  commit `f4b2661`, recorded at `2026-07-23T15:32:00+02:00`. Local boundary
+  `UNKNOWN_AT_R159`, ladder `OPEN`. Continue same PID unchanged to r175 or an
+  earlier terminal/SAT/core/model/first-GREEN event.

@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2904,6 +2904,10 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   strict maxima ending at `1.7183272425`, only `0.031672757503093` below
   K=1.75. It remains NOT_GREEN because RP/K fail; near-GREEN is a strong
   breadcrumb, not a route or endpoint.
+- **R159 breadcrumb:** O1C-0207 r144..151 crosses K=1.75 for the first time and
+  is the first 3/4-guard block: K/RD/RW pass, RP alone misses by
+  `0.037197184126`. This is a real mechanism milestone, but not GREEN; the
+  closing block cools without erasing it.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
   16-receipt pilot. Later architecture/state evidence may strengthen while the
@@ -2911,11 +2915,11 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   stop/switch.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
-  the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206
+  the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/0207
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
-  `1c85b6a7…`/`084f9705…`/`6901c7cd…`, commits
+  `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`, commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
-  `5dbd623`.
+  `5dbd623`/`f4b2661`.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 

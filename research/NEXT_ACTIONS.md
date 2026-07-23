@@ -43,12 +43,14 @@ seals r111 at 112×status0: r96..103/r104..111 cool to K
 128×status0: r120..127 rebounds to strict new maximum `1.5634132857`, RD/RW
 pass while RP/K fail. O1C-0206 seals r143 at 144×status0 with three consecutive
 strict maxima ending at `1.7183272425`; only `0.031672757503093` remains to
-K=1.75, but RP/K still fail. The next fixed boundary is r159. The score is
+K=1.75, but RP/K still fail. O1C-0207 seals r159 at 160×status0: r144..151
+first passes K≥1.75 and K/RD/RW, with RP alone failing. The next fixed boundary
+is r175. The score is
 descriptive, never a stop/switch gate.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r159 or an earlier true event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0206 seals r143 as 144×status0 with no SAT/core/model/GREEN but three consecutive strict K maxima; local `UNKNOWN_AT_R143` authorizes no stop/switch |
+| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r175 or an earlier true event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0207 seals r159 as 160×status0 with no SAT/core/model/GREEN but the first K-gate/3-of-4 guard pass; local `UNKNOWN_AT_R159` authorizes no stop/switch |
 | 2 | Preserve terminal O1C-0166 and every proven exact rung; never restart `{25,235}` or route to M236 without a positive exact M238 parent | State-of-the-art exact key-domain compression | Extreme | High | None | Prevents a local 512-window UNKNOWN result or a descriptive score from mutating the proven ladder and exact attic |
 | 3 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
@@ -67,14 +69,14 @@ hash verification. PID74006 is gone; never restart it.
 ### Current O1C-0167 resume
 
 Continue the independently authorized `{200,18}` ladder unchanged. The bounded
-r143 audit confirms 144/144 status0 receipts and no SAT/core/model/GREEN.
-r120..127/r128..135/r136..143 form three consecutive strict K maxima
-`1.5634132857→1.5870841602→1.7183272425`. The last is
-`+8.269446925108%` over r135 and only `0.031672757503093` below K=1.75; RP/K
-fail, RD/RW pass, tail adjacent flags are false and parity passes. Observe next
-in the same PID at fixed r159 or an earlier terminal/SAT/core/model/first-GREEN
-event. O1C-0206 is the immutable r143
-[capsule](../scratch/o1c0206_o1c0167_seq143_near_green_kmax/O1C0206_O1C0167_SEQ143_NEAR_GREEN_KMAX_20260723.json);
+r159 audit confirms 160/160 status0 receipts and no SAT/core/model/GREEN.
+r144..151 K `1.7522379130` is the fourth consecutive strict maximum, first
+K≥1.75 and first 3/4-guard block. K/RD/RW pass; RP alone fails by
+`0.037197184126`. r152..159 cools to `1.5973679658`, still
+`+14.189906773175%` over O1C-0202's best; tail adjacent flags are false and
+parity passes. Observe next in the same PID at fixed r175 or an earlier
+terminal/SAT/core/model/first-GREEN event. O1C-0207 is the immutable r159
+[capsule](../scratch/o1c0207_o1c0167_seq159_first_k_gate/O1C0207_O1C0167_SEQ159_FIRST_K_GATE_20260723.json);
 earlier capsules remain historical anchors. None authorizes a stop or switch.
 
 ### Historical O1C-0166 seal chain
@@ -194,8 +196,8 @@ O1C-0172 commit
 O1C-0166 accounting without reading live state. O1C-0167 source commit
 `995e354` is now independently authorized after that natural terminal; O1C-0201
 seals only its r15 strict-filter failure, while
-O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206 seal the descriptive
-r63/r95/r111/r127/r143 boundaries. O1C-0168's
+O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207 seal the descriptive
+r63/r95/r111/r127/r143/r159 boundaries. O1C-0168's
 one-call control is consumed: result SHA `8d4224aa…`, exact scientific match
 `8fe82d22…`, narrow frozen-M240 causal benefit `PROVEN`, independent audit PASS,
 commit `30a2bf0`. Never rerun it or
