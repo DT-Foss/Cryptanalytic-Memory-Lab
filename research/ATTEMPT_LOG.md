@@ -6794,3 +6794,56 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   fixed r383, scoring r368..375/r376..383 against retained K threshold
   `2.1309093524400176`. O1C-0213 remains sealed, resource-gated and
   unlaunched; no concurrent science.
+
+## O1C-0224 — first five consecutive all-guard GREEN blocks through r383
+
+- **Major motif extension:** r368..375 is canonical GREEN at K/RP/RD/RW
+  `2.0097442045457057`/`1.5403636763206991`/`3.3082136310323373`/
+  `1.1232272286701990`; r376..383 is canonical GREEN at
+  `1.8687839414354510`/`1.5384140062187115`/`3.1532979469187565`/
+  `1.1785825945480384`. All guards pass in both blocks. Together with
+  r344..367, O1C-0167 now has its first five consecutive disjoint all-guard
+  GREEN blocks across r344..383. Canonical history is 11 GREEN / 1
+  `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. O1C-0220 retains overall
+  K maximum `2.1309093524400176`.
+- **Boundary and provenance:** r0..383 contains 384 contiguous status0
+  receipts, ACKs and checkpoint attempts in PID50123/generation0, full
+  384/384/384 parity PASS and no status10/status20/core/model/terminal.
+  Physical checkpoint is 692,260 bytes / SHA `d7bd1ea…`; projection is
+  692,208 bytes / `cc50f39…`; full capture is 696,610 bytes / `8f9b2a…`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0224_o1c0167_seq383_five_green/O1C0224_O1C0167_SEQ383_FIVE_GREEN_20260723.json)
+  is 14,151 bytes with SHA
+  `91ee2d815286a6b322bd59db40f8c2c956b76e8f428a63e2339381cbc466b5c5`,
+  commit `65124dc`, recorded at `2026-07-23T20:29:08+02:00`.
+  Classification is
+  `IMMUTABLE_O1C0167_R383_FIRST_FIVE_CONSECUTIVE_DISJOINT_ALL_GUARD_GREEN_FIXED_BOUNDARY`.
+  O1C-0167 remains `OPEN` and untouched. This five-GREEN motif is descriptive
+  only and authorizes no exact, causal, routing, stop/switch or process action.
+  Never touch PID50123; continue observation at fixed r399 against retained K
+  threshold `2.1309093524400176`.
+
+## O1C-0213 v2 — isolated parallel crossover arm is LIVE/OPEN
+
+- **Prelaunch repair:** the v1 outer launch found a footer-contract defect
+  before any scientific call. It created no native PID, runtime, query or
+  scientific page; the retired gate is archived at commit `c79b31b`. The
+  minimal v2 adds a real zero-query native footer test, inherits `nice 10`,
+  freezes a one-thread CPU-only environment, and enforces a 20% free-memory
+  floor checked every eight queries. All 14/14 tests pass.
+- **Sealed v2 package and gate:** immutable
+  [v2 capsule](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PARALLEL_PREFLIGHT_CAPSULE_20260723T203250+0200.json)
+  is 9,194 bytes / SHA
+  `8d2fa6895b15ac3c084724ce7adf517e1da2738094f14592640b590ee1d2fc79`;
+  payload SHA is `74980069…`, capsule commit `eb67423`. The separately sealed
+  launch gate is `04f873f0…`, commit `924a4f9`.
+- **Live boundary:** exactly one isolated arm is live: controller PID15998 and
+  native PID16108, both `nice 10`, one solver thread, no GPU/MPS/Metal and
+  about 318 MiB RSS at launch. r0 uses natural order `f6953e92…`, supplies all
+  238 assumptions, returns status0 and no core/model. Its 30 scientific fields
+  match O1C-0167 r0 after excluding PID/schema/selector metadata/wall time.
+  O1C-0167 remains untouched and independent.
+- **Current decision:** O1C-0213 is `LIVE/OPEN`, not proven causal efficacy.
+  Next natural checks are r191 natural-prefix integrity, r192 actual
+  `878a978f…` selector actuation, and r199 causal readout. Do not launch any
+  concurrent science.

@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-23T20:05:30+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-23T20:34:44+02:00 (`Europe/Berlin`)
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 proves same-query resident proof-state
@@ -68,15 +68,12 @@
   identity. r328..335 is `STRUCTURAL_GREEN_COST_CONTENDED`, with only K
   failing, and is the third consecutive structurally strong tail block. The
   earlier perfect alternation ends positively through consecutive GREEN.
-  O1C-0222 returns to the seventh GREEN at r344..351. O1C-0223 is now the
-  strongest unique pattern milestone: r352..359/r360..367 are the
-  eighth/ninth GREEN at aligned K ranks #3/#4; together with r344..351 at #5,
-  they form O1C-0167's first three consecutive disjoint all-guard GREEN blocks
-  and two overlapping Double-GREEN pairs. At r367 the same PID has
-  368×status0, generation0 and full parity PASS; canonical history is 9 GREEN /
-  1 `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. The fixed-threshold
-  r280..367 tail is 7/1/3 across 11 blocks versus prior 2/0/33 across 35,
-  descriptively only. Continue to fixed r383.
+  O1C-0224 now seals r368..375/r376..383 as two further all-guard GREEN
+  blocks, extending r344..367 into O1C-0167's first five consecutive disjoint
+  all-guard GREEN blocks. At r383 the same PID has 384×status0, generation0
+  and full parity PASS; canonical history is 11 GREEN / 1
+  `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. O1C-0220 retains overall K
+  maximum `2.1309093524400176`. Continue to fixed r399.
   O1C-0168
   proves the matched
   memory-on/off difference for the exact
@@ -97,18 +94,17 @@
   Capsule SHA `686f3f98…`, commit `51c04b2`. This is a proven implementation
   mechanism, not cryptanalytic efficacy or launch authority. It cannot retrofit
   PID50123 and
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223
-  explicitly used the current static natural feed. It remains ready only for a future
-  arm-private seal after the separate resource/authorization gate; no launch
-  is authorized. O1C-0213 now
-  seals that arm-private future-run package: natural/selector SHAs
-  `f6953e92…`/`878a978f…`, identical 256-variable set, 255/256 positions
-  different, r0..191 natural and r192+ selector with
-  `assumption_count == query_width`. 11/11, Ruff, Pyright, compile and
-  validate-only pass. Science/launch/signal/GO/PID/runtime are null; the
-  resource gate is intentionally absent and bypass is rejected. Decision
-  `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE`, capsule
-  `942a0988…`, payload `5178be77…`, commit `dc1485b`.
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224
+  explicitly used the current static natural feed. O1C-0213 v1's footer defect
+  was caught before any science call/PID/runtime/query. Minimal v2 adds a real
+  zero-query footer test, nice10/one-thread CPU isolation, no GPU/MPS and a 20%
+  memory floor checked every eight queries; 14/14 pass. Capsule/payload/commit
+  are `8d2fa689…`/`74980069…`/`eb67423`; launch gate is
+  `04f873f0…`/`924a4f9`. Exactly one isolated controller/native pair
+  PID15998/16108 is `LIVE/OPEN`. r0 natural `f6953e92…` uses 238 assumptions,
+  returns status0/no core/model and matches all 30 comparable O1C-0167 r0
+  scientific fields. Next checks are r191 natural prefix, r192 actual selector
+  `878a978f…` actuation and r199 causal readout; efficacy is not yet proven.
 - **Latest exact-domain union:** a complete inventory of previously paid,
   same-formula status-20 M244 clauses found eight exact clauses that had never
   entered the 68,096-key attic. O1C-0170 promotes the natural O1C-0126
@@ -606,9 +602,11 @@
   `0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`.
   O1C-0210's separate actuator capsule/
   commit are `686f3f98…`/`51c04b2`; it is not part of this live score path.
-  O1C-0213's arm-private package capsule/payload/commit are
-  `942a0988…`/`5178be77…`/`dc1485b`; it is ready but not launched and is
-  likewise outside the live score path.
+  O1C-0213 v1's historical arm-private package capsule/payload/commit are
+  `942a0988…`/`5178be77…`/`dc1485b`. Its corrected parallel-v2
+  capsule/payload/commit are `8d2fa689…`/`74980069…`/`eb67423`; the separate
+  PID15998/16108 arm is now `LIVE/OPEN` and remains outside O1C-0167's static
+  natural score path.
   The sealed r23 candidate SHA is `6570c0ec…`; the immutable
   [reference capsule](scratch/o1c0169_productive_compounding_score/O1C0169_PRODUCTIVE_COMPOUNDING_REFERENCE_20260723.json)
   has SHA `0f4a2822…`, payload SHA `ec96bd58…`, commit `006d6af`.
@@ -646,12 +644,12 @@
   while r328..335 is `STRUCTURAL_GREEN_COST_CONTENDED`; full parity passes.
   O1C-0222 seals r351 at 352×status0: r344..351 is the seventh GREEN and
   aligned third-highest K. O1C-0223 seals r367 at 368×status0 and the first
-  Triple-GREEN/top-five cluster. The next fixed boundary is r383. O1C-0210's
-  selector-assumption actuator is isolated. O1C-0213 seals its arm-private
-  future cold-arm package, but deliberately omits the mandatory resource gate
-  and creates no science/launch/GO/PID/runtime state. It is ready but
-  unlaunched; the current PID and
-  O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223 boundaries remain static natural feed.
+  Triple-GREEN/top-five cluster; O1C-0224 extends it through r383 into the
+  first five consecutive GREEN blocks. The next fixed boundary is r399.
+  O1C-0210's selector-assumption actuator is isolated. O1C-0213 v2 now runs
+  separately in PID15998/16108; r0 matches O1C-0167 on all 30 comparable
+  scientific fields, while r191/r192/r199 remain the prospective checks.
+  O1C-0167 and all O1C-0215..0224 boundaries remain static natural feed.
   O1C-0168's preflight at commit `7ddd623` prepared the matched
   one-call M240 memory-off control: native capacity remains 512, the executor is
   hard-capped at one query, the full archived 107-receipt resident trajectory is
@@ -2621,6 +2619,7 @@ discovery runs scratch-first.
 | `O1C-0209` O1C-0167 r191 capsule / bounded LIVE / ACK / checkpoint projection | `9c727e38ecb0cf47e445677f32d04f5fb5780e1be23983f3f8a32f437029d6f1` / `712665c38567f214caf5f0e503f0217f05655b4efa7968a495bda285bfd1d980` / `befa6bec665eb2bc947e0235a6aee64471779f92c7fa10281910934d5c27001c` / `5364e42adb87ecd5cc0c8eacf8a7f28f11562758e6a69644af97fa1fa35c1f1d` (`671f408`) |
 | `O1C-0210` actuator capsule / generated source / native binary / unit binary | `686f3f98acac88fa96dadb4dc9b87c9589fe2b512ace60ad763234b4cd54d785` / `79fcd00c9aa224351058f717c7759055f607050d8d4b2ecd9180b5f199f747b4` / `bff5800ab738e6d5c35c15c7d65fae9145e6c518e00d397581c721577269834f` / `8b90ea92f73f55a745f624737414276b36fe08921409d9f398598859c4659721` (`51c04b2`) |
 | `O1C-0213` arm capsule / payload / public selector / natural order | `942a09883f1bf976d236e4c6cfc3460b19b899924321e1d3f56086542603c0f1` / `5178be77346e6aa8251e1e38a1146decbfa361091245bcf9f975e4399885fcc7` / `878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751` / `f6953e92646551e7cd33d002e212da3f41b14d4e271b162921a1234ce417d15e` (`dc1485b`) |
+| `O1C-0213` parallel-v2 capsule / payload / launch gate | `8d2fa6895b15ac3c084724ce7adf517e1da2738094f14592640b590ee1d2fc79` / `74980069a74817ef69518bd0f4a5dd4fa8ee08031180d2f2a1220dfe33a19f67` / `04f873f0fc693c9029724faebf900da09ac6b11b1a805e7607604f2bea843d5b` (`eb67423` / `924a4f9`) |
 | `O1C-0211` O1C-0167 r199 capsule / bounded LIVE / ACK / checkpoint projection | `1c3f47bac65ea78494db96b23f10744d5a0f35d523274f0aaff822269bc12ce2` / `eae20c5d07116aebcecd645f4936bd9d91e8f60105345ad4ab3fe3118c69f3ff` / `42281da453e2c1366917260910cea5971203b253d32183ed8547d80c488bad35` / `da58be89c9d485844aa6240a172831eba361f00862f7a9ce7b3563914913c9e1` (`9f3175a`) |
 | `O1C-0212` O1C-0167 r207 capsule / bounded LIVE / ACK / checkpoint projection | `c147bfd72be43ef24c678e953f75e6cf706703c79bc6d2a455f752b7ad55639e` / `3f325b1582474f3f39df91fdffdf4fd5788b6d54b26a768c480efa17ed82f4b1` / `e69428361d066440bafb71a73d6faa0795dff5471cad38719ac54e43a3282134` / `fb3a4926559a2df55dc96e6984cb86d4a6c0b9fa608e625989e451a8c31c6247` (`006c639`) |
 | `O1C-0214` O1C-0167 r223 capsule / bounded LIVE / ACK / checkpoint projection | `34a6d2b0bc83b74d79ce34a17547ca2fb3a192bf522092a1acaa9464f7c0dabb` / `24a914cd9cdd19976216a301e4a52806a58ea0880e4b06e7b231fccb51416bfe` / `cc000a8f4cf3e5292a14afc98e51153aa015d9e4b9d0cc85237ee1f04cba1aee` / `80fa3dcd9f477bc88be72492e452aa3ae2036902f581be7710ef626acada4e61` (`7ea440b`) |

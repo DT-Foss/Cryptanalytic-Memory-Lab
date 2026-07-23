@@ -66,25 +66,22 @@ seals r239 as 240×status0: r224..231 is NOT_GREEN at K `1.7901377054` with
 RP-only fail, and r232..239 is NOT_GREEN at K `1.5704154128` with K/RP fail.
 O1C-0216 seals r255, and O1C-0217 records consecutive RP-only new K maxima
 through r271, and O1C-0218 seals the third GREEN/new maximum at r287.
-O1C-0223 is the strongest unique pattern milestone: r352..359/r360..367 are
-the eighth/ninth GREEN at aligned K ranks #3/#4; with r344..351 at #5, they
-form O1C-0167's first three consecutive disjoint all-guard GREEN blocks.
-Canonical 46-block history is 9 GREEN / 1 `STRUCTURAL_GREEN_COST_CONTENDED` /
-36 NOT_GREEN; fixed-threshold tail r280..367 is 7/1/3 across 11 blocks versus
-prior 2/0/33 across 35, descriptively only. O1C-0221 remains the historical
-first Double-GREEN; O1C-0220 retains overall K maximum
-`2.1309093524400176`. There are 368×status0; next boundary r383.
+O1C-0224 is the strongest current motif: r368..375/r376..383 are both
+all-guard GREEN and extend r344..367 into O1C-0167's first five consecutive
+disjoint all-guard GREEN blocks. Canonical 48-block history is 11 GREEN / 1
+`STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. O1C-0220 retains overall K
+maximum `2.1309093524400176`. There are 384×status0; next boundary r399.
 O1C-0210 separately proves the missing
 selector-to-`solver.assume()` actuator, but it cannot retrofit the current PID
-and O1C-0213 now seals its arm-private future-run package. The package passes
-11/11, Ruff, Pyright, compile and validate-only checks, but intentionally has
-no resource gate, GO, PID, runtime or scientific call. It is ready only for a
-future resource-gated arm seal; no launch is authorized.
+and O1C-0213 v2 now runs in exactly one isolated parallel cold PID after the
+v1 footer defect was caught pre-science. Its r0 natural receipt matches all 30
+comparable O1C-0167 scientific fields. O1C-0213 is `LIVE/OPEN`; next checks
+are r191/r192/r199 and no concurrent science may launch.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r383 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0223 seals the first Triple-GREEN/top-five cluster at 368×status0; O1C-0221 retains historical first Double-GREEN and O1C-0220 retains K maximum `2.1309093524400176`; the exact ladder remains `OPEN` |
-| 2 | Preserve O1C-0213's sealed arm-private O1C-0210 crossover package unchanged; do not launch until a fresh independent resource/authorization gate clears | Causal learned assumption-order efficacy | Extreme | High | High | The testable natural→selector actuator arm is already packaged and bypass-safe; the missing gate is deliberate, while PID50123 and O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223 remain untouched |
+| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r399 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0224 seals the first five-GREEN motif at 384×status0; O1C-0220 retains K maximum `2.1309093524400176`; the exact ladder remains `OPEN` |
+| 2 | Observe the already-live isolated O1C-0213 v2 arm only at its predeclared r191 natural-prefix, r192 selector-actuation and r199 causal-readout boundaries; launch no concurrent science | Causal learned assumption-order efficacy | Extreme | High | High | r0 natural matches all 30 comparable O1C-0167 scientific fields; actual `878a978f…` actuation and causal efficacy remain `OPEN`; O1C-0167 stays untouched |
 | 3 | Preserve terminal O1C-0166 and every proven exact rung; never restart `{25,235}` or route to M236 without a positive exact M238 parent | State-of-the-art exact key-domain compression | Extreme | High | None | Prevents a local 512-window UNKNOWN result or a descriptive score from mutating the proven ladder and exact attic |
 | 4 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
@@ -125,7 +122,9 @@ O1C-0222 seals 352/352 status0 through r351: r336..343 is canonical
 NOT_GREEN and r344..351 returns to the seventh GREEN, aligned K rank #3.
 O1C-0223 seals 368/368 status0 through r367: r352..359/r360..367 extend this
 into the first Triple-GREEN at aligned K ranks #3/#4.
-Observe next in the same PID at fixed r383, scoring r368..375/r376..383 and
+O1C-0224 seals 384/384 status0 through r383: r368..375/r376..383 extend the
+motif to five consecutive GREEN blocks.
+Observe next in the same PID at fixed r399 and
 requiring K above `2.1309093524400176` for a new overall maximum, or stop
 earlier only on a true/new-K event.
 O1C-0209's immutable
@@ -154,16 +153,17 @@ and O1C-0222's immutable
 [r351 capsule](../scratch/o1c0222_o1c0167_seq351_seventh_green/O1C0222_O1C0167_SEQ351_SEVENTH_GREEN_20260723.json)
 and O1C-0223's immutable
 [r367 capsule](../scratch/o1c0223_o1c0167_seq367_first_triple_green/O1C0223_O1C0167_SEQ367_FIRST_TRIPLE_GREEN_20260723.json)
+and O1C-0224's immutable
+[r383 capsule](../scratch/o1c0224_o1c0167_seq383_five_green/O1C0224_O1C0167_SEQ383_FIVE_GREEN_20260723.json)
 are the current sealed evidence anchors. None authorizes a stop or switch.
 O1C-0210's
 [actuator capsule](../scratch/o1c0210_assumption_feed_crossover/O1C0210_ASSUMPTION_FEED_CROSSOVER_PREFLIGHT_CAPSULE_20260723T161720+0200.json)
 is parallel implementation provenance only: current PID50123 remains on static
 natural feed. O1C-0213's
-[arm-private capsule](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_20260723T165903+0200.json)
-seals the future natural-r0..191/selector-r192+ package with
-`assumption_count == query_width`; science/launch/signal/GO/PID/runtime remain
-null. The actuator arm is ready, but no launch is authorized before a fresh
-resource/authorization gate, and bypass is rejected.
+[v2 capsule](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PARALLEL_PREFLIGHT_CAPSULE_20260723T203250+0200.json)
+and [launch gate](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_PARALLEL_RESOURCE_GATE.json)
+seal the distinct isolated arm now `LIVE/OPEN` in PID15998/16108. Observe only
+r191/r192/r199; do not touch O1C-0167 or launch concurrent science.
 
 ### Historical O1C-0166 seal chain
 
@@ -283,12 +283,12 @@ O1C-0166 accounting without reading live state. O1C-0167 source commit
 `995e354` is now independently authorized after that natural terminal; O1C-0201
 seals only its r15 strict-filter failure, while
 O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207/O1C-0208/O1C-0209/
-O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223 seal the descriptive
-r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223/r239/r255/r271/r287/r303/r319/r335/r351/r367
+O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224 seal the descriptive
+r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223/r239/r255/r271/r287/r303/r319/r335/r351/r367/r383
 boundaries. O1C-0210
-separately seals the ready-but-unlaunched assumption-feed actuator at commit
-`51c04b2`; O1C-0213 seals its arm-private no-launch package at `dc1485b`;
-O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223 are commits
+separately seals the assumption-feed actuator at commit `51c04b2`; O1C-0213
+v2/gate are `eb67423`/`924a4f9` and the isolated arm is `LIVE/OPEN`;
+O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224 are commits
 `006c639`/`7ea440b`/`ca15a49`/
 `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`/
 `6c1b77750537c28566b236591ef4bfe7321cd64a`/
@@ -296,7 +296,7 @@ O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221
 `7fccc89806d341ac4321e02a48c15ca96aa0014e`/
 `280d3c571fe0d0dbb5b100042cc2a70599ed57d6`/
 `6f236e13de08d1f0def0061e4c8c41b451070980`/
-`0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`. O1C-0168's
+`0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`/`65124dc`. O1C-0168's
 one-call control is consumed: result SHA `8d4224aa…`, exact scientific match
 `8fe82d22…`, narrow frozen-M240 causal benefit `PROVEN`, independent audit PASS,
 commit `30a2bf0`. Never rerun it or
