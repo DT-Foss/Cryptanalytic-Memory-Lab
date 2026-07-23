@@ -1,0 +1,180 @@
+{
+  "schema": "o1c0202-o1c0167-seq063-fallback-capsule-v1",
+  "attempt_id": "O1C-0202",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T13:49:28+02:00",
+  "classification": "IMMUTABLE_ZERO_SCIENCE_O1C0167_R63_FIXED_BOUNDARY_NO_GREEN",
+  "pinned_parent": {
+    "o1c0201_commit": "41e224caac483a84a4fae41dbe5ca5adf804e5e1",
+    "o1c0201_capsule_bytes": 6139,
+    "o1c0201_capsule_sha256": "75722db4ee496c2edbe177ab5de6994ae9901c79d73792c3a834fdc2204ade7e",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 63,
+    "receipt_count": 64,
+    "ack_count": 64,
+    "checkpoint_attempt_count": 64,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 64,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "live_header_and_receipts_0_through_63": {
+      "bytes": 100371,
+      "lines": 65,
+      "sha256": "871b59a9fc47996f40116dfabdc68a95dc3314f7a21b9e5c184a3f72f5fa1015"
+    },
+    "acks_0_through_63": {
+      "bytes": 41068,
+      "lines": 64,
+      "sha256": "0488df4a9e1ee0344032d75fcee1e16542203e21f3066bf28b48e57efae66102"
+    },
+    "checkpoint_projection_attempts_0_through_63": {
+      "bytes": 114855,
+      "sha256": "9ffa5af37de7f6fd9869a71ed595f0ce72623f0172f55605679c77143ddaaf96"
+    },
+    "receipt_63_sha256": "e6dca0c28b4b21d9946d894f3d2b1f4949ba016d9092b7573af80f401d9d25f5",
+    "ack_63": {
+      "sha256": "d4ed9da51907aa15602f9f7e9a181942b0bb22d58a337d399d61e57d5aad8c29",
+      "recorded_at": "2026-07-23T13:41:54+02:00",
+      "selector_generation_before": 1761,
+      "selector_generation_after": 1762
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "blocks": [
+    {
+      "receipts": "r32..39",
+      "classification": "NOT_GREEN",
+      "K": 1.2571678406289812,
+      "K_squared": "330651396126404818059364949287557773855929511707514677844420344075806830372375/209210672269702134080470271812646619729528439240474146599844607717297188714668",
+      "RP": "3141141394139/2396122010321",
+      "RD": "10759023/8219905",
+      "RW": "8267578548148609562380885879854/7934677778214206468317005091175",
+      "canonical_score_document": {
+        "bytes": 1296,
+        "sha256": "9830f2a6a9306db21d2de7df64cfdf786dd372c10acf9a12f535b8a27f46afa6"
+      }
+    },
+    {
+      "receipts": "r40..47",
+      "classification": "NOT_GREEN",
+      "K": 1.3872393191394357,
+      "K_squared": "294325003490049158662735677128670088961283080751728177845946314490508704907252457575/152941159507854981901177240919641282011475721005226589530288931374948049800527621433",
+      "RP": "3283182471383/2396122010321",
+      "RD": "172144368/117310031",
+      "RW": "1115753249219503158506060629772852/1091560142800100222640965699449545",
+      "canonical_score_document": {
+        "bytes": 1322,
+        "sha256": "9272bf39d07b1b3d51188f0b7938fbd7b8560dec51e71f24322a4bb40f587233"
+      }
+    },
+    {
+      "receipts": "r48..55",
+      "classification": "NOT_GREEN",
+      "best_block_through_r63": true,
+      "K": 1.3988696645245626,
+      "K_squared": "39138603124020423474025643864681071405257318012833372308470585436309332453683200/20000958872973907352159061943524590813605206272823707312120064526290196733746437",
+      "RP": "2809694316462/2396122010321",
+      "RD": "890281984/498903497",
+      "RW": "5358229509841177206682960338054/5181648791827784510766925331705",
+      "canonical_score_document": {
+        "bytes": 1311,
+        "sha256": "712134a227ab19daa478cddba6cf8d2ac05ac2e096716875b6c216b3eac9f166"
+      }
+    },
+    {
+      "receipts": "r56..63",
+      "classification": "NOT_GREEN",
+      "K": 1.2821928095571955,
+      "K_squared": "49625961904609268122739408479161145439397619118548783673299129196435255562383845488/30185770352716559353404615014522109096285643683479573472420489759573649122983119717",
+      "RP": "6217090114712936/4909653999147729",
+      "RD": "88137916416/56830212169",
+      "RW": "882526290131045387292823581272896/807460153516912400249984875353107",
+      "canonical_score_document": {
+        "bytes": 1335,
+        "sha256": "9614c203271f010fa61cb576c7628dbda8a05ce6b6a54402245d1b8f1d18fc68"
+      }
+    }
+  ],
+  "trajectory": {
+    "K_by_block_r8_through_r63": [
+      1.1447460951622164,
+      1.1805944302350726,
+      1.2653396106322055,
+      1.2571678406289812,
+      1.3872393191394357,
+      1.3988696645245626,
+      1.2821928095571955
+    ],
+    "best_block": "r48..55",
+    "best_K": 1.3988696645245626,
+    "closing_block_regressed_from_best": true,
+    "first_green_block_found": false,
+    "adjacent_both_green_flags": {
+      "r8_r23": false,
+      "r16_r31": false,
+      "r24_r39": false,
+      "r32_r47": false,
+      "r40_r55": false,
+      "r48_r63": false
+    }
+  },
+  "provenance_defect": {
+    "classification": "AUDITOR_READ_BOUNDARY_PROVENANCE_DEFECT",
+    "detail": "A broad read-only search traversed public append-only checkpoint bytes after r63 before this bounded reconstruction.",
+    "mutation_occurred": false,
+    "target_or_reveal_read": false,
+    "process_or_pid_action": false,
+    "science_or_run_contamination": false,
+    "remediation": "All reported values were recomputed with physical stops at LIVE receipt 63, ACK 63 and checkpoint attempt 63."
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "UNKNOWN_AT_R63",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0
+  },
+  "claim_boundary": {
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "green_routing_event_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "negative_scope": "No O1C0169 GREEN block or terminal cryptanalytic event exists through O1C0167 r63."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 95,
+    "blocks_to_score": [
+      "r64..71",
+      "r72..79",
+      "r80..87",
+      "r88..95"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model",
+      "first O1C0169 GREEN block"
+    ]
+  }
+}
