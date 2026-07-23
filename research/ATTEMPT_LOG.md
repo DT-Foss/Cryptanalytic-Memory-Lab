@@ -6298,3 +6298,21 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `IMMUTABLE_O1C0167_R127_FIXED_BOUNDARY_REBOUND_NEW_K_MAX_NO_GREEN`; local
   boundary `UNKNOWN_AT_R127`, ladder `OPEN`. Continue the same PID unchanged
   to r143 or an earlier terminal/SAT/core/model/first-GREEN event.
+
+## O1C-0206 — immutable O1C-0167 r143 near-GREEN/new-K fallback
+
+- **Boundary:** r0..143 contains 144 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models/GREEN and no terminal event;
+  LIVE/ACK/checkpoint parity passes.
+- **Trajectory:** r128..135/r136..143 are NOT_GREEN at K
+  `1.5870841602`/`1.7183272425`. With r120..127 they form three consecutive
+  strict maxima. The last is `+8.269446925108%` over r135,
+  `+9.90870156759%` over r127 and `0.031672757503093` below K=1.75. RP
+  `1.200926788692` and K fail; RD `2.546396843743` and RW `1.017689829828`
+  pass; tail adjacent flags are false.
+- **Artifact and advance:** [capsule](../scratch/o1c0206_o1c0167_seq143_near_green_kmax/O1C0206_O1C0167_SEQ143_NEAR_GREEN_KMAX_20260723.json)
+  is 6,214 bytes with SHA
+  `6901c7cdafe017062a1387c9aae05ede1ebb4ee1273548655e762ae1a67fcd81`,
+  commit `5dbd623`, recorded at `2026-07-23T15:13:20+02:00`. Local boundary
+  `UNKNOWN_AT_R143`, ladder `OPEN`. Continue same PID unchanged to r159 or an
+  earlier terminal/SAT/core/model/first-GREEN event.
