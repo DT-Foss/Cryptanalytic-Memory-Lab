@@ -238,15 +238,15 @@ class O1C0197Tests(unittest.TestCase):
             self.assertEqual(result.read_bytes(), winner)
 
     def test_status_reports_the_single_unresolved_pin_manifest(self) -> None:
-        status = target.publication_status()
-        self.assertFalse(status["publishable"])
-        self.assertEqual(
-            status["unresolved"],
-            [
-                "scratch/o1c0197_baseline_dominance_envelope/"
-                "O1C0197_PUBLICATION_PINS.json"
-            ],
-        )
+        with tempfile.TemporaryDirectory(dir=target.HERE) as temporary:
+            missing = Path(temporary) / "O1C0197_PUBLICATION_PINS.json"
+            with mock.patch.object(target, "PUBLICATION_PINS", missing):
+                status = target.publication_status()
+            self.assertFalse(status["publishable"])
+            self.assertEqual(
+                status["unresolved"],
+                [str(missing.relative_to(target.ROOT))],
+            )
 
 
 if __name__ == "__main__":
