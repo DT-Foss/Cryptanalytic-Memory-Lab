@@ -6526,3 +6526,58 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   248 status0 receipts in the same PID with parity PASS and no core/model.
   This unsealed observation changes no immutable claim. Continue unchanged to
   fixed r255 or an earlier status10/status20/nonzero-core/key-model/new-K event.
+
+## O1C-0216 — immutable O1C-0167 r255 fixed boundary
+
+- **Boundary:** r0..255 contains 256 contiguous status0 receipts, ACKs and
+  checkpoint attempts in PID50123, with zero status10/status20/nonempty
+  cores/models and no terminal event; LIVE/ACK/checkpoint parity passes.
+- **Two-block update:** r240..247 is NOT_GREEN at K/RP/RD/RW
+  `1.7150643049488035`/`1.3365126195088841`/`2.8726220971266434`/
+  `1.142471492425425`; K/RP fail and RD/RW pass. r248..255 is NOT_GREEN at
+  `1.4630019989483223`/`1.316669079752057`/`2.7145607272857553`/
+  `1.2922399990519438`; K/RP/RW fail and RD passes. The GREEN set remains
+  {r192..199, r216..223}, and r216..223 remains the overall K maximum at
+  `1.8452405295854866`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0216_o1c0167_seq255_boundary/O1C0216_O1C0167_SEQ255_BOUNDARY_20260723.json)
+  is 7,952 bytes with SHA
+  `99f2d3f53d26501b7703d32c7a11ba7cc6117d0075bb0a6305bedfc82734563c`,
+  commit `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`, recorded at
+  `2026-07-23T17:34:19+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R255_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`.
+  The ladder remains `OPEN` and static-natural; the score is descriptive only.
+  Continue unchanged to r271 or an earlier
+  status10/status20/nonzero-core/key-model/new-overall-K event.
+
+## O1C-0217 — consecutive new overall K maxima through r271
+
+- **Progress event:** r256..263 sets a strict new overall K maximum at
+  K/RP/RD/RW
+  `1.895505904368527`/`1.4335113201722323`/`2.8451383150941973`/
+  `1.0654353791482074`, `+2.724055426764993%` over the former r223 maximum.
+  r264..271 immediately raises it again to
+  `1.912228574514555`/`1.4953425930030144`/`2.6868897874703235`/
+  `1.0482273202301429`, `+0.8822272780838025%` over r263 and
+  `+3.6303150648938187%` over r223. Both blocks pass K/RD/RW and fail only
+  RP; the latest RP needs just `0.311460866478249%` relative increase to
+  reach its guard.
+- **Boundary:** r0..271 contains 272 contiguous status0 receipts, ACKs and
+  checkpoint attempts in the same PID50123. LIVE/ACK/checkpoint-projection
+  parity passes; there is no status10/status20/core/model/terminal event. The
+  GREEN set remains {r192..199, r216..223}; the consecutive maxima are
+  descriptive score progress, not an exact, key, causal or process claim.
+- **Bounded provenance:** bounded LIVE/ACK evidence and stable checkpoint
+  projections are pinned at r263 and r271. The mutable physical checkpoint
+  prefixes at those boundaries were not retained before the next atomic
+  replacement and are explicitly not claimed as exact captures.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0217_o1c0167_seq271_consecutive_kmax/O1C0217_O1C0167_SEQ271_CONSECUTIVE_KMAX_20260723.json)
+  is 9,532 bytes with SHA
+  `0c0e22f5771b6515c97442649b465efc8c32f5178892f156ac0f2318e72fff9b`,
+  commit `960e4bd`, recorded at `2026-07-23T17:58:00+02:00`.
+  Classification is
+  `IMMUTABLE_O1C0167_R271_CONSECUTIVE_NEW_K_MAX_EVENT`. O1C-0167 remains
+  `OPEN`, unchanged and static-natural. Continue the same PID to fixed r287 or
+  an earlier status10/status20/nonzero-core/key-model/new-overall-K event.
+  O1C-0213 remains arm-ready, resource-gated and unlaunched.
