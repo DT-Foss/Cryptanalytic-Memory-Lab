@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-23T20:34:44+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-23T22:03:42+02:00 (`Europe/Berlin`)
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 proves same-query resident proof-state
@@ -68,12 +68,18 @@
   identity. r328..335 is `STRUCTURAL_GREEN_COST_CONTENDED`, with only K
   failing, and is the third consecutive structurally strong tail block. The
   earlier perfect alternation ends positively through consecutive GREEN.
-  O1C-0224 now seals r368..375/r376..383 as two further all-guard GREEN
-  blocks, extending r344..367 into O1C-0167's first five consecutive disjoint
-  all-guard GREEN blocks. At r383 the same PID has 384×status0, generation0
-  and full parity PASS; canonical history is 11 GREEN / 1
-  `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. O1C-0220 retains overall K
-  maximum `2.1309093524400176`. Continue to fixed r399.
+  O1C-0225 extends r344..391 to the first six consecutive all-guard GREEN
+  blocks, then fixes r392..399 as an RP-only NOT_GREEN edge. O1C-0226 records
+  a renewed Double-GREEN at r400..415, whose second block reaches K
+  `2.099106355224986`, then rank #2. O1C-0227 grows that return to four
+  consecutive GREEN blocks through r431. O1C-0228 fixes another RP-only edge
+  at r432..439 and its immediate GREEN successor r440..447 at strict new
+  overall K maximum `2.135275792738182`, `+0.204909715805801%` over the prior
+  `2.1309093524400176`. At CP448 the same PID has 448×status0, generation0
+  and 448/448/448 parity PASS; canonical history is 17 GREEN / 1
+  `STRUCTURAL_GREEN_COST_CONTENDED` / 38 NOT_GREEN, with no
+  core/model/terminal. Continue untouched to fixed r463/terminal and the
+  natural 512-window budget.
   O1C-0168
   proves the matched
   memory-on/off difference for the exact
@@ -94,7 +100,7 @@
   Capsule SHA `686f3f98…`, commit `51c04b2`. This is a proven implementation
   mechanism, not cryptanalytic efficacy or launch authority. It cannot retrofit
   PID50123 and
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224/O1C-0225/O1C-0226/O1C-0227/O1C-0228
   explicitly used the current static natural feed. O1C-0213 v1's footer defect
   was caught before any science call/PID/runtime/query. Minimal v2 adds a real
   zero-query footer test, nice10/one-thread CPU isolation, no GPU/MPS and a 20%
@@ -443,8 +449,13 @@
   `STRUCTURAL_GREEN_COST_CONTENDED`, making a third structurally strong tail
   block. O1C-0222 seals r336..343 as canonical NOT_GREEN and r344..351 as the
   seventh GREEN. O1C-0223 seals r352..359/r360..367 as the eighth/ninth GREEN,
-  completing the first Triple-GREEN and aligned top-five cluster. The live
-  stream is 368×status0 with parity PASS. Continue unchanged to fixed r383 or an earlier
+  completing the first Triple-GREEN and aligned top-five cluster. O1C-0224
+  extends the run to five GREEN blocks through r383; O1C-0225 reaches six
+  through r391 and fixes the RP-only r392..399 edge. O1C-0226/O1C-0227 then
+  establish a renewed four-GREEN run through r431. O1C-0228 seals the next
+  RP-only edge and immediate r440..447 GREEN at strict new overall K maximum
+  `2.135275792738182`. The live stream is 448×status0 with 448/448/448 parity
+  PASS. Continue unchanged to fixed r463/terminal and natural512, or an earlier
   status10/status20/nonzero-core/key-model/new-overall-K event.
   O1C-0165
   remains reserved for a positive exact M238 parent and would then target M236.
@@ -552,8 +563,12 @@
   tail block with only K failing. The earlier perfect alternation ends
   positively through consecutive GREEN. O1C-0222 returns to the seventh GREEN
   at r344..351; O1C-0223 extends it through r367 into the first Triple-GREEN,
-  with aligned ranks #5/#3/#4. The score remains descriptive and the next
-  fixed boundary is r383.
+  with aligned ranks #5/#3/#4. O1C-0224/O1C-0225 extend the run to six GREEN
+  blocks through r391 before the RP-only r392..399 edge. O1C-0226/O1C-0227
+  establish a renewed four-GREEN sequence through r431; O1C-0228 then seals
+  another RP-only edge and an immediate GREEN/new overall K maximum
+  `2.135275792738182` at r447. The score remains descriptive and the next
+  fixed boundary is r463/terminal.
   O1C-0174 capsule SHA is `91465e76…`, commit `4a6093c`; O1C-0175 capsule SHA
   is `136b118e…`, commit `21069f7`; O1C-0176 capsule SHA is `87e82b7a…`,
   committed as `bc9dd2d`; O1C-0177/O1C-0179/O1C-0180/O1C-0181/O1C-0182/
@@ -583,12 +598,14 @@
   `cafe25c5dbc57af6b7f7e23ec3f93d019c32cfdb`. O1C-0196/0197/0198/0199/
   O1C-0200/O1C-0201/O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207/
   O1C-0208/O1C-0209/O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/
-  O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223 capsule SHAs are
+  O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224/O1C-0225/
+  O1C-0226/O1C-0227/O1C-0228 capsule SHAs are
   `94f40057…`/`65d13697…`/`9be5d8c3…`/`be7b04e9…`/`dc52c1d9…`/
   `75722db4…`/`86ec8166…`/`503d3322…`/`1c85b6a7…`/`084f9705…`/
   `6901c7cd…`/`4d5b7d16…`/`902718bb…`/`9c727e38…`/`1c3f47ba…`/
   `c147bfd7…`/`34a6d2b0…`/`facf3924…`/`99f2d3f5…`/`0c0e22f5…`/
-  `8892d3ea…`/`bd569513…`/`40a69535…`/`7f28e6c0…`/`5d2f38f9…`/`b242bc1f…`; their
+  `8892d3ea…`/`bd569513…`/`40a69535…`/`7f28e6c0…`/`5d2f38f9…`/`b242bc1f…`/
+  `91ee2d81…`/`d6ebebfe…`/`de1e70be…`/`7d2f336c…`/`11e50363…`; their
   commits are `0842819962`,
   `87eba005e8`, `26a51025ed`, `f4191f56b7`, `b5bdd3f259`, `41e224caac`,
   `7f5d86b12f`, `f2d3606`, `42318fc`, `082be9c`, `5dbd623`, `f4b2661`,
@@ -599,7 +616,8 @@
   `7fccc89806d341ac4321e02a48c15ca96aa0014e` and
   `280d3c571fe0d0dbb5b100042cc2a70599ed57d6` and
   `6f236e13de08d1f0def0061e4c8c41b451070980` and
-  `0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`.
+  `0847a67f006f35f3ef2d54ca7ca00c46a3e20b11` and `65124dc` and
+  `6a412a9` and `add5fb9` and `0603718` and `c19b390`.
   O1C-0210's separate actuator capsule/
   commit are `686f3f98…`/`51c04b2`; it is not part of this live score path.
   O1C-0213 v1's historical arm-private package capsule/payload/commit are
@@ -645,11 +663,15 @@
   O1C-0222 seals r351 at 352×status0: r344..351 is the seventh GREEN and
   aligned third-highest K. O1C-0223 seals r367 at 368×status0 and the first
   Triple-GREEN/top-five cluster; O1C-0224 extends it through r383 into the
-  first five consecutive GREEN blocks. The next fixed boundary is r399.
+  first five consecutive GREEN blocks. O1C-0225 seals the six-GREEN edge
+  through r399. O1C-0226/O1C-0227 extend a renewed GREEN run through r431,
+  and O1C-0228 seals r447 at 448×status0 with strict new overall K maximum
+  `2.135275792738182`. The next fixed boundary is r463/terminal, followed by
+  natural512.
   O1C-0210's selector-assumption actuator is isolated. O1C-0213 v2 now runs
   separately in PID15998/16108; r0 matches O1C-0167 on all 30 comparable
   scientific fields, while r191/r192/r199 remain the prospective checks.
-  O1C-0167 and all O1C-0215..0224 boundaries remain static natural feed.
+  O1C-0167 and all O1C-0215..0228 boundaries remain static natural feed.
   O1C-0168's preflight at commit `7ddd623` prepared the matched
   one-call M240 memory-off control: native capacity remains 512, the executor is
   hard-capped at one query, the full archived 107-receipt resident trajectory is
@@ -2382,7 +2404,8 @@ O1C-0017 result boundary are documented in
 | Page-21 type-safe rollover | — | 2026-07-21 07:51 | O1C-0106 zero-call three-namespace projection and atomic Page-21 / lineage-34 publication | prepared: fresh unburned Page 21 is 203 emitted + 3 inherited-derived + 41 new-derived = 247 clauses / 690,330 literals / 2,762,499 B, SHA `36091952…`; real v8/native-equivalent certification passes 247/247 with maximum UB `14.605986705470585 < tau` and 265-clause headroom. All eleven ACTIVE exclusions remain byte-exact in logical sidecars; registry stays 2,692. Canonical 17-file bundle manifest `91044c23…`; zero calls/reads/reveals/refits | complete |
 | O1C-0155 resident proof loop | native `74006` | 2026-07-22 | continual receipt-before-command exact search | natural terminal at 489 queries: final width244, `0/1/488` SAT/UNSAT/UNKNOWN, zero accepted shrinks; PID gone | complete |
 | O1C-0168 matched memory-off control | native `94781` | 2026-07-23 04:19 | one fresh exact M240 r0 replay | exact scientific match to archived r0/status0, ACK/STOP/footer complete, PID reaped; narrow frozen-identity causal bridge PROVEN | complete |
-| O1C-0167 resident M238 | O1C-0223 immutable r367 first-Triple-GREEN frontier | 2026-07-23 20:05 | repeated exact `{200,18}` M238 query from injected proven M240 | independently authorized and live; 368×status0. r344..367 forms the first Triple-GREEN at aligned K ranks #5/#3/#4; canonical history is 9 GREEN / 1 `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. O1C-0220 retains maximum `2.1309093524`; O1C-0221 retains historical first Double-GREEN. Same PID50123/generation0/full parity PASS. Static natural feed remains in force; never touch PID; next fixed boundary r383 or earlier true/new-K event | active |
+| O1C-0167 resident M238 | O1C-0228 immutable r447 strict-new-K frontier | 2026-07-23 22:03 | repeated exact `{200,18}` M238 query from injected proven M240 | independently authorized and live; 448×status0 and 448/448/448 parity PASS. O1C-0225 fixes the six-GREEN edge; O1C-0226/O1C-0227 grow a renewed four-GREEN run; O1C-0228 fixes another RP-only edge followed immediately by GREEN/new overall K maximum `2.135275792738182`. Canonical history is 17 GREEN / 1 `STRUCTURAL_GREEN_COST_CONTENDED` / 38 NOT_GREEN. Same PID50123/generation0, no core/model/terminal. Static natural feed remains in force; never touch PID; next fixed boundary r463/terminal, then natural512 | active |
+| O1C-0213 assumption-crossover arm | controller `15998`, native `16108` | 2026-07-23 20:34 | isolated natural-prefix run toward fixed r192 selector crossover | `LIVE/OPEN`; one-thread CPU-only, nice10, no GPU/MPS/Metal. r0 matched all 30 comparable O1C-0167 scientific fields; causal efficacy remains open. Observe only fixed r191 natural prefix, r192 actuation and r199 causal readout; no concurrent science and no transient receipt count is claimed here | active |
 | O1C-0166 resident M238 | terminal evidence frozen | 2026-07-23 12:32 | repeated exact `{25,235}` M238 query from injected proven M240 | natural terminal 512×status0 at r511, final width240, zero status10/status20/core/model/recovery; `UNKNOWN-AT-NATURAL-BUDGET`; never restart | complete |
 | Sibling W52 (external, read-only) | — | — | no live process after reboot | last durable checkpoint 417,495/16,777,216 cells (2.488464%) | unknown |
 
@@ -2427,11 +2450,12 @@ discovery runs scratch-first.
 
 | Attempt | Time | Hypothesis | Result | Claim level | Cost | Main breadcrumb | Artifact |
 |---|---|---|---|---|---|---|---|
+| `O1C-0225..0228` | 2026-07-23T22:03:42+02:00 | The first six-GREEN edge can be followed by another coherent regime and exceed the retained K maximum without being promoted to an exact or causal endpoint | O1C-0225 fixes r392..399 as RP-only NOT_GREEN after six GREEN blocks; O1C-0226/O1C-0227 extend r400..431 to four GREEN blocks; O1C-0228 fixes r432..439 as RP-only and r440..447 as immediate GREEN/new overall K maximum `2.135275792738182`, `+0.204909715805801%`. CP448 is 17 GREEN / 1 structural / 38 NOT_GREEN, 448/448/448 parity PASS, all status0, no core/model/terminal in PID50123/generation0 | `IMMUTABLE_O1C0167_R447_STRICT_NEW_OVERALL_K_MAXIMUM_FIXED_BOUNDARY`; ladder remains `OPEN` | zero process intervention; four immutable 14,495/14,474/14,533/14,675-byte capsules `d6ebebfe…`/`de1e70be…`/`7d2f336c…`/`11e50363…`, commits `6a412a9`/`add5fb9`/`0603718`/`c19b390` | strongest current descriptive recurrence/maximum evidence; no causal routing, M238/core or key/bit recovery. Continue untouched to r463/terminal and natural512 | [r399](scratch/o1c0225_o1c0167_seq399_six_green_edge/O1C0225_O1C0167_SEQ399_SIX_GREEN_EDGE_20260723.json) / [r415](scratch/o1c0226_o1c0167_seq415_double_green/O1C0226_O1C0167_SEQ415_DOUBLE_GREEN_20260723.json) / [r431](scratch/o1c0227_o1c0167_seq431_four_green/O1C0227_O1C0167_SEQ431_FOUR_GREEN_20260723.json) / [r447](scratch/o1c0228_o1c0167_seq447_new_kmax/O1C0228_O1C0167_SEQ447_NEW_KMAX_20260723.json) |
 | `O1C-0218` | 2026-07-23T18:16:51+02:00 | The consecutive RP-only K-max trajectory can convert into another all-guard GREEN/new maximum | 288×status0 in PID50123/generation0, parity PASS and no status10/status20/core/model/terminal. r272..279 is RP-only NOT_GREEN at K/RP/RD/RW `1.8458898619500057`/`1.305296046260182`/`2.910857599803914`/`1.0559885440544123`. r280..287 is GREEN at `1.992082391218552`/`1.5902824962534021`/`2.805212382857744`/`1.0602608281267443`: third GREEN, strict new maximum `+4.175955624147543%` versus r271 and `+7.957871035168074%` versus r223; RP margin `+6.018833083560141%` | `IMMUTABLE_O1C0167_R287_THIRD_GREEN_NEW_K_MAX_EVENT`; ladder remains `OPEN` | strongest current descriptive score milestone; 9,164-byte capsule `8892d3ea…`, commit `6c1b77750537c28566b236591ef4bfe7321cd64a`. Exact 518,830-byte physical prefix `363042a2…`; 518,778-byte projection `6fff71a4…` | GREEN set exactly {r192..199, r216..223, r280..287}; continue unchanged to fixed r303, scoring r288..295/r296..303 | [Capsule](scratch/o1c0218_o1c0167_seq287_third_green_kmax/O1C0218_O1C0167_SEQ287_THIRD_GREEN_KMAX_20260723.json) |
 | `O1C-0217` | 2026-07-23T17:58:00+02:00 | Resident compounding can rebound from the r255 fallback into consecutive strict overall K maxima | 272×status0 in PID50123, parity PASS and no status10/status20/core/model/terminal. r256..263 reaches K/RP/RD/RW `1.895505904368527`/`1.4335113201722323`/`2.8451383150941973`/`1.0654353791482074`, a strict new K maximum `+2.724055426764993%`. r264..271 immediately reaches `1.912228574514555`/`1.4953425930030144`/`2.6868897874703235`/`1.0482273202301429`, another `+0.8822272780838025%` and `+3.6303150648938187%` versus r223. Both pass K/RD/RW, fail only RP; latest RP needs `+0.311460866478249%` | `IMMUTABLE_O1C0167_R271_CONSECUTIVE_NEW_K_MAX_EVENT`; ladder remains `OPEN` | positive descriptive score progress; 9,532-byte capsule `0c0e22f5…`, commit `960e4bd`. Bounded LIVE/ACK and stable projections pinned; physical r263/r271 checkpoint prefixes not retained before atomic replacement and not claimed | post-capsule r272..279 is unsealed RP-only NOT_GREEN at K `1.8458898620`; live count 280×status0. Continue unchanged to fixed r287 | [Capsule](scratch/o1c0217_o1c0167_seq271_consecutive_kmax/O1C0217_O1C0167_SEQ271_CONSECUTIVE_KMAX_20260723.json) |
 | `O1C-0216` | 2026-07-23T17:34:19+02:00 | The fixed r255 boundary can be sealed without converting two NOT_GREEN blocks into a permanent trajectory verdict | 256×status0 in PID50123, parity PASS and no status10/status20/core/model/terminal. r240..247 is NOT_GREEN at K/RP/RD/RW `1.7150643049488035`/`1.3365126195088841`/`2.8726220971266434`/`1.142471492425425`; r248..255 is NOT_GREEN at `1.4630019989483223`/`1.316669079752057`/`2.7145607272857553`/`1.2922399990519438`. GREEN set and r223 maximum unchanged | `IMMUTABLE_O1C0167_R255_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`; ladder remains `OPEN` | descriptive fixed boundary; 7,952-byte capsule `99f2d3f5…`, commit `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac` | O1C-0217 subsequently records consecutive strict new K maxima through r271 | [Capsule](scratch/o1c0216_o1c0167_seq255_boundary/O1C0216_O1C0167_SEQ255_BOUNDARY_20260723.json) |
 | `O1C-0215` | 2026-07-23T17:12:24+02:00 | The fixed r239 boundary can preserve the post-second-GREEN regime without inventing a new GREEN, maximum or endpoint | r0..239 are 240 receipts/ACK/checkpoint attempts, all status0 in PID50123 with parity PASS and no SAT/core/model/terminal. r224..231 is NOT_GREEN at K/RP/RD/RW `1.7901377054380596`/`1.4642063594979413`/`2.7173055424903376`/`1.1142533322796657`: only RP fails, by `2.444576221778731%`. r232..239 is NOT_GREEN at `1.5704154128274683`/`1.1517249048708902`/`2.524350866235212`/`1.0857621284354322`: K/RP fail. Best and GREEN set remain r216..223 K `1.8452405295854866` and {r192..199, r216..223} | `IMMUTABLE_O1C0167_R239_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`; ladder remains `OPEN` | descriptive fixed boundary, zero exact core/key/process action; 7,693-byte capsule `facf3924…`, parent ledger `ea7f0b5`, commit `ca15a49`; `make all` and independent audit PASS | post-capsule r240..247 is separately unsealed NOT_GREEN at `1.7150643049`/`1.3365126195`/`2.8726220971`/`1.1424714924`; live count 248×status0, same PID, parity PASS, no core/model. Continue unchanged to fixed r255 | [Capsule](scratch/o1c0215_o1c0167_seq239_boundary/O1C0215_O1C0167_SEQ239_BOUNDARY_20260723.json) |
-| `O1C-0213` | 2026-07-23T16:59:03+02:00 | O1C-0210's actuator can be packaged as a fully isolated future cold arm without implicitly authorizing or starting it | Public-selector/natural SHAs `878a978f…`/`f6953e92…`; same 256 variables, 255/256 positions differ. r0..191 natural, r192+ selector, `assumption_count == query_width`. 11/11 plus Ruff/Pyright/compile/validate-only PASS. Resource gate intentionally absent and bypass rejected | `ZERO_SCIENCE_ARM_PRIVATE_FUTURE_RUN_PACKAGE`; `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE` | zero science calls, launch, signal, GO, PID or runtime; 9,046-byte capsule `942a0988…`, payload `5178be77…`, commit `dc1485b` | arm-ready only; a fresh resource/authorization gate remains mandatory before launch. Current PID50123 and r303 resume are unchanged | [Capsule](scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_20260723T165903+0200.json) |
+| `O1C-0213` | 2026-07-23T20:34:44+02:00 | The proven assumption actuator can run as an isolated natural-prefix arm without touching O1C-0167 | Corrected v2 passed 14/14 after v1's pre-science footer defect. One controller/native pair PID15998/16108 is `LIVE/OPEN`, nice10/one-thread CPU-only, no GPU/MPS/Metal; r0 natural matches all 30 comparable O1C-0167 scientific fields | mechanism/preflight proven; causal efficacy `OPEN` | v2 capsule `8d2fa689…`, payload `74980069…`, commit `eb67423`; launch gate `04f873f0…`, commit `924a4f9` | observe only fixed r191 natural prefix, r192 selector actuation and r199 causal readout; no transient receipt count, concurrent science or effect on O1C-0167 is claimed | [v2 capsule](scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PARALLEL_PREFLIGHT_CAPSULE_20260723T203250+0200.json) / [Gate](scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_PARALLEL_RESOURCE_GATE.json) |
 | `O1C-0214` | 2026-07-23T16:52:50+02:00 | A second all-guard regime can recur after two NOT_GREEN blocks and set a new K maximum without becoming an exact endpoint | 224×status0; no SAT/core/model/terminal. r208..215 is NOT_GREEN at K/RP/RD/RW `1.4793032144405938`/`1.2675862677598395`/`2.3144045036000085`/`1.157847053398658`. r216..223 is the second GREEN at `1.8452405295854866`/`1.6012867594117157`/`2.781424190066079`/`1.143708068541117` and raises the overall K maximum `3.6048372343324834%` | `IMMUTABLE_O1C0167_R223_SECOND_GREEN_NEW_K_MAX_EVENT`; ladder remains `OPEN` | descriptive recurrence/new-K signal, zero exact core/key/process action; 7,642-byte capsule `34a6d2b0…`, commit `7ea440b` | two GREEN blocks separated by two NOT_GREEN blocks show recurrent score regimes; current arm remains static natural feed. Continue unchanged to fixed r239 or earlier status10/status20/nonzero-core/key-model/new-overall-K event | [Capsule](scratch/o1c0214_o1c0167_seq223_second_green_kmax/O1C0214_O1C0167_SEQ223_SECOND_GREEN_KMAX_20260723.json) |
 | `O1C-0212` | 2026-07-23T16:32:26+02:00 | The fixed r207 boundary can localize the first GREEN without erasing it or promoting it to an endpoint | 208×status0; no SAT/core/model/terminal. r200..207 is NOT_GREEN at K/RP/RD/RW `1.6978845546541814`/`1.4375931501612194`/`2.3546443682451734`/`1.0836087451321574`; K/RP fail and RD/RW pass. K/RP fall `3.6542860202788934%`/`6.47391932736635%` from r192..199 | `IMMUTABLE_O1C0167_R207_POST_FIRST_GREEN_NOT_GREEN_BOUNDARY`; ladder remains `OPEN` | descriptive score localization, zero exact core/key/process action; 6,324-byte capsule `c147bfd7…`, commit `006c639` | first GREEN is preserved but not immediately repeated; current arm remains static natural feed. Continue unchanged to fixed r223 or earlier status10/status20/nonzero-core/key-model/new-overall-K event | [Capsule](scratch/o1c0212_o1c0167_seq207_post_green_fallback/O1C0212_O1C0167_SEQ207_POST_GREEN_FALLBACK_20260723.json) |
 | `O1C-0211` | 2026-07-23T16:22:10+02:00 | A predeclared all-guard event can be sealed at r199 without converting a descriptive score into an exact endpoint or route | 200×status0; no SAT/core/model/terminal. r192..199 is O1C-0167's first GREEN at K/RP/RD/RW `1.7622834317378695`/`1.5371040246978602`/`2.430599413846654`/`1.0968129413804935`; RP rebounds `25.24230312802335%` from r184..191 while K remains `-1.0529602084028995%` below the retained r175 maximum | `IMMUTABLE_O1C0167_R199_FIRST_GREEN_BLOCK_EVENT`; ladder remains `OPEN` | descriptive first-GREEN signal, zero exact core/key/process action; 6,552-byte capsule `1c3f47ba…`, commit `9f3175a` | GREEN arrives by RP rebound, not a new K maximum; O1C-0210 was not used and the current arm remains static natural feed. Continue unchanged to fixed r207 or earlier status10/status20/nonzero-core/key-model event | [Capsule](scratch/o1c0211_o1c0167_seq199_first_green/O1C0211_O1C0167_SEQ199_FIRST_GREEN_20260723.json) |
@@ -2620,6 +2644,10 @@ discovery runs scratch-first.
 | `O1C-0210` actuator capsule / generated source / native binary / unit binary | `686f3f98acac88fa96dadb4dc9b87c9589fe2b512ace60ad763234b4cd54d785` / `79fcd00c9aa224351058f717c7759055f607050d8d4b2ecd9180b5f199f747b4` / `bff5800ab738e6d5c35c15c7d65fae9145e6c518e00d397581c721577269834f` / `8b90ea92f73f55a745f624737414276b36fe08921409d9f398598859c4659721` (`51c04b2`) |
 | `O1C-0213` arm capsule / payload / public selector / natural order | `942a09883f1bf976d236e4c6cfc3460b19b899924321e1d3f56086542603c0f1` / `5178be77346e6aa8251e1e38a1146decbfa361091245bcf9f975e4399885fcc7` / `878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751` / `f6953e92646551e7cd33d002e212da3f41b14d4e271b162921a1234ce417d15e` (`dc1485b`) |
 | `O1C-0213` parallel-v2 capsule / payload / launch gate | `8d2fa6895b15ac3c084724ce7adf517e1da2738094f14592640b590ee1d2fc79` / `74980069a74817ef69518bd0f4a5dd4fa8ee08031180d2f2a1220dfe33a19f67` / `04f873f0fc693c9029724faebf900da09ac6b11b1a805e7607604f2bea843d5b` (`eb67423` / `924a4f9`) |
+| `O1C-0225` O1C-0167 r399 six-GREEN-edge capsule | `d6ebebfe4a20039baec5495aa85c987fe507fa88e4bc626f007f0518b963b26c` (`6a412a9`) |
+| `O1C-0226` O1C-0167 r415 renewed-Double-GREEN capsule | `de1e70bee1000a8f286012ce29fd89af4823ac68a4597557f6c2e882e8be7049` (`add5fb9`) |
+| `O1C-0227` O1C-0167 r431 four-GREEN capsule | `7d2f336c86d629b30c6f417080c34fb596490341623de9d9835eaa475c098711` (`0603718`) |
+| `O1C-0228` O1C-0167 r447 strict-new-K capsule | `11e503633610add505619c5800cedfe9d2d85f3c813db39b39105e14a296d919` (`c19b390`) |
 | `O1C-0211` O1C-0167 r199 capsule / bounded LIVE / ACK / checkpoint projection | `1c3f47bac65ea78494db96b23f10744d5a0f35d523274f0aaff822269bc12ce2` / `eae20c5d07116aebcecd645f4936bd9d91e8f60105345ad4ab3fe3118c69f3ff` / `42281da453e2c1366917260910cea5971203b253d32183ed8547d80c488bad35` / `da58be89c9d485844aa6240a172831eba361f00862f7a9ce7b3563914913c9e1` (`9f3175a`) |
 | `O1C-0212` O1C-0167 r207 capsule / bounded LIVE / ACK / checkpoint projection | `c147bfd72be43ef24c678e953f75e6cf706703c79bc6d2a455f752b7ad55639e` / `3f325b1582474f3f39df91fdffdf4fd5788b6d54b26a768c480efa17ed82f4b1` / `e69428361d066440bafb71a73d6faa0795dff5471cad38719ac54e43a3282134` / `fb3a4926559a2df55dc96e6984cb86d4a6c0b9fa608e625989e451a8c31c6247` (`006c639`) |
 | `O1C-0214` O1C-0167 r223 capsule / bounded LIVE / ACK / checkpoint projection | `34a6d2b0bc83b74d79ce34a17547ca2fb3a192bf522092a1acaa9464f7c0dabb` / `24a914cd9cdd19976216a301e4a52806a58ea0880e4b06e7b231fccb51416bfe` / `cc000a8f4cf3e5292a14afc98e51153aa015d9e4b9d0cc85237ee1f04cba1aee` / `80fa3dcd9f477bc88be72492e452aa3ae2036902f581be7710ef626acada4e61` (`7ea440b`) |
@@ -3079,22 +3107,23 @@ capsule/generator/commit triples `1b47f885…`/`d86a056c…`/
   by two NOT_GREEN blocks but receipt223 has no core/model. O1C-0215 seals
   r0..239 as 240×status0. r224..231 is RP-only NOT_GREEN at K
   `1.7901377054`; r232..239 is K/RP NOT_GREEN at K `1.5704154128`; the best
-  block and GREEN set remain unchanged. O1C-0216 seals r255. O1C-0217 then
-  seals consecutive new overall K maxima through r271,
-  `1.8955059044→1.9122285745`; both are RP-only NOT_GREEN and the latest RP
-  needs only `+0.3114608665%` relatively. Post-capsule r272..279 is unsealed
-  RP-only NOT_GREEN; the same PID is at 280×status0, parity PASS and no
-  core/model. Continue unchanged to fixed r287 or an earlier
-  status10/status20/nonzero-core/key-model/new-overall-K event.
+  block and GREEN set remain unchanged. O1C-0216 seals r255; O1C-0217 through
+  O1C-0224 then preserve the exact trajectory through the first five-GREEN
+  motif at r383. O1C-0225 seals its six-GREEN right edge at r399.
+  O1C-0226/O1C-0227 grow the post-edge return into four consecutive GREEN
+  blocks through r431. O1C-0228 seals 448×status0 through r447: r432..439 is
+  RP-only NOT_GREEN and r440..447 immediately returns GREEN at strict new
+  overall K maximum `2.135275792738182`. Parity is 448/448/448 PASS with no
+  core/model/terminal in unchanged PID50123/generation0. Continue untouched
+  to fixed r463/terminal and natural512 or an earlier true event.
   O1C-0210
   separately proves a future selector-to-`solver.assume()` actuator, but
   cannot retrofit PID50123, was not used by
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217, and remains
-  unlaunched. O1C-0213
-  seals the arm-private cold-arm package with r0..191 natural and r192+
-  selector, but intentionally omits the mandatory resource gate and creates no
-  science/launch/GO/PID/runtime state. Gate bypass is rejected; the package is
-  ready only, and the r287 resume is unchanged.
+  O1C-0167's static-natural O1C-0211/O1C-0212/O1C-0214..O1C-0228
+  boundaries. O1C-0213 v2 is separately `LIVE/OPEN` in isolated
+  controller/native PID15998/16108 under natural prefix; observe only its
+  fixed r191/r192/r199 boundaries. It changes no O1C-0167 interpretation,
+  launches no concurrent science and has no claimed transient receipt count.
   O1C-0168 has already
 consumed its one allowed fresh control: exact r0/status0 match plus archived
 r106/status20 proves the causal resident benefit only for the frozen M240

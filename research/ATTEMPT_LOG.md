@@ -6847,3 +6847,52 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   Next natural checks are r191 natural-prefix integrity, r192 actual
   `878a978f…` selector actuation, and r199 causal readout. Do not launch any
   concurrent science.
+
+## O1C-0225 through O1C-0228 — recurring GREEN regimes and a new K maximum through r447
+
+- **O1C-0225, fixed r399:** r384..391 is the twelfth GREEN and extends
+  r344..391 to O1C-0167's first six consecutive disjoint all-guard GREEN
+  blocks. r392..399 then fixes the right edge as RP-only NOT_GREEN:
+  K `1.8231958997299935`, RP `1.4727993997026183`, with K/RD/RW still
+  passing. The 400-receipt boundary remains all status0 with no core/model.
+  Immutable
+  [capsule](../scratch/o1c0225_o1c0167_seq399_six_green_edge/O1C0225_O1C0167_SEQ399_SIX_GREEN_EDGE_20260723.json)
+  is 14,495 bytes / SHA
+  `d6ebebfe4a20039baec5495aa85c987fe507fa88e4bc626f007f0518b963b26c`,
+  commit `6a412a9`, recorded `2026-07-23T20:51:34+02:00`.
+- **O1C-0226, fixed r415:** the isolated edge is followed by a new
+  Double-GREEN at r400..407/r408..415. The second block reaches K
+  `2.099106355224986`, then the second-highest aligned K behind the retained
+  `2.1309093524400176`; it is not yet a new maximum. Immutable
+  [capsule](../scratch/o1c0226_o1c0167_seq415_double_green/O1C0226_O1C0167_SEQ415_DOUBLE_GREEN_20260723.json)
+  is 14,474 bytes / SHA
+  `de1e70bee1000a8f286012ce29fd89af4823ac68a4597557f6c2e882e8be7049`,
+  commit `add5fb9`, recorded `2026-07-23T21:18:44+02:00`.
+- **O1C-0227, fixed r431:** r416..423/r424..431 also pass all four guards,
+  extending r400..431 into O1C-0167's second consecutive four-GREEN sequence.
+  r424..431 reaches K `2.0724052307485636`; the prior overall maximum still
+  holds. Immutable
+  [capsule](../scratch/o1c0227_o1c0167_seq431_four_green/O1C0227_O1C0167_SEQ431_FOUR_GREEN_20260723.json)
+  is 14,533 bytes / SHA
+  `7d2f336c86d629b30c6f417080c34fb596490341623de9d9835eaa475c098711`,
+  commit `0603718`, recorded `2026-07-23T21:41:04+02:00`.
+- **O1C-0228, fixed r447:** r432..439 ends that four-GREEN sequence solely
+  on RP, at K/RP `1.7979798481848432`/`1.4832987096649812`. Its immediate
+  successor r440..447 is GREEN and sets a strict new overall K maximum
+  `2.135275792738182`, an absolute gain `0.00436644029816424` and relative
+  gain `0.204909715805801%` over r312..319. At CP448 the canonical history is
+  17 GREEN / 1 `STRUCTURAL_GREEN_COST_CONTENDED` / 38 NOT_GREEN. All
+  448 receipts, ACKs and checkpoint attempts pass parity, all are status0, and
+  PID50123/generation0 has no core/model/terminal. Immutable
+  [capsule](../scratch/o1c0228_o1c0167_seq447_new_kmax/O1C0228_O1C0167_SEQ447_NEW_KMAX_20260723.json)
+  is 14,675 bytes / SHA
+  `11e503633610add505619c5800cedfe9d2d85f3c813db39b39105e14a296d919`,
+  commit `c19b390`, recorded `2026-07-23T22:03:42+02:00`.
+- **Narrow decision and advance:** recurring GREEN motifs and the new
+  descriptive K maximum are `PROVEN` under the frozen score only. They imply
+  no causal routing advantage, M238/core or key/bit recovery, and authorize no
+  process action. O1C-0167 remains `LIVE/OPEN`; leave it untouched and observe
+  next at fixed r463 or an earlier terminal/true event, continuing to its
+  natural 512-window budget. O1C-0213 remains the isolated `LIVE/OPEN`
+  natural-prefix arm; observe only r191/r192/r199 and launch no concurrent
+  science.
