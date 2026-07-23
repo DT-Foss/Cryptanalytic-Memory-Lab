@@ -6675,3 +6675,42 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   Never touch PID50123; continue observation at fixed r335, scoring
   r320..327/r328..335, or stop earlier only on a true/new-K event. O1C-0213
   remains resource-gated and unlaunched.
+
+## O1C-0221 — first consecutive Double-GREEN boundary through r335
+
+- **Strongest current pattern milestone:** r320..327 is canonical GREEN at
+  K/RP/RD/RW
+  `1.9328207259880756`/`1.5017410832434785`/`2.92753641788518`/
+  `1.0848185681863705`, with all four guards true. It is O1C-0167's sixth
+  GREEN and joins r312..319 to form this identity's first adjacent, disjoint
+  all-guard Double-GREEN pair—the first realized O1C-0169 double-block motif.
+  r328..335 is then `STRUCTURAL_GREEN_COST_CONTENDED`, not a simple negative:
+  K/RP/RD/RW
+  `1.6705207157480486`/`1.5265922472445232`/`2.680267436249733`/
+  `1.210873363052618`, guards false/true/true/true, making it the third
+  consecutive structurally strong tail block. The earlier perfect
+  NOT_GREEN/GREEN alternation ends positively through consecutive GREEN.
+  GREEN set is exactly {r192..199, r216..223, r280..287, r296..303,
+  r312..319, r320..327}. The overall K maximum remains O1C-0220's r312..319
+  value `2.1309093524400176`.
+- **Boundary and provenance:** r0..335 contains 336 contiguous status0
+  receipts, ACKs and checkpoint attempts in PID50123/generation0, full parity
+  PASS and no status10/status20/core/model/terminal. LIVE is 523,301 bytes /
+  337 lines / SHA `24844ba5…`; ACK is 216,164 bytes / 336 lines /
+  `1609a01e…`. Receipt335 is 1,557 bytes / `9b8c4357…`, generation2033;
+  ACK335 is 644 bytes / `604761d7…`, generation2034. Captured raw checkpoint
+  prefix is 605,538 bytes / `92cddfba…`; reproducible projection is 605,486
+  bytes / `156d0402…`; full checkpoint is 609,889 bytes / `0bdde0ed…`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0221_o1c0167_seq335_first_double_green/O1C0221_O1C0167_SEQ335_FIRST_DOUBLE_GREEN_20260723.json)
+  is 10,418 bytes with SHA
+  `7f28e6c026b26b633b0228678500416ac278381ed81f1bcfd83374705b33b472`,
+  commit `280d3c571fe0d0dbb5b100042cc2a70599ed57d6`, recorded at
+  `2026-07-23T19:24:07+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R335_FIRST_CONSECUTIVE_DOUBLE_GREEN_FIXED_BOUNDARY`.
+  O1C-0167 remains `OPEN`, unchanged and static-natural. The pattern is
+  descriptive only: no exact M238/core/key/bit recovery, causal, predictive,
+  routing, stop/switch or process authority follows. Never touch PID50123;
+  continue observation at fixed r351, scoring r336..343/r344..351 against
+  retained K threshold `2.1309093524400176`. O1C-0213 remains sealed,
+  resource-gated and unlaunched; no concurrent science.
