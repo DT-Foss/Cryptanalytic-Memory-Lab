@@ -2763,3 +2763,100 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Reopen:** only a materially larger parent attic or a new strict exact subset
   can change its marginal accounting; the clause's logical validity itself is
   already settled.
+
+## O1C-0177/0179/0180/0181/0182/0183/0185/0186/0187 — cooling is a phase, not a permanent arm verdict
+
+- **Evidence:** O1C-0177's three post-r71 blocks cool monotonically to K
+  `1.641923` at r95 and are all NOT_GREEN. Under the unchanged PID and frozen
+  score, O1C-0179 later rebounds to a new K maximum `1.771297` at r111;
+  O1C-0180 raises it to `1.801031` at r119 and reaches the first GREEN block at
+  r127 (`RP/RD/RW/K=1.517800/2.038073/0.400184/1.758803`). O1C-0181 then
+  prospectively records two further K maxima: r135 is NOT_GREEN solely because
+  RP misses its guard (`K=1.884428`), while r143 repeats GREEN and raises K to
+  `1.885291`. O1C-0182 then raises K above two at r151 (`2.008141`) while still
+  failing only RP; r159 falls back to `1.914858` and creates no metric event,
+  but independently satisfies the prospectively fixed fallback. O1C-0183
+  records r167 at `1.896215` (NOT_GREEN solely RP), then r175 repeats GREEN and
+  raises the maximum to `2.018409419024`. Sealed O1C-0185 consumes r191's
+  fixed fallback at `1.951505769979`, NOT_GREEN solely RP and below the maximum;
+  all 192 receipts remain status0 with no terminal/SAT. Immutable O1C-0186
+  then raises K to `2.126809550830` at r199 while still failing only RP; all
+  200 sealed receipts remain status0. A later bounded read through r215 finds
+  216 status0 receipts; block208..215 K `1.960976867249`, guards `T/F/T/T`,
+  is below the r199 maximum and creates no event. O1C-0187 then seals r223:
+  block216..223 passes every guard and repeats GREEN at K `2.097090103983019`,
+  but remains below the r199 maximum, so the fixed fallback is the sole event.
+  All 224 sealed receipts remain status0. The bounded live frontier through
+  r231 reaches 232 status0 receipts; block224..231 K `2.0277878964018674`,
+  guards `T/F/T/T`, has exact below-max K-squared delta
+  `-58439380587261598478130519040/142051713261351959693153319813`, and is
+  another no-event.
+- **Breadcrumb:** a negative window at one resident state is not a permanent
+  negative for the same mechanism after further causal compounding. The useful
+  retained object is the complete trajectory with immutable event thresholds,
+  not a one-block verdict.
+- **Boundary:** r231 remains status0. GREEN or a K maximum is a descriptive
+  mechanism event, not exact M238, recovery, endpoint prediction, causal proof
+  or permission to stop/switch. Same-horizon O1C-0162 remains NOT_GREEN only
+  through r127 because its immutable run ends there; no comparator is fabricated
+  after that horizon, and one live identity is insufficient to promote the score
+  into a general router.
+- **Advance:** first-GREEN, the sealed r199 maximum, and fixed fallbacks through
+  r223 are consumed scientifically; r231 is an explicit no-event. Continue
+  unchanged to r239 or an earlier terminal/SAT/new-K event; the r255 fixed
+  fallback remains absolute. O1C-0185 is sealed at audited commit
+  `573ad3f0fe312432368151302fd72b977da6e22e`; O1C-0186 is sealed under
+  capsule/generator `847904ea…`/`e0b6cb83…`, 21/21 tests plus independent
+  audit, commit `c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`. O1C-0187 is sealed under
+  capsule/generator `cbae452d…`/`5e88a93f…`, six-pread full regeneration,
+  commit `6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`.
+
+## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
+
+- **Evidence:** exhaustive bounded replay finds exactly 21 unique qualifying
+  paid exact clauses, partitioned M245=`9`, M244=`10`, M242=`1`, M240=`1`,
+  from `41` authoritative, `3` byte-copy and `8` toy occurrences. The current
+  chain and frozen scan sets match exactly; the attic remains 85,504 keys.
+- **Do not repeat:** do not rescan the same frozen snapshot hoping for another
+  omitted paid core or count the closure as new key-domain gain. O1C-0178 adds
+  zero keys and only proves snapshot completeness under its qualification
+  contract. Use only repaired capsule `3086503f…`, generator `41ae22cc…` and
+  repair commit `594a1da`; earlier pins are stale.
+- **Reopen:** a genuinely new status20 artifact or a deliberately enlarged,
+  separately frozen source boundary creates a new inventory question. It does
+  not invalidate the O1C-0178 closure.
+
+## O1C-0155 terminal — continual search can finish honestly without shrinking
+
+- **Evidence:** the same resident PID reaches its natural
+  `hierarchical_deletion_complete` footer after 489 queries with final width244,
+  `0/1/488` SAT/UNSAT/UNKNOWN and zero accepted shrinks.
+- **Interpretation:** this is a local no-gain endpoint, not a failure of the
+  living mechanism. Receipt-before-command continuation across 488 UNKNOWNs
+  remains proved; this particular hierarchy found no strict subset or key.
+- **Do not repeat:** never restart PID74006 or replay the same hierarchy. Its
+  useful next consequence was the exact core it naturally freed for O1C-0168.
+- **Durable evidence:** O1C-0184 freezes the complete transcript/result as
+  byte-exact SHA `ac26ec91…`/`adf08537…` under capsule `96bdb94d…` and
+  generator `0633a5d3…` (14/14 tests). Use the
+  [self-contained package](../scratch/o1c0184_o1c0155_terminal_capsule/O1C0184_O1C0155_TERMINAL_CAPSULE_20260723.json),
+  [frozen transcript](../scratch/o1c0184_o1c0155_terminal_capsule/frozen/O1C0155_RESIDENT_PROOF_LOOP_20260722_LIVE.jsonl)
+  and [frozen result](../scratch/o1c0184_o1c0155_terminal_capsule/frozen/O1C0155_RESIDENT_PROOF_LOOP_RESULT_20260722.json),
+  not the untracked research copies. Initial commit `e0422be`; fresh-checkout
+  reproducibility repair `6bb801b`, with 19/19 archive tests. Fresh verification
+  materializes 0644 files and enforces 0444 only after their hashes pass.
+
+## O1C-0168 — cold replay equality isolates retained proof state
+
+- **Evidence:** one fresh M240 query exactly reproduces archived O1C-0161 r0
+  scientific SHA `8fe82d22…` with no mismatched scientific fields, while the
+  archived identical one-PID run reaches status20 only at r106.
+- **Breadcrumb:** for this frozen identity, repeated cold starts are not an
+  alternative path to the resident endpoint; the changing factor is retained
+  same-PID proof state across equal 4,096-conflict windows.
+- **Boundary:** this is a causal result for one exact M240 identity and its
+  equal-total-budget geometry. Do not extrapolate the speedup to other masks,
+  general solver workloads, key recovery or cryptanalytic success, and do not
+  rerun the consumed one-call control. In particular, equal-budget memory-off
+  remains `OPEN` for O1C-0158's distinct M242 identity. Result SHA
+  `8d4224aa…`, independent audit PASS, commit `30a2bf0`.

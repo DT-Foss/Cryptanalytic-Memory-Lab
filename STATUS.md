@@ -1,14 +1,27 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-23T02:53:27+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-23T05:58:41+02:00 (`Europe/Berlin`)
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 now proves same-query resident proof-state
   compounding and the exact M242 core. O1C-0161 proves the next exact M240 rung;
   O1C-0162 is locally `UNKNOWN-AT-BUDGET`, and O1C-0166 is the live alternative
   M238 rung. O1C-0170/O1C-0171 prove the current 85,504-key exact attic from
-  already-paid status-20 clauses. Equal-total-budget memory-off performance
-  remains `OPEN`, with its one-call O1C-0168 control implementation-ready.
+  already-paid status-20 clauses, and O1C-0178 proves that the paid exact-core
+  inventory is complete at its frozen repository snapshot. O1C-0183 seals the
+  live O1C-0166 trajectory through r175's repeat-GREEN/new-K-maximum event, and
+  the sealed O1C-0185 record reaches the fixed r191 fallback while the exact
+  M238 endpoint remains `OPEN`. O1C-0186 immutably seals r199's higher K
+  maximum with all 200 receipts status0. O1C-0187 then seals r223's repeat
+  GREEN below that maximum, with the absolute fixed fallback as the sole event
+  and all 224 receipts status0. A bounded live read through r231 confirms 232
+  status0 receipts and no later event; observe r239 or an earlier terminal/SAT/
+  new-K event, while fallback r255 remains. O1C-0168 proves the matched
+  memory-on/off difference for the exact
+  frozen M240 identity: a fresh process reproduces archived r0/status0 exactly,
+  while the resident one-PID trajectory reaches status20 at r106. This narrow
+  causal result does not generalize to other queries or recovery; equal-budget
+  memory-off remains `OPEN` for the distinct M242 identity.
   These entries are independent and may change only through a concrete artifact.
   [Ledger](research/INVARIANT_SCIENCE_LEDGER.md)
 - **Latest exact-domain union:** a complete inventory of previously paid,
@@ -26,6 +39,78 @@
   commit `1c7281b`; [O1C-0171 capsule](scratch/o1c0171_live_m244_union_promotion/O1C0171_LIVE_M244_UNION_PROMOTION_20260723.json)
   SHA `60baa5ef6769ba6e6ac07da0dca191cb5a677d6b68e7e34c0135807769cc078f`,
   commit `2628e53`.
+- **Paid exact-core inventory closure:** O1C-0178 exhaustively closes the
+  project-only paid exact-core inventory at its frozen 2,299-path snapshot:
+  **21 unique qualifying clauses** split as M245=`9`, M244=`10`, M242=`1`,
+  M240=`1`, reconstructed from `41` authoritative, `3` byte-copy and `8` toy
+  occurrences (`52` total). The scan/current-chain difference is empty and the
+  exact attic independently remains **85,504** keys with fingerprint
+  `b806410c…`. This is `PROVEN` snapshot completeness with **zero new exact
+  keys**, not a claim about future artifacts. [O1C-0178 capsule](scratch/o1c0178_paid_exact_core_inventory_closure/O1C0178_PAID_EXACT_CORE_INVENTORY_CLOSURE_20260723.json)
+  SHA `3086503f18b438cb05a4628f76a350937d851d2107f5d1b62377b87afbdc2dad`,
+  repair commit `594a1da`.
+- **Latest live M238 trajectory:** O1C-0177 seals the r95 fallback after three
+  cooling NOT_GREEN blocks. O1C-0179 then records a prospective new K maximum
+  `1.771296901397` at r111 while RP alone still fails. O1C-0180 seals 128
+  contiguous status0 receipts: block `112..119` raises exact K again to
+  **`1.801030703063`** but remains NOT_GREEN solely on RP, then block
+  `120..127` passes RP/RD/RW/K at
+  `1.517800/2.038073/0.400184/1.758803`, O1C-0166's **first GREEN** block.
+  Same-horizon O1C-0162 remains NOT_GREEN (`K=1.258328/1.462921`). These are
+  prospective descriptive events, not an endpoint forecast, causal claim or
+  routing action: native PID `42472` continues unchanged. First-GREEN is now
+  consumed. O1C-0181 then seals 144 contiguous status0 receipts: block
+  `128..135` raises K to `1.884427727687` while failing only RP; block
+  `136..143` passes all guards at
+  RP/RD/RW/K `1.510174/2.353585/0.387287/1.885291`, a repeat GREEN and second
+  new maximum. O1C-0182 seals 160 contiguous status0 receipts: block `144..151`
+  raises K above two to **`2.008140884458`** but is NOT_GREEN solely on RP;
+  block `152..159` remains NOT_GREEN solely on RP at K `1.914857534764`, below
+  the r151 maximum, while r159 independently fires the fixed fallback. O1C-0183
+  then seals 176 contiguous status0 receipts: block `160..167` is NOT_GREEN
+  solely on RP at K `1.896215074887`, while block `168..175` is repeat GREEN
+  and raises the live maximum to **`2.018409419024`**. The sealed O1C-0185
+  r191 fallback records block `184..191` at K `1.951505769979`
+  (K-squared `29951979169012565346304/7864766724874327092171`), with guards
+  K/RP/RD/RW `T/F/T/T`: NOT_GREEN solely on RP, below the maximum, and no
+  terminal/SAT. All 192 receipts through r191 are status0. No same-horizon
+  comparator exists beyond r127. O1C-0186 block `192..199` raises
+  K to **`2.126809550830`**, exact K-squared
+  `919786329448894273372160/203343243489689663062467`, with positive delta
+  `670107540447172511011707620105/1491307553845261586899675354914`
+  over r175. Guards K/RP/RD/RW are `T/F/T/T`, so it is NOT_GREEN solely on RP;
+  all 200 sealed receipts are status0. O1C-0187 seals block `216..223`, which
+  passes every guard (`T/T/T/T`) and repeats GREEN at K `2.097090103983019`,
+  exact K-squared `472417785879752981905/107421709184239073592`. It remains
+  below the r199 maximum by exact K-squared delta
+  `-561369467077958168687462335/4471924610825255070069774264`, so the
+  absolute r223 fixed fallback is the sole event; all 224 receipts are status0.
+  The subsequent bounded live read through r231 confirms all 232 receipts
+  status0. Block `224..231` is a no-event: K `2.0277878964018674`, exact
+  K-squared `106165850575312460800/25819022179868100747`, guards `T/F/T/T`,
+  NOT_GREEN solely RP, and exact below-max delta
+  `-58439380587261598478130519040/142051713261351959693153319813`.
+  Observe r239 or an earlier terminal/SAT/new-K event; the r255 fixed fallback
+  remains absolute.
+  [O1C-0180 capsule](scratch/o1c0180_o1c0166_seq127_fallback/O1C0180_O1C0166_SEQ127_FALLBACK_20260723.json)
+  SHA `db3c40558cda0c2408fc08587de3aa86b96872f86ef083c0bab9bb7a5c64ae36`,
+  commit `b4dfcd6`; [O1C-0181 capsule](scratch/o1c0181_o1c0166_seq143_kmax_chain/O1C0181_O1C0166_SEQ143_KMAX_CHAIN_20260723.json)
+  SHA `5f2e3f548d68d9fdbeca2f61f21fd8a462801f389a85503d98dc4fe87cc452b8`,
+  commit `3912996`; [O1C-0182 capsule](scratch/o1c0182_o1c0166_seq159_kmax_fallback/O1C0182_O1C0166_SEQ159_KMAX_FALLBACK_20260723.json)
+  SHA `40dad17da80ef34f4ed4e51b4031cbab979aedb6729a1f0bf2bd2b9c5ba8c5f1`,
+  independent audit PASS, commit `59c99c5`; [O1C-0183 capsule](scratch/o1c0183_o1c0166_seq175_kmax_green/O1C0183_O1C0166_SEQ175_KMAX_GREEN_20260723.json)
+  SHA `7f871052f953beb071025e48ea8e864744cf89e23047aaea6f618a65f8d1de4e`,
+  commit `7fca50f88f43861d4056abb665431d5e96d41a03`. O1C-0185 seals are
+  `2956509c97961ce2eca4060bcb3b5e8ffaeb4612a227a9246b0f1000ba4a80a3` /
+  `d8163e31c4171a7a9c40a38eb8e9bdcab0da62faa38bf21e9f5b481e882e7dfe` /
+  `573ad3f0fe312432368151302fd72b977da6e22e`. O1C-0186 capsule/generator/commit
+  are `847904ea5295d8ba5269100d30cf8674bce886272e01b6e5c9b0206cf16b34c8` /
+  `e0b6cb83cf20621181ae8f84eded9a4b8adb29d5a503ae386764c4fbdc2e47db` /
+  `c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`. O1C-0187
+  capsule/generator/commit are
+  `cbae452dc639a5ba40f73430ba47ffbf159ad57e5f9794c815b221297628373c` /
+  `5e88a93fba7aefe24bd3e72fd148de319b53b9cb6db94df2f7559ccf22138940` /
+  `6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`.
 - **Latest exact-core rung:** O1C-0161 held one byte-identical M240 query in
   native PID `82070`: attempts 0..105 returned status 0 and attempt 106 returned
   status 20. Total work was 107 attempts, `438,214` conflicts, `791,022`
@@ -46,7 +131,8 @@
   against O1C-0159: **12,800 → 18,944 complete keys**, `+6,144`. Same-query
   resident proof-state compounding, the M242 core and this exact domain gain
   are `PROVEN`; recovered bits/keys remain `0/0`, and equal-budget memory-off
-  performance remains open. [O1C-0158 result](scratch/o1c0158_resident_m242_compounding/O1C0158_RESIDENT_M242_COMPOUNDING_20260722_RESULT.json)
+  performance remains open for this M242 identity. O1C-0168 proves the matched
+  causal bridge only for its separate frozen M240 identity. [O1C-0158 result](scratch/o1c0158_resident_m242_compounding/O1C0158_RESIDENT_M242_COMPOUNDING_20260722_RESULT.json)
   SHA `611b19f5ecf0f1de09b2adca8016ec062e72eb4209329ebcecb814cf4a1881f5`,
   commit `86fb155`; [O1C-0160 capsule](scratch/o1c0160_m242_union_promotion/O1C0160_M242_UNION_PROMOTION_20260722.json)
   SHA `7cb942c3cb55274294d5098a9db249552dd7cafd05b8e889b67f66473e4ec2bb`,
@@ -106,24 +192,34 @@
   SHA `81aa91016de9a4a5a47dee4296853348457d743e50a26f47657a1cff0604cfd7`;
   [17/17 capsule](runs/20260722_075819_O1C-0152_persistent-m244-same-pid-m116-status0-v1/RUN.md)
   manifest `7005bb1875ff8affca5ca1fbc35f1d2e0d32b4d3ed121d4f5c7586d61bc9a291`.
-- **Active resident proof loop — immutable Q062 snapshot at
-  `2026-07-22T09:56:29+02:00`:** O1C-0154 is `GO` after `18/18` tests and
+- **Resident proof loop terminal:** O1C-0154 was `GO` after `18/18` tests and
   consumes O1C-0152 once as bounded update 12; selector state remains exactly
-  `10,296 B` (SHA `3dd4cd64…`). O1C-0155 is now live in the same native PID
-  `74006`. Q000..Q062 completed under 63 boundary commands; query scheduler
-  generations rise strictly `1132..1479`, selector ACK reached 1488, and all 62
+  `10,296 B` (SHA `3dd4cd64…`). O1C-0155 proved the living mechanism in native
+  PID `74006`; its Q062 milestone recorded 63 boundary commands, scheduler
+  generations rising strictly `1132..1479`, selector ACK 1488, and all 62
   deletion masks are unique with zero repeats. Statuses are one status-20 q0
   plus 62 status-0 deletions across `2×128 / 4×64 / 8×32 / 16×16 /
   31×8 / 1×4`. Aggregate work is `253,987` conflicts, `1,448,099` decisions,
   `14,078,476,409` propagations and `4,988.544298 s` query wall; peak RSS is
-  `514,572,288 B`. The same-PID and receipt-before-command invariants are
-  achieved through Q062,
-  while the scientific endpoint remains active: no target/reveal, exact gain or
-  recovered bit/key. Continue the live process and intervene only at a status20
-  or SAT boundary. [Preflight](research/O1C0154_RESIDENT_PROOF_LOOP_PREFLIGHT_20260722.json)
+  `514,572,288 B`. The same-PID and receipt-before-command invariants were
+  achieved through Q062. The process then ended naturally at
+  `2026-07-23T04:07:11+02:00` with footer `query_count=489`, final width 244,
+  SAT/UNSAT/UNKNOWN `0/1/488`, accepted shrinks `0`, terminal
+  `hierarchical_deletion_complete`; PID `74006` is gone. Total terminal work is
+  `1,999,165` conflicts, `3,994,677` decisions and `191,460,476,799`
+  propagations at `816,660,480 B` peak. The mechanism remains `PROVEN`, while
+  this branch adds no narrower core, key or recovery. [Preflight](research/O1C0154_RESIDENT_PROOF_LOOP_PREFLIGHT_20260722.json)
   SHA `1ed2cbeb…`; [immutable milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json)
   SHA `5294d896319560ab5e50cb0e319a453b1a031964b3b6d731434717e3c4935111`,
-  commit `a28be4a`. Later mutable runtime ordinals may already be higher. The
+  commit `a28be4a`; [self-contained terminal capsule](scratch/o1c0184_o1c0155_terminal_capsule/O1C0184_O1C0155_TERMINAL_CAPSULE_20260723.json)
+  SHA `96bdb94db85de6ce7bfd00f0c38ec91bfc0e0df6eba13766109b83d189ec0408`;
+  [frozen transcript](scratch/o1c0184_o1c0155_terminal_capsule/frozen/O1C0155_RESIDENT_PROOF_LOOP_20260722_LIVE.jsonl)
+  SHA `ac26ec91f9eefc51368ea2d69591186240568345521d3459cd28fc794946df0f`;
+  [frozen terminal result](scratch/o1c0184_o1c0155_terminal_capsule/frozen/O1C0155_RESIDENT_PROOF_LOOP_RESULT_20260722.json)
+  SHA `adf08537958df0004596d5188a87f95a5c0875e395537c07a1bab7aafcb9a568`,
+  14/14 package tests plus a 19/19 fresh-Git-archive audit, initial commit
+  `e0422be`, reproducibility repair commit `6bb801b`.
+  The
   per-query live scheduler is the O1C-0128 selector; O1C-0154's 10,296-B
   operator state is its preflight/router state, not the driver of every live
   command.
@@ -154,8 +250,8 @@
 - **Active resident frontier:** O1C-0166 at commit `886899b` uses the next
   disjoint frozen-order pair `{25,235}` directly from proven M240. Its GO
   preflight SHA is `5e978393…`, target mask `00fc…efbd77f`, controller PID
-  `42165`, and fresh native PID `42472`. Receipts `0..71` were observed status0
-  and causally ACKed through sequence 71; the process continues and later
+  `42165`, and fresh native PID `42472`. Receipts `0..127` are immutably sealed
+  status0 and causally ACKed through sequence 127; the process continues and later
   mutable receipts may already exist.
   The fresh process retains no O1C-0162 in-memory state and may receive up to
   512 identical windows without timeout. A positive exact endpoint would add
@@ -194,26 +290,72 @@
   clear gate failure. Block `64..71` reaches `1.289456/2.303230/0.455076/1.723343`:
   RD strengthens again, but falling RP causes the first K decline and prevents
   a false-positive GREEN. At r71 K/RD remain between both references while RP
-  falls below even terminal-negative O1C-0162. No adjacent trigger exists.
-  Further sealing is event-driven—natural endpoint, GREEN, new K maximum above
-  `1.7499074456632`, or fallback r95—rather than every eight receipts.
+  falls below even terminal-negative O1C-0162. O1C-0177's fixed r95 fallback
+  then seals three cooling NOT_GREEN blocks at K
+  `1.718909/1.706567/1.641923`. Under the unchanged score and PID, O1C-0179
+  records a new K maximum `1.771297` at r111 while RP alone fails. O1C-0180
+  raises K again to `1.801030703063` at r119, also failing only RP, before
+  `120..127` becomes the first GREEN at
+  `1.517800/2.038073/0.400184/1.758803`. Same-horizon O1C-0162 remains
+  NOT_GREEN. This prospective event path strengthens the descriptive
+  discriminator but status remains 0 and supplies no endpoint forecast or
+  process action. First-GREEN is consumed. O1C-0181 subsequently raises K to
+  `1.884427727687` at r135 while RP alone fails, then to `1.885291336360` at
+  r143 in a repeat GREEN. With both reference traces ended, no same-horizon
+  comparator is fabricated beyond r127. O1C-0182 raises K again to
+  `2.008140884458` at r151 while RP alone fails; r159 is NOT_GREEN at
+  `1.914857534764`, below that maximum, but fires the predefined fallback.
+  O1C-0183 then records r167 NOT_GREEN solely on RP at K `1.896215074887`
+  and r175 repeat GREEN/new maximum K `2.018409419024`; all 176 sealed
+  receipts remain status0. The sealed O1C-0185 r191 fallback is also status0:
+  block `184..191` is NOT_GREEN solely on RP at K `1.951505769979`, below the
+  maximum, with no terminal/SAT. O1C-0186 then raises K to
+  `2.126809550830` at r199, a new maximum, while remaining NOT_GREEN solely on
+  RP; all 200 sealed receipts remain status0. O1C-0187 records repeat GREEN at
+  r223 K `2.097090103983`, below the maximum, and consumes the absolute fixed
+  fallback as the sole event; all 224 sealed receipts remain status0. The live
+  continuation through r231 remains status0; block224..231 K
+  `2.027787896402` is below the maximum and again fails only RP, so no event
+  fires. Further sealing is event-driven at r239 or an earlier natural
+  endpoint/SAT/new-K event; fixed fallback r255 remains.
   O1C-0174 capsule SHA is `91465e76…`, commit `4a6093c`; O1C-0175 capsule SHA
   is `136b118e…`, commit `21069f7`; O1C-0176 capsule SHA is `87e82b7a…`,
-  independently audited and committed as `bc9dd2d`.
+  committed as `bc9dd2d`; O1C-0177/O1C-0179/O1C-0180/O1C-0181/O1C-0182/
+  O1C-0183 capsules are
+  `c41926b2…`/`40ff7025…`/`db3c4055…`/`5f2e3f54…`/`40dad17d…`/`7f871052…`,
+  commits `3a2607f`/`2763251`/`b4dfcd6`/`3912996`/`59c99c5`/`7fca50f`.
+  O1C-0185 capsule/generator/commit are `2956509c…`/`d8163e31…`/
+  `573ad3f0fe312432368151302fd72b977da6e22e`. O1C-0186
+  capsule/generator/commit are `847904ea…`/`e0b6cb83…`/
+  `c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`. O1C-0187
+  capsule/generator/commit are `cbae452d…`/`5e88a93f…`/
+  `6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`.
   The sealed r23 candidate SHA is `6570c0ec…`; the immutable
   [reference capsule](scratch/o1c0169_productive_compounding_score/O1C0169_PRODUCTIVE_COMPOUNDING_REFERENCE_20260723.json)
   has SHA `0f4a2822…`, payload SHA `ec96bd58…`, commit `006d6af`.
-- **Prepared exact successors without new science calls:** fail-closed O1C-0167
+- **Exact successor and completed matched control:** fail-closed O1C-0167
   at commit `995e354` waits exclusively for a natural O1C-0166 512-status0
   terminal, then targets the third disjoint M238 pair `{200,18}` for the same
   maximal `+196,608` marginal keys and a current 282,112-key projection.
-  O1C-0168 at commit `7ddd623` is the matched
+  O1C-0168's preflight at commit `7ddd623` prepared the matched
   one-call M240 memory-off control: native capacity remains 512, the executor is
   hard-capped at one query, the full archived 107-receipt resident trajectory is
   audited, and a fresh receipt must canonically reproduce O1C-0161 r0 except PID
   and wall time before any causal bridge is allowed. Its validate-only payload
   SHA is `3af4f49d…`; 16/16 tests plus the real zero-query native-header smoke
-  pass. The scientific control call has not started.
+  pass. After O1C-0155 naturally freed its exact-search core, O1C-0168 ran once.
+  Fresh PID `94781` returned status0 with `4,097` conflicts, `16,104` decisions,
+  `230,175,886` propagations and `43.712642 s` native receipt wall
+  (`44.063026 s` total), then completed exact ACK/STOP/footer and was reaped.
+  Its scientific receipt SHA `8fe82d22965883b58920a5168807b603065f18816fbea6d5e1bd091b95d1b59c`
+  exactly equals archived O1C-0161 r0 with `mismatch_fields=[]`; only PID/wall
+  are excluded. Together with archived `106×status0 → r106 status20`, this is
+  `DETERMINISTIC_MATCHED_COLD_R0_CONTROL` and proves causal resident benefit for
+  this exact frozen M240 identity/equal-total-budget geometry only. No broader
+  query, key or recovery claim follows, and the equal-budget memory-off question
+  remains open for the distinct O1C-0158 M242 identity. [Result](scratch/o1c0168_m240_memory_off_control/O1C0168_M240_MEMORY_OFF_CONTROL_20260722_RESULT.json)
+  SHA `8d4224aada1b5c413addda6f59e3a45aef0082955f4bc4a04c756aef07889d87`,
+  independently audited PASS, commit `30a2bf0`.
 - **Deferred proof-receipt learner:** O1C-0153 seals 1,162 honest historical
   query rows across 17 sources and a causal O1 proposal/update contract with a
   320-B stream-length-independent state and 13,373 trainable parameters. It is
@@ -1925,7 +2067,9 @@ O1C-0017 result boundary are documented in
 | Page-20 closure-composed rollover | — | 2026-07-21 05:34 | O1C-0104 zero-call native-attic ingestion plus two separate derived proof namespaces and composed Page-20 preparation | prepared: native attic 2,603 unique / 2,613 occurrences; append-only logical registry 2,692 / 119 relations / 2,579 undominated. The then-fresh Page 20 / lineage 33 is 192 native + 3 inherited-derived + 52 new-derived = 247 clauses / 690,319 literals / 2,762,455 B, SHA `537f63c5…`, with exact 265-clause headroom. Canonical 16-file / 9,605,074 B bundle, manifest `2e784eea…`; zero calls. O1C-0105 later burned Page 20 permanently | complete |
 | Page-20 clause-type boundary | — | 2026-07-21 06:10 | O1C-0105 sole sealed Page-20 / lineage-33 continuation attempt | operational terminal before native command construction: the flat grouped-bound certifier accepts 192/192 emitted, 3/3 inherited-derived and 41/52 new-derived clauses, then rejects the first of eleven resolution-valid but standalone-bound-uncertifiable clauses. One call / 128 requested are consumed; actual/billed null, command/stdout/RSS absent, science gain false. Page 20 burned; exact O1C-0103 state and all proof sidecars remain intact | complete |
 | Page-21 type-safe rollover | — | 2026-07-21 07:51 | O1C-0106 zero-call three-namespace projection and atomic Page-21 / lineage-34 publication | prepared: fresh unburned Page 21 is 203 emitted + 3 inherited-derived + 41 new-derived = 247 clauses / 690,330 literals / 2,762,499 B, SHA `36091952…`; real v8/native-equivalent certification passes 247/247 with maximum UB `14.605986705470585 < tau` and 265-clause headroom. All eleven ACTIVE exclusions remain byte-exact in logical sidecars; registry stays 2,692. Canonical 17-file bundle manifest `91044c23…`; zero calls/reads/reveals/refits | complete |
-| O1C-0166 resident M238 | controller `42165` / native `42472` | 2026-07-22 23:47 | repeated exact `{25,235}` M238 query from injected proven M240 | live and untouched; status0 receipts observed/ACKed through sequence 71, immutable checkpoints through 71, up to 512 windows under the original terminal gate | active |
+| O1C-0155 resident proof loop | native `74006` | 2026-07-22 | continual receipt-before-command exact search | natural terminal at 489 queries: final width244, `0/1/488` SAT/UNSAT/UNKNOWN, zero accepted shrinks; PID gone | complete |
+| O1C-0168 matched memory-off control | native `94781` | 2026-07-23 04:19 | one fresh exact M240 r0 replay | exact scientific match to archived r0/status0, ACK/STOP/footer complete, PID reaped; narrow frozen-identity causal bridge PROVEN | complete |
+| O1C-0166 resident M238 | controller `42165` / native `42472` | 2026-07-22 23:47 | repeated exact `{25,235}` M238 query from injected proven M240 | live and untouched; O1C-0186 seals the maximum `2.126809550830` at r199 and O1C-0187 consumes the sole r223 fixed-fallback event with repeat GREEN below that maximum; bounded live read through r231 confirms 232×status0 and no later event; observe r239 or earlier terminal/SAT/new K, with fixed fallback r255 retained | active |
 | Sibling W52 (external, read-only) | — | — | no live process after reboot | last durable checkpoint 417,495/16,777,216 cells (2.488464%) | unknown |
 
 ## Historical Page-21 continuation actions (superseded)
@@ -1969,6 +2113,19 @@ discovery runs scratch-first.
 
 | Attempt | Time | Hypothesis | Result | Claim level | Cost | Main breadcrumb | Artifact |
 |---|---|---|---|---|---|---|---|
+| `O1C-0187` | 2026-07-23T05:49:47+02:00 | The absolute r223 fallback can be sealed without promoting repeat GREEN below the retained maximum into another event | 224 contiguous status0 receipts; block216..223 K `2.097090103983019`, K-squared `472417785879752981905/107421709184239073592`, all guards `T/T/T/T`, repeat GREEN but exact below-max delta `-561369467077958168687462335/4471924610825255070069774264`; no terminal/SAT/new maximum | `IMMUTABLE_ZERO_SCIENCE_R223_FIXED_FALLBACK`; descriptive only; r223 fallback is the sole event | zero endpoint/action claim; 11/11 tests plus independent audit; full regeneration 6 preads / 1,362,121 bytes; commit `6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8` | next fixed fallback r255; bounded live continuation through r231 is 232×status0 with block224..231 K `2.0277878964018674`, guards `T/F/T/T`, no event; next observation r239 | [Capsule](scratch/o1c0187_o1c0166_seq223_fallback/O1C0187_O1C0166_SEQ223_FALLBACK_20260723.json) |
+| `O1C-0186` | 2026-07-23T05:22:06+02:00 | Continued resident compounding can exceed r175's maximum before the next fixed fallback | 200 contiguous status0 receipts; block192..199 K `2.126809550829623`, K-squared `919786329448894273372160/203343243489689663062467`, exact positive K-squared delta `670107540447172511011707620105/1491307553845261586899675354914`; guards `T/F/T/T`, NOT_GREEN solely RP; no terminal/SAT | `IMMUTABLE_ZERO_SCIENCE_R199_PREDEFINED_NEW_K_MAXIMUM_EVENT`; descriptive only | zero endpoint/action claim; 21/21 tests plus independent audit; commit `c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8` | strict new maximum consumed without changing the absolute r223 fallback; live continuation through r215 is 216×status0 with no later event | [Capsule](scratch/o1c0186_o1c0166_seq199_kmax/O1C0186_O1C0166_SEQ199_KMAX_20260723.json) |
+| `O1C-0185` | 2026-07-23T05:07:15+02:00 | The prospectively fixed r191 fallback can be sealed independently when no metric or terminal event fires | 192 contiguous status0 receipts; block184..191 K `1.951505769979`, K-squared `29951979169012565346304/7864766724874327092171`; guards K/RP/RD/RW `T/F/T/T`, NOT_GREEN solely RP, below r175 max; no terminal/SAT | immutable zero-science r191 fixed-fallback checkpoint; descriptive only | zero new science/process action; capsule `2956509c…`, generator `d8163e31…`, commit `573ad3f0fe312432368151302fd72b977da6e22e` | r191 fires solely because it was fixed prospectively; next fallback r223 | [Capsule](scratch/o1c0185_o1c0166_seq191_fallback/O1C0185_O1C0166_SEQ191_FALLBACK_20260723.json) |
+| `O1C-0184` | 2026-07-23 | The terminal O1C-0155 evidence can be frozen into a self-contained, immutable, replayable package | byte-exact 445,999-byte transcript SHA `ac26ec91…` plus 1,566-byte result SHA `adf08537…`; 489 queries, final width244, `0/1/488`, zero accepted shrinks, terminal local no-gain | `ZERO_SCIENCE_TERMINAL_LOCAL_NO_GAIN_ENDPOINT_EVIDENCE`; living mechanism remains separately PROVEN | zero solver/scientific/process action; 14/14 package tests plus 19/19 independent fresh-Git archive audit; initial commit `e0422be`, reproducibility repair `6bb801b` | terminal provenance no longer depends on untracked live research files; materializes 0644 then enforces 0444 after hash verification | [Capsule](scratch/o1c0184_o1c0155_terminal_capsule/O1C0184_O1C0155_TERMINAL_CAPSULE_20260723.json) |
+| `O1C-0183` | 2026-07-23 04:48 | Continued resident compounding can raise the K maximum again after a non-event block | 276,471-byte header+r0..175 / SHA `a8458a89…`; r167 K `1.896215`, NOT_GREEN solely RP; r175 RP/RD/RW/K `1.632679/2.495270/0.364222/2.018409`, repeat GREEN/new max; 176×status0 | immutable zero-science r175 repeat-GREEN/new-K checkpoint; descriptive only | zero solver/process/command/ACK/selector action; commit `7fca50f` | repeat GREEN is not a new first-GREEN trigger; the strict K increase is consumed; next fallback r191 | [Capsule](scratch/o1c0183_o1c0166_seq175_kmax_green/O1C0183_O1C0166_SEQ175_KMAX_GREEN_20260723.json) |
+| `O1C-0182` | 2026-07-23 04:27 | A prospectively fixed r159 fallback can be sealed independently of its metric state while preserving an intervening new-K event | 251,399-byte header+r0..159 / SHA `886bedd1…`; r151 RP/RD/RW/K `1.444379/2.791947/0.371539/2.008141`, new max and NOT_GREEN solely RP; r159 K `1.914858`, below max/no metric event but fixed fallback; 160×status0 | immutable zero-science r151-K-max/r159-fallback checkpoint | zero solver/process/command/ACK/selector action; 18/18 tests; independent audit PASS; commit `59c99c5` | K crosses 2 without meeting the conjunction; fixed fallback is honored without a negative routing claim; next fallback r191 | [Capsule](scratch/o1c0182_o1c0166_seq159_kmax_fallback/O1C0182_O1C0166_SEQ159_KMAX_FALLBACK_20260723.json) |
+| `O1C-0181` | 2026-07-23 04:24 | New K maxima after first-GREEN can be sealed without inventing unavailable reference scores | 226,327-byte header+r0..143 / SHA `913f1134…`; r135 K `1.884428` NOT_GREEN solely RP; r143 RP/RD/RW/K `1.510174/2.353585/0.387287/1.885291`, repeat GREEN and second new max; 144×status0 | immutable zero-science K-max-chain checkpoint | zero solver/process/command/ACK/selector action; 18/18 tests; commit `3912996` | Trajectory continues strengthening after first-GREEN; no comparator beyond r127, endpoint or routing claim; fallback remains r159 | [Capsule](scratch/o1c0181_o1c0166_seq143_kmax_chain/O1C0181_O1C0166_SEQ143_KMAX_CHAIN_20260723.json) |
+| `O1C-0168` | 2026-07-23 04:19 | A fresh process reproduces O1C-0161 r0/status0 under the exact frozen identity while resident continuity alone reaches r106/status20 | Fresh status0 scientific SHA `8fe82d22…` exactly equals archived r0, `mismatch_fields=[]`; 4,097 conflicts / 16,104 decisions / 230,175,886 propagations / 43.712642 s native, one query, exact ACK/STOP/footer | `PROVEN` causal memory-on/off benefit for this exact M240 identity/equal-total-budget geometry only | one scientific query; 44.063026 s total; PID 94781 reaped; independent audit PASS; commit `30a2bf0`; no key/gain/recovery | Cold restart is deterministically r0 while retained one-PID state compounds to exact status20 at r106; no cross-query generalization | [Result](scratch/o1c0168_m240_memory_off_control/O1C0168_M240_MEMORY_OFF_CONTROL_20260722_RESULT.json) |
+| `O1C-0155` | 2026-07-23 04:07 | The resident receipt-before-command hierarchy can continue through UNKNOWNs and terminate naturally without losing its bounded living state | Footer query_count489, final width244, SAT/UNSAT/UNKNOWN `0/1/488`, accepted shrinks0, `hierarchical_deletion_complete`; PID74006 gone | living mechanism remains `PROVEN`; terminal no-gain endpoint | 1,999,165 conflicts / 3,994,677 decisions / 191,460,476,799 propagations / 816,660,480 B peak; no key/recovery | Branch completes honestly with no strict subset; O1C-0184 freezes the full evidence package; its freed core enables the one-call O1C-0168 discriminator | [O1C-0184 capsule](scratch/o1c0184_o1c0155_terminal_capsule/O1C0184_O1C0155_TERMINAL_CAPSULE_20260723.json) |
+| `O1C-0180` | 2026-07-23 04:00 | The fixed r127 fallback can preserve every prospectively defined event without reading later live bytes | Header+r0..127 is 201,255 B / SHA `bc586cb1…`; `112..119` sets K max `1.801030703063` but misses RP, `120..127` is first GREEN at RP/RD/RW/K `1.517800/2.038073/0.400184/1.758803`; 128×status0 | immutable zero-science dual-event checkpoint | zero solver/process/command/ACK/selector action; 19/19 tests; commit `b4dfcd6` | First-GREEN is consumed without stopping the live PID; same-horizon O1C-0162 stays NOT_GREEN, and next events are terminal/SAT, K>`1.8010307030625372`, or r159 | [Capsule](scratch/o1c0180_o1c0166_seq127_fallback/O1C0180_O1C0166_SEQ127_FALLBACK_20260723.json) |
+| `O1C-0179` | 2026-07-23 03:32 | A rebound above the pinned K maximum should be sealed even while the full GREEN conjunction remains unmet | Header+r0..111 is 176,183 B / SHA `e3aa4348…`; block104..111 RP/RD/RW/K `1.431718/2.191418/0.384911/1.771297`, exact new K maximum and NOT_GREEN solely on RP | immutable zero-science predefined-event checkpoint | zero solver/process/command/ACK/selector action; 17/17 tests; commit `2763251` | Cooling did not freeze the mechanism: implication pressure and K rebound, while RP remains the sole missing component | [Capsule](scratch/o1c0179_o1c0166_seq111_kmax_event/O1C0179_O1C0166_SEQ111_KMAX_EVENT_20260723.json) |
+| `O1C-0178` | 2026-07-23 03:21 | The current repository snapshot contains no omitted paid exact core within the frozen qualification contract | Exhaustive bounded replay closes 21 unique clauses: M245=9, M244=10, M242=1, M240=1; occurrences `41/3/8=52`; attic independently remains 85,504 / SHA `b806410c…`, zero new keys | `PROVEN_ZERO_SCIENCE_PAID_EXACT_CORE_INVENTORY_CLOSURE`; snapshot only | zero solver/Full-Round/reveal/page/process action; 15/15 tests; repaired capsule/generator pins; commit `594a1da` | Paid evidence is no longer hidden in the frozen snapshot; future artifacts remain outside this closure | [Capsule](scratch/o1c0178_paid_exact_core_inventory_closure/O1C0178_PAID_EXACT_CORE_INVENTORY_CLOSURE_20260723.json) |
+| `O1C-0177` | 2026-07-23 03:14 | The fixed r95 fallback can characterize the live trajectory without inventing a negative routing gate | Header+r0..95 is 151,135 B / SHA `8d5d35e9…`; blocks72..79/80..87/88..95 have K `1.718909/1.706567/1.641923`, all NOT_GREEN | immutable zero-science fixed-fallback checkpoint | zero solver/process/command/ACK/selector action; 15/15 tests; commit `3a2607f` | Three cooling blocks preserve the prior r63 maximum but do not authorize a stop; continue to prospective events/r127 | [Capsule](scratch/o1c0177_o1c0166_seq95_fallback/O1C0177_O1C0166_SEQ95_FALLBACK_20260723.json) |
 | `O1C-0176` | 2026-07-23 02:39 | The first newly possible adjacent-pair horizon can distinguish continued useful compounding from decision-release-only drift | One 113,671-byte `pread` pins header+r0..71 / SHA `069d2938…`; block56..63 RP/RD/RW/K `1.430917/2.140010/0.452014/1.749907`, block64..71 `1.289456/2.303230/0.455076/1.723343`; neither green | immutable zero-science descriptive checkpoint | zero solver/process/command/ACK/selector action; 11/11 tests plus independent review; commit `bc9dd2d` | RD closes, r63 nearly reaches K, then RP erosion causes first K decline; switch from rigid eight-receipt seals to event-driven observation with fallback r95 | [Capsule](scratch/o1c0176_o1c0166_seq71_checkpoint/O1C0176_O1C0166_SEQ71_CHECKPOINT_20260723.json) |
 | `O1C-0175` | 2026-07-23 02:21 | The two next paid disjoint O1C-0166 blocks can be sealed together without duplicating the r47 checkpoint machinery | One 88,693-byte `pread` pins header+r0..55 / SHA `121ac637…`; blocks40..47 and48..55 have RP/RD/RW/K `1.466385/1.721578/0.599495/1.588866` and `1.454550/1.762381/0.483122/1.601084`; both non-green; six-block K path strictly monotone | immutable zero-science descriptive checkpoint | zero solver/process/command/ACK/selector action; 10/10 tests plus independent review; commit `21069f7` | Decision release and K continue strengthening, but RP/RD/K do not yet trigger; r63 is the next descriptive horizon and PID continues unchanged | [Capsule](scratch/o1c0175_o1c0166_seq55_checkpoint/O1C0175_O1C0166_SEQ55_CHECKPOINT_20260723.json) |
 | `O1C-0174` | 2026-07-23 01:46 | The r39 prefix can localize O1C-0166 relative to successful and terminal-negative same-horizon references | One 63,703-byte `pread` pins header+r0..39 / SHA `dd220037…`; block32..39 RP/RD/RW/K `1.522065/1.427609/0.722116/1.474081`; candidate lies between both references on K/RP/RD | immutable zero-science descriptive checkpoint | zero solver/process/command/ACK/selector action; 11/11 tests and independent review | RP is already near the successful reference; RD remains the main component gap | [Capsule](scratch/o1c0174_o1c0166_seq39_checkpoint/O1C0174_O1C0166_SEQ39_CHECKPOINT_20260723.json) |
@@ -2087,6 +2244,19 @@ discovery runs scratch-first.
 
 | Artifact | SHA-256 |
 |---|---|
+| `O1C-0182` sequence159 checkpoint / generator / exact live prefix | `40dad17da80ef34f4ed4e51b4031cbab979aedb6729a1f0bf2bd2b9c5ba8c5f1` / `ce46b7ad5f84d75cc9a76e7a01b49e4389c487b91f76283f66ca11c16db4bdc2` / `886bedd189d2196a6d30d66629dee555b474e0838b11931725b9bbb947d2921a` |
+| `O1C-0183` sequence175 checkpoint / generator / exact live prefix | `7f871052f953beb071025e48ea8e864744cf89e23047aaea6f618a65f8d1de4e` / `e08638cb382f6452e36254a3736823222988f483299a74c289c77503a48f6d9e` / `a8458a8941d4ef09ac77c1e6612f7b5cb73a40f6ec8b59ad299cf414bd58b7df` (`7fca50f88f43861d4056abb665431d5e96d41a03`) |
+| `O1C-0184` self-contained O1C-0155 terminal capsule / generator / frozen transcript / frozen result | `96bdb94db85de6ce7bfd00f0c38ec91bfc0e0df6eba13766109b83d189ec0408` / `0633a5d316ff5285d3f4f0843906a270f5b060ffa4b31e55f1db3bbcc600aa61` / `ac26ec91f9eefc51368ea2d69591186240568345521d3459cd28fc794946df0f` / `adf08537958df0004596d5188a87f95a5c0875e395537c07a1bab7aafcb9a568` (initial `e0422be`, repair `6bb801b`) |
+| `O1C-0185` sequence191 checkpoint / generator | `2956509c97961ce2eca4060bcb3b5e8ffaeb4612a227a9246b0f1000ba4a80a3` / `d8163e31c4171a7a9c40a38eb8e9bdcab0da62faa38bf21e9f5b481e882e7dfe` (`573ad3f0fe312432368151302fd72b977da6e22e`) |
+| `O1C-0186` sequence199 checkpoint / generator | `847904ea5295d8ba5269100d30cf8674bce886272e01b6e5c9b0206cf16b34c8` / `e0b6cb83cf20621181ae8f84eded9a4b8adb29d5a503ae386764c4fbdc2e47db` (`c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`) |
+| `O1C-0187` sequence223 checkpoint / generator | `cbae452dc639a5ba40f73430ba47ffbf159ad57e5f9794c815b221297628373c` / `5e88a93fba7aefe24bd3e72fd148de319b53b9cb6db94df2f7559ccf22138940` (`6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`) |
+| `O1C-0181` sequence143 checkpoint / generator / exact live prefix | `5f2e3f548d68d9fdbeca2f61f21fd8a462801f389a85503d98dc4fe87cc452b8` / `980b2f344a1365843188353240ea4fe77502772df14cd2e487cd8c8c28b0f1ee` / `913f11348081bde0069ec496903bc92efe15554219f01833847a34d1a7ad9e9a` |
+| `O1C-0168` completed matched-control result / scientific receipt | `8d4224aada1b5c413addda6f59e3a45aef0082955f4bc4a04c756aef07889d87` / `8fe82d22965883b58920a5168807b603065f18816fbea6d5e1bd091b95d1b59c` |
+| `O1C-0155` terminal result / full transcript | `adf08537958df0004596d5188a87f95a5c0875e395537c07a1bab7aafcb9a568` / `ac26ec91f9eefc51368ea2d69591186240568345521d3459cd28fc794946df0f` |
+| `O1C-0180` sequence127 checkpoint / generator / exact live prefix | `db3c40558cda0c2408fc08587de3aa86b96872f86ef083c0bab9bb7a5c64ae36` / `a91ccf093fda008523f393dfe4ecfcbbc69bd594d8aadf9e2bbeb081293a5833` / `bc586cb17108de3df1886c98f777e5d35c541f67346f436487a8a6bfe82d97ef` |
+| `O1C-0179` sequence111 checkpoint / generator / exact live prefix | `40ff702512162a377306ea984bd85ad030176d12781b978ae008b5e0afd12a7d` / `a5c86b2bce4455831b32626fdee0e645de9fc1e24c9feb4718b61b1f22c240e5` / `e3aa4348a1ef827b314fd99e688a9c9fc6ddf6da559532a45d3a6a86f4f982a1` |
+| `O1C-0178` inventory closure / pinned generator / 21-clause inventory | `3086503f18b438cb05a4628f76a350937d851d2107f5d1b62377b87afbdc2dad` / `41ae22cc7d8e5027e287016eed24165321f75db42f50b07b1f00cbfc176e56d0` / `8d23658a279f45e2f6fdf22dcc9e6b3b464217577cc83f533557dea860a9028d` (repair commit `594a1da`) |
+| `O1C-0177` sequence95 checkpoint / generator / exact live prefix | `c41926b207f9a0188a09fc5c011224699ea1ab7536cea59fc71ac8e9bb893a38` / `2b8154b21897a9c53e02c6522c31d91c7e680a645261eea8db89867bb50a677d` / `8d5d35e9429c06fcc20fa4126b3351770c90826b858447d02c59c91765f37893` |
 | `O1C-0176` sequence71 checkpoint / generator / exact live prefix | `87e82b7ad7891b832e0e50e1a05a9dcf574cd6110b9c13beeda00d107d89e677` / `1e6474bd4daa6c34c576766776a84df8ac2de10ab45bba6ca4468115d1928269` / `069d2938e7e0d7150ddefc55736a7fe85ab65fa823a6170537b7b1ec8591c66c` |
 | `O1C-0175` sequence55 checkpoint / generator / exact live prefix | `136b118e5a5393389c3b3236bf1e6288ad091103b7b764ea509ca553d0fb0975` / `818d01f74f126e98e268d24c4818d183b94582a1fdc7bd7bac6669ea30b9b3f0` / `121ac63765852bf0ecd12e37bc4d878d22448807035eedb377a4163379f90b46` |
 | `O1C-0174` sequence39 checkpoint / generator / exact live prefix | `91465e7665e291204a876c40317cf74c2f0be3fcbd7e08d91c244e20cc5f2793` / `22ea13204ff548f038a38a524f5acf2ca36a7a9b4efd897521655db1ff671022` / `dd22003742a6ada4f316ab3c8cb2a2478ce32dd172c31ab9f063ff20de2913d9` |
@@ -2428,32 +2598,67 @@ discovery runs scratch-first.
 
 ## Resume here
 
-Resume from the immutable [O1C-0155 Q062 milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json)
-and [ranked actions](research/NEXT_ACTIONS.md). It snapshots the live process at
-`2026-07-22T09:56:29+02:00`; mutable runtime ordinals may already be later.
-Continue PID 74006 without restart or timeout. Every receipt must be fsynced and
-selector-ACKed before the next boundary command; status 0 continues. Stop normal
-progress only for status 20 exact-core/union handling or SAT public verification.
+Resume from the [ranked actions](research/NEXT_ACTIONS.md). O1C-0155's former
+[Q062 milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json)
+remains immutable mechanism provenance, but its PID `74006` naturally ended at
+489 queries with final width244, zero accepted shrinks and
+`hierarchical_deletion_complete`; never restart it. O1C-0184 now provides the
+[self-contained terminal package](scratch/o1c0184_o1c0155_terminal_capsule/O1C0184_O1C0155_TERMINAL_CAPSULE_20260723.json)
+with frozen transcript/result hashes `ac26ec91…`/`adf08537…`; its exact commit is
+the initial `e0422be` plus fresh-checkout reproducibility repair `6bb801b`.
 The current exact attic is the O1C-0171-proven **85,504-key union** with
-full-key fingerprint `b806410c…`. Preserve terminal
-O1C-0158/O1C-0160/O1C-0161/O1C-0162 and PROVEN O1C-0170/O1C-0171 unchanged.
-In parallel with PID 74006, the highest-ROI exact rung is already-live
-O1C-0166 M240→M238 `{25,235}` in native PID 42472; continue it without restart
+full-key fingerprint `b806410c…`. O1C-0178 additionally proves that the paid
+exact-core inventory is complete at its frozen snapshot—21 unique clauses,
+with zero new keys—and does not claim completeness for future artifacts.
+Preserve terminal O1C-0158/O1C-0160/O1C-0161/O1C-0162 and PROVEN
+O1C-0170/O1C-0171/O1C-0178 unchanged.
+The highest-ROI exact rung is already-live O1C-0166 M240→M238 `{25,235}` in
+native PID 42472; continue it without restart
 or timeout. Its conditional endpoint is now 282,112 keys (`+196,608`) under the
 current-attic overlay. O1C-0169's immutable sequence-23 candidate is
 `NOT_GREEN_YET_INCONCLUSIVE` and cannot stop the PID;
-O1C-0173/O1C-0174/O1C-0175/O1C-0176 seal descriptive prefixes through
-r31/r39/r55/r71, while O1C-0172 seals current terminal accounting. At r63 RD
-passes for the first time and K misses its gate by only `0.0000925543`; at r71
-RD strengthens but RP erosion causes the first K decline. This localizes the
-current bottleneck to implication pressure without authorizing a stop or
-switch. Further checkpoints are event-driven: natural endpoint, first GREEN,
-new K maximum above `1.7499074456632`, or fixed fallback r95. If O1C-0166 ends
+O1C-0173/O1C-0174/O1C-0175/O1C-0176/O1C-0177/O1C-0179/O1C-0180/O1C-0181/
+O1C-0182/O1C-0183 seal descriptive prefixes through
+r31/r39/r55/r71/r95/r111/r127/r143/r159/r175, while O1C-0172 seals current
+terminal accounting. O1C-0177's three cooling blocks did not
+authorize a stop. O1C-0179 then raised K to `1.771296901397`, and O1C-0180
+raised it again to `1.801030703063` at r119 while RP alone failed. Block
+`120..127` is the first GREEN at
+RP/RD/RW/K `1.517800/2.038073/0.400184/1.758803`; all 128 sealed receipts remain
+status0 and no exact endpoint exists. This prospective descriptive event
+strengthens the trajectory breadcrumb without authorizing a stop, switch,
+causal or predictive claim. First-GREEN is consumed. O1C-0181 raises K twice,
+ending at repeat-GREEN r143 / `1.885291336360`; no comparator exists beyond
+r127. O1C-0182 raises K to `2.008140884458` at r151 while failing only RP;
+r159 is below that maximum and NOT_GREEN, but independently fires the fixed
+fallback. O1C-0183 commit `7fca50f` seals r167 NOT_GREEN solely on RP and r175
+repeat GREEN/new maximum K `2.018409419024`. Sealed O1C-0185 then consumes
+the fixed r191 fallback: all 192 receipts remain status0 and block `184..191`
+is NOT_GREEN solely on RP at K `1.951505769979`, below the maximum, with no
+terminal/SAT. Its capsule/generator/commit are
+`2956509c…` / `d8163e31…` / `573ad3f0fe312432368151302fd72b977da6e22e`. O1C-0186
+then raises K to `2.126809550829623` at r199 with guards `T/F/T/T`; it is
+NOT_GREEN solely RP and all 200 sealed receipts remain status0. Its
+capsule/generator/commit are `847904ea…` / `e0b6cb83…` /
+`c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`. O1C-0187 then consumes the
+absolute r223 fallback as the sole event: block216..223 passes every guard and
+repeats GREEN at K `2.097090103983019`, but remains below the r199 maximum;
+all 224 receipts remain status0. Its capsule/generator/commit are
+`cbae452d…` / `5e88a93f…` /
+`6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`. The current bounded live read
+through r231 confirms 232 status0 receipts; block224..231 has K
+`2.0277878964018674`, guards `T/F/T/T`, exact below-max delta
+`-58439380587261598478130519040/142051713261351959693153319813`, and no
+event. Observe r239 or an earlier natural endpoint/SAT/new-K event; fixed
+fallback r255 remains. If O1C-0166 ends
 naturally at 512 status0 receipts, use prepared O1C-0167
 `{200,18}` at commit `995e354`; after a positive exact
-M238 terminal, close the M236 interaction square instead. Launch prepared
-O1C-0168's single matched memory-off query only when an existing exact core
-naturally frees compute. Do not launch O1C-0164. O1C-0153 remains parked. Do not
+M238 terminal, close the M236 interaction square instead. O1C-0168 has already
+consumed its one allowed fresh control: exact r0/status0 match plus archived
+r106/status20 proves the causal resident benefit only for the frozen M240
+identity/equal-total-budget geometry. Never rerun it or generalize across
+queries; the matched equal-budget memory-off question remains open for the
+distinct M242 identity. Do not launch O1C-0164. O1C-0153 remains parked. Do not
 touch DEVELOPMENT, siblings or fresh Page 23.
 
 The detailed historical lineage provenance continues with the authoritative
