@@ -1,0 +1,198 @@
+{
+  "schema": "o1c0203-o1c0167-seq095-kmax-fallback-capsule-v1",
+  "attempt_id": "O1C-0203",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T14:19:14+02:00",
+  "classification": "IMMUTABLE_O1C0167_R95_FIXED_BOUNDARY_NEW_K_MAX_NO_GREEN",
+  "pinned_parent": {
+    "o1c0201_commit": "41e224caac483a84a4fae41dbe5ca5adf804e5e1",
+    "o1c0202_commit": "7f5d86b12f197516a362a498b9bd230667b0e961",
+    "ledger_commit_before_this_capsule": "1045f5b85315c5993f2df95483fce8138b00d062",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 95,
+    "receipt_count": 96,
+    "ack_count": 96,
+    "checkpoint_attempt_count": 96,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 96,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "physical_stop_contract": "The scanner stopped at LIVE receipt 95, ACK 95 and checkpoint attempt 95; no r96-or-later payload was read.",
+    "live_header_and_receipts_0_through_95": {
+      "bytes": 149948,
+      "lines": 97,
+      "sha256": "c4d1bce0e21855409671fcf6738ab3ddaab02639e1a3baf83609ac262a69ff83"
+    },
+    "acks_0_through_95": {
+      "bytes": 61612,
+      "lines": 96,
+      "sha256": "e0612fe503c957b8d6adf333fe4657fabc736abd2c0ccb70950551b1679611f4"
+    },
+    "checkpoint_projection_attempts_0_through_95": {
+      "bytes": 172341,
+      "record_count": 1,
+      "attempt_count": 96,
+      "sha256": "da7ad0c915e04626d17eefbd0e64e21406e97c6a2843bba9c3812a66f7c1821b"
+    },
+    "receipt_95": {
+      "bytes": 1550,
+      "sha256": "d09e71e3b89708e6554e7becad3d00fef812823c29f80cc49a095df957983e87",
+      "selector_generation": 1793
+    },
+    "ack_95": {
+      "bytes": 642,
+      "sha256": "b6d406b6e565cc19219fb4de2e7e74444fade0e063a93141ac0e3ddc7d875f2e",
+      "recorded_at": "2026-07-23T14:17:12+02:00",
+      "selector_generation_after": 1794
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "post_boundary_verification_note": {
+    "classification": "PUBLIC_APPEND_ONLY_READ_AFTER_BOUNDED_AUDIT",
+    "detail": "After the auditor had produced the physically stopped r95 projection, the root verifier parsed the then-current public checkpoint while inspecting its top-level schema and therefore observed that later attempts existed.",
+    "mutation_occurred": false,
+    "target_or_reveal_read": false,
+    "process_or_pid_action": false,
+    "science_or_run_contamination": false,
+    "later_attempt_values_used_in_capsule": false,
+    "remediation": "The checkpoint projection was independently recomputed from attempts 0 through 95 only and exactly reproduced 172341 bytes and SHA-256 da7ad0c915e04626d17eefbd0e64e21406e97c6a2843bba9c3812a66f7c1821b."
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "new_blocks_since_o1c0202": [
+    {
+      "receipts": "r64..71",
+      "classification": "NOT_GREEN",
+      "K": 1.3555769493798069,
+      "K_squared": "2149382749261145416371785571037068407828178174687179190486610288936375592490909696/1169675540265220652977377241883639352754548437037151057984466326865701847663944585",
+      "RP": "3120379056128/2396122010321",
+      "RD": "43036092/25190035",
+      "RW": "189803208351717471395386079644957/172494989124523550570838520678833",
+      "canonical_score_document": {
+        "bytes": 1311,
+        "sha256": "327d9777f4b96b7747c3b127694c36d49f948d7f5cf3acc528b01119651f6fac"
+      }
+    },
+    {
+      "receipts": "r72..79",
+      "classification": "NOT_GREEN",
+      "K": 1.3983123240000734,
+      "K_squared": "34634887042719465700548362010545447388522784440581686834367667420924016089377412185600/17713541736762841873149585661206935942132979170144099151294344539315545103853416233819",
+      "RP": "12672238400581823/9821704120305779",
+      "RD": "9800274506/5421516717",
+      "RW": "441576401836162957750405460363659/404313346851607441438388088064720",
+      "canonical_score_document": {
+        "bytes": 1344,
+        "sha256": "85966b4b34ce7193c7b7ff54fa2459757945e22f8d46cd0849ffabea143c06a2"
+      }
+    },
+    {
+      "receipts": "r80..87",
+      "classification": "NOT_GREEN",
+      "K": 1.4976020507772843,
+      "K_squared": "249943328843007997584088659076963094238933217394931590786272339925300430253670400/111441948638340183554943675620793129409290937737024296761054546928286338739758693",
+      "RP": "2099823892718450/1636551333049243",
+      "RD": "90341364326400/43662070153093",
+      "RW": "120567721466991672371056406165/110817844448069486554124383813",
+      "first_rd_guard_pass_for_o1c0167": true,
+      "canonical_score_document": {
+        "bytes": 1331,
+        "sha256": "04a684a542a7a9a4dd095ce26369553158e9d5fc16af1c54686b0737f8f09360"
+      }
+    },
+    {
+      "receipts": "r88..95",
+      "classification": "NOT_GREEN",
+      "best_block_through_r95": true,
+      "K": 1.5495842936858215,
+      "K_squared": "21148495834170485302038244098512925732378108769871522034822393326384333055590400/8807427409789794607525486304388228835208013086265939924796318605901480025872627",
+      "RP": "2812211396608/2396122010321",
+      "RD": "22034479104/10244396911",
+      "RW": "58326344296658880465633566799568/56885587716874362552702195049905",
+      "canonical_score_document": {
+        "bytes": 1297,
+        "sha256": "5a507c3a6755b18ea997d8d74063aa98f7dbd01113072f3b70fa2de4c81167d2"
+      }
+    }
+  ],
+  "trajectory": {
+    "K_by_block_r8_through_r95": [
+      1.1447460951622164,
+      1.1805944302350726,
+      1.2653396106322055,
+      1.2571678406289812,
+      1.3872393191394357,
+      1.3988696645245626,
+      1.2821928095571955,
+      1.3555769493798069,
+      1.3983123240000734,
+      1.4976020507772843,
+      1.5495842936858215
+    ],
+    "best_block": "r88..95",
+    "best_K": 1.5495842936858215,
+    "improvement_over_o1c0202_best_percent": 10.774029416992,
+    "distance_below_green_K_threshold": 0.2004157063141785,
+    "first_green_block_found": false,
+    "adjacent_both_green_flags": {
+      "r8_r23": false,
+      "r16_r31": false,
+      "r24_r39": false,
+      "r32_r47": false,
+      "r40_r55": false,
+      "r48_r63": false,
+      "r56_r71": false,
+      "r64_r79": false,
+      "r72_r87": false,
+      "r80_r95": false
+    }
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "UNKNOWN_AT_R95",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0,
+    "descriptive_compounding_signal": "STRICT_NEW_K_MAX_WITH_RD_AND_RW_GUARDS_PASSING"
+  },
+  "claim_boundary": {
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "green_routing_event_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "negative_scope": "No O1C0169 GREEN block or terminal cryptanalytic event exists through O1C0167 r95.",
+    "positive_scope": "The r80..87 and r88..95 blocks are successive strict K maxima; RD and RW pass while RP and K remain below their GREEN thresholds."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 111,
+    "blocks_to_score": [
+      "r96..103",
+      "r104..111"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model",
+      "first O1C0169 GREEN block"
+    ]
+  }
+}
