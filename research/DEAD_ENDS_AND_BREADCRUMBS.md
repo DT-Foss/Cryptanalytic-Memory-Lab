@@ -2731,11 +2731,23 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   threshold while RD/K do not. O1C-0173 seals the exact 51,202-byte prefix
   through r31 at capsule SHA `126e0028…`; the immutable r23 capsule is not
   rewritten and later live appends are not part of this checkpoint.
+- **Extended breadcrumb:** O1C-0174 seals block `32..39` at
+  `RP/RD/RW/K=1.522065/1.427609/0.722116/1.474081`; O1C-0175 combines
+  `40..47` (`1.466385/1.721578/0.599495/1.588866`) and `48..55`
+  (`1.454550/1.762381/0.483122/1.601084`). O1C-0176 then seals `56..63` at
+  `1.430917/2.140010/0.452014/1.749907`: RD passes for the first time and K
+  misses its gate by only `0.0000925543`. At `64..71`, RD strengthens to
+  `2.303230` while RP falls to `1.289456`, so K records its first decline to
+  `1.723343`. The narrow inference is a mechanism transition from deficient
+  decision release to deficient implication pressure, not success or failure.
 - **Do not repeat:** do not rescore overlapping windows into a new threshold,
   optimize the metric on this identity, or turn wall-sensitive movement into a
   causal claim. Continue the already-live PID under its original terminal gate.
-- **Reopen/advance:** a predefined two-block GREEN, status20 exact M238, public
-  SAT model, or natural 512-status0 terminal changes routing. Nothing earlier does.
+- **Reopen/advance:** rigid eight-receipt checkpointing ends at O1C-0176.
+  Seal next only on a predefined GREEN, a new K maximum above
+  `1.7499074456632`, status20 exact M238/public SAT, natural terminal, or the
+  fixed r95 fallback. This preserves the same scientific gate while spending
+  documentation effort only on an actual event.
 
 ## O1C-0171 control — adaptive O1C-0136 M244 is exact but fully subsumed
 

@@ -15,10 +15,14 @@ status-0 retries in the same PID and raises the then-current exact attic to
 receipts and promote the current attic to **85,504 keys** (`+17,408`) with zero
 new solver calls. O1C-0162 ends locally UNKNOWN after 128 windows; O1C-0166
 now carries the fresh disjoint `{25,235}` M238 identity in native PID 42472.
+O1C-0174/O1C-0175/O1C-0176 seal its descriptive trajectory through r71. At
+r63 RD first passes and K reaches `1.749907`, only `0.0000925543` below gate;
+at r71 RD strengthens while RP erosion causes the first K decline to
+`1.723343`. This changes no terminal gate but localizes the present bottleneck.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue the already-live O1C-0166 native PID 42472 unchanged: exact M240 is injected and the fresh disjoint `{25,235}` M238 query repeats at 4,096 conflicts per receipt window for up to 512 windows | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipts 0..31 were observed causally ACKed status0 and the process continues; continued compounding can add 196,608 exact keys to the current 282,112-key union projection or return a public SAT model |
+| 1 | Continue the already-live O1C-0166 native PID 42472 unchanged: exact M240 is injected and the fresh disjoint `{25,235}` M238 query repeats at 4,096 conflicts per receipt window for up to 512 windows | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipts 0..71 are causally ACKed status0 and sealed through O1C-0176; observe only natural endpoint, GREEN, new K max above `1.7499074456632`, or fallback r95, while continued compounding can add 196,608 exact keys to the 282,112-key union projection or return a public SAT model |
 | 2 | Continue the existing O1C-0155 PID 74006 through its preflighted hierarchy; fsync and selector-ACK every receipt before the next command | Continual exact-proof learning | Extreme | Extreme | Low | Preserves accumulated proof state and advances beyond Q062 without restart |
 | 3 | At the first naturally freed exact-search core, seal and run prepared O1C-0168 once: one fresh M240 r0 replay, exact canonical match against the frozen resident comparator | First matched causal memory-on/off result | Extreme | Extreme | Very low | A match plus archived r106 status20 closes the exact-identity causal comparison; mismatch localizes hidden nondeterminism/contract drift without touching O1C-0166 |
 | 4 | Preserve frozen exact rungs; on O1C-0166 status20 enumerate against 85,504 then close the M236 interaction square, while a natural 512-status0 terminal alone authorizes prepared O1C-0167 `{200,18}` | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts either terminal into a non-redundant branch with +786,432 or +196,608 possible marginal keys |
@@ -40,15 +44,20 @@ at **85,504 keys** with full-key fingerprint `b806410c…`. O1C-0162's `{251,252
 ends `UNKNOWN-AT-BUDGET` after 128 status-0 receipts; its strong same-query
 regime shift remains recorded, but it adds no exact keys and must not be
 relaunched. O1C-0166 at commit `886899b` is already live in fresh native PID
-42472 on the next disjoint pair `{25,235}`. Receipts 0..31 were observed
-status0 and ACKed; keep this PID unchanged for up to 512 windows. Its target coverage
+42472 on the next disjoint pair `{25,235}`. Receipts 0..71 were immutably
+sealed status0 and ACKed; keep this PID unchanged for up to 512 windows. Its target coverage
 is 262,144 keys, overlap 65,536, **+196,608 marginal keys**, projected union
 **282,112**. O1C-0169's immutable candidate through receipt23 records
 `K=0.899034` for block8..15 and `K=1.2448221907` for block16..23;
 `NOT_GREEN_YET_INCONCLUSIVE` cannot stop or switch the live PID. Read-only
 block24..31 rises to `K=1.3221992676` with RP `1.5024234207`; it is descriptive,
-not a new routing gate. O1C-0173 commit `b28ed9b` seals this exact r31 prefix
-without reading later appends. O1C-0172 commit `26fb873` seals current conditional
+not a new routing gate. O1C-0173 commit `b28ed9b` seals r31; O1C-0174 commit
+`4a6093c` seals r39; O1C-0175 commit `21069f7` seals r55. O1C-0176 commit
+`bc9dd2d` seals r71: RD first passes at r63 with K only `0.0000925543` below
+gate, then RP erosion produces the first K decline at r71. Continue with
+event-driven observation only—natural endpoint, GREEN, new K maximum, or r95
+fallback—rather than another rigid per-block checkpoint. O1C-0172 commit
+`26fb873` seals current conditional
 O1C-0166 accounting without reading live state. O1C-0167 commit
 `995e354` waits fail-closed for a natural 512-status0 terminal. O1C-0168 commit
 `7ddd623` is one-call ready but waits for naturally free compute. O1C-0165

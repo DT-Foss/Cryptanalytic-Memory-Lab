@@ -5444,3 +5444,87 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   SHA `126e00285f2d143c8bd850cf4fce9b7ab4783f85c0009ffe1c16dc9da5f20aa0`,
   generator SHA `f0a36e9582aeb6dd1473a2ccddaf96d53ce29796f2357d32b2e7697ac3810712`,
   11/11 tests plus independent review, commit `b28ed9b`.
+
+## O1C-0174 — immutable O1C-0166 checkpoint through sequence 39
+
+- **Boundary:** one 63,703-byte `os.pread` seals header plus contiguous status0
+  receipts `0..39`, SHA
+  `dd22003742a6ada4f316ab3c8cb2a2478ce32dd172c31ab9f063ff20de2913d9`.
+  Later appends are ignored and prefix mutation/truncation fails closed.
+- **Exact score:** block `32..39` yields RP `1.5220651446680435`, RD
+  `1.427609253634344`, RW `0.7221161091817897`, K
+  `1.474080827214843`. RP and RW pass; RD/K do not, so the block remains
+  non-green.
+- **Same-horizon localization:** O1C-0166 lies strictly between eventually
+  successful O1C-0161 and terminal-negative O1C-0162 on K/RP/RD. RP is only
+  `0.0317367552` below the successful arm while the RD gap is `0.4457044020`;
+  decision release is therefore the main component gap at this horizon.
+- **Boundary of interpretation:** descriptive only; zero solver/scientific
+  calls or process actions and no predictive, causal, stop, switch, routing,
+  key or bit claim.
+- **Artifact:** [capsule](../scratch/o1c0174_o1c0166_seq39_checkpoint/O1C0174_O1C0166_SEQ39_CHECKPOINT_20260723.json)
+  SHA `91465e7665e291204a876c40317cf74c2f0be3fcbd7e08d91c244e20cc5f2793`,
+  generator SHA `22ea13204ff548f038a38a524f5acf2ca36a7a9b4efd897521655db1ff671022`,
+  11/11 tests plus independent review, commit `4a6093c`.
+
+## O1C-0175 — combined immutable O1C-0166 checkpoint through sequence 55
+
+- **ROI decision:** r47 had been scored but no artifact had yet been written
+  when r55 arrived, so both paid blocks were sealed once rather than creating
+  two nearly identical checkpoint implementations.
+- **Boundary:** one 88,693-byte `os.pread` seals header plus 56 contiguous
+  status0 receipts `0..55`, SHA
+  `121ac63765852bf0ecd12e37bc4d878d22448807035eedb377a4163379f90b46`.
+  Block SHAs are `ee4dc356…` for `40..47` and `32aec547…` for `48..55`.
+- **Exact scores:** block `40..47` has RP/RD/RW/K
+  `1.4663846658/1.7215781472/0.5994946493/1.5888661982`; block `48..55`
+  has `1.4545499285/1.7623809741/0.4831224690/1.6010843575`. Both pass only
+  the separate load-sensitive RW guard and remain non-green.
+- **Trajectory:** absolute K is strictly monotone across all six disjoint
+  post-baseline blocks:
+  `0.899034→1.244822→1.322199→1.474081→1.588866→1.601084`. At both new
+  horizons O1C-0166 is strictly between O1C-0162 and O1C-0161 on K/RP/RD;
+  its lower RW is recorded but not treated as a causal rank.
+- **Next discriminator:** no adjacent double-green exists through r55. Observe
+  block `56..63` descriptively; because both latest blocks are non-green, a
+  new adjacent double-green pair can end no earlier than r71. Continue the
+  same PID unchanged.
+- **Boundary of interpretation:** immutable zero-science checkpoint only; no
+  negative horizon, prediction, causal guarantee, stop, switch, routing,
+  key/bit or recovery claim.
+- **Artifact:** [capsule](../scratch/o1c0175_o1c0166_seq55_checkpoint/O1C0175_O1C0166_SEQ55_CHECKPOINT_20260723.json)
+  SHA `136b118e5a5393389c3b3236bf1e6288ad091103b7b764ea509ca553d0fb0975`,
+  generator SHA `818d01f74f126e98e268d24c4818d183b94582a1fdc7bd7bac6669ea30b9b3f0`,
+  10/10 tests plus independent review, commit `21069f7`.
+
+## O1C-0176 — immutable O1C-0166 mechanism transition through sequence 71
+
+- **Boundary:** one 113,671-byte `os.pread` seals header plus 72 contiguous
+  status0 receipts `0..71`, SHA
+  `069d2938e7e0d7150ddefc55736a7fe85ab65fa823a6170537b7b1ec8591c66c`.
+  Nested prefixes through r55/r63 and both new eight-receipt blocks are pinned;
+  later live appends are neither read nor interpreted.
+- **First gate transition:** block `56..63` yields RP/RD/RW/K
+  `1.4309166569/2.1400100793/0.4520144654/1.7499074457`. RD passes for the
+  first time and RW passes, while K misses 1.75 by only `0.0000925543368`.
+  The exact K-squared gap is
+  `123296494275477089/380625074922518691856`, just
+  `0.0105773588%` of the threshold.
+- **Mechanism localization:** block `64..71` yields
+  `1.2894555149/2.3032300281/0.4550761088/1.7233434544`. RD strengthens and
+  remains above gate, but RP drops below even the same-horizon terminal-negative
+  O1C-0162 reference, producing the first K decline. The score therefore
+  correctly withholds GREEN; implication pressure, not decision release, is
+  now the localized component bottleneck.
+- **ROI policy:** neither block is green and no terminal occurred. Stop creating
+  a checkpoint every eight receipts. The next immutable observation is the
+  first natural nonzero/terminal/SAT result, first GREEN block, new K maximum
+  above `1.7499074456632`, or fixed fallback r95. The existing PID continues
+  unchanged; this policy creates no controller, command, ACK or routing action.
+- **Boundary of interpretation:** immutable zero-science descriptive checkpoint
+  only; no causal-generalization, exact M238, key/bit, recovery, stop or switch
+  claim.
+- **Artifact:** [capsule](../scratch/o1c0176_o1c0166_seq71_checkpoint/O1C0176_O1C0166_SEQ71_CHECKPOINT_20260723.json)
+  SHA `87e82b7ad7891b832e0e50e1a05a9dcf574cd6110b9c13beeda00d107d89e677`,
+  generator SHA `1e6474bd4daa6c34c576766776a84df8ac2de10ab45bba6ca4468115d1928269`,
+  exact 11/11 tests plus independent raw-Fraction/hash review, commit `bc9dd2d`.
