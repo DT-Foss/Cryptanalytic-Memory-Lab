@@ -64,15 +64,13 @@ r216..223 is the second GREEN at
 by two NOT_GREEN blocks, but receipt223 still has no core/model. O1C-0215
 seals r239 as 240×status0: r224..231 is NOT_GREEN at K `1.7901377054` with
 RP-only fail, and r232..239 is NOT_GREEN at K `1.5704154128` with K/RP fail.
-O1C-0216 seals r255 at 256×status0 after r240..247/r248..255 remain
-NOT_GREEN. O1C-0217 then records the strongest current score advance:
-r256..263 and r264..271 set consecutive strict overall K maxima
-`1.8955059044→1.9122285745`. Both pass K/RD/RW and fail only RP; the latest
-is `+3.6303150649%` over r223 and needs just `+0.3114608665%` relative RP.
-There are 272 sealed status0 receipts with no core/model. Post-capsule
-r272..279 is an unsealed RP-only NOT_GREEN block at K `1.8458898620`;
-current count is 280×status0/parity PASS. The next fixed boundary is r287.
-The score is descriptive, never a stop/switch gate.
+O1C-0216 seals r255, and O1C-0217 records consecutive RP-only new K maxima
+through r271. O1C-0218 is now the strongest score milestone: r272..279 is
+RP-only NOT_GREEN, then r280..287 passes every guard, becomes the third GREEN
+and raises overall K to `1.9920823912`, `+4.1759556241%` over r271 and
+`+7.9578710352%` over r223. RP is `+6.0188330836%` above threshold
+relatively. There are 288 sealed status0 receipts with no core/model; next
+fixed boundary is r303. The score is descriptive, never a stop/switch gate.
 O1C-0210 separately proves the missing
 selector-to-`solver.assume()` actuator, but it cannot retrofit the current PID
 and O1C-0213 now seals its arm-private future-run package. The package passes
@@ -82,8 +80,8 @@ future resource-gated arm seal; no launch is authorized.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r287 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0217 seals consecutive new K maxima through 272×status0; the latest is only `0.3114608665%` RP short, while the live stream is already 280×status0. The exact ladder remains `OPEN` |
-| 2 | Preserve O1C-0213's sealed arm-private O1C-0210 crossover package unchanged; do not launch until a fresh independent resource/authorization gate clears | Causal learned assumption-order efficacy | Extreme | High | High | The testable natural→selector actuator arm is already packaged and bypass-safe; the missing gate is deliberate, while PID50123 and O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217 remain untouched |
+| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r303 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0218 seals the third GREEN/new overall K maximum at 288×status0, the strongest current score milestone; the exact ladder remains `OPEN` |
+| 2 | Preserve O1C-0213's sealed arm-private O1C-0210 crossover package unchanged; do not launch until a fresh independent resource/authorization gate clears | Causal learned assumption-order efficacy | Extreme | High | High | The testable natural→selector actuator arm is already packaged and bypass-safe; the missing gate is deliberate, while PID50123 and O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218 remain untouched |
 | 3 | Preserve terminal O1C-0166 and every proven exact rung; never restart `{25,235}` or route to M236 without a positive exact M238 parent | State-of-the-art exact key-domain compression | Extreme | High | None | Prevents a local 512-window UNKNOWN result or a descriptive score from mutating the proven ladder and exact attic |
 | 4 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
@@ -112,13 +110,12 @@ localizes the first GREEN; it does not produce a core/model. O1C-0214 then
 seals 224/224 status0 receipts through r223: r208..215 is NOT_GREEN and
 r216..223 is the second GREEN/new K maximum. The two GREEN regimes are
 separated by two NOT_GREEN blocks; recurrence remains descriptive and produces
-no core/model. O1C-0215/O1C-0216 seal the r239/r255 fallbacks. O1C-0217 seals
-272/272 status0 receipts through r271 and consecutive strict K maxima
-`1.8955059044→1.9122285745`; both are RP-only NOT_GREEN and the latest RP is
-only `0.3114608665%` short relatively. The post-capsule r272..279 block is an
-unsealed RP-only NOT_GREEN breadcrumb; the live stream is 280×status0 with
-parity PASS. Observe next in the same PID at fixed r287 or an earlier
-status10/status20/nonzero-core/key-model/new-overall-K event.
+no core/model. O1C-0215/O1C-0216 seal the r239/r255 fallbacks, and O1C-0217
+seals consecutive strict K maxima through r271. O1C-0218 seals 288/288
+status0 receipts through r287: r272..279 is RP-only NOT_GREEN, while
+r280..287 is the third GREEN/new overall K maximum at `1.9920823912`.
+Observe next in the same PID at fixed r303, scoring r288..295/r296..303, or
+stop earlier only on a true/new-K event.
 O1C-0209's immutable
 [r191 capsule](../scratch/o1c0209_o1c0167_seq191_fallback/O1C0209_O1C0167_SEQ191_FALLBACK_20260723.json)
 and O1C-0211's immutable
@@ -133,6 +130,8 @@ and O1C-0216's immutable
 [r255 capsule](../scratch/o1c0216_o1c0167_seq255_boundary/O1C0216_O1C0167_SEQ255_BOUNDARY_20260723.json)
 and O1C-0217's immutable
 [r271 capsule](../scratch/o1c0217_o1c0167_seq271_consecutive_kmax/O1C0217_O1C0167_SEQ271_CONSECUTIVE_KMAX_20260723.json)
+and O1C-0218's immutable
+[r287 capsule](../scratch/o1c0218_o1c0167_seq287_third_green_kmax/O1C0218_O1C0167_SEQ287_THIRD_GREEN_KMAX_20260723.json)
 are the current sealed evidence anchors. None authorizes a stop or switch.
 O1C-0210's
 [actuator capsule](../scratch/o1c0210_assumption_feed_crossover/O1C0210_ASSUMPTION_FEED_CROSSOVER_PREFLIGHT_CAPSULE_20260723T161720+0200.json)
@@ -262,14 +261,15 @@ O1C-0166 accounting without reading live state. O1C-0167 source commit
 `995e354` is now independently authorized after that natural terminal; O1C-0201
 seals only its r15 strict-filter failure, while
 O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207/O1C-0208/O1C-0209/
-O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217 seal the descriptive
-r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223/r239/r255/r271
+O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218 seal the descriptive
+r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223/r239/r255/r271/r287
 boundaries. O1C-0210
 separately seals the ready-but-unlaunched assumption-feed actuator at commit
 `51c04b2`; O1C-0213 seals its arm-private no-launch package at `dc1485b`;
-O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217 are commits
+O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218 are commits
 `006c639`/`7ea440b`/`ca15a49`/
-`882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`. O1C-0168's
+`882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`/
+`6c1b77750537c28566b236591ef4bfe7321cd64a`. O1C-0168's
 one-call control is consumed: result SHA `8d4224aa…`, exact scientific match
 `8fe82d22…`, narrow frozen-M240 causal benefit `PROVEN`, independent audit PASS,
 commit `30a2bf0`. Never rerun it or

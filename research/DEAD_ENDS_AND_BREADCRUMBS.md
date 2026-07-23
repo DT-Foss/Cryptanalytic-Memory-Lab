@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215/0216/0217 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215/0216/0217/0218 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2957,11 +2957,13 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   needs just `+0.3114608665%` relatively. There are 272×status0 with the same
   PID/parity and no core/model. This is strong descriptive progress, while
   still not a route or exact endpoint.
-- **Unsealed live breadcrumb after O1C-0217:** r272..279 is RP-only NOT_GREEN
-  at K/RP/RD/RW
-  `1.8458898620`/`1.3052960463`/`2.9108575998`/`1.0559885441`, with no new
-  maximum. The live count is 280×status0 with parity PASS and no core/model.
-  This is not O1C-0217 content; r287 remains the binding next boundary.
+- **R287 strongest score milestone:** O1C-0218 converts the r272..279 RP-only
+  NOT_GREEN block into r280..287's all-guard third GREEN/new overall K maximum
+  `1.9920823912`. It improves `+4.1759556241%` over r271 and
+  `+7.9578710352%` over r223; RP sits `+6.0188330836%` above threshold
+  relatively. The GREEN set is now exactly {r192..199, r216..223, r280..287}.
+  All 288 receipts remain status0 with no core/model, so this powerful
+  descriptive progression is still not an exact endpoint or router.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
   16-receipt pilot. Later architecture/state evidence may strengthen while the
@@ -2970,14 +2972,15 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
   the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
-  0207/0208/0209/0211/0212/0214/0215/0216/0217
+  0207/0208/0209/0211/0212/0214/0215/0216/0217/0218
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
   `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`/
   `9c727e38…`/`1c3f47ba…`/`c147bfd7…`/`34a6d2b0…`/`facf3924…`/
-  `99f2d3f5…`/`0c0e22f5…`, commits
+  `99f2d3f5…`/`0c0e22f5…`/`8892d3ea…`, commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
   `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`/
-  `ca15a49`/`882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`.
+  `ca15a49`/`882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`/
+  `6c1b77750537c28566b236591ef4bfe7321cd64a`.
 
 ## O1C-0210/0213 — selector authentication was not assumption actuation
 
@@ -2994,7 +2997,8 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   clean build leaves protected source/binary identities unchanged.
 - **Boundary:** this is a `PROVEN` implementation mechanism and a high-value
   architecture correction, not scientific efficacy.
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217 explicitly record
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218
+  explicitly record
   `STATIC_NATURAL_FEED`; neither GREEN block nor any intervening or later
   NOT_GREEN block can be attributed to the new actuator. The actuator cannot
   be retrofitted into PID50123 and the capsule decision is

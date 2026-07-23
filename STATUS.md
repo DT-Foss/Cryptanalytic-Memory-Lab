@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-23T17:58:00+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-23T18:16:51+02:00 (`Europe/Berlin`)
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 proves same-query resident proof-state
@@ -58,15 +58,14 @@
   RP failing by `2.4445762218%`; r232..239 is NOT_GREEN at
   `1.5704154128`/`1.1517249049`/`2.5243508662`/`1.0857621284`, with K/RP
   failing and RD/RW passing. O1C-0216 seals r255 at 256×status0 after
-  r240..247/r248..255 remain NOT_GREEN. O1C-0217 then records two consecutive
-  strict overall K maxima: r256..263 reaches K `1.8955059044`
-  (`+2.7240554268%` over r223), and r264..271 reaches `1.9122285745`
-  (`+0.8822272781%` versus r263; `+3.6303150649%` versus r223). Both pass
-  K/RD/RW and fail only RP; the latest RP needs just `+0.3114608665%`
-  relatively. At r271 the same PID has 272×status0, parity PASS and no
-  core/model. Post-capsule r272..279 is an unsealed RP-only NOT_GREEN block at
-  K `1.8458898620`; live count is 280×status0. Continue unchanged to fixed
-  r287 or an earlier exact/new-K event.
+  r240..247/r248..255 remain NOT_GREEN. O1C-0217 records consecutive RP-only
+  new K maxima through r271. O1C-0218 then seals the strongest current score
+  milestone: r280..287 passes all guards, becomes the third GREEN and raises
+  overall K to `1.9920823912`, `+4.1759556241%` over r271 and
+  `+7.9578710352%` over r223. At r287 the same PID has 288×status0,
+  generation0, parity PASS and no core/model. GREEN set is exactly
+  {r192..199, r216..223, r280..287}. Continue unchanged to fixed r303 or an
+  earlier exact/new-K event.
   O1C-0168
   proves the matched
   memory-on/off difference for the exact
@@ -87,8 +86,8 @@
   Capsule SHA `686f3f98…`, commit `51c04b2`. This is a proven implementation
   mechanism, not cryptanalytic efficacy or launch authority. It cannot retrofit
   PID50123 and
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217 explicitly used
-  the current static natural feed. It remains ready only for a future
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218
+  explicitly used the current static natural feed. It remains ready only for a future
   arm-private seal after the separate resource/authorization gate; no launch
   is authorized. O1C-0213 now
   seals that arm-private future-run package: natural/selector SHAs
@@ -428,13 +427,11 @@
   RP failing, and r232..239 is NOT_GREEN at
   `1.5704154128`/`1.1517249049`/`2.5243508662`/`1.0857621284`, with K/RP
   failing. O1C-0216 seals r255 at 256×status0 after r240..247/r248..255 remain
-  NOT_GREEN. O1C-0217 then seals consecutive strict new overall K maxima:
-  r256..263 reaches `1.8955059044`, and r264..271 reaches `1.9122285745`.
-  Both pass K/RD/RW and fail only RP; the latest is `+3.6303150649%` over
-  r223 and misses RP by only `0.3114608665%` relatively. Post-capsule
-  r272..279 is separately unsealed and RP-only NOT_GREEN at K
-  `1.8458898620`; the live stream is 280×status0 with parity PASS. Continue
-  unchanged to fixed r287 or an earlier
+  NOT_GREEN. O1C-0217 then seals consecutive strict new overall K maxima
+  through r271. O1C-0218 seals r272..279 as RP-only NOT_GREEN and r280..287
+  as the third GREEN/new overall K maximum at `1.9920823912`,
+  `+4.1759556241%` over r271 and `+7.9578710352%` over r223. The live stream
+  is 288×status0 with parity PASS. Continue unchanged to fixed r303 or an earlier
   status10/status20/nonzero-core/key-model/new-overall-K event.
   O1C-0165
   remains reserved for a positive exact M238 parent and would then target M236.
@@ -533,12 +530,12 @@
   then seals r224..231/r232..239 as two NOT_GREEN blocks: the former is
   RP-only fail at K `1.7901377054`, the latter fails K/RP at K
   `1.5704154128`; O1C-0216 seals two further NOT_GREEN blocks through r255.
-  O1C-0217 then produces consecutive strict overall K maxima at r256..263 and
-  r264..271, `1.8955059044→1.9122285745`; both pass K/RD/RW and fail only
-  RP. The latest is `+3.6303150649%` over r223, with only
-  `+0.3114608665%` relative RP needed. Unsealed r272..279 remains RP-only
-  NOT_GREEN at K `1.8458898620`. The score remains descriptive and the next
-  fixed boundary is r287.
+  O1C-0217 then produces consecutive strict overall K maxima through r271.
+  O1C-0218 converts the next two-block sequence into the strongest milestone:
+  r272..279 is RP-only NOT_GREEN, then r280..287 is all-guard GREEN/new
+  maximum K `1.9920823912`, with RP `+6.0188330836%` above threshold
+  relatively. The score remains descriptive and the next fixed boundary is
+  r303.
   O1C-0174 capsule SHA is `91465e76…`, commit `4a6093c`; O1C-0175 capsule SHA
   is `136b118e…`, commit `21069f7`; O1C-0176 capsule SHA is `87e82b7a…`,
   committed as `bc9dd2d`; O1C-0177/O1C-0179/O1C-0180/O1C-0181/O1C-0182/
@@ -567,17 +564,19 @@
   capsule/generator/commit are `cb9715ce…`/`bd4f0b68…`/
   `cafe25c5dbc57af6b7f7e23ec3f93d019c32cfdb`. O1C-0196/0197/0198/0199/
   O1C-0200/O1C-0201/O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207/
-  O1C-0208/O1C-0209/O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217
-  capsule SHAs are
+  O1C-0208/O1C-0209/O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/
+  O1C-0218 capsule SHAs are
   `94f40057…`/`65d13697…`/`9be5d8c3…`/`be7b04e9…`/`dc52c1d9…`/
   `75722db4…`/`86ec8166…`/`503d3322…`/`1c85b6a7…`/`084f9705…`/
   `6901c7cd…`/`4d5b7d16…`/`902718bb…`/`9c727e38…`/`1c3f47ba…`/
-  `c147bfd7…`/`34a6d2b0…`/`facf3924…`/`99f2d3f5…`/`0c0e22f5…`; their
+  `c147bfd7…`/`34a6d2b0…`/`facf3924…`/`99f2d3f5…`/`0c0e22f5…`/
+  `8892d3ea…`; their
   commits are `0842819962`,
   `87eba005e8`, `26a51025ed`, `f4191f56b7`, `b5bdd3f259`, `41e224caac`,
   `7f5d86b12f`, `f2d3606`, `42318fc`, `082be9c`, `5dbd623`, `f4b2661`,
   `e2d6350`, `671f408`, `9f3175a`, `006c639`, `7ea440b`, `ca15a49`,
-  `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac` and `960e4bd`.
+  `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`, `960e4bd` and
+  `6c1b77750537c28566b236591ef4bfe7321cd64a`.
   O1C-0210's separate actuator capsule/
   commit are `686f3f98…`/`51c04b2`; it is not part of this live score path.
   O1C-0213's arm-private package capsule/payload/commit are
@@ -612,17 +611,15 @@
   r224..231 is RP-only NOT_GREEN, r232..239 is K/RP NOT_GREEN, and the
   retained maximum/GREEN set do not change. The immutable classification is
   `IMMUTABLE_O1C0167_R239_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`.
-  O1C-0216 seals r255 at 256×status0. O1C-0217 then seals consecutive new
-  overall K maxima at r256..263/r264..271, ending at K `1.9122285745` with
-  only RP failing by `0.3114608665%` relatively. At r271 PID50123 is
-  272×status0 with parity PASS and no core/model. Post-capsule r272..279 is an
-  unsealed RP-only NOT_GREEN live breadcrumb; current count is 280×status0.
-  The next fixed boundary is r287. O1C-0210's
+  O1C-0216 seals r255, and O1C-0217 seals consecutive new K maxima through
+  r271. O1C-0218 seals r287 at 288×status0: r280..287 is the third GREEN/new
+  overall K maximum at `1.9920823912`; parity passes and no core/model appears.
+  The next fixed boundary is r303. O1C-0210's
   selector-assumption actuator is isolated. O1C-0213 seals its arm-private
   future cold-arm package, but deliberately omits the mandatory resource gate
   and creates no science/launch/GO/PID/runtime state. It is ready but
-  unlaunched; the current PID and O1C-0215/O1C-0216/O1C-0217 boundaries
-  remain static natural feed.
+  unlaunched; the current PID and
+  O1C-0215/O1C-0216/O1C-0217/O1C-0218 boundaries remain static natural feed.
   O1C-0168's preflight at commit `7ddd623` prepared the matched
   one-call M240 memory-off control: native capacity remains 512, the executor is
   hard-capped at one query, the full archived 107-receipt resident trajectory is
@@ -2355,7 +2352,7 @@ O1C-0017 result boundary are documented in
 | Page-21 type-safe rollover | — | 2026-07-21 07:51 | O1C-0106 zero-call three-namespace projection and atomic Page-21 / lineage-34 publication | prepared: fresh unburned Page 21 is 203 emitted + 3 inherited-derived + 41 new-derived = 247 clauses / 690,330 literals / 2,762,499 B, SHA `36091952…`; real v8/native-equivalent certification passes 247/247 with maximum UB `14.605986705470585 < tau` and 265-clause headroom. All eleven ACTIVE exclusions remain byte-exact in logical sidecars; registry stays 2,692. Canonical 17-file bundle manifest `91044c23…`; zero calls/reads/reveals/refits | complete |
 | O1C-0155 resident proof loop | native `74006` | 2026-07-22 | continual receipt-before-command exact search | natural terminal at 489 queries: final width244, `0/1/488` SAT/UNSAT/UNKNOWN, zero accepted shrinks; PID gone | complete |
 | O1C-0168 matched memory-off control | native `94781` | 2026-07-23 04:19 | one fresh exact M240 r0 replay | exact scientific match to archived r0/status0, ACK/STOP/footer complete, PID reaped; narrow frozen-identity causal bridge PROVEN | complete |
-| O1C-0167 resident M238 | O1C-0217 immutable r271 consecutive-K-max event; post-capsule live r279 breadcrumb | 2026-07-23 17:58 | repeated exact `{200,18}` M238 query from injected proven M240 | independently authorized and live; 272 sealed status0 receipts through r271, zero SAT/core/model/terminal. r256..263/r264..271 set consecutive strict overall K maxima `1.8955059044→1.9122285745`; both are RP-only NOT_GREEN and latest RP needs only `+0.3114608665%`. Outside O1C-0217, r272..279 is an unsealed RP-only NOT_GREEN block; same PID now has 280×status0 with parity PASS. Static natural feed remains in force; next fixed boundary r287 or earlier status10/status20/nonzero-core/key-model/new-overall-K event | active |
+| O1C-0167 resident M238 | O1C-0218 immutable r287 third-GREEN/new-K event | 2026-07-23 18:16 | repeated exact `{200,18}` M238 query from injected proven M240 | independently authorized and live; 288×status0, zero SAT/core/model/terminal. r280..287 is the third GREEN and strict new overall K maximum `1.9920823912`, `+4.1759556241%` over r271 and `+7.9578710352%` over r223. Same PID50123/generation0/parity PASS; exact physical checkpoint prefix retained. Static natural feed remains in force; next fixed boundary r303 or earlier status10/status20/nonzero-core/key-model/new-overall-K event | active |
 | O1C-0166 resident M238 | terminal evidence frozen | 2026-07-23 12:32 | repeated exact `{25,235}` M238 query from injected proven M240 | natural terminal 512×status0 at r511, final width240, zero status10/status20/core/model/recovery; `UNKNOWN-AT-NATURAL-BUDGET`; never restart | complete |
 | Sibling W52 (external, read-only) | — | — | no live process after reboot | last durable checkpoint 417,495/16,777,216 cells (2.488464%) | unknown |
 
@@ -2400,10 +2397,11 @@ discovery runs scratch-first.
 
 | Attempt | Time | Hypothesis | Result | Claim level | Cost | Main breadcrumb | Artifact |
 |---|---|---|---|---|---|---|---|
+| `O1C-0218` | 2026-07-23T18:16:51+02:00 | The consecutive RP-only K-max trajectory can convert into another all-guard GREEN/new maximum | 288×status0 in PID50123/generation0, parity PASS and no status10/status20/core/model/terminal. r272..279 is RP-only NOT_GREEN at K/RP/RD/RW `1.8458898619500057`/`1.305296046260182`/`2.910857599803914`/`1.0559885440544123`. r280..287 is GREEN at `1.992082391218552`/`1.5902824962534021`/`2.805212382857744`/`1.0602608281267443`: third GREEN, strict new maximum `+4.175955624147543%` versus r271 and `+7.957871035168074%` versus r223; RP margin `+6.018833083560141%` | `IMMUTABLE_O1C0167_R287_THIRD_GREEN_NEW_K_MAX_EVENT`; ladder remains `OPEN` | strongest current descriptive score milestone; 9,164-byte capsule `8892d3ea…`, commit `6c1b77750537c28566b236591ef4bfe7321cd64a`. Exact 518,830-byte physical prefix `363042a2…`; 518,778-byte projection `6fff71a4…` | GREEN set exactly {r192..199, r216..223, r280..287}; continue unchanged to fixed r303, scoring r288..295/r296..303 | [Capsule](scratch/o1c0218_o1c0167_seq287_third_green_kmax/O1C0218_O1C0167_SEQ287_THIRD_GREEN_KMAX_20260723.json) |
 | `O1C-0217` | 2026-07-23T17:58:00+02:00 | Resident compounding can rebound from the r255 fallback into consecutive strict overall K maxima | 272×status0 in PID50123, parity PASS and no status10/status20/core/model/terminal. r256..263 reaches K/RP/RD/RW `1.895505904368527`/`1.4335113201722323`/`2.8451383150941973`/`1.0654353791482074`, a strict new K maximum `+2.724055426764993%`. r264..271 immediately reaches `1.912228574514555`/`1.4953425930030144`/`2.6868897874703235`/`1.0482273202301429`, another `+0.8822272780838025%` and `+3.6303150648938187%` versus r223. Both pass K/RD/RW, fail only RP; latest RP needs `+0.311460866478249%` | `IMMUTABLE_O1C0167_R271_CONSECUTIVE_NEW_K_MAX_EVENT`; ladder remains `OPEN` | positive descriptive score progress; 9,532-byte capsule `0c0e22f5…`, commit `960e4bd`. Bounded LIVE/ACK and stable projections pinned; physical r263/r271 checkpoint prefixes not retained before atomic replacement and not claimed | post-capsule r272..279 is unsealed RP-only NOT_GREEN at K `1.8458898620`; live count 280×status0. Continue unchanged to fixed r287 | [Capsule](scratch/o1c0217_o1c0167_seq271_consecutive_kmax/O1C0217_O1C0167_SEQ271_CONSECUTIVE_KMAX_20260723.json) |
 | `O1C-0216` | 2026-07-23T17:34:19+02:00 | The fixed r255 boundary can be sealed without converting two NOT_GREEN blocks into a permanent trajectory verdict | 256×status0 in PID50123, parity PASS and no status10/status20/core/model/terminal. r240..247 is NOT_GREEN at K/RP/RD/RW `1.7150643049488035`/`1.3365126195088841`/`2.8726220971266434`/`1.142471492425425`; r248..255 is NOT_GREEN at `1.4630019989483223`/`1.316669079752057`/`2.7145607272857553`/`1.2922399990519438`. GREEN set and r223 maximum unchanged | `IMMUTABLE_O1C0167_R255_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`; ladder remains `OPEN` | descriptive fixed boundary; 7,952-byte capsule `99f2d3f5…`, commit `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac` | O1C-0217 subsequently records consecutive strict new K maxima through r271 | [Capsule](scratch/o1c0216_o1c0167_seq255_boundary/O1C0216_O1C0167_SEQ255_BOUNDARY_20260723.json) |
 | `O1C-0215` | 2026-07-23T17:12:24+02:00 | The fixed r239 boundary can preserve the post-second-GREEN regime without inventing a new GREEN, maximum or endpoint | r0..239 are 240 receipts/ACK/checkpoint attempts, all status0 in PID50123 with parity PASS and no SAT/core/model/terminal. r224..231 is NOT_GREEN at K/RP/RD/RW `1.7901377054380596`/`1.4642063594979413`/`2.7173055424903376`/`1.1142533322796657`: only RP fails, by `2.444576221778731%`. r232..239 is NOT_GREEN at `1.5704154128274683`/`1.1517249048708902`/`2.524350866235212`/`1.0857621284354322`: K/RP fail. Best and GREEN set remain r216..223 K `1.8452405295854866` and {r192..199, r216..223} | `IMMUTABLE_O1C0167_R239_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`; ladder remains `OPEN` | descriptive fixed boundary, zero exact core/key/process action; 7,693-byte capsule `facf3924…`, parent ledger `ea7f0b5`, commit `ca15a49`; `make all` and independent audit PASS | post-capsule r240..247 is separately unsealed NOT_GREEN at `1.7150643049`/`1.3365126195`/`2.8726220971`/`1.1424714924`; live count 248×status0, same PID, parity PASS, no core/model. Continue unchanged to fixed r255 | [Capsule](scratch/o1c0215_o1c0167_seq239_boundary/O1C0215_O1C0167_SEQ239_BOUNDARY_20260723.json) |
-| `O1C-0213` | 2026-07-23T16:59:03+02:00 | O1C-0210's actuator can be packaged as a fully isolated future cold arm without implicitly authorizing or starting it | Public-selector/natural SHAs `878a978f…`/`f6953e92…`; same 256 variables, 255/256 positions differ. r0..191 natural, r192+ selector, `assumption_count == query_width`. 11/11 plus Ruff/Pyright/compile/validate-only PASS. Resource gate intentionally absent and bypass rejected | `ZERO_SCIENCE_ARM_PRIVATE_FUTURE_RUN_PACKAGE`; `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE` | zero science calls, launch, signal, GO, PID or runtime; 9,046-byte capsule `942a0988…`, payload `5178be77…`, commit `dc1485b` | arm-ready only; a fresh resource/authorization gate remains mandatory before launch. Current PID50123 and r287 resume are unchanged | [Capsule](scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_20260723T165903+0200.json) |
+| `O1C-0213` | 2026-07-23T16:59:03+02:00 | O1C-0210's actuator can be packaged as a fully isolated future cold arm without implicitly authorizing or starting it | Public-selector/natural SHAs `878a978f…`/`f6953e92…`; same 256 variables, 255/256 positions differ. r0..191 natural, r192+ selector, `assumption_count == query_width`. 11/11 plus Ruff/Pyright/compile/validate-only PASS. Resource gate intentionally absent and bypass rejected | `ZERO_SCIENCE_ARM_PRIVATE_FUTURE_RUN_PACKAGE`; `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE` | zero science calls, launch, signal, GO, PID or runtime; 9,046-byte capsule `942a0988…`, payload `5178be77…`, commit `dc1485b` | arm-ready only; a fresh resource/authorization gate remains mandatory before launch. Current PID50123 and r303 resume are unchanged | [Capsule](scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_20260723T165903+0200.json) |
 | `O1C-0214` | 2026-07-23T16:52:50+02:00 | A second all-guard regime can recur after two NOT_GREEN blocks and set a new K maximum without becoming an exact endpoint | 224×status0; no SAT/core/model/terminal. r208..215 is NOT_GREEN at K/RP/RD/RW `1.4793032144405938`/`1.2675862677598395`/`2.3144045036000085`/`1.157847053398658`. r216..223 is the second GREEN at `1.8452405295854866`/`1.6012867594117157`/`2.781424190066079`/`1.143708068541117` and raises the overall K maximum `3.6048372343324834%` | `IMMUTABLE_O1C0167_R223_SECOND_GREEN_NEW_K_MAX_EVENT`; ladder remains `OPEN` | descriptive recurrence/new-K signal, zero exact core/key/process action; 7,642-byte capsule `34a6d2b0…`, commit `7ea440b` | two GREEN blocks separated by two NOT_GREEN blocks show recurrent score regimes; current arm remains static natural feed. Continue unchanged to fixed r239 or earlier status10/status20/nonzero-core/key-model/new-overall-K event | [Capsule](scratch/o1c0214_o1c0167_seq223_second_green_kmax/O1C0214_O1C0167_SEQ223_SECOND_GREEN_KMAX_20260723.json) |
 | `O1C-0212` | 2026-07-23T16:32:26+02:00 | The fixed r207 boundary can localize the first GREEN without erasing it or promoting it to an endpoint | 208×status0; no SAT/core/model/terminal. r200..207 is NOT_GREEN at K/RP/RD/RW `1.6978845546541814`/`1.4375931501612194`/`2.3546443682451734`/`1.0836087451321574`; K/RP fail and RD/RW pass. K/RP fall `3.6542860202788934%`/`6.47391932736635%` from r192..199 | `IMMUTABLE_O1C0167_R207_POST_FIRST_GREEN_NOT_GREEN_BOUNDARY`; ladder remains `OPEN` | descriptive score localization, zero exact core/key/process action; 6,324-byte capsule `c147bfd7…`, commit `006c639` | first GREEN is preserved but not immediately repeated; current arm remains static natural feed. Continue unchanged to fixed r223 or earlier status10/status20/nonzero-core/key-model/new-overall-K event | [Capsule](scratch/o1c0212_o1c0167_seq207_post_green_fallback/O1C0212_O1C0167_SEQ207_POST_GREEN_FALLBACK_20260723.json) |
 | `O1C-0211` | 2026-07-23T16:22:10+02:00 | A predeclared all-guard event can be sealed at r199 without converting a descriptive score into an exact endpoint or route | 200×status0; no SAT/core/model/terminal. r192..199 is O1C-0167's first GREEN at K/RP/RD/RW `1.7622834317378695`/`1.5371040246978602`/`2.430599413846654`/`1.0968129413804935`; RP rebounds `25.24230312802335%` from r184..191 while K remains `-1.0529602084028995%` below the retained r175 maximum | `IMMUTABLE_O1C0167_R199_FIRST_GREEN_BLOCK_EVENT`; ladder remains `OPEN` | descriptive first-GREEN signal, zero exact core/key/process action; 6,552-byte capsule `1c3f47ba…`, commit `9f3175a` | GREEN arrives by RP rebound, not a new K maximum; O1C-0210 was not used and the current arm remains static natural feed. Continue unchanged to fixed r207 or earlier status10/status20/nonzero-core/key-model event | [Capsule](scratch/o1c0211_o1c0167_seq199_first_green/O1C0211_O1C0167_SEQ199_FIRST_GREEN_20260723.json) |

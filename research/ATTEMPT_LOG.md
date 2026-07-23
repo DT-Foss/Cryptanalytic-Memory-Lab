@@ -6581,3 +6581,31 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `OPEN`, unchanged and static-natural. Continue the same PID to fixed r287 or
   an earlier status10/status20/nonzero-core/key-model/new-overall-K event.
   O1C-0213 remains arm-ready, resource-gated and unlaunched.
+
+## O1C-0218 — third GREEN and new overall K maximum through r287
+
+- **Strongest current score milestone:** r272..279 is RP-only NOT_GREEN at
+  K/RP/RD/RW
+  `1.8458898619500057`/`1.305296046260182`/`2.910857599803914`/
+  `1.0559885440544123`. r280..287 then passes all four guards at
+  `1.992082391218552`/`1.5902824962534021`/`2.805212382857744`/
+  `1.0602608281267443`. It is O1C-0167's third GREEN and a strict new overall
+  K maximum: `+4.175955624147543%` over r271 and `+7.957871035168074%` over
+  r223, with RP `+6.018833083560141%` above its threshold relatively. The
+  GREEN set is now exactly {r192..199, r216..223, r280..287}.
+- **Boundary and provenance:** r0..287 contains 288 contiguous status0
+  receipts, ACKs and checkpoint attempts in PID50123, active generation0,
+  parity PASS and no status10/status20/core/model/terminal. The exact physical
+  checkpoint prefix is retained at 518,830 bytes / SHA `363042a2…` against
+  outer `attempt_count=288`, stage `receipt_ACKed`; the stable projection is
+  518,778 bytes / SHA `6fff71a4…`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0218_o1c0167_seq287_third_green_kmax/O1C0218_O1C0167_SEQ287_THIRD_GREEN_KMAX_20260723.json)
+  is 9,164 bytes with SHA
+  `8892d3ea59a6cdbedc067c32fa6113c3b11ea67c0859c76a62dfd2086dc07e66`,
+  commit `6c1b777`, recorded at `2026-07-23T18:16:51+02:00`.
+  Classification is `IMMUTABLE_O1C0167_R287_THIRD_GREEN_NEW_K_MAX_EVENT`.
+  O1C-0167 remains `OPEN`, unchanged and static-natural; the score milestone
+  is descriptive and supplies no exact/core/key/causal/route/process claim.
+  Continue to fixed r303, scoring r288..295/r296..303, or stop earlier only on
+  a true/new-K event. O1C-0213 remains resource-gated and unlaunched.
