@@ -6350,3 +6350,90 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   commit `e2d6350`, recorded at `2026-07-23T15:52:05+02:00`. Local boundary
   `UNKNOWN_AT_R175`, ladder `OPEN`. Continue same PID unchanged to r191 or an
   earlier terminal/SAT/core/model/first-GREEN event.
+
+## O1C-0209 — immutable O1C-0167 r191 post-peak fallback
+
+- **Boundary:** r0..191 contains 192 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models/GREEN and no terminal event;
+  LIVE/ACK/checkpoint parity passes. The bounded checkpoint stops physically at
+  receipt/ACK/checkpoint attempt191 and reads no later payload.
+- **Trajectory:** r176..183/r184..191 are NOT_GREEN at K
+  `1.6908679698`/`1.5602880545`. Both fail K/RP and pass RD/RW; r184..191
+  cools another `-7.722655914297%` from r183 and `-12.394407484705%` from
+  the retained r168..175 maximum `1.7810370431`. This is two-block post-peak
+  cooling, not a permanent trajectory verdict.
+- **Artifact and advance:** [capsule](../scratch/o1c0209_o1c0167_seq191_fallback/O1C0209_O1C0167_SEQ191_FALLBACK_20260723.json)
+  is 6,660 bytes with SHA
+  `9c727e38ecb0cf47e445677f32d04f5fb5780e1be23983f3f8a32f437029d6f1`,
+  commit `671f408`, recorded at `2026-07-23T16:09:53+02:00`. Local boundary
+  `UNKNOWN_AT_R191`, ladder `OPEN`; no process action or exact gain is
+  authorized.
+
+## O1C-0210 — isolated selector-to-`solver.assume()` crossover actuator
+
+- **Architecture finding:** the current resident native loads, authenticates,
+  receipts and ACKs `selector.variables`, but `solve_and_emit()` feeds the
+  actual solver by iterating static `feed_order_.variables`. Thus the living
+  selector is observable state, not an assumption-order actuator, in the
+  current O1C-0167 PID.
+- **Implementation:** the isolated native preserves natural order by default,
+  accepts crossover mode only with the compile-time-frozen boundary sequence
+  192, and feeds r192+ through loaded `selector.variables`. The same full
+  1..256 set, query mask and candidate literals are retained. Duplicate,
+  missing or out-of-range orders, non-192 cutoffs and count mismatches fail
+  before any partial `solver.assume()` batch.
+- **Validation and boundary:** `make test`, `make isolation-test` and
+  `make capsule` pass. The isolation test preserves hash, inode, mtime, mode
+  and size of the protected O1C-0156 source/binary and embedded resident
+  source across a clean build. The immutable
+  [preflight capsule](../scratch/o1c0210_assumption_feed_crossover/O1C0210_ASSUMPTION_FEED_CROSSOVER_PREFLIGHT_CAPSULE_20260723T161720+0200.json)
+  is 4,129 bytes, SHA
+  `686f3f98acac88fa96dadb4dc9b87c9589fe2b512ace60ad763234b4cd54d785`,
+  decision `READY_FOR_FUTURE_ARM_SEALING_NO_LAUNCH`, commit `51c04b2`.
+  This proves the actuator implementation only. It cannot retrofit PID50123,
+  launches no scientific arm and supplies no core, bit, key or recovery claim.
+
+## O1C-0211 — immutable O1C-0167 r199 first-GREEN event
+
+- **Boundary:** r0..199 contains 200 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models and no terminal event;
+  LIVE/ACK/checkpoint parity passes. The scanner stops physically at
+  receipt/ACK/checkpoint attempt199 and reads no r200-or-later payload.
+- **First GREEN:** r192..199 is O1C-0167's first predeclared all-guard block:
+  K/RP/RD/RW are exactly `1.7622834317378695`/`1.5371040246978602`/
+  `2.430599413846654`/`1.0968129413804935`. RP rebounds
+  `25.24230312802335%` from r184..191 and crosses 1.5; K, RD and RW also
+  pass. K remains `-1.052960208403%` below the retained r168..175 maximum, so
+  GREEN arrives by RP rebound, not a new K maximum.
+- **Artifact and advance:** [capsule](../scratch/o1c0211_o1c0167_seq199_first_green/O1C0211_O1C0167_SEQ199_FIRST_GREEN_20260723.json)
+  is 6,552 bytes with SHA
+  `1c3f47bac65ea78494db96b23f10744d5a0f35d523274f0aaff822269bc12ce2`,
+  commit `9f3175a`, recorded at `2026-07-23T16:22:10+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R199_FIRST_GREEN_BLOCK_EVENT`, but receipt199 remains
+  status0 with no core/model. The event is descriptive and authorizes no
+  routing, stop/switch or causal-selector claim. O1C-0210 was not used by this
+  block. Continue the same PID unchanged to fixed r207 or an earlier
+  status10/status20/nonzero-core/key-model event.
+
+## O1C-0212 — immutable O1C-0167 r207 post-first-GREEN fallback
+
+- **Boundary:** r0..207 contains 208 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models and no terminal event;
+  LIVE/ACK/checkpoint parity passes. The scanner stops physically at
+  receipt/ACK/checkpoint attempt207 and reads no r208-or-later payload.
+- **Localized score event:** r200..207 is NOT_GREEN at K/RP/RD/RW
+  `1.6978845546541814`/`1.4375931501612194`/`2.3546443682451734`/
+  `1.0836087451321574`. K/RP fail while RD/RW pass. Relative to the first
+  GREEN at r192..199, K falls `3.6542860202788934%` and RP falls
+  `6.47391932736635%`; relative to the retained r168..175 K maximum, K is
+  lower by `4.668768050987026%`. The first GREEN is therefore preserved but
+  not immediately repeated, and its RP peak is localized to r192..199.
+- **Artifact and advance:** [capsule](../scratch/o1c0212_o1c0167_seq207_post_green_fallback/O1C0212_O1C0167_SEQ207_POST_GREEN_FALLBACK_20260723.json)
+  is 6,324 bytes with SHA
+  `c147bfd72be43ef24c678e953f75e6cf706703c79bc6d2a455f752b7ad55639e`,
+  commit `006c639`, recorded at `2026-07-23T16:32:26+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R207_POST_FIRST_GREEN_NOT_GREEN_BOUNDARY`; receipt207
+  remains status0 with no core/model. This is descriptive only, authorizes no
+  process action, and still uses static natural feed—O1C-0210 was not used.
+  Continue the same PID unchanged to fixed r223 or an earlier
+  status10/status20/nonzero-core/key-model/new-overall-K event.

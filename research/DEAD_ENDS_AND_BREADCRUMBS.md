@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2912,6 +2912,23 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   r160..167/r168..175, both RP-only fail, with a new maximum `1.7810370431`.
   Persistence across adjacent blocks strengthens the breadcrumb, but no GREEN
   or routing authority exists.
+- **R191 breadcrumb:** O1C-0209 then records two post-peak cooling blocks at
+  K `1.6908679698`/`1.5602880545`. Both fail K/RP while RD/RW pass, and the
+  latter sits `-12.394407484705%` below r175. This is a real local regime
+  change, not evidence that GREEN can never occur.
+- **R199 breadcrumb:** O1C-0211 immediately demonstrates why the cooling result
+  must not be permanentized. r192..199 becomes O1C-0167's first GREEN at
+  K/RP/RD/RW `1.7622834317`/`1.5371040247`/`2.4305994138`/`1.0968129414`.
+  It arrives through a `25.24230312802335%` RP rebound rather than a new K
+  maximum. Receipt199 is still status0 with no core/model, so GREEN remains a
+  descriptive score event, not an endpoint or route.
+- **R207 breadcrumb:** O1C-0212 then localizes that first GREEN instead of
+  erasing it. r200..207 is NOT_GREEN at K/RP/RD/RW
+  `1.6978845547`/`1.4375931502`/`2.3546443682`/`1.0836087451`; K/RP fail,
+  RD/RW pass, and K/RP fall `3.6542860203%`/`6.4739193274%` from r199.
+  Receipt207 remains status0 with no core/model. A one-block GREEN is still
+  genuine descriptive evidence, but not repeat-GREEN, causality or an exact
+  endpoint.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
   16-receipt pilot. Later architecture/state evidence may strengthen while the
@@ -2919,11 +2936,38 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   stop/switch.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
-  the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208
+  the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
+  0207/0208/0209/0211/0212
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
-  `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`, commits
+  `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`/
+  `9c727e38…`/`1c3f47ba…`/`c147bfd7…`, commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
-  `5dbd623`/`f4b2661`/`e2d6350`.
+  `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`.
+
+## O1C-0210 — selector authentication was not assumption actuation
+
+- **Finding:** the current resident path correctly reloads and authenticates
+  `selector.variables`, records its generation/SHA and advances ACK state, but
+  the actual `solver.assume()` loop still traverses static
+  `feed_order_.variables`. Selector evolution therefore cannot change
+  assumption order inside the already-running O1C-0167 PID.
+- **Breadcrumb:** O1C-0210 isolates the missing actuator instead of rewriting
+  the live arm. Default behavior stays natural; the sole accepted crossover is
+  sequence192; r192+ uses loaded selector order while preserving the exact
+  variable set, query mask and literals. Production and recording-solver tests
+  share the same feed function, malformed orders/cutoffs fail closed, and a
+  clean build leaves protected source/binary identities unchanged.
+- **Boundary:** this is a `PROVEN` implementation mechanism and a high-value
+  architecture correction, not scientific efficacy. O1C-0211/O1C-0212
+  explicitly record `STATIC_NATURAL_FEED`; neither the first GREEN nor the
+  following NOT_GREEN block can be attributed to the new actuator. The
+  actuator cannot be retrofitted into PID50123 and the capsule decision is
+  `READY_FOR_FUTURE_ARM_SEALING_NO_LAUNCH`.
+- **Do not repeat:** do not claim that the current selector already actuates
+  CaDiCaL assumptions; do not compare O1C-0210 against the current arm as if it
+  had run; and do not launch it without a new cold arm, sealed controller and
+  arm-private order/metadata paths after the separate resource/authorization
+  gate clears. Capsule `686f3f98…`, commit `51c04b2`.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 
