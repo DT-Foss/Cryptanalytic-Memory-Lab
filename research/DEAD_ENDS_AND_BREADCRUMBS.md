@@ -3069,7 +3069,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`/`65124dc`/`6a412a9`/
   `add5fb9`/`0603718`/`c19b390`/`02f940a`/`02b92df`/`6f72ba9`.
 
-## O1C-0210/0213 — selector authentication was not assumption actuation
+## O1C-0210/0213/0232 — selector authentication becomes bounded causal actuation
 
 - **Finding:** the current resident path correctly reloads and authenticates
   `selector.variables`, records its generation/SHA and advances ACK state, but
@@ -3089,17 +3089,43 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `STATIC_NATURAL_FEED`; neither GREEN block nor any intervening or later
   NOT_GREEN block or terminal can be attributed to the new actuator. The
   completed PID50123 is reaped and must never restart.
-- **Live-arm breadcrumb:** O1C-0213 v1's footer defect was caught before any
+- **Live-arm setup:** O1C-0213 v1's footer defect was caught before any
   science call or PID. Minimal v2 adds a real zero-query footer test,
   nice10/one-thread CPU isolation, no GPU/MPS and a 20% memory floor checked
   every eight queries; 14/14 pass. Exactly one isolated controller/native pair
   PID15998/16108 is `LIVE/OPEN`. r0 uses natural order `f6953e92…`, all 238
-  assumptions and status0/no core/model; all 30 comparable O1C-0167 r0
-  scientific fields match. O1C-0167 is independently completed and frozen.
-- **Do not repeat:** do not claim causal efficacy before the r191/r192/r199
-  boundaries, confuse O1C-0213 with O1C-0167, or launch concurrent science.
-  Actuator capsule/commit are `686f3f98…`/`51c04b2`; v2 capsule/payload/commit
-  are `8d2fa689…`/`74980069…`/`eb67423`; gate is `04f873f0…`/`924a4f9`.
+  assumptions and status0/no core/model. O1C-0167 is the independent completed
+  natural control and remains frozen.
+- **Exact causal breadcrumb:** O1C-0232 passes the r0..191 matched-control gate
+  on 3,840/3,840 fields and 192/192/192 parity, then proves with 12/12 checks
+  that selector SHA `878a978f…` reaches `solver.assume()` at r192 while every
+  other frozen identity field remains fixed. In the predeclared r192..199
+  block, conflicts remain `32,774`, decisions fall `33.4038%`, propagations
+  rise `2.3360%` and K rises `40.9083%` to `2.483203`; both arms are GREEN.
+  This supports only
+  `PROSPECTIVE_FIRST_BLOCK_CAUSAL_ASSUMPTION_ORDER_IMPROVEMENT` for the exact
+  matched block.
+- **Persistence breadcrumb:** through sealed r223, treatment is four
+  consecutive GREEN blocks versus control GREEN/NOT_GREEN/NOT_GREEN/GREEN;
+  cumulative decisions fall `27.5630%` while propagations rise `10.9051%`.
+  Its package classification is
+  `PROSPECTIVE_R223_CAUSAL_ASSUMPTION_ORDER_PERSISTENCE`: prospective
+  persistence, not a second primary endpoint or generalization. Wall remains
+  descriptive/load-sensitive. Capsule/generator/commit are
+  `5ea56ddf…`/`5e89c763…`/`a61a1f6`; 27 tests pass and all 26 frozen evidence
+  files plus the capsule are `0444`.
+- **Post-seal breadcrumb:** r224..231/r232..239 are additionally treatment
+  GREEN versus control NOT_GREEN, extending treatment to six GREEN blocks.
+  Cumulative r192..239 D/P/wall changes
+  `-23.1581%`/`+13.3049%`/`-0.2083%` are unsealed observations only and are
+  not O1C-0232 content.
+- **Do not repeat:** do not generalize beyond the exact r192..199 primary
+  block, promote r200..223 into a second primary, fold r224..239 into the
+  capsule, treat wall as causal, confuse O1C-0213 with O1C-0167, restart or
+  signal the live arm, or launch concurrent science. Continue the identical
+  512-window budget to fixed r255/terminal. Actuator capsule/commit are
+  `686f3f98…`/`51c04b2`; v2 capsule/payload/commit are
+  `8d2fa689…`/`74980069…`/`eb67423`; gate is `04f873f0…`/`924a4f9`.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 

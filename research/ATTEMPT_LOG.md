@@ -6951,3 +6951,59 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   of the M242, M240 or resident-compounding `PROVEN` entries. O1C-0213 is now
   the only live science arm; observe only its fixed r191/r192/r199 boundaries
   and launch no new arm.
+
+## O1C-0232 — exact first-block causal assumption-order improvement and r223 persistence
+
+- **Matched cold control:** the independent O1C-0213 treatment and committed
+  O1C-0167 natural control have the same CNF, candidate, injected parent
+  clause, M238 query mask/width, 238 selected variables, candidate-derived
+  polarities, conflict/query budgets and seed. Across r0..191, the exact
+  natural-control gate passes 3,840/3,840 compared fields with no mismatch;
+  command/receipt/ACK parity is 192/192/192.
+- **Actual intervention at r192:** all 12 predeclared checks pass across the
+  live receipt, checkpoint attempt and controller ingest. Selector order SHA
+  `878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751`
+  actually reaches `solver.assume()`. The selected variable set, polarities,
+  query, counts, budgets and resident state remain fixed; only assumption call
+  order changes, with no restart at crossover.
+- **Predeclared primary r192..199:** treatment and matched natural control
+  both use exactly `32,774` conflicts and both score GREEN. Decisions change
+  `50,632→33,719` (`-33.4038%`), propagations
+  `3,581,933,282→3,665,605,496` (`+2.3360%`) and K
+  `1.7622834317378695→2.4832030055288343` (`+40.9083%`). Wall changes
+  `678,220,670→606,915,063` µs (`-10.5136%`) but is explicitly descriptive
+  and load-sensitive. The narrow structural classification is
+  `PROSPECTIVE_FIRST_BLOCK_CAUSAL_ASSUMPTION_ORDER_IMPROVEMENT` for this exact
+  matched block.
+- **Prospective persistence through r223:** r192..199/r200..207/r208..215/
+  r216..223 are four consecutive treatment GREEN blocks; the corresponding
+  natural control is GREEN/NOT_GREEN/NOT_GREEN/GREEN. Cumulative r192..223
+  C/D/P is treatment `131,090/146,900/15,039,188,881` versus control
+  `131,098/202,797/13,560,411,293`: decisions `-27.5630%`, propagations
+  `+10.9051%`; wall `-3.6987%` remains descriptive. This extension is
+  `PROSPECTIVE_R223_CAUSAL_ASSUMPTION_ORDER_PERSISTENCE` only: it neither
+  replaces/reselects the primary endpoint nor supplies a second primary
+  endpoint or generalization test.
+- **Artifact and validation:** the immutable
+  [capsule](../scratch/o1c0232_o1c0213_r199_causal_actuation/O1C0232_O1C0213_R223_CAUSAL_PERSISTENCE_20260724.json)
+  is 62,123 bytes / SHA
+  `5ea56ddf0b075d316f3738a144aff8417059484ca98061e9f87d40f81aa6e0cd`;
+  generator SHA is
+  `5e89c763923fd9186ad0e3a4691de986a7bf9ce594df651b173128ed77626814`.
+  All 27 tests pass; all 26 frozen evidence files and the capsule are mode
+  `0444`; commit is `a61a1f6b5519b16fd4c31854623ac0cf28916666`.
+- **Claim boundary:** structural C/D/P causality is supported only for the
+  exact predeclared r192..199 matched block. There is no core, model, key, bit,
+  recovery, second-primary or broader assumption-order generalization claim.
+  Capsule construction performed zero new scientific/solver calls and did not
+  start, stop, signal, inspect or modify the live process.
+- **Post-seal live observation, not O1C-0232 evidence:** r224..231 and
+  r232..239 are also treatment GREEN while both corresponding control blocks
+  are NOT_GREEN, extending treatment to six consecutive GREEN blocks.
+  Cumulative r192..239 decisions/propagations/wall differ by
+  `-23.1581%`/`+13.3049%`/`-0.2083%`; wall remains descriptive. These blocks
+  are unsealed and must not be folded into O1C-0232. O1C-0213 remains the sole
+  live science arm under the identical 512-window budget: no restart, signal,
+  alteration or new arm; next fixed observation is r255/terminal. O1C-0167
+  remains terminal `UNKNOWN-AT-NATURAL-BUDGET`, and all prior `PROVEN` entries
+  remain unchanged.

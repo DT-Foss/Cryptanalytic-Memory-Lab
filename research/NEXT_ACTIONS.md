@@ -85,13 +85,27 @@ O1C-0210 separately proves the missing
 selector-to-`solver.assume()` actuator, but it could not retrofit the
 now-completed PID50123
 and O1C-0213 v2 now runs in exactly one isolated parallel cold PID after the
-v1 footer defect was caught pre-science. Its r0 natural receipt matches all 30
-comparable O1C-0167 scientific fields. O1C-0213 is `LIVE/OPEN`; next checks
-are r191/r192/r199 and no concurrent science may launch.
+v1 footer defect was caught pre-science. O1C-0232 now seals 3,840/3,840
+r0..191 natural-control fields, 192/192/192 parity and 12/12 actual r192
+selector-actuation checks. Its predeclared r192..199 primary holds conflicts
+equal at 32,774 while treatment/control decisions are 33,719/50,632
+(`-33.4038%`), propagations are 3,665,605,496/3,581,933,282 (`+2.3360%`) and
+K is 2.483203/1.762283 (`+40.9083%`), with both blocks GREEN. The narrow
+primary classification is
+`PROSPECTIVE_FIRST_BLOCK_CAUSAL_ASSUMPTION_ORDER_IMPROVEMENT`. Prospective
+r192..223 persistence is four consecutive treatment GREEN blocks against
+control GREEN/NOT_GREEN/NOT_GREEN/GREEN, with decisions `-27.5630%` and
+propagations `+10.9051%`; package classification
+`PROSPECTIVE_R223_CAUSAL_ASSUMPTION_ORDER_PERSISTENCE`. It is not a second
+primary or generalization. Wall is descriptive/load-sensitive, and no
+core/model/key/bit/recovery is claimed.
+O1C-0213 remains the sole live science arm under the unchanged 512-window
+budget. Its r224..239 continuation is explicitly unsealed and outside O1C-0232;
+the next fixed readout is r255/terminal and no concurrent science may launch.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Observe the already-live isolated O1C-0213 v2 arm only at its predeclared r191 natural-prefix, r192 selector-actuation and r199 causal-readout boundaries; launch no new arm or concurrent science | Causal learned assumption-order efficacy | Extreme | High | High | r0 natural matches all 30 comparable O1C-0167 scientific fields; actual `878a978f…` actuation and causal efficacy remain `OPEN`; O1C-0213 is the only live science |
+| 1 | Continue the already-live isolated O1C-0213 arm in the same PID and identical 512-window budget without restart or signal; observe only its next fixed r255/terminal boundary and launch no new arm or concurrent science | Persistence and terminal scope of causal learned assumption-order improvement | Extreme | High | High | O1C-0232 already seals exact natural control, actual `878a978f…` actuation, the primary r192..199 causal decision improvement and prospective persistence through r223. r224..239 is a positive but explicitly unsealed post-capsule observation; r255/terminal determines the next durable boundary |
 | 2 | Preserve terminal O1C-0166/O1C-0167 and every proven exact rung; never restart either M238 arm or route to M236 without a positive exact M238 parent | State-of-the-art exact key-domain compression | Extreme | High | None | Prevents a local 512-window UNKNOWN result or a descriptive score from mutating the proven ladder and exact attic |
 | 3 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the sole live causal discriminator |
 
@@ -196,7 +210,18 @@ natural feed throughout. O1C-0213's
 [v2 capsule](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PARALLEL_PREFLIGHT_CAPSULE_20260723T203250+0200.json)
 and [launch gate](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_PARALLEL_RESOURCE_GATE.json)
 seal the distinct isolated arm now `LIVE/OPEN` in PID15998/16108. It is the
-only live science: observe only r191/r192/r199 and launch no new arm.
+only live science. O1C-0232's immutable
+[causal-persistence capsule](../scratch/o1c0232_o1c0213_r199_causal_actuation/O1C0232_O1C0213_R223_CAUSAL_PERSISTENCE_20260724.json)
+and [README](../scratch/o1c0232_o1c0213_r199_causal_actuation/README.md)
+seal the exact r0..191 natural control, actual r192 selector actuation,
+predeclared r192..199 primary improvement and prospective persistence through
+r223. Capsule/generator/commit are `5ea56ddf…`/`5e89c763…`/`a61a1f6`;
+27 tests pass and all 26 frozen evidence files plus capsule are mode0444.
+The extension is not a second primary or generalization, wall is
+descriptive/load-sensitive, and no core/model/key/bit/recovery is claimed.
+Post-seal r224..239 is explicitly unsealed and outside O1C-0232. Continue the
+same live PID and budget without restart/signal to r255/terminal; launch no
+new arm.
 
 ### Historical O1C-0166 seal chain
 
@@ -321,7 +346,8 @@ r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223/r239/r255/r271/r287/r303/r3
 boundaries; O1C-0231 seals the natural r511 terminal and
 `UNKNOWN-AT-NATURAL-BUDGET`. O1C-0210
 separately seals the assumption-feed actuator at commit `51c04b2`; O1C-0213
-v2/gate are `eb67423`/`924a4f9` and the isolated arm is `LIVE/OPEN`;
+v2/gate are `eb67423`/`924a4f9`; O1C-0232 seals the exact causal-persistence
+boundary at commit `a61a1f6`, while the isolated arm continues unchanged;
 O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224/O1C-0225/O1C-0226/O1C-0227/O1C-0228/O1C-0229/O1C-0230/O1C-0231 are commits
 `006c639`/`7ea440b`/`ca15a49`/
 `882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`/
