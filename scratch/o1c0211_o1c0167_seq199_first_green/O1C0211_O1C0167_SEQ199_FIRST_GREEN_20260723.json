@@ -1,0 +1,173 @@
+{
+  "schema": "o1c0211-o1c0167-seq199-first-green-capsule-v1",
+  "attempt_id": "O1C-0211",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T16:22:10+02:00",
+  "classification": "IMMUTABLE_O1C0167_R199_FIRST_GREEN_BLOCK_EVENT",
+  "pinned_parent": {
+    "o1c0209_commit": "671f408758102d6f559a1f0fd1c3e1082e0b8719",
+    "ledger_and_mechanism_commit_before_this_capsule": "51c04b218ee7cb35e57c664b80c9ae2382664e5b",
+    "o1c0209_capsule_bytes": 6660,
+    "o1c0209_capsule_sha256": "9c727e38ecb0cf47e445677f32d04f5fb5780e1be23983f3f8a32f437029d6f1",
+    "o1c0210_assumption_actuator_commit": "51c04b218ee7cb35e57c664b80c9ae2382664e5b",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 199,
+    "receipt_count": 200,
+    "ack_count": 200,
+    "checkpoint_attempt_count": 200,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 200,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "physical_stop_contract": "The scanner stopped at LIVE receipt 199, ACK 199 and the closing brace of checkpoint attempt 199; no r200-or-later payload was read.",
+    "live_header_and_receipts_0_through_199": {
+      "bytes": 311647,
+      "lines": 201,
+      "sha256": "eae20c5d07116aebcecd645f4936bd9d91e8f60105345ad4ab3fe3118c69f3ff"
+    },
+    "acks_0_through_199": {
+      "bytes": 128580,
+      "lines": 200,
+      "sha256": "42281da453e2c1366917260910cea5971203b253d32183ed8547d80c488bad35"
+    },
+    "checkpoint_physical_prefix_through_attempt_199": {
+      "bytes": 360003,
+      "sha256": "8c4fff25da8babf9e54ce4803c38bd1c801799068f1028160ce1c4ebb14de1dd"
+    },
+    "checkpoint_projection_attempts_0_through_199": {
+      "bytes": 359951,
+      "record_count": 1,
+      "attempt_count": 200,
+      "sha256": "da58be89c9d485844aa6240a172831eba361f00862f7a9ce7b3563914913c9e1"
+    },
+    "receipt_199": {
+      "bytes": 1555,
+      "sha256": "3ace01c8a61a0bb0fe946bfacacbc84af5cb123eeef4af59becacabc2c95df79",
+      "selector_generation": 1897
+    },
+    "ack_199": {
+      "bytes": 644,
+      "sha256": "bb1f86991894b730a3e32249f96bece08b382cb7437e9cb7d59700805599357e",
+      "recorded_at": "2026-07-23T16:19:22+02:00",
+      "selector_generation_after": 1898
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "first_green_block": {
+    "receipts": "r192..199",
+    "classification": "GREEN",
+    "first_green_for_o1c0167": true,
+    "K": 1.7622834317378695,
+    "K_float_hex": "0x1.c32501c998c7cp+0",
+    "K_squared": "12340156532049146104546765423421679187875549225069607187759633270889894016249878528/3973462807579331856339011214321531950318816604905494735107846485614246687283717735",
+    "RP": "7546648921963919/4909653999147729",
+    "RD": "264413749248/108785408135",
+    "RW": "43991249312508789921483322209554/40108251510179672758208069292909",
+    "relative_to_r175_best_K_percent": -1.0529602084028995,
+    "K_distance_above_threshold": 0.0122834317378695,
+    "K_relative_margin_percent": 0.7019103850211143,
+    "RP_float": 1.5371040246978602,
+    "RP_distance_above_threshold": 0.0371040246978602,
+    "RP_relative_margin_percent": 2.4736016465240133,
+    "RP_rebound_from_r191_percent": 25.24230312802335,
+    "RP_rebound_from_r175_percent": 16.501719305733342,
+    "RD_distance_above_threshold": 0.430599413846654,
+    "RW_headroom_below_maximum": 0.1531870586195065,
+    "guard_state": {
+      "K_at_least_1_75": true,
+      "RP_at_least_1_5": true,
+      "RD_at_least_2": true,
+      "RW_at_most_1_25": true
+    },
+    "canonical_score_document": {
+      "bytes": 1330,
+      "sha256": "82b3ac651a5c2370e3f219ab23a14aba9ae02183ca6819c6fa36ad7a65c40772"
+    }
+  },
+  "trajectory": {
+    "post_peak_blocks": [
+      {
+        "block": "r168..175",
+        "K": 1.7810370430986135,
+        "classification": "NOT_GREEN",
+        "overall_K_maximum": true
+      },
+      {
+        "block": "r176..183",
+        "K": 1.690867969795826,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r184..191",
+        "K": 1.560288054523439,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r192..199",
+        "K": 1.7622834317378695,
+        "classification": "GREEN",
+        "first_green": true
+      }
+    ],
+    "best_K_block_through_r199": "r168..175",
+    "best_K_through_r199": 1.7810370430986135,
+    "first_green_block": "r192..199",
+    "first_green_receipt_boundary": 199,
+    "green_arrived_by_RP_rebound_not_new_K_maximum": true,
+    "tail_adjacent_both_green_flags": {
+      "r184_r199": false
+    }
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "FIRST_DESCRIPTIVE_GREEN_AT_R199_STATUS0",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0,
+    "productive_compounding_score": "FIRST_GREEN_DESCRIPTIVE_ONLY",
+    "descriptive_compounding_signal": "FIRST_ALL_GUARD_PASS_BY_RP_REBOUND_BELOW_PRIOR_K_MAX"
+  },
+  "claim_boundary": {
+    "green_score_event_claimed": true,
+    "green_routing_event_claimed": false,
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "current_arm_assumption_actuation": "STATIC_NATURAL_FEED; O1C-0210 WAS NOT USED BY THIS BLOCK",
+    "negative_scope": "Receipt 199 remains status0 with no core or model. The first GREEN score is descriptive and does not establish exact recovery, causal selector advantage or a stop/switch gate.",
+    "positive_scope": "r192..199 is O1C0167's first predeclared all-guard GREEN block. RP rebounds 25.24230312802335 percent from r184..191 and crosses 1.5 while K, RD and RW also pass."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 207,
+    "blocks_to_score": [
+      "r200..207"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model"
+    ],
+    "parallel_mechanism": "O1C-0210 is implementation-ready for a future isolated causal arm but is not retrofitted into the current PID and is not launched by this capsule."
+  }
+}
