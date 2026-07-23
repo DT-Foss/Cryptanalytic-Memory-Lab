@@ -1,0 +1,143 @@
+{
+  "schema": "o1c0204-o1c0167-seq111-fallback-capsule-v1",
+  "attempt_id": "O1C-0204",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T14:37:46+02:00",
+  "classification": "IMMUTABLE_O1C0167_R111_FIXED_BOUNDARY_COOLING_NO_GREEN",
+  "pinned_parent": {
+    "o1c0203_commit": "f2d3606f17ffc77bfca706546a66ba16a1a22300",
+    "ledger_commit_before_this_capsule": "10e9b0cfedf2b520f237adbd9597cee6bdfe0fbf",
+    "o1c0203_capsule_bytes": 7647,
+    "o1c0203_capsule_sha256": "503d332263db58b2191bc823295143048204e99a548d97236e74c45a52bc82b5",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 111,
+    "receipt_count": 112,
+    "ack_count": 112,
+    "checkpoint_attempt_count": 112,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 112,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "physical_stop_contract": "The scanner stopped at LIVE receipt 111, ACK 111 and the closing brace of checkpoint attempt 111; no r112-or-later payload was read.",
+    "live_header_and_receipts_0_through_111": {
+      "bytes": 174806,
+      "lines": 113,
+      "sha256": "5daf818e44cb381abb0c6c28dbe4d313a22873cd7028a29dee552aa914150a4c"
+    },
+    "acks_0_through_111": {
+      "bytes": 71908,
+      "lines": 112,
+      "sha256": "66d5b4b54528df97f76d2a1892eee7b65bd6dd5f990d72d399f52f0c3798d68d"
+    },
+    "checkpoint_projection_attempts_0_through_111": {
+      "bytes": 201163,
+      "record_count": 1,
+      "attempt_count": 112,
+      "sha256": "736c5032b1b5762cf8db7b51183bf5972ecaed76b4cc4c154f92839cac2a7f25"
+    },
+    "receipt_111": {
+      "bytes": 1555,
+      "sha256": "01181ca24ccde3603647c8212510a09e41d9d2a118a898e619ded9a0919c86aa",
+      "selector_generation": 1809
+    },
+    "ack_111": {
+      "bytes": 644,
+      "sha256": "9db9452138c55045515b20ae20b4e3ca942c65c65179c8beccb284c05ea8427e",
+      "recorded_at": "2026-07-23T14:35:42+02:00",
+      "selector_generation_after": 1810
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "new_blocks_since_o1c0203": [
+    {
+      "receipts": "r96..103",
+      "classification": "NOT_GREEN",
+      "K": 1.5189337314438458,
+      "K_squared": "194563708278485552743934806140913660232698888816768354877183773166040786224572416/84330404142121931483468488081151150134667553571204556540783237757591337584649363",
+      "RP": "3143171493888/2396122010321",
+      "RD": "1956186/992399",
+      "RW": "42943371630993585866979152135738/40564252517721979272709825435457",
+      "relative_to_r95_peak_percent": -1.977986119688,
+      "canonical_score_document": {
+        "bytes": 1290,
+        "sha256": "e1ab8e2fdcfe27885fdd2432445a5432627472563cbe0c61ef42a32dfe4893f6"
+      }
+    },
+    {
+      "receipts": "r104..111",
+      "classification": "NOT_GREEN",
+      "K": 1.4797582786688686,
+      "K_squared": "74672327719370273788035268779953576083111703968667838521838053426370710936064/34101865159613416531694443355259081078834237620296543902118225922733589743967",
+      "RP": "2165752767497092/1636551333049243",
+      "RD": "264413749248/142532880581",
+      "RW": "7098050582745299954626112858936/6703563990200582146264087566829",
+      "relative_to_r95_peak_percent": -4.506112723359,
+      "relative_to_o1c0202_best_percent": 5.782426783256,
+      "canonical_score_document": {
+        "bytes": 1325,
+        "sha256": "f568dedeead7838dc3e945a3dbc84814c38fb885cff46366ce429644bb26178c"
+      }
+    }
+  ],
+  "trajectory": {
+    "best_block_through_r111": "r88..95",
+    "best_K_through_r111": 1.5495842936858215,
+    "r96_through_r111_cooled_from_peak": true,
+    "closing_block_remains_above_o1c0202_best": true,
+    "first_green_block_found": false,
+    "tail_adjacent_both_green_flags": {
+      "r88_r103": false,
+      "r96_r111": false
+    }
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "UNKNOWN_AT_R111",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0,
+    "descriptive_compounding_signal": "POST_R95_LOCAL_COOLING_REMAINS_ABOVE_PRE_R95_BEST"
+  },
+  "claim_boundary": {
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "green_routing_event_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "negative_scope": "No O1C0169 GREEN block or terminal cryptanalytic event exists through O1C0167 r111.",
+    "positive_scope": "Both post-r95 blocks remain above the O1C0202 r63 best K, while the retained overall maximum remains r88..95."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 127,
+    "blocks_to_score": [
+      "r112..119",
+      "r120..127"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model",
+      "first O1C0169 GREEN block"
+    ]
+  }
+}
