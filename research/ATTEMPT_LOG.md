@@ -6609,3 +6609,36 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   is descriptive and supplies no exact/core/key/causal/route/process claim.
   Continue to fixed r303, scoring r288..295/r296..303, or stop earlier only on
   a true/new-K event. O1C-0213 remains resource-gated and unlaunched.
+
+## O1C-0219 — fourth GREEN and new overall K maximum through r303
+
+- **Strongest current score milestone:** r288..295 is RP-only NOT_GREEN at
+  K/RP/RD/RW
+  `1.8011629555189053`/`1.3957821549295621`/`2.8073559038032148`/
+  `1.0990173573872455`. r296..303 then passes all four guards at
+  `2.0932770160657035`/`1.6345533045165377`/`2.6807376999460852`/
+  `0.9935036379259442`. It is the fourth GREEN and a strict new overall K
+  maximum: `+5.0798413405607645%` over r287 and `+13.44195959840182%` over
+  r223. RP is `+8.970220301102513%` above threshold relatively and RW is below
+  unity. The last four blocks alternate NOT_GREEN/GREEN/NOT_GREEN/GREEN, with
+  successive GREEN maxima. GREEN set is exactly
+  {r192..199, r216..223, r280..287, r296..303}.
+- **Boundary and provenance:** r0..303 contains 304 contiguous status0
+  receipts, ACKs and checkpoint attempts in PID50123/generation0, full parity
+  PASS and no status10/status20/core/model/terminal. Stable projection is
+  547,674 bytes / SHA `d5868059…`. The root read-only boundary poller captured
+  the exact 547,726-byte physical prefix / SHA `8c87f125…` at outer
+  `attempt_count=304`, stage `receipt_ACKed`, with raw-prefix match; the
+  independent monitor missed only its separate raw capture, not public
+  mathematics or parity.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0219_o1c0167_seq303_fourth_green_kmax/O1C0219_O1C0167_SEQ303_FOURTH_GREEN_KMAX_20260723.json)
+  is 9,004 bytes with SHA
+  `bd569513d8d108c1d43580bec72074562faaba44e5ad33c85be692f304a5f2a2`,
+  commit `f14e768a422840528bdd1b68347b51de5aa2fbce`, recorded at
+  `2026-07-23T18:37:11+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R303_FOURTH_GREEN_NEW_K_MAX_EVENT`. O1C-0167 remains
+  `OPEN`, unchanged and static-natural; this is descriptive score progress,
+  not an exact/core/key/causal/route/process claim. Continue to fixed r319,
+  scoring r304..311/r312..319, or stop earlier only on a true/new-K event.
+  O1C-0213 remains resource-gated and unlaunched.
