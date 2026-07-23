@@ -6896,3 +6896,58 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   natural 512-window budget. O1C-0213 remains the isolated `LIVE/OPEN`
   natural-prefix arm; observe only r191/r192/r199 and launch no concurrent
   science.
+
+## O1C-0229 through O1C-0231 — O1C-0167 naturally completes 512×status0
+
+- **O1C-0229, fixed r463:** r448..455 is
+  `STRUCTURAL_GREEN_COST_CONTENDED`, passing K/RP/RD and missing only RW.
+  r456..463 immediately returns GREEN and sets the retained strict overall K
+  maximum `2.1388214351741381`, `+0.166050795312467%` over r440..447. The
+  immutable
+  [capsule](../scratch/o1c0229_o1c0167_seq463_new_kmax/O1C0229_O1C0167_SEQ463_NEW_KMAX_20260723.json)
+  is 14,797 bytes / SHA
+  `aeefca376205883d40c7db7a7c9161ba0d5a18a18401f467965207b48afcb6ee`,
+  commit `02f940ac3ac97dc2ae78b090b86636e7545eb17a`, recorded
+  `2026-07-23T22:29:33+02:00`.
+- **O1C-0230, fixed r479:** r464..471 is RP-only NOT_GREEN at K
+  `1.9268828675524652`; r472..479 immediately rebounds to GREEN at K
+  `2.088235827853072`, below the retained r463 maximum. The immutable
+  [capsule](../scratch/o1c0230_o1c0167_seq479_tail_rebound/O1C0230_O1C0167_SEQ479_TAIL_REBOUND_20260723.json)
+  is 14,933 bytes / SHA
+  `350a4b950fed5788cbdbb2432bc6f9635844e4000b1f1975e887e4b81c3e7b3a`,
+  commit `02b92dfbe3e93f44b20f8f035f7d0808a3124f50`, recorded
+  `2026-07-23T22:50:49+02:00`.
+- **Natural terminal:** the remaining complete blocks are r480..487 RP-only
+  NOT_GREEN, r488..495 GREEN, r496..503 GREEN and r504..511 RP-only
+  NOT_GREEN. Final canonical history is 21 GREEN / 2
+  `STRUCTURAL_GREEN_COST_CONTENDED` / 41 NOT_GREEN; r456..463 retains K
+  maximum `2.1388214351741381`.
+- **Exact terminal contract:** commands, receipts, ACKs, checkpoint attempts
+  and result agree at 512/512/512 with parity PASS. Every receipt is status0;
+  there is no status10/status20, nonempty core, model, key, bit or recovery.
+  The process exits gracefully as `attempt_limit_512_status0`, final
+  width240/generation0. Aggregate conflicts/decisions/propagations are
+  `2,097,529`/`3,433,245`/`209,171,842,827`; native query wall is
+  `39,488,460,893` µs, total wall `39,494,766,780` µs and controller-observed
+  peak RSS `666,976,256` bytes.
+- **Sealed process state:** historical controller49928/native50123 were both
+  naturally reaped before the one-time seal; the run lock is absent, stderr is
+  empty, and the capsule/frozen copies are mode `0444`. No replay or process
+  action created the result.
+- **Terminal artifact:** self-contained
+  [O1C-0231 capsule](../scratch/o1c0231_o1c0167_terminal_capsule/O1C0231_O1C0167_TERMINAL_CAPSULE_20260723.json)
+  is 24,124 bytes / SHA
+  `2b7b6e0f341544779c88dd8f4d4c8a59b08bc2bfa73fe86ac416fc35cfb1fc85`;
+  generator SHA is
+  `75625a9034c55d25442e3decef2618719e7e39fcf7a1369a5bd9b8fe6a25f4f1`.
+  Deterministic regeneration and all 29 tests pass; commit
+  `6f72ba9b1c070a7ca661919c2858713390b1029c`, recorded
+  `2026-07-23T23:32:05+02:00`. Classification is
+  `IMMUTABLE_ZERO_SCIENCE_O1C0167_NATURAL_512_STATUS0_TERMINAL`.
+- **Ledger decision:** the exact `{200,18}` M238 rung is locally
+  `UNKNOWN-AT-NATURAL-BUDGET`, naturally completed and must never restart.
+  The descriptive compounding trajectory and motifs remain supported and
+  immutable; no exact M238/core/key/bit recovery occurred. This changes none
+  of the M242, M240 or resident-compounding `PROVEN` entries. O1C-0213 is now
+  the only live science arm; observe only its fixed r191/r192/r199 boundaries
+  and launch no new arm.

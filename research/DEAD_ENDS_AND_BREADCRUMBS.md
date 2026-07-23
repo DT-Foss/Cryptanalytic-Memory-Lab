@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221/0222/0223/0224/0225/0226/0227/0228 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221/0222/0223/0224/0225/0226/0227/0228/0229/0230/0231 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -3026,21 +3026,37 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   17 GREEN / 1 structural / 38 NOT_GREEN, with 448/448/448 parity PASS,
   all status0 and no core/model/terminal in unchanged PID50123/generation0.
   This is a positive descriptive breadcrumb under the frozen score, not
-  causal routing, M238/core or key/bit recovery. Continue untouched to
-  r463/terminal and natural512.
+  causal routing, M238/core or key/bit recovery. The arm subsequently
+  continued untouched to its natural terminal.
+- **R463→natural terminal breadcrumb:** O1C-0229 records r448..455 as
+  `STRUCTURAL_GREEN_COST_CONTENDED` and r456..463 as GREEN at the retained
+  final K maximum `2.1388214351741381`. O1C-0230 then records the r464..471
+  RP-only edge and r472..479 GREEN rebound. The terminal suffix is r480..487
+  RP-only NOT_GREEN, r488..495 GREEN, r496..503 GREEN and r504..511 RP-only
+  NOT_GREEN. Final canonical history is 21 GREEN / 2 structural / 41
+  NOT_GREEN.
+- **Natural-budget closure:** O1C-0231 freezes exact 512 command/receipt/ACK/
+  checkpoint/result parity PASS, all status0, zero status10/status20/core/
+  model/key/bit/recovery, final width240/generation0 and graceful
+  `attempt_limit_512_status0`. Controller49928/native50123 are naturally
+  reaped, lock absent, stderr empty and sealed modes `0444`. The exact M238
+  rung is locally `UNKNOWN-AT-NATURAL-BUDGET`: never restart it. This does not
+  erase the supported descriptive trajectory and does not alter M242, M240 or
+  resident-compounding `PROVEN` entries.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
-  16-receipt pilot. Later architecture/state evidence may strengthen while the
-  independent ladder continues; descriptive improvement still authorizes no
-  stop/switch.
+  16-receipt pilot. Later architecture/state evidence did strengthen before
+  the independent ladder completed naturally; descriptive improvement still
+  authorized no stop/switch.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
-  routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
-  the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
-  0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221/0222/0223/0224/0225/0226/0227/0228
+  routing-valid; do not claim the pilot stopped O1C-0167—the ladder completed
+  naturally at O1C-0231 and must never restart—and do not tune the envelope
+  against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
+  0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221/0222/0223/0224/0225/0226/0227/0228/0229/0230/0231
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
   `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`/
   `9c727e38…`/`1c3f47ba…`/`c147bfd7…`/`34a6d2b0…`/`facf3924…`/
-  `99f2d3f5…`/`0c0e22f5…`/`8892d3ea…`/`bd569513…`/`40a69535…`/`7f28e6c0…`/`5d2f38f9…`/`b242bc1f…`/`91ee2d81…`/`d6ebebfe…`/`de1e70be…`/`7d2f336c…`/`11e50363…`,
+  `99f2d3f5…`/`0c0e22f5…`/`8892d3ea…`/`bd569513…`/`40a69535…`/`7f28e6c0…`/`5d2f38f9…`/`b242bc1f…`/`91ee2d81…`/`d6ebebfe…`/`de1e70be…`/`7d2f336c…`/`11e50363…`/`aeefca37…`/`350a4b95…`/`2b7b6e0f…`,
   commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
   `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`/
@@ -3051,7 +3067,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `280d3c571fe0d0dbb5b100042cc2a70599ed57d6`/
   `6f236e13de08d1f0def0061e4c8c41b451070980`/
   `0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`/`65124dc`/`6a412a9`/
-  `add5fb9`/`0603718`/`c19b390`.
+  `add5fb9`/`0603718`/`c19b390`/`02f940a`/`02b92df`/`6f72ba9`.
 
 ## O1C-0210/0213 — selector authentication was not assumption actuation
 
@@ -3068,18 +3084,18 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   clean build leaves protected source/binary identities unchanged.
 - **Boundary:** this is a `PROVEN` implementation mechanism and a high-value
   architecture correction, not scientific efficacy.
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224/O1C-0225/O1C-0226/O1C-0227/O1C-0228
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222/O1C-0223/O1C-0224/O1C-0225/O1C-0226/O1C-0227/O1C-0228/O1C-0229/O1C-0230/O1C-0231
   explicitly record
   `STATIC_NATURAL_FEED`; neither GREEN block nor any intervening or later
-  NOT_GREEN block can be attributed to the new actuator. The actuator cannot
-  be retrofitted into PID50123.
+  NOT_GREEN block or terminal can be attributed to the new actuator. The
+  completed PID50123 is reaped and must never restart.
 - **Live-arm breadcrumb:** O1C-0213 v1's footer defect was caught before any
   science call or PID. Minimal v2 adds a real zero-query footer test,
   nice10/one-thread CPU isolation, no GPU/MPS and a 20% memory floor checked
   every eight queries; 14/14 pass. Exactly one isolated controller/native pair
   PID15998/16108 is `LIVE/OPEN`. r0 uses natural order `f6953e92…`, all 238
   assumptions and status0/no core/model; all 30 comparable O1C-0167 r0
-  scientific fields match. O1C-0167 remains untouched.
+  scientific fields match. O1C-0167 is independently completed and frozen.
 - **Do not repeat:** do not claim causal efficacy before the r191/r192/r199
   boundaries, confuse O1C-0213 with O1C-0167, or launch concurrent science.
   Actuator capsule/commit are `686f3f98…`/`51c04b2`; v2 capsule/payload/commit
