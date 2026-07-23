@@ -18,8 +18,9 @@ subtest must not silently change another entry.
 | Current O1C-0166 M238 union accounting | `PROVEN` | O1C-0172 reads only immutable O1C-0171/O1C-0166 inputs and independently reconstructs 24 clauses / 85,504 keys. The unchanged `{25,235}` target covers 262,144 keys, overlaps 65,536, contributes a conditional `+196,608`, and would produce 282,112 keys with fingerprint `25ecda69…`. This is zero-call conditional accounting, not an O1C-0166 exact endpoint; the launch-time 68,096/264,704 artifact remains immutable provenance |
 | M238 `{251,252}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0162 ends naturally after 128 causally ACKed status-0 windows in native PID 33637: 524,380 conflicts, 1,298,853 decisions, 52,715,006,092 propagations and 23,981.684727 s native query wall at 453,443,584 B peak. The same-query resident regime shift is strong: all 50 receipts 78..127 stay below 9,100 decisions; the last eight average 7,192.75 decisions and 432,040,693.625 propagations versus 16,037.75 and 309,502,539.125 initially (`-55.151128%`, `+39.591971%`, and `+211.249679%` propagations per decision). Receipt 98 reaches 4,382 decisions. This terminal means only that this coordinate pair was not proved in this state and budget; it changes no prior exact rung and claims no new exact gain |
 | Alternative M238 `{25,235}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0166 completes its natural 512-window budget with 512 status0 receipts, zero status10/status20/core/model/recovery, final width240 and graceful `attempt_limit_512_status0`. O1C-0196 seals r447's fixed-fallback/new-K co-event at K `2.463399808900144`; O1C-0198 seals r463's sole new maximum `2.5278320875425995`; O1C-0199 seals r479 below it. O1C-0200 freezes the self-contained terminal evidence in capsule `dc52c1d9…`, commit `b5bdd3f259`, whose machine ledger field is `UNKNOWN_AT_NATURAL_BUDGET`. This is local to the exact identity/state/budget and changes no prior `PROVEN` entry. The conditional O1C-0172 262,144-key cube / 65,536 overlap / `+196,608` marginal / 282,112 union is not realized; the exact attic remains 85,504. O1C-0166 must not restart |
-| Third M238 `{200,18}` ladder rung | `OPEN` | O1C-0209 seals r0..191 as 192×status0 with zero status10/status20/core/model/terminal/GREEN. r176..183/r184..191 cool to K `1.6908679698`/`1.5602880545`; both fail K/RP and pass RD/RW, while r168..175 retains the maximum `1.7810370431`. O1C-0211 seals r0..199 as 200×status0: r192..199 is O1C-0167's first predeclared GREEN at K/RP/RD/RW `1.7622834317`/`1.5371040247`/`2.4305994138`/`1.0968129414`, reached by RP rebound below the retained K maximum. O1C-0212 then seals r0..207 as 208×status0: r200..207 is NOT_GREEN at `1.6978845547`/`1.4375931502`/`2.3546443682`/`1.0836087451`, with K/RP failing and RD/RW passing. The first GREEN is preserved but not immediately repeated; receipt207 remains status0 with no core/model. These score events are descriptive, not routing or exact endpoints; the ladder remains `OPEN` and continues unchanged to r223 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event. No exact M238 gain, SAT key, recovery or M236 route has occurred |
-| O1C-0210 selector-to-assumption actuator | `PROVEN` mechanism only | The current O1C-0167 native authenticates and receipts `selector.variables`, but its actual `solver.assume()` loop still iterates static `feed_order_.variables`; selector refresh therefore does not actuate assumption order in the live PID. Isolated O1C-0210 closes that implementation gap: default mode preserves natural order, the only accepted crossover is sequence 192, and r192+ reaches `solver.assume()` in the loaded selector order with the identical 1..256 variable set, query mask and candidate literals. Duplicate/missing/out-of-range orders, non-192 cutoffs and partial batches fail closed; `make test`, `make isolation-test` and `make capsule` pass. This proves the actuator implementation, not cryptanalytic efficacy. It cannot retrofit PID50123, was not used by O1C-0211/O1C-0212, remains ready only for a future arm-private seal, and authorizes no launch. Capsule `686f3f98…`, commit `51c04b2` |
+| Third M238 `{200,18}` ladder rung | `OPEN` | O1C-0209 seals r0..191 as 192×status0. O1C-0211 seals the first GREEN at r192..199, and O1C-0212 seals r200..207 NOT_GREEN. O1C-0214 seals r0..223 as 224×status0: r208..215 is NOT_GREEN at K/RP/RD/RW `1.4793032144`/`1.2675862678`/`2.3144045036`/`1.1578470534`; r216..223 is the second GREEN at `1.8452405296`/`1.6012867594`/`2.7814241901`/`1.1437080685` and raises the overall K maximum `3.6048372343%`. The two GREEN blocks are separated by two complete NOT_GREEN blocks. Receipt223 remains status0 with no core/model. These score events are descriptive, not routing, causal or exact endpoints; the ladder remains `OPEN` and continues unchanged to r239 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event. No exact M238 gain, SAT key, recovery or M236 route has occurred |
+| O1C-0210 selector-to-assumption actuator | `PROVEN` mechanism only | The current O1C-0167 native authenticates and receipts `selector.variables`, but its actual `solver.assume()` loop still iterates static `feed_order_.variables`; selector refresh therefore does not actuate assumption order in the live PID. Isolated O1C-0210 closes that implementation gap: default mode preserves natural order, the only accepted crossover is sequence 192, and r192+ reaches `solver.assume()` in the loaded selector order with the identical 1..256 variable set, query mask and candidate literals. Duplicate/missing/out-of-range orders, non-192 cutoffs and partial batches fail closed; `make test`, `make isolation-test` and `make capsule` pass. This proves the actuator implementation, not cryptanalytic efficacy. It cannot retrofit PID50123, was not used by O1C-0211/O1C-0212/O1C-0214, remains ready only for a future arm-private seal, and authorizes no launch. Capsule `686f3f98…`, commit `51c04b2` |
+| O1C-0213 assumption-crossover cold-arm package | `PROVEN` package only | O1C-0213 pins an arm-private future `{200,18}` run to the O1C-0210 actuator. Natural/selector orders have the same 256-variable set, SHAs `f6953e92…`/`878a978f…` and differ at 255/256 positions; r0..191 is natural, r192+ selector, and every receipt requires `assumption_count == query_width`. 11/11 tests, Ruff, Pyright, compile and validate-only pass. The resource gate is intentionally absent, mandatory immediately before any future launch, and bypass is rejected. Science calls, launch, signal, GO envelope, PID and runtime outputs are null. Decision `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE`; capsule `942a0988…`, payload `5178be77…`, commit `dc1485b`. This is arm readiness only and changes neither current PID50123 nor the r239 resume |
 | O1C-0197 prospective pilot-filter routing validity | `OPEN` | O1C-0166's natural r511 status0 terminal supplies the predeclared first endpoint-consistent confirmation only. O1C-0201 then records a strict fail on O1C-0167 r0..15. The filter remains discovery-only: no causal, endpoint-predictive, routing, stop/switch or process-action claim is established |
 
 The current ledger anchors are O1C-0200 capsule `dc52c1d9…`, commit
@@ -41,8 +42,13 @@ commit `671f408`, seals the r191 post-peak fallback and local
 first descriptive GREEN at r199 without changing the ladder or exact attic.
 O1C-0212 capsule `c147bfd7…`, commit `006c639`, seals the post-first-GREEN
 NOT_GREEN boundary at r207 and advances the next fixed observation to r223.
+O1C-0214 capsule `34a6d2b0…`, commit `7ea440b`, seals the second GREEN/new
+overall K maximum at r223 and advances the next fixed observation to r239.
 O1C-0210 capsule `686f3f98…`, commit `51c04b2`, separately seals only the
 isolated assumption-feed actuator; it did not alter or launch O1C-0167.
+O1C-0213 capsule `942a0988…`, payload `5178be77…`, commit `dc1485b`, seals
+the corresponding arm-private package as ready but unlaunched; its absent
+resource gate is the intentional mandatory launch blocker.
 
 ## Interpretation rules
 
@@ -82,22 +88,28 @@ O1C-0208 seals r175; O1C-0209 seals r191 as 192×status0 and two post-peak
 cooling blocks. O1C-0211 consumes the first descriptive GREEN at r199 while the
 receipt remains status0 with no core/model. O1C-0212 seals r207 as 208×status0;
 r200..207 returns to NOT_GREEN as K/RP fall while RD/RW remain passing,
-localizing but not erasing the first GREEN. Continue the same PID unchanged to
-fixed r223 or an earlier status10/status20/nonzero-core/key-model/new-overall-K
-event; GREEN is not a stop/switch gate. O1C-0210 is parallel implementation provenance only:
-do not retrofit it into the current PID or launch a successor without a new
-sealed arm. Preserve the current 85,504-key exact attic until an actual
+localizing but not erasing the first GREEN. O1C-0214 then seals r223 as
+224×status0: r208..215 is NOT_GREEN, while r216..223 is the second GREEN and
+new overall K maximum. This establishes descriptive recurrence after two
+NOT_GREEN blocks, not an exact or causal endpoint. Continue the same PID
+unchanged to fixed r239 or an earlier
+status10/status20/nonzero-core/key-model/new-overall-K event. O1C-0210 is
+parallel implementation provenance only. O1C-0213 packages its future cold arm
+privately and passes validate-only checks, but deliberately creates no
+resource gate, GO, PID or runtime state: do not retrofit it into the current
+PID or launch it until a fresh resource gate authorizes the sealed arm.
+Preserve the current 85,504-key exact attic until an actual
 status20 core or public SAT model changes it.
 O1C-0164 remains
 ineligible. O1C-0165 remains reserved for an exact positive M238 parent.
 O1C-0167 source commit remains `995e354`;
 O1C-0201/O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207/O1C-0208/
-O1C-0209/O1C-0211/O1C-0212 seal
-r15/r63/r95/r111/r127/r143/r159/r175/r191/r199/r207 at
+O1C-0209/O1C-0211/O1C-0212/O1C-0214 seal
+r15/r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223 at
 commits
 `41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/`5dbd623`/`f4b2661`/
-`e2d6350`/`671f408`/`9f3175a`/`006c639`. O1C-0210's separate actuator commit is
-`51c04b2`. O1C-0168's
+`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`. O1C-0210/O1C-0213's
+separate actuator/package commits are `51c04b2`/`dc1485b`. O1C-0168's
 one-call control is consumed
 and proves the narrow frozen-M240 causal bridge; never rerun it or extend the
 claim across query identities, especially to M242.

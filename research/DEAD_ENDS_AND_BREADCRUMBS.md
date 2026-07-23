@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2929,6 +2929,15 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   Receipt207 remains status0 with no core/model. A one-block GREEN is still
   genuine descriptive evidence, but not repeat-GREEN, causality or an exact
   endpoint.
+- **R223 breadcrumb:** O1C-0214 makes the stronger continuation explicit.
+  r208..215 remains NOT_GREEN at K `1.4793032144`; r216..223 then becomes the
+  second GREEN at K/RP/RD/RW
+  `1.8452405296`/`1.6012867594`/`2.7814241901`/`1.1437080685` and raises the
+  overall K maximum `3.6048372343%`. Thus two GREEN regimes recur after two
+  complete NOT_GREEN blocks. Receipt223 is still status0 with no core/model:
+  recurrence is a stronger descriptive breadcrumb, not causality, routing or
+  exact recovery. The same static-natural PID continues unchanged to fixed
+  r239 or an earlier true/new-K event.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
   16-receipt pilot. Later architecture/state evidence may strengthen while the
@@ -2937,14 +2946,14 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
   the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
-  0207/0208/0209/0211/0212
+  0207/0208/0209/0211/0212/0214
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
   `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`/
-  `9c727e38…`/`1c3f47ba…`/`c147bfd7…`, commits
+  `9c727e38…`/`1c3f47ba…`/`c147bfd7…`/`34a6d2b0…`, commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
-  `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`.
+  `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`.
 
-## O1C-0210 — selector authentication was not assumption actuation
+## O1C-0210/0213 — selector authentication was not assumption actuation
 
 - **Finding:** the current resident path correctly reloads and authenticates
   `selector.variables`, records its generation/SHA and advances ACK state, but
@@ -2958,16 +2967,25 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   share the same feed function, malformed orders/cutoffs fail closed, and a
   clean build leaves protected source/binary identities unchanged.
 - **Boundary:** this is a `PROVEN` implementation mechanism and a high-value
-  architecture correction, not scientific efficacy. O1C-0211/O1C-0212
+  architecture correction, not scientific efficacy. O1C-0211/O1C-0212/O1C-0214
   explicitly record `STATIC_NATURAL_FEED`; neither the first GREEN nor the
-  following NOT_GREEN block can be attributed to the new actuator. The
-  actuator cannot be retrofitted into PID50123 and the capsule decision is
+  following NOT_GREEN blocks nor the second GREEN can be attributed to the new
+  actuator. The actuator cannot be retrofitted into PID50123 and the capsule decision is
   `READY_FOR_FUTURE_ARM_SEALING_NO_LAUNCH`.
+- **Arm-ready breadcrumb:** O1C-0213 now packages the exact future cold arm
+  without launching it. Public-selector/natural SHAs are
+  `878a978f…`/`f6953e92…`, their identical 256-variable sets differ at 255/256
+  positions, r0..191 is natural, r192+ selector and
+  `assumption_count == query_width`. 11/11 plus Ruff, Pyright, compile and
+  validate-only pass. Science/launch/signal/GO/PID/runtime are null. The
+  resource gate is intentionally absent and bypass fails closed, producing
+  `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE`.
 - **Do not repeat:** do not claim that the current selector already actuates
-  CaDiCaL assumptions; do not compare O1C-0210 against the current arm as if it
-  had run; and do not launch it without a new cold arm, sealed controller and
-  arm-private order/metadata paths after the separate resource/authorization
-  gate clears. Capsule `686f3f98…`, commit `51c04b2`.
+  CaDiCaL assumptions; do not compare O1C-0210/O1C-0213 against the current arm
+  as if the packaged arm had run; and do not create or bypass launch state
+  before a fresh resource/authorization gate clears. Actuator capsule/commit
+  are `686f3f98…`/`51c04b2`; arm capsule/payload/commit are
+  `942a0988…`/`5178be77…`/`dc1485b`.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 

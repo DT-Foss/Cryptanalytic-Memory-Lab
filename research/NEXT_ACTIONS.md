@@ -56,16 +56,24 @@ O1C-0212 seals r207 as 208×status0; r200..207 is NOT_GREEN at K/RP/RD/RW
 `1.6978845547`/`1.4375931502`/`2.3546443682`/`1.0836087451`, with K/RP
 failing and RD/RW passing. K/RP fall `3.6542860203%`/`6.4739193274%` from
 the first GREEN, localizing it without erasing it. Receipt207 still has no
-core/model. The next fixed boundary is r223. The score is descriptive, never
-a stop/switch gate. O1C-0210 separately proves the missing
+core/model. O1C-0214 seals r223 as 224×status0. r208..215 is NOT_GREEN at
+K/RP/RD/RW `1.4793032144`/`1.2675862678`/`2.3144045036`/`1.1578470534`;
+r216..223 is the second GREEN at
+`1.8452405296`/`1.6012867594`/`2.7814241901`/`1.1437080685` and a
+`+3.6048372343%` new overall K maximum. The two GREEN regimes are separated
+by two NOT_GREEN blocks, but receipt223 still has no core/model. The next
+fixed boundary is r239. The score is descriptive, never a stop/switch gate.
+O1C-0210 separately proves the missing
 selector-to-`solver.assume()` actuator, but it cannot retrofit the current PID
-and remains ready only for a future resource-gated arm seal; no launch is
-authorized.
+and O1C-0213 now seals its arm-private future-run package. The package passes
+11/11, Ruff, Pyright, compile and validate-only checks, but intentionally has
+no resource gate, GO, PID, runtime or scientific call. It is ready only for a
+future resource-gated arm seal; no launch is authorized.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r223 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0212 localizes the first descriptive GREEN to r192..199, but 208×status0/no-core/no-model leaves the exact ladder `OPEN`; no stop/switch follows |
-| 2 | Keep the future cold arm ready for an arm-private O1C-0210 r192 selector-assumption crossover seal, but do not launch until the independent resource/authorization gate clears | Causal learned assumption-order efficacy | Extreme | High | High | Converts the authenticated-but-non-actuating selector into a testable causal operator without mutating PID50123 or confusing O1C-0211/O1C-0212's natural-feed trajectory |
+| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r239 or an earlier status10/status20/nonzero-core/key-model/new-overall-K event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0214 establishes a second GREEN/new K maximum after two NOT_GREEN blocks, but 224×status0/no-core/no-model leaves the exact ladder `OPEN`; no stop/switch follows |
+| 2 | Preserve O1C-0213's sealed arm-private O1C-0210 crossover package unchanged; do not launch until a fresh independent resource/authorization gate clears | Causal learned assumption-order efficacy | Extreme | High | High | The testable natural→selector actuator arm is already packaged and bypass-safe; the missing gate is deliberate, while PID50123 and O1C-0211/O1C-0212/O1C-0214 remain untouched |
 | 3 | Preserve terminal O1C-0166 and every proven exact rung; never restart `{25,235}` or route to M236 without a positive exact M238 parent | State-of-the-art exact key-domain compression | Extreme | High | None | Prevents a local 512-window UNKNOWN result or a descriptive score from mutating the proven ladder and exact attic |
 | 4 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
@@ -90,20 +98,30 @@ r199: r192..199 passes every K/RP/RD/RW guard and is the first GREEN, but it
 does so by RP rebound below the r175 K maximum and still emits no core/model.
 O1C-0212 seals 208/208 status0 receipts through r207: r200..207 returns to
 NOT_GREEN as K/RP fall while RD/RW remain passing. This preserves and
-localizes the first GREEN; it does not produce a core/model. Parity passes.
-Observe next in the same PID at fixed r223 or an earlier
-status10/status20/nonzero-core/key-model/new-overall-K event. O1C-0209's immutable
+localizes the first GREEN; it does not produce a core/model. O1C-0214 then
+seals 224/224 status0 receipts through r223: r208..215 is NOT_GREEN and
+r216..223 is the second GREEN/new K maximum. The two GREEN regimes are
+separated by two NOT_GREEN blocks; recurrence remains descriptive and produces
+no core/model. Parity passes. Observe next in the same PID at fixed r239 or an
+earlier status10/status20/nonzero-core/key-model/new-overall-K event.
+O1C-0209's immutable
 [r191 capsule](../scratch/o1c0209_o1c0167_seq191_fallback/O1C0209_O1C0167_SEQ191_FALLBACK_20260723.json)
 and O1C-0211's immutable
 [r199 capsule](../scratch/o1c0211_o1c0167_seq199_first_green/O1C0211_O1C0167_SEQ199_FIRST_GREEN_20260723.json)
 and O1C-0212's immutable
 [r207 capsule](../scratch/o1c0212_o1c0167_seq207_post_green_fallback/O1C0212_O1C0167_SEQ207_POST_GREEN_FALLBACK_20260723.json)
+and O1C-0214's immutable
+[r223 capsule](../scratch/o1c0214_o1c0167_seq223_second_green_kmax/O1C0214_O1C0167_SEQ223_SECOND_GREEN_KMAX_20260723.json)
 are the current evidence anchors. None authorizes a stop or switch.
 O1C-0210's
 [actuator capsule](../scratch/o1c0210_assumption_feed_crossover/O1C0210_ASSUMPTION_FEED_CROSSOVER_PREFLIGHT_CAPSULE_20260723T161720+0200.json)
 is parallel implementation provenance only: current PID50123 remains on static
-natural feed. The actuator remains ready for a future arm-private seal, but no
-new arm is launch-authorized before its separate resource/authorization gate.
+natural feed. O1C-0213's
+[arm-private capsule](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_20260723T165903+0200.json)
+seals the future natural-r0..191/selector-r192+ package with
+`assumption_count == query_width`; science/launch/signal/GO/PID/runtime remain
+null. The actuator arm is ready, but no launch is authorized before a fresh
+resource/authorization gate, and bypass is rejected.
 
 ### Historical O1C-0166 seal chain
 
@@ -223,10 +241,11 @@ O1C-0166 accounting without reading live state. O1C-0167 source commit
 `995e354` is now independently authorized after that natural terminal; O1C-0201
 seals only its r15 strict-filter failure, while
 O1C-0202/O1C-0203/O1C-0204/O1C-0205/O1C-0206/O1C-0207/O1C-0208/O1C-0209/
-O1C-0211/O1C-0212 seal the descriptive
-r63/r95/r111/r127/r143/r159/r175/r191/r199/r207 boundaries. O1C-0210
+O1C-0211/O1C-0212/O1C-0214 seal the descriptive
+r63/r95/r111/r127/r143/r159/r175/r191/r199/r207/r223 boundaries. O1C-0210
 separately seals the ready-but-unlaunched assumption-feed actuator at commit
-`51c04b2`; O1C-0212 is commit `006c639`. O1C-0168's
+`51c04b2`; O1C-0213 seals its arm-private no-launch package at `dc1485b`;
+O1C-0212/O1C-0214 are commits `006c639`/`7ea440b`. O1C-0168's
 one-call control is consumed: result SHA `8d4224aa…`, exact scientific match
 `8fe82d22…`, narrow frozen-M240 causal benefit `PROVEN`, independent audit PASS,
 commit `30a2bf0`. Never rerun it or

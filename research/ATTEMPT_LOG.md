@@ -6437,3 +6437,57 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   process action, and still uses static natural feed—O1C-0210 was not used.
   Continue the same PID unchanged to fixed r223 or an earlier
   status10/status20/nonzero-core/key-model/new-overall-K event.
+
+## O1C-0214 — immutable O1C-0167 r223 second-GREEN/new-K event
+
+- **Boundary:** r0..223 contains 224 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models and no terminal event;
+  LIVE/ACK/checkpoint parity passes. The scanner stops physically at
+  receipt/ACK/checkpoint attempt223 and reads no r224-or-later payload.
+- **Recurrent score regime:** r208..215 is NOT_GREEN at K/RP/RD/RW
+  `1.4793032144405938`/`1.2675862677598395`/`2.3144045036000085`/
+  `1.157847053398658`, with K/RP failing and RD/RW passing. r216..223 is
+  O1C-0167's second GREEN at
+  `1.8452405295854866`/`1.6012867594117157`/`2.781424190066079`/
+  `1.143708068541117`; all four guards pass and K sets a strict new overall
+  maximum, `+3.6048372343324834%` over r168..175. The two GREEN blocks
+  r192..199 and r216..223 are separated by two complete NOT_GREEN blocks.
+- **Artifact and advance:** [capsule](../scratch/o1c0214_o1c0167_seq223_second_green_kmax/O1C0214_O1C0167_SEQ223_SECOND_GREEN_KMAX_20260723.json)
+  is 7,642 bytes with SHA
+  `34a6d2b0bc83b74d79ce34a17547ca2fb3a192bf522092a1acaa9464f7c0dabb`,
+  commit `7ea440b`, recorded at `2026-07-23T16:52:50+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R223_SECOND_GREEN_NEW_K_MAX_EVENT`; receipt223 remains
+  status0 with no core/model. Recurrence and the new K maximum are descriptive
+  only, authorize no causal/routing/process claim, and still use static natural
+  feed—O1C-0210 was not used. Continue the same PID unchanged to fixed r239 or
+  an earlier status10/status20/nonzero-core/key-model/new-overall-K event.
+
+## O1C-0213 — arm-private assumption-crossover cold-arm preflight
+
+- **Frozen scientific identity:** the package pins the `{200,18}` M238 query,
+  4,096-conflict windows, query limit512, seed0, the proven M240 parent and
+  arm-private runtime paths. Natural-order SHA
+  `f6953e92646551e7cd33d002e212da3f41b14d4e271b162921a1234ce417d15e`
+  and public-selector SHA
+  `878a978f0c8912f53aa5bd87a1558dbfb012f9994311a9e692051f7b4de4b751`
+  contain the same 256-variable set and differ at 255/256 positions.
+- **Wire contract:** sequences r0..191 feed natural order; r192+ feed selector
+  order through O1C-0210's actual assumption actuator. Every receipt must have
+  `assumption_count == query_width`. Source/binary drift, malformed order,
+  path aliasing and an absent, stale or bypassed future resource gate fail
+  closed; the executor explicitly rejects gate bypass.
+- **Validation and no-launch boundary:** 11/11 tests, Ruff, Pyright, compile and
+  validate-only execution pass. Science calls, launch authorization, signal,
+  GO envelope, PID and runtime outputs are all null/absent. The resource gate
+  is intentionally not present in this package and remains mandatory
+  immediately before any future launch. Decision is
+  `READY_FOR_FUTURE_COLD_ARM_BUT_NO_LAUNCH_RESOURCE_GATE`.
+- **Artifact:** immutable
+  [capsule](../scratch/o1c0213_assumption_crossover_arm_preflight/O1C0213_ASSUMPTION_CROSSOVER_PREFLIGHT_CAPSULE_20260723T165903+0200.json)
+  is 9,046 bytes, SHA
+  `942a09883f1bf976d236e4c6cfc3460b19b899924321e1d3f56086542603c0f1`;
+  payload SHA
+  `5178be77346e6aa8251e1e38a1146decbfa361091245bcf9f975e4399885fcc7`,
+  commit `dc1485b`, captured at `2026-07-23T16:59:03+02:00`. This is arm
+  readiness only, not a started experiment, causal signal, core, bit, key or
+  recovery result. O1C-0167 remains unchanged with resume r239.
