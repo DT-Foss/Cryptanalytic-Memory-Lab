@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2938,6 +2938,21 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   recurrence is a stronger descriptive breadcrumb, not causality, routing or
   exact recovery. The same static-natural PID continues unchanged to fixed
   r239 or an earlier true/new-K event.
+- **R239 breadcrumb:** O1C-0215 seals the next fixed boundary as 240×status0
+  with no SAT/core/model/terminal. r224..231 is NOT_GREEN at K/RP/RD/RW
+  `1.7901377054`/`1.4642063595`/`2.7173055425`/`1.1142533323`: K/RD/RW
+  pass and RP alone misses by `2.4445762218%`. r232..239 then remains
+  NOT_GREEN at `1.5704154128`/`1.1517249049`/`2.5243508662`/`1.0857621284`;
+  K/RP fail while RD/RW pass. The retained maximum and GREEN set remain
+  unchanged at r216..223 and {r192..199, r216..223}. This fixed boundary is
+  descriptive only and continues the same static-natural PID to r255 or an
+  earlier true/new-K event.
+- **Unsealed live breadcrumb after O1C-0215:** r240..247 is already complete
+  outside the immutable capsule and is NOT_GREEN at K/RP/RD/RW
+  `1.7150643049`/`1.3365126195`/`2.8726220971`/`1.1424714924`; K/RP fail,
+  RD/RW pass. The live count is 248×status0 with parity PASS, the same PID and
+  no core/model. This is not O1C-0215 content and does not replace the binding
+  r255 resume.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
   16-receipt pilot. Later architecture/state evidence may strengthen while the
@@ -2946,12 +2961,13 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
   the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
-  0207/0208/0209/0211/0212/0214
+  0207/0208/0209/0211/0212/0214/0215
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
   `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`/
-  `9c727e38…`/`1c3f47ba…`/`c147bfd7…`/`34a6d2b0…`, commits
+  `9c727e38…`/`1c3f47ba…`/`c147bfd7…`/`34a6d2b0…`/`facf3924…`, commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
-  `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`.
+  `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`/
+  `ca15a49`.
 
 ## O1C-0210/0213 — selector authentication was not assumption actuation
 
@@ -2967,10 +2983,11 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   share the same feed function, malformed orders/cutoffs fail closed, and a
   clean build leaves protected source/binary identities unchanged.
 - **Boundary:** this is a `PROVEN` implementation mechanism and a high-value
-  architecture correction, not scientific efficacy. O1C-0211/O1C-0212/O1C-0214
-  explicitly record `STATIC_NATURAL_FEED`; neither the first GREEN nor the
-  following NOT_GREEN blocks nor the second GREEN can be attributed to the new
-  actuator. The actuator cannot be retrofitted into PID50123 and the capsule decision is
+  architecture correction, not scientific efficacy.
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215 explicitly record
+  `STATIC_NATURAL_FEED`; neither GREEN block nor any intervening or later
+  NOT_GREEN block can be attributed to the new actuator. The actuator cannot
+  be retrofitted into PID50123 and the capsule decision is
   `READY_FOR_FUTURE_ARM_SEALING_NO_LAUNCH`.
 - **Arm-ready breadcrumb:** O1C-0213 now packages the exact future cold arm
   without launching it. Public-selector/natural SHAs are

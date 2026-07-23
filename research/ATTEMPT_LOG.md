@@ -6491,3 +6491,38 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   commit `dc1485b`, captured at `2026-07-23T16:59:03+02:00`. This is arm
   readiness only, not a started experiment, causal signal, core, bit, key or
   recovery result. O1C-0167 remains unchanged with resume r239.
+
+## O1C-0215 — immutable O1C-0167 r239 fixed boundary
+
+- **Boundary:** r0..239 contains 240 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models and no terminal event in the
+  same PID50123; LIVE/ACK/checkpoint parity passes. The bounded scanner stops
+  physically at receipt/ACK/checkpoint attempt239 and reads no r240-or-later
+  payload.
+- **Two-block update:** r224..231 is NOT_GREEN at K/RP/RD/RW
+  `1.7901377054380596`/`1.4642063594979413`/`2.7173055424903376`/
+  `1.1142533322796657`; K/RD/RW pass and RP alone fails, needing
+  `2.444576221778731%`. r232..239 is NOT_GREEN at
+  `1.5704154128274683`/`1.1517249048708902`/`2.524350866235212`/
+  `1.0857621284354322`; K/RP fail while RD/RW pass. No new GREEN or K
+  maximum appears. The retained GREEN blocks remain r192..199/r216..223 and
+  the retained best remains r216..223 K `1.8452405295854866`.
+- **Validation and artifact:** `make all` passes PyCompile, Ruff, Pyright with
+  zero errors, seven tests and byte verification; independent audit also
+  passes. Immutable
+  [capsule](../scratch/o1c0215_o1c0167_seq239_boundary/O1C0215_O1C0167_SEQ239_BOUNDARY_20260723.json)
+  is 7,693 bytes with SHA
+  `facf392454a3bdf619c076fa67a796a049f8bee13ec29ca6adf765ef00670168`,
+  commit `ca15a49`, recorded at `2026-07-23T17:12:24+02:00`, pinned to ledger
+  `ea7f0b5` and O1C-0213 commit `dc1485b`. Classification is
+  `IMMUTABLE_O1C0167_R239_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0`.
+  O1C-0167 remains `OPEN`, static-natural and descriptive, with no exact,
+  causal or process claim. O1C-0213 remains arm-ready without a resource gate
+  or launch.
+- **Post-capsule live breadcrumb—not O1C-0215 content:** the subsequently
+  observed r240..247 block is fully NOT_GREEN at K/RP/RD/RW
+  `1.7150643049488035`/`1.3365126195088841`/`2.8726220971266434`/
+  `1.142471492425425`; K/RP fail and RD/RW pass. The live stream currently has
+  248 status0 receipts in the same PID with parity PASS and no core/model.
+  This unsealed observation changes no immutable claim. Continue unchanged to
+  fixed r255 or an earlier status10/status20/nonzero-core/key-model/new-K event.
