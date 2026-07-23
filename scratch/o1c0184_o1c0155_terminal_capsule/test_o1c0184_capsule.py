@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest import mock
 
 import generate_capsule as gen
+import materialize_sealed as materializer
 
 
 def evidence_bytes(frozen: Path, live: Path) -> bytes:
@@ -83,6 +84,115 @@ class EvidenceValidationTests(unittest.TestCase):
 
 
 class ImmutableOutputTests(unittest.TestCase):
+    def test_git_0644_materialization_validates_bytes_then_seals(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            artifacts: list[materializer.SealedArtifact] = []
+            for source in (
+                gen.FROZEN_TRANSCRIPT,
+                gen.FROZEN_RESULT,
+                gen.CAPSULE,
+            ):
+                target = root / source.name
+                raw = gen.read_regular(source)
+                target.write_bytes(raw)
+                target.chmod(0o644)
+                artifacts.append(
+                    materializer.SealedArtifact(
+                        target,
+                        len(raw),
+                        gen.sha256_bytes(raw),
+                    )
+                )
+            materializer.materialize(artifacts)
+            for artifact in artifacts:
+                self.assertEqual(stat.S_IMODE(artifact.path.stat().st_mode), 0o444)
+
+    def test_materialization_rejects_mutation_before_any_mode_change(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            good_path = root / "good"
+            bad_path = root / "bad"
+            good_path.write_bytes(b"good")
+            bad_path.write_bytes(b"bad")
+            good_path.chmod(0o644)
+            bad_path.chmod(0o644)
+            artifacts = (
+                materializer.SealedArtifact(good_path, 4, gen.sha256_bytes(b"good")),
+                materializer.SealedArtifact(bad_path, 3, gen.sha256_bytes(b"not-bad")),
+            )
+            with self.assertRaises(materializer.MaterializationError):
+                materializer.materialize(artifacts)
+            self.assertEqual(stat.S_IMODE(good_path.stat().st_mode), 0o644)
+            self.assertEqual(stat.S_IMODE(bad_path.stat().st_mode), 0o644)
+
+    def test_materialization_detects_mutation_between_validation_and_seal(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "artifact"
+            path.write_bytes(b"GOOD")
+            path.chmod(0o644)
+            artifact = materializer.SealedArtifact(path, 4, gen.sha256_bytes(b"GOOD"))
+            real_fchmod = materializer.os.fchmod
+            corrupted = False
+
+            def corrupt_then_chmod(descriptor: int, mode: int) -> None:
+                nonlocal corrupted
+                if not corrupted and mode == 0o444:
+                    path.write_bytes(b"EVIL")
+                    corrupted = True
+                real_fchmod(descriptor, mode)
+
+            with (
+                mock.patch.object(
+                    materializer.os, "fchmod", side_effect=corrupt_then_chmod
+                ),
+                self.assertRaises(materializer.MaterializationError),
+            ):
+                materializer.materialize((artifact,))
+            self.assertEqual(path.read_bytes(), b"EVIL")
+            self.assertEqual(stat.S_IMODE(path.stat().st_mode), 0o644)
+
+    def test_materialization_detects_path_replacement_between_phases(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / "artifact"
+            replacement = root / "replacement"
+            path.write_bytes(b"GOOD")
+            replacement.write_bytes(b"EVIL")
+            path.chmod(0o644)
+            replacement.chmod(0o644)
+            artifact = materializer.SealedArtifact(path, 4, gen.sha256_bytes(b"GOOD"))
+            real_fchmod = materializer.os.fchmod
+            replaced = False
+
+            def replace_then_chmod(descriptor: int, mode: int) -> None:
+                nonlocal replaced
+                if not replaced and mode == 0o444:
+                    replacement.replace(path)
+                    replaced = True
+                real_fchmod(descriptor, mode)
+
+            with (
+                mock.patch.object(
+                    materializer.os, "fchmod", side_effect=replace_then_chmod
+                ),
+                self.assertRaises(materializer.MaterializationError),
+            ):
+                materializer.materialize((artifact,))
+            self.assertEqual(path.read_bytes(), b"EVIL")
+            self.assertEqual(stat.S_IMODE(path.stat().st_mode), 0o644)
+
+    def test_materialization_rejects_symlinks(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            target = root / "target"
+            link = root / "link"
+            target.write_bytes(b"sealed")
+            link.symlink_to(target)
+            artifact = materializer.SealedArtifact(link, 6, gen.sha256_bytes(b"sealed"))
+            with self.assertRaises(materializer.MaterializationError):
+                materializer.materialize((artifact,))
+
     def test_atomic_writer_is_exact_0444_and_no_replace(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "sealed.bin"

@@ -44,11 +44,18 @@ make write
 Every target is created with atomic no-replace semantics and exact mode
 `0444`. A second write fails without changing any output.
 
-After sealing, verification is self-contained:
+Git records regular files as mode `0644`, not `0444`. Therefore each
+verification target first validates the three pinned sizes and SHA-256 values,
+rejects symlinks and unexpected modes, and only then restores mode `0444`.
+This makes the same package reproducible from a fresh Git archive without
+weakening the byte identity or no-replace contract.
+
+After sealing or a fresh checkout, verification is self-contained:
 
 ```sh
 make all
 ```
 
-`make all` runs formatting, lint, type checks, mutation/truncation/no-replace
-tests, immutable verification, and a byte-for-byte manifest regeneration diff.
+`make all` runs formatting, lint, type checks, fresh-checkout mode
+materialization, mutation/truncation/symlink/no-replace tests, immutable
+verification, and a byte-for-byte manifest regeneration diff.
