@@ -5873,5 +5873,84 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   K-squared delta from the sealed r199 maximum is
   `-58439380587261598478130519040/142051713261351959693153319813`.
 - **Decision:** no new maximum, first-GREEN, terminal, SAT or fallback event
-  fires through r231. Leave the live PID untouched and observe r239 or an
-  earlier terminal/SAT/new-K event; the absolute r255 fallback remains fixed.
+  fires through r231. Leave the live PID untouched. This observation is
+  historical: O1C-0188 later consumes the next new-K event at r247 and
+  O1C-0189 consumes the fixed r255 fallback.
+
+## O1C-0188 — immutable r247 predefined new-K-maximum checkpoint
+
+- **Sealed boundary:** all 248 receipts through r247 are contiguous status0,
+  causally ACKed and checkpointed. Block `240..247` is the sole new-K event:
+  K `2.376537093971352`, exact K-squared
+  `343568826580407482880000/60830944122266382384983`, with every
+  K/RP/RD/RW guard GREEN.
+- **Event:** K-squared is `+24.8625%` above the retained r199 maximum. There is
+  no terminal, SAT, core, model or recovery co-event; the new maximum is the
+  sole sealing trigger and does not reset the fixed r255 fallback.
+- **Artifact:** [capsule](../scratch/o1c0188_o1c0166_seq247_kmax/O1C0188_O1C0166_SEQ247_KMAX_20260723.json)
+  SHA `337a5c1e2cff495b37f25206d0a26112c9f350ed4b2cae1e3abe348b3fa2ff7e`;
+  generator SHA
+  `1b66793911e54de7ddddc608e112a11430f440b259fc35d042c1275f8f0e33b1`;
+  audited commit `f24b89f0355fedf2787dd1af166bed26097fac5d`, recorded at
+  `2026-07-23T06:17:43+02:00`.
+- **Verification:** 18/18 tests PASS. Full regeneration uses eight bounded
+  preads totaling 1,910,418 bytes and validates 864 ACK occurrences.
+
+## O1C-0189 — immutable r255 fixed-fallback checkpoint
+
+- **Sealed boundary:** all 256 receipts through r255 are contiguous status0.
+  The prospectively fixed r255 fallback is the sole sealing trigger; there is
+  no new maximum, terminal, SAT, core, model or recovery co-event.
+- **Breadcrumb:** blocks `240..247` and `248..255` are both all-GREEN at K
+  `2.376537093971352` and `2.2368804157599635`. Their adjacent-double-GREEN
+  outcome is `POSITIVE_PRODUCTIVE_COMPOUNDING_BREADCRUMB_ONLY`: descriptive,
+  not a trigger, endpoint forecast, causal result or process action.
+- **Artifact:** [capsule](../scratch/o1c0189_o1c0166_seq255_fallback/O1C0189_O1C0166_SEQ255_FALLBACK_20260723.json)
+  SHA `97f6f0f4389798d8fbc65eed708c5647bfb17c36a96581679f626295f92d79c4`;
+  generator SHA
+  `aee22c13392e005ff64823ad505c4f459c794020c791e587c8649bd8b41db449`;
+  audited commit `d417fee8fcc56a0c9302b7aa38a429cfa155de12`, recorded at
+  `2026-07-23T06:27:59+02:00`.
+- **Verification:** 16/16 tests PASS. Full regeneration uses ten bounded
+  preads totaling 2,476,403 bytes and validates 1,120 ACK occurrences.
+
+## O1C-0190 — immutable r287 fixed-fallback checkpoint
+
+- **Sealed boundary:** all 288 receipts through r287 are contiguous status0.
+  The prospectively fixed r287 fallback is the sole sealing trigger; there is
+  no new maximum, terminal, SAT, core, model or recovery co-event.
+- **Breadcrumb:** block `280..287` is all-GREEN at K
+  `2.2376865449562344`. Together with all-GREEN block `272..279` at K
+  `2.155986354961338`, it forms another adjacent-double-GREEN descriptive
+  positive breadcrumb. Both values remain below the retained r247 maximum.
+- **Artifact:** [capsule](../scratch/o1c0190_o1c0166_seq287_fallback/O1C0190_O1C0166_SEQ287_FALLBACK_20260723.json)
+  SHA `a8700eaae06ff4deeca476a1f3b8539ce08eba905a37cbe1d4f1c42794fb58b4`;
+  generator SHA
+  `1ebd7aa7998f49c440a30e24dac38a64a320e7074ec624aedd47e5494ec1c79b`;
+  audited commit `df3b53b01059a49c1727c21b04010ef9e4f84e6b`, recorded at
+  `2026-07-23T07:10:13+02:00`.
+- **Verification:** 13/13 tests PASS. Full regeneration uses twelve bounded
+  preads totaling 3,113,140 bytes and validates 1,408 ACK occurrences. The next
+  absolute fallback is r319.
+
+## O1C-0166 live post-seal observation — r311 no event
+
+- **Bounded evidence:** receipts `0..311`, ACKs and checkpoint attempts are
+  contiguous and agree: 312 status0 windows in unchanged native PID 42472.
+  There is no terminal, SAT, exact core, public model, bit, key or recovery
+  event through r311.
+- **Post-r255 blocks:** `256..263` is GREEN at K `2.1812898115993753`;
+  `264..271` has guards `T/F/T/T` at K `2.1400058714177885`;
+  `272..279` is GREEN at K `2.155986354961338`; `280..287` is GREEN at K
+  `2.2376865449562344` and is sealed by O1C-0190's sole r287 fallback.
+  Subsequent `288..295` has guards `T/F/T/T` at K `1.9568662684240246`;
+  `296..303` returns GREEN at K `2.352563232939711` but remains exactly below
+  r247's retained maximum `2.376537093971352`, so it creates no new event.
+  Block `304..311` has K `2.211082384438965`, exact K-squared
+  `147930914455749986140160/30258618284555393588073`, and guards `T/F/T/T`;
+  it too remains exactly below r247 and creates no event.
+- **Decision:** alternative M238 remains `OPEN`; the exact attic remains
+  85,504 and recovered bits/keys remain `0/0`. Leave the live PID untouched.
+  Seal next only on an earlier terminal/SAT/new-K event or the absolute r319
+  fallback. The r303 sub-boundary was recorded around
+  `2026-07-23T07:34:41+02:00`; r311 is the final bounded documentation freeze.

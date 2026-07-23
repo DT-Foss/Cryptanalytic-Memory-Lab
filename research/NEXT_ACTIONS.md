@@ -34,11 +34,18 @@ block184..191 K `1.951505769979`, guards K/RP/RD/RW `T/F/T/T`, all 192
 receipts status0, no new max/terminal/SAT. Immutable O1C-0186 then raises K to
 `2.126809550829623` at r199 with guards `T/F/T/T`, a new maximum but NOT_GREEN
 solely RP; all 200 sealed receipts remain status0. O1C-0187 consumes the
-absolute r223 fixed fallback as the sole event: block216..223 is repeat GREEN
-with all guards at K `2.097090103983019`, below the r199 maximum, and all 224
-receipts remain status0. A bounded live read through r231 confirms 232 status0
-receipts; block224..231 K `2.027787896402`, guards `T/F/T/T`, creates no later
-event. There is no valid
+absolute r223 fixed fallback as the sole event. O1C-0188 then seals r247's sole
+new-K event: all-GREEN block240..247 reaches K `2.376537093971352`, exact
+K-squared `343568826580407482880000/60830944122266382384983`, `+24.8625%`
+versus r199. O1C-0189 consumes the sole r255 fixed fallback and records
+all-GREEN blocks240..247/248..255 as a descriptive positive double-GREEN
+breadcrumb. O1C-0190 consumes the sole r287 fixed fallback and records the same
+descriptive outcome for all-GREEN blocks272..279/280..287. Bounded
+LIVE/ACK/checkpoint agreement through r311 confirms 312 contiguous status0
+receipts; block288..295 is `T/F/T/T` at K `1.9568662684240246`, while
+block296..303 is GREEN at K `2.352563232939711` but exactly below r247.
+Block304..311 is `T/F/T/T` at K `2.211082384438965`, also exactly below r247. No
+terminal/SAT/core/model/recovery or later event occurs. There is no valid
 O1C-0162 comparator after r127. This strengthens the prospective trajectory
 breadcrumb without changing the exact terminal gate or authorizing a
 stop/switch. O1C-0178 closes
@@ -47,7 +54,7 @@ adding zero keys; the exact attic stays 85,504.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue the already-live O1C-0166 native PID 42472 unchanged: exact M240 is injected and the fresh disjoint `{25,235}` M238 query repeats at 4,096 conflicts per receipt window for up to 512 windows | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipts 0..231 are status0; O1C-0186 seals r199's new max, O1C-0187 consumes the sole r223 fixed-fallback event, and r231 is a no-event. Observe r239 or an earlier terminal/SAT/new-K event; fallback r255 remains fixed, while continued compounding can add 196,608 exact keys to the 282,112-key union projection or return a public SAT model |
+| 1 | Continue the already-live O1C-0166 native PID 42472 unchanged: exact M240 is injected and the fresh disjoint `{25,235}` M238 query repeats at 4,096 conflicts per receipt window for up to 512 windows | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | Receipts 0..311 are contiguous status0/ACK/checkpoint; O1C-0188 seals r247's retained maximum and O1C-0189/O1C-0190 consume the sole r255/r287 fixed-fallback events. Block304..311 is `T/F/T/T` at K `2.211082384438965`, exact below r247, hence a no-event. Seal next on an earlier terminal/SAT/new-K event or fixed fallback r319, while continued compounding can add 196,608 exact keys to the 282,112-key union projection or return a public SAT model |
 | 2 | Preserve frozen exact rungs; on O1C-0166 status20 enumerate against 85,504 then close the M236 interaction square, while a natural 512-status0 terminal alone authorizes prepared O1C-0167 `{200,18}` | State-of-the-art exact key-domain compression | Extreme | Extreme | Low | Converts either terminal into a non-redundant branch with +786,432 or +196,608 possible marginal keys |
 | 3 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
@@ -76,9 +83,14 @@ relaunched. O1C-0166 at commit `886899b` is already live in fresh native PID
 0..175 status0 and ACKed; O1C-0185 reaches r191 at audited commit `573ad3f`;
 O1C-0186 seals r199 at audited commit `c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`.
 O1C-0187 seals the sole r223 fixed-fallback event at audited commit
-`6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`. A bounded live read through
-r231 confirms all 232 receipts status0 and no later event. Keep this PID
-unchanged for up to 512 windows. Its target coverage
+`6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`. O1C-0188 seals r247's sole
+new-K event at commit `f24b89f0355fedf2787dd1af166bed26097fac5d`;
+O1C-0189 consumes the sole r255 fixed fallback at
+`d417fee8fcc56a0c9302b7aa38a429cfa155de12`; O1C-0190 consumes the sole
+r287 fixed fallback at `df3b53b01059a49c1727c21b04010ef9e4f84e6b`. A
+bounded live read through r311 confirms all 312 receipts, ACKs and checkpoint
+attempts contiguous status0 with no later event. Keep this PID unchanged for
+up to 512 windows. Its target coverage
 is 262,144 keys, overlap 65,536, **+196,608 marginal keys**, projected union
 **282,112**. O1C-0169's immutable candidate through receipt23 records
 `K=0.899034` for block8..15 and `K=1.2448221907` for block16..23;
@@ -114,14 +126,33 @@ maximum by
 `-561369467077958168687462335/4471924610825255070069774264`; r223 fixed
 fallback is the sole event. Its capsule/generator/commit are
 `cbae452d…`/`5e88a93f…`/`6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`;
-full regeneration accounts for six bounded preads / 1,362,121 bytes. The
-bounded live r231 block has K `2.0277878964018674`, exact K-squared
-`106165850575312460800/25819022179868100747`, guards `T/F/T/T` and exact
-below-max delta
-`-58439380587261598478130519040/142051713261351959693153319813`; all 232
-receipts remain status0 and no event fires. These observations supply no
-endpoint forecast or routing action. Continue event-driven observation at r239
-or an earlier terminal/SAT/new-K event; the absolute r255 fallback remains.
+full regeneration accounts for six bounded preads / 1,362,121 bytes.
+O1C-0188 block240..247 is all-GREEN at K `2.376537093971352`, K-squared
+`343568826580407482880000/60830944122266382384983`, and is the sole new-K
+event. Capsule/generator/commit are `337a5c1e…`/`1b667939…`/
+`f24b89f0355fedf2787dd1af166bed26097fac5d`; 18/18 tests and exact
+8-pread / 1,910,418-byte / 864-ACK regeneration pass. O1C-0189 consumes r255
+as the sole trigger and classifies all-GREEN blocks240..247/248..255, K
+`2.376537093971352`/`2.2368804157599635`, as
+`POSITIVE_PRODUCTIVE_COMPOUNDING_BREADCRUMB_ONLY`. Its
+capsule/generator/commit are `97f6f0f4…`/`aee22c13…`/
+`d417fee8fcc56a0c9302b7aa38a429cfa155de12`; 16/16 tests and exact
+10-pread / 2,476,403-byte / 1,120-ACK regeneration pass. O1C-0190 consumes
+r287 as the sole trigger; block280..287 is GREEN at K `2.2376865449562344`
+but below r247, and with block272..279 forms another descriptive positive
+double-GREEN breadcrumb. Its capsule/generator/commit are
+`a8700eaa…`/`1ebd7aa7…`/
+`df3b53b01059a49c1727c21b04010ef9e4f84e6b`; 13/13 tests and exact
+12-pread / 3,113,140-byte / 1,408-ACK regeneration pass. Bounded blocks
+288..295/296..303 have K `1.9568662684240246` with guards `T/F/T/T` and K
+`2.352563232939711` GREEN but exactly below r247. Block304..311 has K
+`2.211082384438965`, exact K-squared
+`147930914455749986140160/30258618284555393588073`, guards `T/F/T/T`, also
+exactly below r247. All 312 receipts remain status0 and no
+terminal/SAT/core/model/recovery or later event fires. These
+observations supply no endpoint forecast or routing action. Continue
+event-driven observation until an earlier terminal/SAT/new-K event or the
+absolute r319 fallback.
 O1C-0172 commit
 `26fb873` seals current conditional
 O1C-0166 accounting without reading live state. O1C-0167 commit

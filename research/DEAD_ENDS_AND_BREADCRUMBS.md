@@ -2764,7 +2764,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   can change its marginal accounting; the clause's logical validity itself is
   already settled.
 
-## O1C-0177/0179/0180/0181/0182/0183/0185/0186/0187 — cooling is a phase, not a permanent arm verdict
+## O1C-0177/0179/0180/0181/0182/0183/0185/0186/0187/0188/0189/0190 — cooling is a phase, not a permanent arm verdict
 
 - **Evidence:** O1C-0177's three post-r71 blocks cool monotonically to K
   `1.641923` at r95 and are all NOT_GREEN. Under the unchanged PID and frozen
@@ -2790,26 +2790,46 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   r231 reaches 232 status0 receipts; block224..231 K `2.0277878964018674`,
   guards `T/F/T/T`, has exact below-max K-squared delta
   `-58439380587261598478130519040/142051713261351959693153319813`, and is
-  another no-event.
+  another no-event. O1C-0188 then seals r247's sole new-K event: block240..247
+  is all-GREEN at K `2.376537093971352`, exact K-squared
+  `343568826580407482880000/60830944122266382384983`, `+24.8625%` versus
+  r199. O1C-0189 consumes the r255 fixed fallback as the sole sealing trigger;
+  all-GREEN blocks240..247/248..255 at K `2.376537093971352` /
+  `2.2368804157599635` form a descriptive positive adjacent-double-GREEN
+  breadcrumb only. Post-r255 blocks256..263/264..271/272..279 have K
+  `2.1812898115993753` GREEN, `2.1400058714177885` with guards `T/F/T/T`, and
+  `2.155986354961338` GREEN. O1C-0190 then consumes the r287 fixed fallback as
+  the sole sealing trigger: block280..287 is GREEN at K
+  `2.2376865449562344`, below r247, and with block272..279 forms another
+  descriptive adjacent-double-GREEN breadcrumb. The bounded live frontier
+  through r311 has 312 contiguous status0/ACK/checkpoint entries. Blocks
+  288..295/296..303 have K `1.9568662684240246` with guards `T/F/T/T` and
+  `2.352563232939711` GREEN; the latter remains exactly below r247, so neither
+  creates a new event. Block304..311 has K `2.211082384438965`, exact
+  K-squared `147930914455749986140160/30258618284555393588073`, guards
+  `T/F/T/T`, and is likewise exactly below r247 with no event.
 - **Breadcrumb:** a negative window at one resident state is not a permanent
   negative for the same mechanism after further causal compounding. The useful
   retained object is the complete trajectory with immutable event thresholds,
   not a one-block verdict.
-- **Boundary:** r231 remains status0. GREEN or a K maximum is a descriptive
+- **Boundary:** r311 remains status0, as do all 312 receipts. GREEN or a K
+  maximum is a descriptive
   mechanism event, not exact M238, recovery, endpoint prediction, causal proof
   or permission to stop/switch. Same-horizon O1C-0162 remains NOT_GREEN only
   through r127 because its immutable run ends there; no comparator is fabricated
   after that horizon, and one live identity is insufficient to promote the score
   into a general router.
-- **Advance:** first-GREEN, the sealed r199 maximum, and fixed fallbacks through
-  r223 are consumed scientifically; r231 is an explicit no-event. Continue
-  unchanged to r239 or an earlier terminal/SAT/new-K event; the r255 fixed
-  fallback remains absolute. O1C-0185 is sealed at audited commit
-  `573ad3f0fe312432368151302fd72b977da6e22e`; O1C-0186 is sealed under
-  capsule/generator `847904ea…`/`e0b6cb83…`, 21/21 tests plus independent
-  audit, commit `c4411a064b7dcfa6e8c1f806fbc8b8d4ad4c6bd8`. O1C-0187 is sealed under
-  capsule/generator `cbae452d…`/`5e88a93f…`, six-pread full regeneration,
-  commit `6c3ac644020d289819fbb27b5ebc2e5afc4b5aa8`.
+- **Advance:** first-GREEN, r247's retained maximum, and fixed fallbacks through
+  r287 are consumed scientifically; r311 is an explicit no-event. Continue
+  unchanged to an earlier terminal/SAT/new-K event or the absolute r319 fixed
+  fallback. O1C-0188 is sealed under capsule/generator
+  `337a5c1e…`/`1b667939…`, 18/18 tests, commit
+  `f24b89f0355fedf2787dd1af166bed26097fac5d`. O1C-0189 is sealed under
+  `97f6f0f4…`/`aee22c13…`, 16/16 tests, commit
+  `d417fee8fcc56a0c9302b7aa38a429cfa155de12`. O1C-0190 is sealed under
+  `a8700eaa…`/`1ebd7aa7…`, 13/13 tests, commit
+  `df3b53b01059a49c1727c21b04010ef9e4f84e6b`. All three add zero exact
+  keys/bits and authorize no process action.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 
