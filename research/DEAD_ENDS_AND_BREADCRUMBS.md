@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2885,16 +2885,22 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   All seven blocks are NOT_GREEN, best K `1.3988696645` at r48..55, and every
   adjacent-GREEN flag is false. This extends the local negative score boundary
   without closing the independently authorized ladder.
+- **R95 breadcrumb:** O1C-0203 extends the same live PID to 96×status0. K rises
+  through the new blocks to successive strict maxima `1.4976020508` and
+  `1.5495842937`, `+10.774029416992%` over O1C-0202's prior best; RD/RW pass
+  in both final blocks while RP/K still fail. Thus the earlier local fail was
+  not a permanent trajectory verdict, but neither the stronger signal nor the
+  still-false adjacent flags are a GREEN route.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
-  16-receipt pilot. O1C-0167's first O1C-0169 block is also NOT_GREEN at K
-  `1.1447460951622164`, but neither negative description changes the
-  independently frozen ladder authority.
+  16-receipt pilot. Later architecture/state evidence may strengthen while the
+  independent ladder continues; descriptive improvement still authorizes no
+  stop/switch.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
-  the envelope against later receipts. O1C-0197/0201/0202 capsules are
-  `65d13697…`/`75722db4…`/`86ec8166…`, commits
-  `87eba005e8`/`41e224caac`/`7f5d86b12f`.
+  the envelope against later receipts. O1C-0197/0201/0202/0203 capsules are
+  `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`, commits
+  `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`.
 
 ## O1C-0178 — the frozen paid-core snapshot is closed, not future evidence
 

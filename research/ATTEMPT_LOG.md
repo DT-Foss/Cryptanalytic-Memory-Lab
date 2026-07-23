@@ -6238,3 +6238,27 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `IMMUTABLE_ZERO_SCIENCE_O1C0167_R63_FIXED_BOUNDARY_NO_GREEN`; local boundary
   `UNKNOWN_AT_R63`, ladder `OPEN`. Continue unchanged to r95 or an earlier
   terminal/SAT/core/model/first-GREEN event.
+
+## O1C-0203 — immutable O1C-0167 r95 new-K fallback
+
+- **Boundary:** r0..95 contains 96 contiguous status0 receipts and ACKs, zero
+  status10/status20/nonempty cores/models/GREEN and no terminal event.
+  LIVE/ACK/checkpoint parity passes.
+- **Trajectory:** new blocks r64..71/r72..79/r80..87/r88..95 have K
+  `1.3555769494`/`1.3983123240`/`1.4976020508`/`1.5495842937`. The final two
+  are successive strict maxima, with r88..95 improving `+10.774029416992%`
+  over O1C-0202's prior best. r80..87 is O1C-0167's first RD-guard pass; RD/RW
+  pass in both final blocks while RP/K fail. Every adjacent-GREEN flag remains
+  false.
+- **Bounded public-read note:** after the physically stopped r95 audit, a root
+  schema inspection observed only that later append-only checkpoint attempts
+  existed. No mutation, target/reveal read, process/PID action or science/run
+  contamination occurred; no later value entered the capsule, and the bounded
+  r0..95 projection independently reproduced 172,341 B / SHA `da7ad0c9…`.
+- **Artifact and advance:** [capsule](../scratch/o1c0203_o1c0167_seq095_kmax_fallback/O1C0203_O1C0167_SEQ095_KMAX_FALLBACK_20260723.json)
+  is 7,647 bytes with SHA
+  `503d332263db58b2191bc823295143048204e99a548d97236e74c45a52bc82b5`,
+  commit `f2d3606`, recorded at `2026-07-23T14:19:14+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R95_FIXED_BOUNDARY_NEW_K_MAX_NO_GREEN`; local boundary
+  `UNKNOWN_AT_R95`, ladder `OPEN`. Continue the same PID unchanged to r111 or
+  an earlier terminal/SAT/core/model/first-GREEN event.
