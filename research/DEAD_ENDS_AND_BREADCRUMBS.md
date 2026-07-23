@@ -2872,7 +2872,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `b5bdd3f259`. All fixed-fallback and new-K checkpoints authorize no process
   action, and O1C-0166 must not be restarted.
 
-## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221 — endpoint consistency does not make a pilot filter a router
+## O1C-0197/0201/0202/0203/0204/0205/0206/0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221/0222 — endpoint consistency does not make a pilot filter a router
 
 - **Evidence:** O1C-0197 freezes a per-receipt worst-case envelope with strict
   pilot pass `L15>1 && U15<1`. O1C-0166's later natural 512-status0 terminal is
@@ -2993,6 +2993,14 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   failing, so three consecutive tail blocks remain structurally strong.
   O1C-0220 retains the K maximum `2.1309093524`; O1C-0221 is the stronger
   pattern boundary. Continue unchanged to r351.
+- **R351 seventh-GREEN frontier:** O1C-0222 records r336..343 as canonical
+  NOT_GREEN with K/RP failing, then r344..351 returns to all-guard GREEN at K
+  `2.0015658535`. It is the seventh GREEN and aligned third-highest K through
+  r351, behind r312/r296 and above r280. The canonical 44-block history is
+  now 7 GREEN / 1 `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. This does
+  not replace O1C-0220's overall K maximum or O1C-0221's unique first
+  Double-GREEN pattern milestone; it is the newest positive frontier.
+  Continue unchanged to r367.
 - **Breadcrumb:** endpoint consistency is weaker than prediction. The filter
   correctly remains discovery-only, and a strict fail is local to its frozen
   16-receipt pilot. Later architecture/state evidence may strengthen while the
@@ -3001,18 +3009,19 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Do not repeat:** do not relabel O1C-0197 as causal, endpoint-predictive or
   routing-valid; do not stop O1C-0167 because the pilot fails; and do not tune
   the envelope against later receipts. O1C-0197/0201/0202/0203/0204/0205/0206/
-  0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221
+  0207/0208/0209/0211/0212/0214/0215/0216/0217/0218/0219/0220/0221/0222
   capsules are `65d13697…`/`75722db4…`/`86ec8166…`/`503d3322…`/
   `1c85b6a7…`/`084f9705…`/`6901c7cd…`/`4d5b7d16…`/`902718bb…`/
   `9c727e38…`/`1c3f47ba…`/`c147bfd7…`/`34a6d2b0…`/`facf3924…`/
-  `99f2d3f5…`/`0c0e22f5…`/`8892d3ea…`/`bd569513…`/`40a69535…`/`7f28e6c0…`, commits
+  `99f2d3f5…`/`0c0e22f5…`/`8892d3ea…`/`bd569513…`/`40a69535…`/`7f28e6c0…`/`5d2f38f9…`, commits
   `87eba005e8`/`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`/
   `5dbd623`/`f4b2661`/`e2d6350`/`671f408`/`9f3175a`/`006c639`/`7ea440b`/
   `ca15a49`/`882b104fd18eaa1f4282f5cf0a532c6a99b8d4ac`/`960e4bd`/
   `6c1b77750537c28566b236591ef4bfe7321cd64a`/
   `f14e768a422840528bdd1b68347b51de5aa2fbce`/
   `7fccc89806d341ac4321e02a48c15ca96aa0014e`/
-  `280d3c571fe0d0dbb5b100042cc2a70599ed57d6`.
+  `280d3c571fe0d0dbb5b100042cc2a70599ed57d6`/
+  `6f236e13de08d1f0def0061e4c8c41b451070980`.
 
 ## O1C-0210/0213 — selector authentication was not assumption actuation
 
@@ -3029,7 +3038,7 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   clean build leaves protected source/binary identities unchanged.
 - **Boundary:** this is a `PROVEN` implementation mechanism and a high-value
   architecture correction, not scientific efficacy.
-  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221
+  O1C-0211/O1C-0212/O1C-0214/O1C-0215/O1C-0216/O1C-0217/O1C-0218/O1C-0219/O1C-0220/O1C-0221/O1C-0222
   explicitly record
   `STATIC_NATURAL_FEED`; neither GREEN block nor any intervening or later
   NOT_GREEN block can be attributed to the new actuator. The actuator cannot

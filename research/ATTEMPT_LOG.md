@@ -6714,3 +6714,40 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   continue observation at fixed r351, scoring r336..343/r344..351 against
   retained K threshold `2.1309093524400176`. O1C-0213 remains sealed,
   resource-gated and unlaunched; no concurrent science.
+
+## O1C-0222 — seventh GREEN and third-highest K through r351
+
+- **Positive frontier:** r336..343 is canonical NOT_GREEN at K/RP/RD/RW
+  `1.7425666882135793`/`1.4573930713403767`/`2.887127703839997`/
+  `1.1771503598065878`, guards false/false/true/true and
+  `structural_green=false`. r344..351 returns to canonical GREEN at
+  `2.0015658535424765`/`1.5007390945898713`/`3.141149242567025`/
+  `1.0847433596465081`, all guards true. It is O1C-0167's seventh GREEN and
+  the aligned third-highest K through r351, behind r312..319 and r296..303
+  while exceeding r280..287. It is not a new maximum: O1C-0220 retains
+  `2.1309093524400176`, and O1C-0221 retains the first-Double-GREEN milestone.
+  Canonical 44-block history is 7 GREEN / 1
+  `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN; GREEN set is exactly
+  {r192..199, r216..223, r280..287, r296..303, r312..319, r320..327,
+  r344..351}.
+- **Boundary and provenance:** r0..351 contains 352 contiguous status0
+  receipts, ACKs and checkpoint attempts in PID50123/generation0, full parity
+  PASS and no status10/status20/core/model/terminal. LIVE is 548,214 bytes /
+  353 lines / SHA `962a02f0…`; ACK is 226,468 bytes / 352 lines /
+  `b6ae92f4…`. Receipt351 is 1,557 bytes / `147312af…`, generation2049;
+  ACK351 is 644 bytes / `7ef68b34…`, generation2050. Physical checkpoint is
+  634,446 bytes / `53ffda6b…`; projection is 634,394 bytes / `9d3f8860…`;
+  full checkpoint is 638,795 bytes / `fc6adefa…`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0222_o1c0167_seq351_seventh_green/O1C0222_O1C0167_SEQ351_SEVENTH_GREEN_20260723.json)
+  is 11,033 bytes with SHA
+  `5d2f38f90a76101b1b0b1b8ac190c9181e8e31c67310b9c27b63a2476d33b20a`,
+  commit `6f236e13de08d1f0def0061e4c8c41b451070980`, recorded at
+  `2026-07-23T19:42:19+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R351_SEVENTH_GREEN_THIRD_HIGHEST_K_FIXED_BOUNDARY`.
+  O1C-0167 remains `OPEN`, unchanged and static-natural. The frontier remains
+  descriptive only: no exact M238/core/key/bit recovery, causal, predictive,
+  routing, stop/switch or process authority follows. Never touch PID50123;
+  continue observation at fixed r367, scoring r352..359/r360..367 against
+  retained K threshold `2.1309093524400176`. O1C-0213 remains sealed,
+  resource-gated and unlaunched; no concurrent science.
