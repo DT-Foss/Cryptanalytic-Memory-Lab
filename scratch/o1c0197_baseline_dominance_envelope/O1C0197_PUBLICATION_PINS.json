@@ -1,0 +1,30 @@
+{
+  "schema": "o1c0197-publication-pins-v1",
+  "source_commit": "084281996291b8880edc99ef9d8b0c1c6a28ba3c",
+  "source_tree": "c48f050ab38678ae9e98989a97edfd71816aac26",
+  "scaffold_commit": "8554e0e6cc1d5bc80495d272563a831282766cea",
+  "scaffold_tree": "9bf81597d12da7ef045e706e9ccd59d1156f9a53",
+  "recorded_at": "2026-07-23T11:31:56+02:00",
+  "files": {
+    "scratch/o1c0197_baseline_dominance_envelope/Makefile": {
+      "bytes": 772,
+      "sha256": "a7887dd5055fe9b6cf9d2743ccb298142b0ae41804a6e2e92d186dde05aa8ac6",
+      "git_blob_oid": "c70887fb38ddc22f2552946c401d1386598b6211"
+    },
+    "scratch/o1c0197_baseline_dominance_envelope/README.md": {
+      "bytes": 3192,
+      "sha256": "c34e4b7ce88387ddf0dd6b41ea55dd0172e1d7ccf745d39a414a6645ae14ff43",
+      "git_blob_oid": "c8383d851f68d5fecb5b0269d3033afdddd70d8c"
+    },
+    "scratch/o1c0197_baseline_dominance_envelope/generate_discovery.py": {
+      "bytes": 43990,
+      "sha256": "d5e91e0cc29e9b9cf7c28c9de0293c7f753e4b1b521ac185e88348b318d86a05",
+      "git_blob_oid": "94e4520cc6fe9882db969cfc16062f4f7b03c4d1"
+    },
+    "scratch/o1c0197_baseline_dominance_envelope/test_o1c0197_discovery.py": {
+      "bytes": 11492,
+      "sha256": "f5bc98a26aaa66e8b7071202ec5e382bee6eda22bddb6154d6d1ab13f7d1ce02",
+      "git_blob_oid": "9b80b5eab9b72b481a370d2d0008986523c818a3"
+    }
+  }
+}
