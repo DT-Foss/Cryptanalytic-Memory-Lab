@@ -1,0 +1,221 @@
+{
+  "schema": "o1c0216-o1c0167-seq255-boundary-capsule-v1",
+  "attempt_id": "O1C-0216",
+  "preserved_attempt_id": "O1C-0167",
+  "recorded_at": "2026-07-23T17:34:19+02:00",
+  "classification": "IMMUTABLE_O1C0167_R255_FIXED_BOUNDARY_NO_NEW_GREEN_OR_K_MAX_STATUS0",
+  "pinned_parent": {
+    "o1c0215_commit": "ca15a498779d827b842b108f21ce23ee7d9d0e02",
+    "ledger_commit_before_this_capsule": "402486ed0d92bb66a40ad25e44483adf175d3e28",
+    "o1c0215_capsule_bytes": 7693,
+    "o1c0215_capsule_sha256": "facf392454a3bdf619c076fa67a796a049f8bee13ec29ca6adf765ef00670168",
+    "o1c0215_generator_sha256": "1ad1d55635624649412188e7f5731689da3878f67d2726739d588e97e2de3ac2",
+    "o1c0167_source_commit": "995e354e4412b384f4257ecb3e4434de7ce2e30e"
+  },
+  "boundary": {
+    "first_receipt_sequence": 0,
+    "last_receipt_sequence": 255,
+    "receipt_count": 256,
+    "ack_count": 256,
+    "checkpoint_attempt_count": 256,
+    "native_pid_recorded_in_evidence": 50123,
+    "same_solver_instance": true,
+    "active_generation": 0,
+    "status_counts": {
+      "0": 256,
+      "10": 0,
+      "20": 0
+    },
+    "nonempty_core_count": 0,
+    "nonnull_model_count": 0,
+    "terminal_event": false
+  },
+  "bounded_provenance": {
+    "physical_stop_contract": "The scanner stopped at LIVE receipt 255, ACK 255 and the closing brace of checkpoint attempt 255; no r256-or-later payload was read.",
+    "live_header_and_receipts_0_through_255": {
+      "bytes": 398742,
+      "lines": 257,
+      "sha256": "9ae915930f42a506b21c7442fc143b41f89928e7c207d0abfa771a32ed7332c9"
+    },
+    "acks_0_through_255": {
+      "bytes": 164644,
+      "lines": 256,
+      "sha256": "ff7a77b9743b287d37ace11718022146415bed7d2bc65abccfc417761b410587"
+    },
+    "checkpoint_physical_prefix_through_attempt_255": {
+      "bytes": 461037,
+      "sha256": "587144a8bc7cc747b71477146d7335f780061fe0b649607ccc63de96a200f5c2"
+    },
+    "checkpoint_projection_attempts_0_through_255": {
+      "bytes": 460985,
+      "record_count": 1,
+      "attempt_count": 256,
+      "sha256": "683f1cbf119f0eab721a28ee9319a634dd283698d57a91aec8a2710f0db52fe6"
+    },
+    "receipt_255": {
+      "bytes": 1556,
+      "sha256": "af941df8a5723401e267cea7c7a85dd8d7a3ed393fa1b4360c638665cd4a09c9",
+      "selector_generation": 1953
+    },
+    "ack_255": {
+      "bytes": 644,
+      "sha256": "9529eff033a5e5c4a94b54a7ce0d480e8dddc11175d0709a81ecfca33f8797ca",
+      "recorded_at": "2026-07-23T17:34:19+02:00",
+      "selector_generation_after": 1954
+    },
+    "live_ack_checkpoint_parity": "PASS"
+  },
+  "baseline_r0_through_r7": {
+    "P": "2396122010321/33562624",
+    "D": "10759023/2798251",
+    "W": "6585682903679321/38468672793781252"
+  },
+  "new_blocks_since_o1c0215": [
+    {
+      "receipts": "r240..247",
+      "classification": "NOT_GREEN",
+      "K": 1.7150643049488035,
+      "K_float_hex": "0x1.b70e744c4ac5ep+0",
+      "K_squared": "71026358938021801129984123280123577881406513466641674129998276838042410382784001474560/24146752759860582693795506274363945477264528571124159358223228618010571026937397965461",
+      "RP": "2187271509094400/1636551333049243",
+      "RD": "9793101824/3409115955",
+      "RW": "53446052351392985950998708296602/46781081808815194022087802185571",
+      "guard_state": {
+        "K_at_least_1_75": false,
+        "RP_at_least_1_5": false,
+        "RD_at_least_2": true,
+        "RW_at_most_1_25": true
+      },
+      "canonical_score_document": {
+        "bytes": 1343,
+        "sha256": "38a9547b526a4157740cca375d03b4ee409e86f96f4fffc3a33b1b4197ba9520"
+      },
+      "relative_to_o1c0215_best_K_percent": -7.054702221716635,
+      "RP_float": 1.3365126195088841,
+      "RP_distance_below_threshold": 0.16348738049111589,
+      "RP_relative_increase_needed_percent": 12.232385845424421
+    },
+    {
+      "receipts": "r248..255",
+      "classification": "NOT_GREEN",
+      "K": 1.4630019989483223,
+      "K_float_hex": "0x1.76874c8b77363p+0",
+      "K_squared": "95557441772195977963893736370414043644366896599872559111010526980718050932128139/44645189986281974486496489951740705802373628671095707913568609179522255304069091",
+      "RP": "3154899762303/2396122010321",
+      "RD": "10759023/3963449",
+      "RW": "157712137229066396676066697610533/122045546759713698772561256445411",
+      "guard_state": {
+        "K_at_least_1_75": false,
+        "RP_at_least_1_5": false,
+        "RD_at_least_2": true,
+        "RW_at_most_1_25": false
+      },
+      "canonical_score_document": {
+        "bytes": 1296,
+        "sha256": "322a1fd43865c9be9284cb37c76264e95bc0d1709d98f0adbc9771bd412f8dfc"
+      },
+      "relative_to_o1c0215_best_K_percent": -20.714834977260665,
+      "RP_float": 1.316669079752057,
+      "RP_distance_below_threshold": 0.18333092024794295,
+      "RP_relative_increase_needed_percent": 13.923841842056937
+    }
+  ],
+  "trajectory": {
+    "recent_blocks": [
+      {
+        "block": "r192..199",
+        "K": 1.7622834317378695,
+        "classification": "GREEN",
+        "green": true
+      },
+      {
+        "block": "r200..207",
+        "K": 1.6978845546541814,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r208..215",
+        "K": 1.4793032144405938,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r216..223",
+        "K": 1.8452405295854866,
+        "classification": "GREEN",
+        "overall_K_maximum": true,
+        "green": true
+      },
+      {
+        "block": "r224..231",
+        "K": 1.7901377054380596,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r232..239",
+        "K": 1.5704154128274683,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r240..247",
+        "K": 1.7150643049488035,
+        "classification": "NOT_GREEN"
+      },
+      {
+        "block": "r248..255",
+        "K": 1.4630019989483223,
+        "classification": "NOT_GREEN"
+      }
+    ],
+    "green_blocks_through_r255": [
+      "r192..199",
+      "r216..223"
+    ],
+    "green_block_count": 2,
+    "new_green_blocks": [],
+    "best_K_block_through_r255": "r216..223",
+    "best_K_through_r255": 1.8452405295854866,
+    "new_overall_K_maximum_after_o1c0215": false,
+    "tail_adjacent_both_green_flags": {
+      "r232_r247": false,
+      "r240_r255": false
+    }
+  },
+  "ledger_effect": {
+    "o1c0167": "OPEN",
+    "local_boundary": "NO_NEW_GREEN_OR_K_MAX_AT_R255_STATUS0",
+    "living_exact_search": "PROVEN_UNCHANGED",
+    "warm_state_compounding": "PROVEN_UNCHANGED",
+    "new_exact_core_or_key_gain": 0,
+    "productive_compounding_score": "FIXED_BOUNDARY_TWO_BLOCK_FALLBACK_DESCRIPTIVE_ONLY",
+    "descriptive_compounding_signal": "FIXED_R255_TWO_BLOCK_UPDATE_UNDER_UNCHANGED_SCORE"
+  },
+  "claim_boundary": {
+    "new_green_score_event_claimed": false,
+    "new_overall_K_maximum_claimed": false,
+    "green_routing_event_claimed": false,
+    "new_exact_core_claimed": false,
+    "key_or_bit_recovery_claimed": false,
+    "causal_advantage_claimed": false,
+    "process_action_authorized": false,
+    "current_arm_assumption_actuation": "STATIC_NATURAL_FEED; O1C-0213 PREFLIGHT WAS NOT ACTUATED BY O1C-0167",
+    "negative_scope": "Receipt 255 remains status0 with no core or model. Score events remain descriptive and establish neither exact recovery, causal selector advantage nor a stop/switch gate.",
+    "positive_scope": "The fixed r255 boundary adds two exact descriptive score blocks and preserves r216..223 as the overall K maximum at K=1.8452405295854866."
+  },
+  "next_action": {
+    "live_run": "O1C-0167",
+    "action": "Continue unchanged.",
+    "next_fixed_boundary": 271,
+    "blocks_to_score": [
+      "r256..263",
+      "r264..271"
+    ],
+    "earlier_event_only": [
+      "status10",
+      "status20",
+      "nonzero core",
+      "key model",
+      "new overall K maximum"
+    ],
+    "parallel_mechanism": "O1C-0213 remains a sealed arm-private preflight. No concurrent scientific launch is authorized by this capsule."
+  }
+}
