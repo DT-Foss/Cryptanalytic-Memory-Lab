@@ -8,6 +8,7 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 from typing import Any, cast
+from unittest import mock
 
 import generate_inventory as GEN
 
@@ -156,9 +157,33 @@ class ExactIntegrationTests(unittest.TestCase):
         self.assertEqual(len(boundary["formula_launch_identities"]), 21)
 
     def test_frozen_candidate_scan_survives_post_snapshot_paths(self) -> None:
-        scan = GEN.scan_project(bounded_live_sources=True)
+        opened: list[str] = []
+        read_regular = GEN.read_regular
+
+        def recording_read(path: Path) -> bytes:
+            opened.append(path.relative_to(GEN.ROOT).as_posix())
+            return read_regular(path)
+
+        with mock.patch.object(GEN, "read_regular", side_effect=recording_read):
+            scan = GEN.scan_project(bounded_live_sources=True)
         self.assertGreaterEqual(
-            GEN.exact_int(scan["paths_scanned"], "paths scanned"), 2_299
+            GEN.exact_int(scan["paths_discovered"], "paths discovered"), 2_299
+        )
+        expected_opened = sorted(GEN.SNAPSHOT_CANDIDATE_BYTES)
+        self.assertEqual(scan["paths_scanned"], 21)
+        self.assertEqual(scan["opened_paths"], expected_opened)
+        self.assertEqual(opened, expected_opened)
+        self.assertNotIn(GEN.EMPTY_JSON_PATH, opened)
+        self.assertNotIn(GEN.POST_BOUNDARY_PATH, opened)
+        self.assertNotIn(str(GEN.RESULT.relative_to(GEN.ROOT)), opened)
+        self.assertTrue(
+            all(
+                all(
+                    token not in path.lower()
+                    for token in ("reveal", "development", "noncandidate")
+                )
+                for path in opened
+            )
         )
         self.assertEqual(scan["frozen_candidate_path_count"], 21)
         self.assertEqual(

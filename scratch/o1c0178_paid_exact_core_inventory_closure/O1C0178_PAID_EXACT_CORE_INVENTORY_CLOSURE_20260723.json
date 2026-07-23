@@ -376,7 +376,7 @@
   },
   "generator": {
     "path": "scratch/o1c0178_paid_exact_core_inventory_closure/generate_inventory.py",
-    "sha256": "8d414310b33054f635b7bd72369fd0f0546356af386819f70e80d2db42546468",
+    "sha256": "d68e593f7242b6b37646f5ed7617da2d7f4ea6c82c189d40349e969379d918a6",
     "standard_library_only": true
   },
   "qualification_contract": {
@@ -415,13 +415,15 @@
     "include_hidden_and_ignored": true,
     "owned_result_excluded": "scratch/o1c0178_paid_exact_core_inventory_closure/O1C0178_PAID_EXACT_CORE_INVENTORY_CLOSURE_20260723.json",
     "replay": {
+      "bounded_opened_path_count": 21,
+      "bounded_opened_paths_sha256": "3572255d2ad44af426436355c3df6ec9a85e57943713109ea42cf7c968e12bca",
       "bounded_unique_hashes_equal_snapshot_unique_hashes": true,
       "candidate_streams_clipped_to_snapshot_byte_boundaries": true,
       "frozen_candidate_path_count": 21,
       "frozen_candidate_paths_sha256": "3572255d2ad44af426436355c3df6ec9a85e57943713109ea42cf7c968e12bca",
       "known_mutable_sources_clipped_to_paid_prefix": true,
       "later_suffix_appends_ignored": true,
-      "post_snapshot_paths_scanned_but_not_admitted": true,
+      "post_snapshot_paths_discovered_but_not_opened": true,
       "verify_time_repository_path_count_is_invariant": false
     },
     "root": ".",

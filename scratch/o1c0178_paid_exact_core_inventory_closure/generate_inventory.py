@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Seal the O1C-0178 paid exact-core inventory closure.
 
-The scanner reads every project JSON/JSONL path in the pinned snapshot, but
-extracts scientific candidates only from raw header+receipt JSONL streams.
+The scanner enumerates every project JSON/JSONL path in the pinned snapshot,
+but bounded replay opens only frozen raw header+receipt candidate streams.
 Known mutable streams are clipped at byte-exact paid prefixes.  No solver,
 ChaCha, reveal, target, process-control, or key-recovery operation is used.
 """
@@ -937,6 +937,7 @@ def scan_project(*, bounded_live_sources: bool) -> dict[str, object]:
     occurrences = {"authoritative": 0, "byte_copy": 0, "toy": 0}
     status0_observed = False
     paths = project_paths()
+    opened_paths: list[str] = []
     candidate_paths = sorted(SNAPSHOT_CANDIDATE_BYTES)
     candidate_paths_sha256 = digest(
         "".join(f"{path}\n" for path in candidate_paths).encode()
@@ -947,11 +948,15 @@ def scan_project(*, bounded_live_sources: bool) -> dict[str, object]:
     ):
         raise ImplementationDefect("frozen candidate-path inventory differs")
     for relative in paths:
-        payload = read_regular(ROOT / relative)
         if bounded_live_sources:
             boundary_bytes = SNAPSHOT_CANDIDATE_BYTES.get(relative)
             if boundary_bytes is None:
                 continue
+        else:
+            boundary_bytes = None
+        payload = read_regular(ROOT / relative)
+        opened_paths.append(relative)
+        if boundary_bytes is not None:
             if len(payload) < boundary_bytes:
                 raise VerificationError(
                     f"{relative}: snapshot candidate boundary truncated"
@@ -982,8 +987,13 @@ def scan_project(*, bounded_live_sources: bool) -> dict[str, object]:
             occurrences[kind] += 1
             groups[kind].setdefault(width, set()).add(clause_sha256)
     return {
-        "paths_scanned": len(paths),
+        "paths_discovered": len(paths),
+        "paths_scanned": len(opened_paths),
         "paths_sha256": digest("".join(f"{path}\n" for path in paths).encode()),
+        "opened_paths": opened_paths,
+        "opened_paths_sha256": digest(
+            "".join(f"{path}\n" for path in opened_paths).encode()
+        ),
         "bounded_live_sources": bounded_live_sources,
         "frozen_candidate_path_count": len(candidate_paths),
         "frozen_candidate_paths_sha256": candidate_paths_sha256,
@@ -1007,6 +1017,25 @@ def expected_hashes_by_width() -> dict[str, list[str]]:
 
 
 def verify_scan(scan: Mapping[str, object]) -> dict[str, object]:
+    expected_opened_paths = sorted(SNAPSHOT_CANDIDATE_BYTES)
+    forbidden_paths = {
+        EMPTY_JSON_PATH,
+        POST_BOUNDARY_PATH,
+        str(RESULT.relative_to(ROOT)),
+    }
+    forbidden_path_class_present = any(
+        path in forbidden_paths
+        or any(token in path.lower() for token in ("reveal", "development", "noncandidate"))
+        for path in expected_opened_paths
+    )
+    if (
+        scan.get("bounded_live_sources") is not True
+        or scan.get("opened_paths") != expected_opened_paths
+        or scan.get("paths_scanned") != 21
+        or scan.get("opened_paths_sha256") != SNAPSHOT_CANDIDATE_PATHS_SHA256
+        or forbidden_path_class_present
+    ):
+        raise VerificationError("bounded replay opened paths differ")
     groups = mapping(scan.get("hashes_by_kind_and_width"), "scan groups")
     authoritative = mapping(groups.get("authoritative"), "authoritative scan")
     found = {
@@ -1349,7 +1378,9 @@ def build_capsule() -> dict[str, object]:
                 "candidate_streams_clipped_to_snapshot_byte_boundaries": True,
                 "later_suffix_appends_ignored": True,
                 "verify_time_repository_path_count_is_invariant": False,
-                "post_snapshot_paths_scanned_but_not_admitted": True,
+                "bounded_opened_path_count": len(SNAPSHOT_CANDIDATE_BYTES),
+                "bounded_opened_paths_sha256": SNAPSHOT_CANDIDATE_PATHS_SHA256,
+                "post_snapshot_paths_discovered_but_not_opened": True,
                 "bounded_unique_hashes_equal_snapshot_unique_hashes": True,
             },
         },
@@ -1469,8 +1500,10 @@ def verify_result(value: Mapping[str, object]) -> str:
 
 def scan_summary(scan: Mapping[str, object]) -> dict[str, object]:
     return {
+        "paths_discovered": scan["paths_discovered"],
         "paths_scanned": scan["paths_scanned"],
         "paths_sha256": scan["paths_sha256"],
+        "opened_paths_sha256": scan["opened_paths_sha256"],
         "bounded_live_sources": scan["bounded_live_sources"],
         "occurrences": scan["occurrences"],
         "hashes_by_kind_and_width": scan["hashes_by_kind_and_width"],
