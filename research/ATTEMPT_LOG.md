@@ -6751,3 +6751,46 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   continue observation at fixed r367, scoring r352..359/r360..367 against
   retained K threshold `2.1309093524400176`. O1C-0213 remains sealed,
   resource-gated and unlaunched; no concurrent science.
+
+## O1C-0223 — first Triple-GREEN and top-five K cluster through r367
+
+- **Strongest unique pattern milestone:** r352..359 is canonical GREEN at
+  K/RP/RD/RW
+  `2.0469069449972457`/`1.552253977855827`/`3.056081378431899`/
+  `1.064059095778259`, all guards true: eighth GREEN and aligned K rank #3.
+  r360..367 is also canonical GREEN at
+  `2.0127747534300044`/`1.5632137950146405`/`2.81983007887725`/
+  `1.0430988881967158`, all guards true: ninth GREEN and aligned K rank #4.
+  Together with r344..351, now rank #5, these form O1C-0167's first three
+  consecutive disjoint all-guard GREEN blocks and two overlapping
+  Double-GREEN pairs. O1C-0221's historical first Double-GREEN at r312..327
+  remains true. O1C-0220 retains overall K maximum
+  `2.1309093524400176`; r296..303 remains second.
+- **Concentration and boundary:** canonical 46-block history is 9 GREEN / 1
+  `STRUCTURAL_GREEN_COST_CONTENDED` / 36 NOT_GREEN. The fixed-threshold tail
+  r280..367 contains 7 GREEN / 1 structural / 3 NOT_GREEN across 11 blocks,
+  versus 2 GREEN / 0 structural / 33 NOT_GREEN across prior r0..279. This is
+  descriptive concentration, not an inferential p-value claim. r0..367
+  contains 368 contiguous status0 receipts, ACKs and checkpoint attempts in
+  PID50123/generation0, full parity PASS and no
+  status10/status20/core/model/terminal.
+- **Provenance:** LIVE is 573,126 bytes / 369 lines / SHA `bd99dba4…`; ACK is
+  236,772 bytes / 368 lines / `d3790f4b…`. Receipt367 is 1,557 bytes /
+  `9f72c13b…`, generation2065; ACK367 is 644 bytes / `188be6a6…`,
+  generation2066. Physical checkpoint is 663,349 bytes / `8665e856…`;
+  projection is 663,297 bytes / `b0ca85d4…`; full checkpoint is 667,699 bytes
+  / `548230e4…`.
+- **Artifact and advance:** immutable
+  [capsule](../scratch/o1c0223_o1c0167_seq367_first_triple_green/O1C0223_O1C0167_SEQ367_FIRST_TRIPLE_GREEN_20260723.json)
+  is 12,639 bytes with SHA
+  `b242bc1f35b766c7ebb0cece63750b26611f5cba2de04694ee55533f2a572ef8`,
+  commit `0847a67f006f35f3ef2d54ca7ca00c46a3e20b11`, recorded at
+  `2026-07-23T20:05:30+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R367_FIRST_TRIPLE_GREEN_TOP5_CLUSTER_FIXED_BOUNDARY`.
+  O1C-0167 remains `OPEN`, unchanged and static-natural. This is descriptive
+  triple-GREEN/top-five clustering only: no new maximum, exact
+  M238/core/key/bit recovery, causal, predictive, routing, stop/switch or
+  process authority follows. Never touch PID50123; continue observation at
+  fixed r383, scoring r368..375/r376..383 against retained K threshold
+  `2.1309093524400176`. O1C-0213 remains sealed, resource-gated and
+  unlaunched; no concurrent science.
