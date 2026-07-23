@@ -376,7 +376,7 @@
   },
   "generator": {
     "path": "scratch/o1c0178_paid_exact_core_inventory_closure/generate_inventory.py",
-    "sha256": "d68e593f7242b6b37646f5ed7617da2d7f4ea6c82c189d40349e969379d918a6",
+    "sha256": "41ae22cc7d8e5027e287016eed24165321f75db42f50b07b1f00cbfc176e56d0",
     "standard_library_only": true
   },
   "qualification_contract": {

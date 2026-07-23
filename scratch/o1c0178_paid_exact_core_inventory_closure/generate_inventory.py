@@ -1025,7 +1025,9 @@ def verify_scan(scan: Mapping[str, object]) -> dict[str, object]:
     }
     forbidden_path_class_present = any(
         path in forbidden_paths
-        or any(token in path.lower() for token in ("reveal", "development", "noncandidate"))
+        or any(
+            token in path.lower() for token in ("reveal", "development", "noncandidate")
+        )
         for path in expected_opened_paths
     )
     if (
