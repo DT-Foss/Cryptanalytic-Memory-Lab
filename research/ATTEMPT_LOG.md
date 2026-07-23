@@ -6280,3 +6280,21 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `IMMUTABLE_O1C0167_R111_FIXED_BOUNDARY_COOLING_NO_GREEN`; local boundary
   `UNKNOWN_AT_R111`, ladder `OPEN`. Continue the same PID unchanged to r127 or
   an earlier terminal/SAT/core/model/first-GREEN event.
+
+## O1C-0205 — immutable O1C-0167 r127 rebound/new-K fallback
+
+- **Boundary:** r0..127 contains 128 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models/GREEN and no terminal event.
+  LIVE/ACK/checkpoint parity passes.
+- **Trajectory:** r112..119 is NOT_GREEN at K `1.4784954010438567`.
+  r120..127 is also NOT_GREEN but rebounds to a strict new overall maximum
+  `1.5634132857444332`, `+0.892432384283%` over r95 and
+  `+11.762612728885%` over O1C-0202's best. RD/RW pass while RP/K fail; both
+  tail adjacent-GREEN flags are false.
+- **Artifact and advance:** [capsule](../scratch/o1c0205_o1c0167_seq127_kmax_fallback/O1C0205_O1C0167_SEQ127_KMAX_FALLBACK_20260723.json)
+  is 5,607 bytes with SHA
+  `084f97058f1a9451da6c45fc585f7a6244e4e2cb36ce08fc94922ea51f7a1681`,
+  commit `082be9c`, recorded at `2026-07-23T14:55:14+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R127_FIXED_BOUNDARY_REBOUND_NEW_K_MAX_NO_GREEN`; local
+  boundary `UNKNOWN_AT_R127`, ladder `OPEN`. Continue the same PID unchanged
+  to r143 or an earlier terminal/SAT/core/model/first-GREEN event.

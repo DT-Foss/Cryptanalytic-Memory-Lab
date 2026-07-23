@@ -18,7 +18,7 @@ subtest must not silently change another entry.
 | Current O1C-0166 M238 union accounting | `PROVEN` | O1C-0172 reads only immutable O1C-0171/O1C-0166 inputs and independently reconstructs 24 clauses / 85,504 keys. The unchanged `{25,235}` target covers 262,144 keys, overlaps 65,536, contributes a conditional `+196,608`, and would produce 282,112 keys with fingerprint `25ecda69…`. This is zero-call conditional accounting, not an O1C-0166 exact endpoint; the launch-time 68,096/264,704 artifact remains immutable provenance |
 | M238 `{251,252}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0162 ends naturally after 128 causally ACKed status-0 windows in native PID 33637: 524,380 conflicts, 1,298,853 decisions, 52,715,006,092 propagations and 23,981.684727 s native query wall at 453,443,584 B peak. The same-query resident regime shift is strong: all 50 receipts 78..127 stay below 9,100 decisions; the last eight average 7,192.75 decisions and 432,040,693.625 propagations versus 16,037.75 and 309,502,539.125 initially (`-55.151128%`, `+39.591971%`, and `+211.249679%` propagations per decision). Receipt 98 reaches 4,382 decisions. This terminal means only that this coordinate pair was not proved in this state and budget; it changes no prior exact rung and claims no new exact gain |
 | Alternative M238 `{25,235}` ladder rung | `UNKNOWN-AT-BUDGET` | O1C-0166 completes its natural 512-window budget with 512 status0 receipts, zero status10/status20/core/model/recovery, final width240 and graceful `attempt_limit_512_status0`. O1C-0196 seals r447's fixed-fallback/new-K co-event at K `2.463399808900144`; O1C-0198 seals r463's sole new maximum `2.5278320875425995`; O1C-0199 seals r479 below it. O1C-0200 freezes the self-contained terminal evidence in capsule `dc52c1d9…`, commit `b5bdd3f259`, whose machine ledger field is `UNKNOWN_AT_NATURAL_BUDGET`. This is local to the exact identity/state/budget and changes no prior `PROVEN` entry. The conditional O1C-0172 262,144-key cube / 65,536 overlap / `+196,608` marginal / 282,112 union is not realized; the exact attic remains 85,504. O1C-0166 must not restart |
-| Third M238 `{200,18}` ladder rung | `OPEN` | O1C-0167 independently records `GO_THIRD_PAIR_M238_COLD_SUCCESSOR`. O1C-0201 freezes r15 strict-filter FAIL. O1C-0203 seals the r88..95 strict K maximum `1.5495842937`. O1C-0204 seals r0..111 as 112×status0 with zero status10/status20/core/model/terminal/GREEN; r96..103/r104..111 cool to `1.5189337314`/`1.4797582787`, both NOT_GREEN, while the closing block remains `+5.782426783256%` above O1C-0202's best and tail adjacent flags remain false. Local boundary is `UNKNOWN_AT_R111`; ladder authority is unchanged and the next fixed boundary is r127. No exact M238 gain, SAT key, recovery or M236 route has occurred |
+| Third M238 `{200,18}` ladder rung | `OPEN` | O1C-0167 independently records `GO_THIRD_PAIR_M238_COLD_SUCCESSOR`. O1C-0204 seals the r111 cooling boundary. O1C-0205 seals r0..127 as 128×status0 with zero status10/status20/core/model/terminal/GREEN; r120..127 rebounds to a strict new overall maximum `1.5634132857`, `+0.892432384283%` over r95 and `+11.762612728885%` over O1C-0202's best. RD/RW pass while RP/K fail and tail adjacent flags remain false. Local boundary is `UNKNOWN_AT_R127`; ladder authority is unchanged and the next fixed boundary is r143. No exact M238 gain, SAT key, recovery or M236 route has occurred |
 | O1C-0197 prospective pilot-filter routing validity | `OPEN` | O1C-0166's natural r511 status0 terminal supplies the predeclared first endpoint-consistent confirmation only. O1C-0201 then records a strict fail on O1C-0167 r0..15. The filter remains discovery-only: no causal, endpoint-predictive, routing, stop/switch or process-action claim is established |
 
 The current ledger anchors are O1C-0200 capsule `dc52c1d9…`, commit
@@ -28,7 +28,9 @@ terminal, and O1C-0201 capsule `75722db4…`, commit
 pilot failure, O1C-0202 capsule `86ec8166…`, commit `7f5d86b12f`, for the r63
 boundary, and O1C-0203 capsule `503d3322…`, commit `f2d3606`, for the r95
 successive-K-max boundary, and O1C-0204 capsule `1c85b6a7…`, commit `42318fc`,
-for the r111 cooling boundary. None changes the established `PROVEN` entries.
+for the r111 cooling boundary, and O1C-0205 capsule `084f9705…`, commit
+`082be9c`, for the r127 rebound/new-K boundary. None changes the established
+`PROVEN` entries.
 
 ## Interpretation rules
 
@@ -63,15 +65,16 @@ O1C-0197 is endpoint-consistent on this completed identity only.
 Resume O1C-0167 `{200,18}` under its independent GO preflight. O1C-0201 seals
 r0..15 as 16×status0 and strict-filter FAIL (`L15>1`, `U15>1`) without revoking
 the ladder. O1C-0202 seals r63; O1C-0203 seals the r95 maximum; O1C-0204 seals
-r111 as 112×status0 with no GREEN or terminal event and two cooling NOT_GREEN
-tail blocks. Continue the same PID unchanged to fixed r127 or an earlier
+r111 cooling; O1C-0205 seals r127 as 128×status0 with no GREEN or terminal
+event and a strict new K maximum. Continue the same PID unchanged to fixed r143 or an earlier
 terminal/SAT/core/model/first-GREEN event; a pilot score is not a stop/switch
 gate. Preserve the current 85,504-key exact attic until an actual status20 core
 or public SAT model changes it.
 O1C-0164 remains
 ineligible. O1C-0165 remains reserved for an exact positive M238 parent.
-O1C-0167 source commit remains `995e354`; O1C-0201/O1C-0202/O1C-0203/O1C-0204
-seal r15/r63/r95/r111 at commits
-`41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`. O1C-0168's one-call control is consumed
+O1C-0167 source commit remains `995e354`;
+O1C-0201/O1C-0202/O1C-0203/O1C-0204/O1C-0205 seal r15/r63/r95/r111/r127 at
+commits `41e224caac`/`7f5d86b12f`/`f2d3606`/`42318fc`/`082be9c`. O1C-0168's
+one-call control is consumed
 and proves the narrow frozen-M240 causal bridge; never rerun it or extend the
 claim across query identities, especially to M242.
