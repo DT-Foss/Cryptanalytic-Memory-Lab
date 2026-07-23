@@ -36,12 +36,15 @@ bounded r95 audit now confirms 96×status0 and no SAT/core/model/GREEN. Blocks
 r80..87/r88..95 set successive strict K maxima
 `1.4976020508`/`1.5495842937`, `+10.774029416992%` over the prior best; RD/RW
 pass while RP/K fail and all adjacent flags remain false. O1C-0203 freezes
-that boundary in capsule `503d3322…`, commit `f2d3606`. The next fixed boundary
-is r111. The score is descriptive, never a stop/switch gate.
+that peak boundary in capsule `503d3322…`, commit `f2d3606`. O1C-0204 now
+seals r111 at 112×status0: r96..103/r104..111 cool to K
+`1.5189337314`/`1.4797582787`, both NOT_GREEN, while the closing block remains
+`+5.782426783256%` above O1C-0202's best. The next fixed boundary is r127. The
+score is descriptive, never a stop/switch gate.
 
 | Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r111 or an earlier true event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0203 seals r95 as 96×status0 with no SAT/core/model/GREEN but successive K maxima and RD/RW passes; local `UNKNOWN_AT_R95` and O1C-0197 pilot failure authorize no stop/switch |
+| 1 | Continue O1C-0167 `{200,18}` unchanged in the same PID under its independently frozen ladder contract to r127 or an earlier true event | Exact-core ladder toward Full-Round recovery | Extreme | Extreme | Low | O1C-0204 seals r111 as 112×status0 with no SAT/core/model/GREEN; local cooling retains the r95 maximum, and `UNKNOWN_AT_R111` authorizes no stop/switch |
 | 2 | Preserve terminal O1C-0166 and every proven exact rung; never restart `{25,235}` or route to M236 without a positive exact M238 parent | State-of-the-art exact key-domain compression | Extreme | High | None | Prevents a local 512-window UNKNOWN result or a descriptive score from mutating the proven ladder and exact attic |
 | 3 | Keep O1C-0153 parked until its independent resource/priority gate clears | Continual learned operator selection | High | High | Medium | Prevents the deferred neural arm from interrupting the stronger live exact process |
 
@@ -60,15 +63,15 @@ hash verification. PID74006 is gone; never restart it.
 ### Current O1C-0167 resume
 
 Continue the independently authorized `{200,18}` ladder unchanged. The bounded
-r95 audit confirms 96/96 status0 receipts, no SAT/core/model/GREEN and new
-block K values `1.3555769494`, `1.3983123240`, `1.4976020508`,
-`1.5495842937`. The final two are successive strict maxima; RD/RW pass while
-RP/K fail, and no adjacent pair qualifies. LIVE/ACK/checkpoint parity passes.
-Observe next in the same PID at fixed r111 or an earlier
-terminal/SAT/core/model/first-GREEN event. O1C-0201 remains the immutable r15
-pilot capsule, O1C-0202 the immutable r63 boundary, and O1C-0203 the immutable
-r95 [capsule](../scratch/o1c0203_o1c0167_seq095_kmax_fallback/O1C0203_O1C0167_SEQ095_KMAX_FALLBACK_20260723.json).
-None authorizes a stop or switch.
+r111 audit confirms 112/112 status0 receipts and no SAT/core/model/GREEN.
+O1C-0203's r88..95 maximum `1.5495842937` remains retained; r96..103/r104..111
+cool to `1.5189337314`/`1.4797582787`, both NOT_GREEN, while the closing block
+remains `+5.782426783256%` above O1C-0202's best. Tail adjacent flags are
+false and LIVE/ACK/checkpoint parity passes. Observe next in the same PID at
+fixed r127 or an earlier terminal/SAT/core/model/first-GREEN event. O1C-0204 is
+the immutable r111
+[capsule](../scratch/o1c0204_o1c0167_seq111_fallback/O1C0204_O1C0167_SEQ111_FALLBACK_20260723.json);
+the r15/r63/r95 capsules remain historical anchors. None authorizes a stop or switch.
 
 ### Historical O1C-0166 seal chain
 
@@ -186,8 +189,8 @@ O1C-0172 commit
 `26fb873` seals current conditional
 O1C-0166 accounting without reading live state. O1C-0167 source commit
 `995e354` is now independently authorized after that natural terminal; O1C-0201
-seals only its r15 strict-filter failure, while O1C-0202/O1C-0203 seal the
-descriptive r63/r95 boundaries. O1C-0168's
+seals only its r15 strict-filter failure, while O1C-0202/O1C-0203/O1C-0204
+seal the descriptive r63/r95/r111 boundaries. O1C-0168's
 one-call control is consumed: result SHA `8d4224aa…`, exact scientific match
 `8fe82d22…`, narrow frozen-M240 causal benefit `PROVEN`, independent audit PASS,
 commit `30a2bf0`. Never rerun it or

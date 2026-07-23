@@ -6262,3 +6262,21 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `IMMUTABLE_O1C0167_R95_FIXED_BOUNDARY_NEW_K_MAX_NO_GREEN`; local boundary
   `UNKNOWN_AT_R95`, ladder `OPEN`. Continue the same PID unchanged to r111 or
   an earlier terminal/SAT/core/model/first-GREEN event.
+
+## O1C-0204 — immutable O1C-0167 r111 cooling fallback
+
+- **Boundary:** r0..111 contains 112 contiguous status0 receipts and ACKs,
+  zero status10/status20/nonempty cores/models/GREEN and no terminal event.
+  LIVE/ACK/checkpoint parity passes.
+- **Trajectory:** r96..103/r104..111 are NOT_GREEN at K
+  `1.5189337314438458`/`1.4797582786688686`, cooling
+  `-1.977986119688%`/`-4.506112723359%` from the retained r88..95 peak
+  `1.5495842936858215`. The closing block remains `+5.782426783256%` above
+  O1C-0202's best, and both tail adjacent-GREEN flags are false.
+- **Artifact and advance:** [capsule](../scratch/o1c0204_o1c0167_seq111_fallback/O1C0204_O1C0167_SEQ111_FALLBACK_20260723.json)
+  is 5,288 bytes with SHA
+  `1c85b6a7c91a721c5ba25461bf507135289f29be20b71858fc6d8566c604ce34`,
+  commit `42318fc`, recorded at `2026-07-23T14:37:46+02:00`. Classification is
+  `IMMUTABLE_O1C0167_R111_FIXED_BOUNDARY_COOLING_NO_GREEN`; local boundary
+  `UNKNOWN_AT_R111`, ladder `OPEN`. Continue the same PID unchanged to r127 or
+  an earlier terminal/SAT/core/model/first-GREEN event.
