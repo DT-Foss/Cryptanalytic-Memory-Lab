@@ -62,13 +62,26 @@ def receipts(
         cumulative_conflicts += conflicts
         cumulative_decisions += decisions
         cumulative_propagations += propagations
+        selector_hash = "b" * 64 if sequence < 200 else "d" * 64
+        assumption_source = "natural-feed" if sequence < 192 else "selector"
+        assumption_hash = (
+            "a" * 64
+            if assumption_source == "natural-feed"
+            else selector_hash
+        )
         result.append(
             {
                 "schema": "synthetic-receipt-v1",
                 "native_pid": 123,
                 "command_sequence": sequence,
                 "previous_receipt_sequence": None if sequence == 0 else sequence - 1,
+                "expected_selector_generation": 1698 + sequence,
                 "observed_selector_generation": 1698 + sequence,
+                "expected_selector_order_sha256": selector_hash,
+                "observed_selector_order_sha256": selector_hash,
+                "assumption_order_source": assumption_source,
+                "assumption_order_sha256": assumption_hash,
+                "assumption_count": 238,
                 "status": 0,
                 "delta_conflicts": conflicts,
                 "delta_decisions": decisions,
@@ -147,6 +160,46 @@ def write_checkpoint(path: Path, rows: list[dict[str, object]]) -> None:
     path.write_bytes(target.SCORING.canonical(checkpoint) + b"\n")
 
 
+def write_acks(path: Path, rows: list[dict[str, object]]) -> None:
+    acks: list[dict[str, object]] = []
+    for sequence, row in enumerate(rows):
+        publish_for = sequence + 1 if sequence < 511 else None
+        selector_hash = "b" * 64 if sequence < 199 else "d" * 64
+        query_hash = "c" * 64 if sequence < 199 else "e" * 64
+        generation = 1699 + sequence
+        terminal_status = (
+            row["status"] if row["status"] in (10, 20) else None
+        )
+        acks.append(
+            {
+                "schema": "o1c0236-adaptive-selector-ack-v1",
+                "receipt_sequence": sequence,
+                "publish_for_sequence": publish_for,
+                "terminal_status": terminal_status,
+                "selector_generation": generation,
+                "selector_order_sha256": selector_hash,
+                "selector_query_order_sha256": query_hash,
+                "selector_query_order_count": 238,
+                "order_fsynced_before_metadata": True,
+                "metadata_fsynced_before_controller_ack": True,
+                "ack_fsynced_before_next_command": True,
+                "controller_ingest": {
+                    "order_changed": sequence == 199,
+                    "previous_selector_generation": generation - 1,
+                    "publish_for_sequence": publish_for,
+                    "receipt_ingested": True,
+                    "receipt_sequence": sequence,
+                    "selector_generation": generation,
+                    "selector_order_sha256": selector_hash,
+                    "terminal_status": terminal_status,
+                },
+            }
+        )
+    path.write_bytes(
+        b"".join(target.SCORING.canonical(row) + b"\n" for row in acks)
+    )
+
+
 class AnalyzerTests(unittest.TestCase):
     def build_fixture(
         self,
@@ -154,10 +207,11 @@ class AnalyzerTests(unittest.TestCase):
         *,
         candidate_count: int,
         candidate_green: bool,
-    ) -> tuple[Path, Path, Path]:
+    ) -> tuple[Path, Path, Path, Path]:
         candidate = directory / "candidate.jsonl"
         control = directory / "control.jsonl"
         checkpoint = directory / "checkpoint.json"
+        acks = directory / "acks.jsonl"
         candidate_rows = receipts(candidate_count, green_block=candidate_green)
         control_rows = receipts(
             512,
@@ -167,19 +221,20 @@ class AnalyzerTests(unittest.TestCase):
         write_trace(candidate, candidate_rows)
         write_trace(control, control_rows, with_footer=True)
         write_checkpoint(checkpoint, candidate_rows)
-        return candidate, checkpoint, control
+        write_acks(acks, candidate_rows)
+        return candidate, checkpoint, control, acks
 
     def test_incomplete_prefix_is_valid_and_has_no_matched_blocks(self) -> None:
         with tempfile.TemporaryDirectory() as raw_directory:
             directory = Path(raw_directory)
-            candidate, checkpoint, control = self.build_fixture(
+            candidate, checkpoint, control, acks = self.build_fixture(
                 directory,
                 candidate_count=64,
                 candidate_green=False,
             )
             analysis = cast(
                 dict[str, Any],
-                target.build_analysis(candidate, checkpoint, control),
+                target.build_analysis(candidate, checkpoint, control, acks),
             )
             self.assertEqual(analysis["classification"], "PRE_ADAPTIVE")
             boundary = analysis["boundary"]
@@ -191,18 +246,24 @@ class AnalyzerTests(unittest.TestCase):
             candidate_summary = aggregate["candidate"]
             self.assertIsInstance(candidate_summary, dict)
             self.assertIsNone(candidate_summary["first_GREEN"])
+            actuation = analysis["assumption_actuation"]
+            self.assertEqual(actuation["selector_native_link_count"], 0)
+            self.assertEqual(
+                actuation["pending_next_actuation"]["sequence"],
+                64,
+            )
 
     def test_first_matched_block_uses_independent_baselines(self) -> None:
         with tempfile.TemporaryDirectory() as raw_directory:
             directory = Path(raw_directory)
-            candidate, checkpoint, control = self.build_fixture(
+            candidate, checkpoint, control, acks = self.build_fixture(
                 directory,
                 candidate_count=200,
                 candidate_green=True,
             )
             analysis = cast(
                 dict[str, Any],
-                target.build_analysis(candidate, checkpoint, control),
+                target.build_analysis(candidate, checkpoint, control, acks),
             )
             boundary = analysis["boundary"]
             self.assertIsInstance(boundary, dict)
@@ -251,11 +312,64 @@ class AnalyzerTests(unittest.TestCase):
                 policy["carrier_summary"],
                 {"count": 3, "nonzero": 2, "minimum": -2, "maximum": 3, "l1": 5},
             )
+            actuation = analysis["assumption_actuation"]
+            self.assertEqual(actuation["selector_native_link_count"], 8)
+            self.assertEqual(actuation["first_selector_native_sequence"], 192)
+            self.assertIsNone(actuation["first_dynamic_native_sequence"])
+            self.assertEqual(
+                actuation["pending_next_actuation"],
+                {
+                    "sequence": 200,
+                    "published_by_ack_sequence": 199,
+                    "selector_generation": 1898,
+                    "full_order_sha256": "d" * 64,
+                    "query_order_sha256": "e" * 64,
+                    "query_order_count": 238,
+                    "changed_from_static_O1_order": True,
+                    "order_changed_from_previous": True,
+                    "durability_chain_complete": True,
+                    "native_receipt_linked": False,
+                },
+            )
+
+    def test_first_dynamic_order_is_linked_to_native_receipt(self) -> None:
+        with tempfile.TemporaryDirectory() as raw_directory:
+            directory = Path(raw_directory)
+            candidate, checkpoint, control, acks = self.build_fixture(
+                directory,
+                candidate_count=201,
+                candidate_green=True,
+            )
+            analysis = cast(
+                dict[str, Any],
+                target.build_analysis(candidate, checkpoint, control, acks),
+            )
+            actuation = analysis["assumption_actuation"]
+            self.assertEqual(actuation["selector_native_link_count"], 9)
+            self.assertEqual(actuation["first_dynamic_native_sequence"], 200)
+            self.assertEqual(actuation["dynamic_native_sequence_count"], 1)
+            dynamic = actuation["selector_native_links"][-1]
+            self.assertEqual(dynamic["sequence"], 200)
+            self.assertEqual(dynamic["published_by_ack_sequence"], 199)
+            self.assertEqual(dynamic["full_order_sha256"], "d" * 64)
+            self.assertEqual(dynamic["query_order_sha256"], "e" * 64)
+            self.assertTrue(dynamic["native_receipt_linked"])
+
+            objects = [
+                json.loads(line)
+                for line in candidate.read_bytes().splitlines()
+            ]
+            objects[201]["assumption_order_sha256"] = "f" * 64
+            candidate.write_bytes(
+                b"".join(target.SCORING.canonical(row) + b"\n" for row in objects)
+            )
+            with self.assertRaisesRegex(target.AnalysisError, "does not link"):
+                target.build_analysis(candidate, checkpoint, control, acks)
 
     def test_gapped_trace_fails_closed(self) -> None:
         with tempfile.TemporaryDirectory() as raw_directory:
             directory = Path(raw_directory)
-            candidate, checkpoint, control = self.build_fixture(
+            candidate, checkpoint, control, acks = self.build_fixture(
                 directory,
                 candidate_count=64,
                 candidate_green=False,
@@ -269,12 +383,12 @@ class AnalyzerTests(unittest.TestCase):
                 b"".join(target.SCORING.canonical(row) + b"\n" for row in objects)
             )
             with self.assertRaisesRegex(target.AnalysisError, "gapped"):
-                target.build_analysis(candidate, checkpoint, control)
+                target.build_analysis(candidate, checkpoint, control, acks)
 
     def test_checkpoint_is_read_once_per_analysis_snapshot(self) -> None:
         with tempfile.TemporaryDirectory() as raw_directory:
             directory = Path(raw_directory)
-            candidate, checkpoint, control = self.build_fixture(
+            candidate, checkpoint, control, acks = self.build_fixture(
                 directory,
                 candidate_count=64,
                 candidate_green=False,
@@ -284,7 +398,7 @@ class AnalyzerTests(unittest.TestCase):
                 "_read_regular",
                 wraps=target._read_regular,
             ) as reader:
-                target.build_analysis(candidate, checkpoint, control)
+                target.build_analysis(candidate, checkpoint, control, acks)
             checkpoint_reads = [
                 call for call in reader.call_args_list if call.args[0] == checkpoint
             ]

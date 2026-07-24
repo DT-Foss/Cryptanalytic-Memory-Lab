@@ -28,6 +28,7 @@ CANDIDATE_LIVE = HERE / "runtime/O1C0236_ADAPTIVE_ASSUMPTION_LIVE.jsonl"
 CANDIDATE_CHECKPOINT = (
     HERE / "runtime/O1C0236_ADAPTIVE_ASSUMPTION_CHECKPOINT.json"
 )
+CANDIDATE_ACKS = HERE / "runtime/O1C0236_ADAPTIVE_ASSUMPTION_ACKS.jsonl"
 CONTROL_LIVE = (
     ROOT
     / "scratch/o1c0213_assumption_crossover_arm_preflight"
@@ -105,6 +106,14 @@ class Trace:
     footer: Mapping[str, Any] | None
 
 
+@dataclass(frozen=True, slots=True)
+class AckTrace:
+    path: Path
+    raw: bytes
+    sha256: str
+    rows: tuple[Mapping[str, Any], ...]
+
+
 def _load_scoring_module(path: Path = CANONICAL_ANALYZER) -> ScoringModule:
     if not path.is_file() or path.is_symlink():
         raise AnalysisError(f"canonical scoring module is absent or unsafe: {path}")
@@ -176,6 +185,98 @@ def load_trace(path: Path, label: str) -> Trace:
     receipts = tuple(body)
     validate_receipts(header, receipts, footer, label)
     return Trace(path, raw, sha256_bytes(raw), header, receipts, footer)
+
+
+def sha256_text(value: object, label: str) -> str:
+    if (
+        not isinstance(value, str)
+        or len(value) != 64
+        or any(character not in "0123456789abcdef" for character in value)
+    ):
+        raise AnalysisError(f"{label} is not a lowercase SHA-256")
+    return value
+
+
+def load_acks(
+    path: Path,
+    *,
+    expected_count: int,
+    initial_generation: int,
+) -> AckTrace:
+    raw = _read_regular(path, "candidate selector ACKs")
+    if not raw or not raw.endswith(b"\n"):
+        raise AnalysisError("candidate selector ACKs are empty or have a partial row")
+    rows: list[Mapping[str, Any]] = []
+    for index, line in enumerate(raw.splitlines()):
+        try:
+            rows.append(object_(json.loads(line), f"candidate ACK row {index}"))
+        except (UnicodeError, json.JSONDecodeError) as exc:
+            raise AnalysisError(f"candidate ACK row {index} is not JSON") from exc
+    if len(rows) != expected_count:
+        raise AnalysisError(
+            "candidate ACK and receipt counts differ at the analysis boundary"
+        )
+    previous_generation = initial_generation
+    for sequence, row in enumerate(rows):
+        if row.get("schema") != "o1c0236-adaptive-selector-ack-v1":
+            raise AnalysisError(f"candidate ACK r{sequence} schema differs")
+        if integer(row.get("receipt_sequence"), f"ACK r{sequence} receipt sequence") != sequence:
+            raise AnalysisError(f"candidate ACK sequence is gapped at r{sequence}")
+        generation = integer(
+            row.get("selector_generation"),
+            f"ACK r{sequence} selector generation",
+            1,
+        )
+        if generation != previous_generation + 1:
+            raise AnalysisError(f"candidate ACK generation is gapped at r{sequence}")
+        previous_generation = generation
+        full_hash = sha256_text(
+            row.get("selector_order_sha256"),
+            f"ACK r{sequence} selector order hash",
+        )
+        sha256_text(
+            row.get("selector_query_order_sha256"),
+            f"ACK r{sequence} query order hash",
+        )
+        if integer(
+            row.get("selector_query_order_count"),
+            f"ACK r{sequence} query order count",
+        ) != 238:
+            raise AnalysisError(f"candidate ACK r{sequence} query order count differs")
+        for field in (
+            "order_fsynced_before_metadata",
+            "metadata_fsynced_before_controller_ack",
+            "ack_fsynced_before_next_command",
+        ):
+            if row.get(field) is not True:
+                raise AnalysisError(f"candidate ACK r{sequence} {field} is not true")
+        terminal_status = row.get("terminal_status")
+        publish_for = row.get("publish_for_sequence")
+        if publish_for is not None:
+            if (
+                integer(publish_for, f"ACK r{sequence} publish sequence")
+                != sequence + 1
+                or sequence >= TERMINAL_SEQUENCE
+                or terminal_status is not None
+            ):
+                raise AnalysisError(f"candidate ACK r{sequence} publication differs")
+        elif sequence < TERMINAL_SEQUENCE and terminal_status not in (10, 20):
+            raise AnalysisError(
+                f"candidate ACK r{sequence} omitted a nonterminal publication"
+            )
+        ingest = object_(row.get("controller_ingest"), f"ACK r{sequence} ingest")
+        if (
+            ingest.get("receipt_ingested") is not True
+            or ingest.get("receipt_sequence") != sequence
+            or ingest.get("publish_for_sequence") != publish_for
+            or ingest.get("terminal_status") != terminal_status
+            or ingest.get("selector_generation") != generation
+            or ingest.get("selector_order_sha256") != full_hash
+            or ingest.get("previous_selector_generation") != generation - 1
+            or not isinstance(ingest.get("order_changed"), bool)
+        ):
+            raise AnalysisError(f"candidate ACK r{sequence} ingest contract differs")
+    return AckTrace(path, raw, sha256_bytes(raw), tuple(rows))
 
 
 def validate_receipts(
@@ -475,6 +576,166 @@ def endpoint_document(trace: Trace) -> dict[str, object]:
     }
 
 
+def actuation_document(candidate: Trace, acks: AckTrace) -> dict[str, object]:
+    initial_generation = integer(
+        candidate.header.get("initial_selector_generation"),
+        "candidate initial selector generation",
+        1,
+    )
+    static_selector_hash = sha256_text(
+        candidate.header.get("initial_selector_order_sha256"),
+        "candidate initial selector hash",
+    )
+    natural_hash = sha256_text(
+        candidate.header.get("feed_order_sha256"),
+        "candidate natural feed hash",
+    )
+    records: list[dict[str, object]] = []
+    dynamic_sequences: list[int] = []
+    selector_full_hashes: set[str] = set()
+    selector_query_hashes: set[str] = set()
+    for sequence, receipt in enumerate(candidate.receipts):
+        expected_ack = acks.rows[sequence - 1] if sequence else None
+        expected_generation = (
+            initial_generation
+            if expected_ack is None
+            else integer(
+                expected_ack.get("selector_generation"),
+                f"ACK r{sequence - 1} selector generation",
+                1,
+            )
+        )
+        expected_selector_hash = (
+            static_selector_hash
+            if expected_ack is None
+            else sha256_text(
+                expected_ack.get("selector_order_sha256"),
+                f"ACK r{sequence - 1} selector hash",
+            )
+        )
+        if (
+            receipt.get("expected_selector_generation") != expected_generation
+            or receipt.get("observed_selector_generation") != expected_generation
+            or receipt.get("expected_selector_order_sha256")
+            != expected_selector_hash
+            or receipt.get("observed_selector_order_sha256")
+            != expected_selector_hash
+        ):
+            raise AnalysisError(
+                f"candidate r{sequence} did not observe the acknowledged selector pair"
+            )
+        if integer(
+            receipt.get("assumption_count"),
+            f"candidate r{sequence} assumption count",
+        ) != 238:
+            raise AnalysisError(f"candidate r{sequence} assumption count differs")
+        if sequence < COMPARISON_START:
+            if (
+                receipt.get("assumption_order_source") != "natural-feed"
+                or receipt.get("assumption_order_sha256") != natural_hash
+            ):
+                raise AnalysisError(f"candidate r{sequence} natural actuation differs")
+            continue
+        if expected_ack is None:
+            raise AnalysisError(f"candidate r{sequence} has no publishing ACK")
+        full_hash = sha256_text(
+            expected_ack.get("selector_order_sha256"),
+            f"candidate r{sequence} published selector hash",
+        )
+        query_hash = sha256_text(
+            expected_ack.get("selector_query_order_sha256"),
+            f"candidate r{sequence} published query hash",
+        )
+        query_count = integer(
+            expected_ack.get("selector_query_order_count"),
+            f"candidate r{sequence} published query count",
+        )
+        if (
+            receipt.get("assumption_order_source") != "selector"
+            or receipt.get("assumption_order_sha256") != full_hash
+            or query_count != 238
+        ):
+            raise AnalysisError(
+                f"candidate r{sequence} native receipt does not link to its selector ACK"
+            )
+        changed_from_static = full_hash != static_selector_hash
+        if changed_from_static:
+            dynamic_sequences.append(sequence)
+        selector_full_hashes.add(full_hash)
+        selector_query_hashes.add(query_hash)
+        records.append(
+            {
+                "sequence": sequence,
+                "published_by_ack_sequence": sequence - 1,
+                "selector_generation": expected_generation,
+                "full_order_sha256": full_hash,
+                "query_order_sha256": query_hash,
+                "query_order_count": query_count,
+                "changed_from_static_O1_order": changed_from_static,
+                "native_receipt_linked": True,
+            }
+        )
+    last_ack = acks.rows[-1]
+    pending: dict[str, object] | None = None
+    publish_for = last_ack.get("publish_for_sequence")
+    if publish_for is not None:
+        pending_sequence = integer(publish_for, "pending publication sequence")
+        pending_full_hash = sha256_text(
+            last_ack.get("selector_order_sha256"), "pending selector full hash"
+        )
+        pending = {
+            "sequence": pending_sequence,
+            "published_by_ack_sequence": len(acks.rows) - 1,
+            "selector_generation": integer(
+                last_ack.get("selector_generation"),
+                "pending selector generation",
+                1,
+            ),
+            "full_order_sha256": pending_full_hash,
+            "query_order_sha256": sha256_text(
+                last_ack.get("selector_query_order_sha256"),
+                "pending selector query hash",
+            ),
+            "query_order_count": integer(
+                last_ack.get("selector_query_order_count"),
+                "pending selector query count",
+            ),
+            "changed_from_static_O1_order": (
+                pending_full_hash != static_selector_hash
+            ),
+            "order_changed_from_previous": object_(
+                last_ack.get("controller_ingest"), "pending ACK ingest"
+            ).get("order_changed"),
+            "durability_chain_complete": True,
+            "native_receipt_linked": False,
+        }
+    return {
+        "contract": {
+            "natural_sequences": [0, 191],
+            "selector_sequences": [192, 511],
+            "adaptive_sequences": [200, 511],
+            "query_variable_count": 238,
+            "link": (
+                "ACK r(n-1) durable full/query order -> native receipt rn "
+                "assumption_order_sha256"
+            ),
+        },
+        "receipt_count": len(candidate.receipts),
+        "ack_count": len(acks.rows),
+        "selector_native_link_count": len(records),
+        "all_available_selector_receipts_linked": True,
+        "first_selector_native_sequence": records[0]["sequence"] if records else None,
+        "first_dynamic_native_sequence": (
+            dynamic_sequences[0] if dynamic_sequences else None
+        ),
+        "dynamic_native_sequence_count": len(dynamic_sequences),
+        "unique_selector_full_order_count": len(selector_full_hashes),
+        "unique_selector_query_order_count": len(selector_query_hashes),
+        "pending_next_actuation": pending,
+        "selector_native_links": records,
+    }
+
+
 def _arm_summary(
     scores: Sequence[ScoreLike],
     receipts: Sequence[Mapping[str, Any]],
@@ -500,6 +761,7 @@ def build_analysis(
     candidate_live: Path = CANDIDATE_LIVE,
     candidate_checkpoint: Path = CANDIDATE_CHECKPOINT,
     control_live: Path = CONTROL_LIVE,
+    candidate_acks: Path = CANDIDATE_ACKS,
 ) -> dict[str, object]:
     candidate = load_trace(candidate_live, "O1C0236 candidate live")
     control = load_trace(control_live, "O1C0213 control live")
@@ -510,6 +772,15 @@ def build_analysis(
         candidate_checkpoint,
         len(candidate.receipts),
         snapshot=checkpoint_raw,
+    )
+    acks = load_acks(
+        candidate_acks,
+        expected_count=len(candidate.receipts),
+        initial_generation=integer(
+            candidate.header.get("initial_selector_generation"),
+            "candidate initial selector generation",
+            1,
+        ),
     )
 
     if len(candidate.receipts) < BLOCK_SIZE or len(control.receipts) < BLOCK_SIZE:
@@ -628,6 +899,11 @@ def build_analysis(
                 "bytes": len(checkpoint_raw),
                 "sha256": checkpoint_sha,
             },
+            "candidate_acks": {
+                "path": str(acks.path),
+                "bytes": len(acks.raw),
+                "sha256": acks.sha256,
+            },
             "control_live": {
                 "path": str(control.path),
                 "bytes": len(control.raw),
@@ -650,6 +926,7 @@ def build_analysis(
         "candidate_endpoint": candidate_endpoint,
         "control_endpoint": endpoint_document(control),
         "candidate_policy_state": policy_state_document(checkpoint),
+        "assumption_actuation": actuation_document(candidate, acks),
         "matched_blocks": matched_blocks,
         "aggregate": {
             "candidate": candidate_summary,
@@ -705,6 +982,7 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--candidate-checkpoint", type=Path, default=CANDIDATE_CHECKPOINT
     )
+    parser.add_argument("--candidate-acks", type=Path, default=CANDIDATE_ACKS)
     parser.add_argument("--control-live", type=Path, default=CONTROL_LIVE)
     parser.add_argument("--output", type=Path)
     return parser.parse_args(argv)
@@ -717,6 +995,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             arguments.candidate_live,
             arguments.candidate_checkpoint,
             arguments.control_live,
+            arguments.candidate_acks,
         )
         encoded = SCORING.canonical(analysis) + b"\n"
         if arguments.output is not None:
