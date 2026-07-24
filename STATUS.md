@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T23:11:20+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-24T23:50:18+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -14,26 +14,30 @@
   Launchd controller PID48746 has PPID1; native PID48792 is its sole child.
   The separately protected 40-hour PID39826 ended at its declared natural
   runtime horizon with no `pos_run.py` successor; it was never signalled or
-  mutated. O1C-0237 has now completed the full r0..199 matched prefix:
-  200 durable receipts/ACKs, 8,000/8,000 exact deterministic equalities to
-  O1C-0213 and zero mismatches. The static-O1 r192..199 calibration block is
-  GREEN at RP/RD/RW/K `1.6438845170/3.7510525240/0.9978245143/2.4832030055`
-  and exactly reproduces O1C-0213's structural telemetry. More importantly,
-  ACK r199 durably changed the selector from static SHA `878a978f…b751` to
-  receipt-derived SHA `cf412b8e…6841`; native r200 reported
-  `selector_reload_status=updated`, generation1898 and exactly that assumption
-  SHA in `solver.assume()`. First receipt-derived O1 assumption actuation is
-  therefore `PROVEN`. The first complete adaptive +block r200..207 is
-  structurally positive but cost-contended: RP/RD/structural-score
-  `1.6745850880/3.5792888899/2.4482287068`, versus static control
-  `1.6530891948/3.6221437783/2.4469831920`; candidate minus control work is
-  `-5` conflicts, `-146` decisions and `+82,534,753` propagations. Load-sensitive
-  RW `1.7397517924` makes the canonical route
-  `STRUCTURAL_GREEN_COST_CONTENDED`, so adaptive performance remains `OPEN`
-  until the complementary −block closes at r215. The immutable exact r207
-  prefix analysis is 23,010 B / SHA `c6168404…`; it excludes every later byte,
-  reads no target/reveal, writes no runtime file and sends no signal. Observe
-  read-only through r215, then continue the frozen 19-pair ladder and
+  mutated. O1C-0237 has completed the full r0..199 matched prefix with
+  8,000/8,000 exact deterministic equalities to O1C-0213 and zero mismatches.
+  Static r192..199 is GREEN at K `2.4832030055`; ACK r199 then published the
+  first receipt-derived order and native r200 proved that exact SHA inside
+  `solver.assume()`. First receipt-derived O1 assumption actuation remains
+  `PROVEN`. Pair0 is now complete through r215: both adaptive phases are
+  structurally GREEN but canonical `STRUCTURAL_GREEN_COST_CONTENDED`, while
+  their matched static-control blocks are GREEN. Across r200..215,
+  candidate-minus-control conflicts/decisions/propagations are
+  `+4/+1,142/+11,834,067`. Independently of walltime, the frozen O1 policy
+  measured exact plus/minus reward scores
+  `89166893056/801185` and `1828660107293/21625146`, yielding contrast
+  `463152032640843971/3393342128763928381`
+  (`+13.6488457416%`, `136,488 ppm`). It converted that receipt evidence into
+  a bounded 238-carrier field with 119 values at `+136,488` and 119 at
+  `-136,488`, then ACK r215 durably published the new full-order SHA
+  `f12f3487…d64`; native r216 observed generation1914 and that exact SHA in
+  `solver.assume()`. The first complete closed-loop learning event
+  `paired evidence → bounded O1 state → changed order → native actuation` is
+  therefore `PROVEN`; a cumulative adaptive performance advantage remains
+  `OPEN`. The immutable r215 fixed-prefix analysis is 29,477 B / SHA
+  `1700ecb5…a7c`, excludes every later byte from scoring, reads no target/reveal,
+  writes no runtime file and sends no signal. Observe read-only through the
+  next fixed boundary r223, then continue the frozen 19-pair ladder and
   Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact

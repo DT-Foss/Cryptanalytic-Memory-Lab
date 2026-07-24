@@ -10,19 +10,23 @@ now hosted by launchd with `LaunchOnlyOnce=true`, `KeepAlive=false`, Nice 10,
 one native thread and no GPU. It is live as controller/native PID48746/48792;
 the separately protected PID39826 reached its declared 40-hour horizon and has
 no successor. It was never signalled or mutated. The full r0..199 matched
-prefix is now sealed at 200/200 receipts/ACKs, 8,000/8,000 deterministic
-equalities and zero mismatches. Static r192..199 is exact GREEN/Kmax replay.
-ACK r199 then changed the published order to `cf412b8e…`; native r200 reported
-selector `updated`, generation1898 and that exact assumption SHA. First
-receipt-derived O1 actuation is `PROVEN`. The complete +block r200..207 is
-structural GREEN but canonical `STRUCTURAL_GREEN_COST_CONTENDED`: candidate
-minus static control C/D/P is `-5/-146/+82,534,753`, while load-sensitive RW
-fails. This one phase is a breadcrumb, not a paired performance verdict.
+prefix is sealed at 200/200 receipts/ACKs, 8,000/8,000 deterministic equalities
+and zero mismatches. Static r192..199 is exact GREEN/Kmax replay. ACK r199 then
+changed the published order to `cf412b8e…`; native r200 reported selector
+`updated`, generation1898 and that exact assumption SHA. First receipt-derived
+O1 actuation is `PROVEN`. Pair0 is now complete through r215. The frozen
+plus/minus rewards differ by exact contrast `+13.6488457416%` (`136,488 ppm`);
+the bounded state moves from 238 zero carriers to a balanced 119/119 field at
+`±136,488`. ACK r215 publishes changed SHA `f12f3487…d64`, and native r216
+proves that order reached `solver.assume()`. This closes the first full adaptive
+learning cycle. Both pair0 phases are structural GREEN but cost-contended
+against GREEN static controls; adaptive-only candidate-minus-control C/D/P is
+`+4/+1,142/+11,834,067`, so cumulative performance remains open.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through the first complete complementary pair at r215; append ordinary status0 receipts without capsules | Separates genuine receipt-derived order contrast from one-phase and load-sensitive effects |
-| 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; consume Core/SAT/Model, new K or genuine GREEN events immediately | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
+| 1 | Observe O1C-0237 read-only through fixed r223, then close pair1 at r231; append ordinary status0 receipts without capsules | Tests the first carrier-informed probe block and then its complete complementary contrast |
+| 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236

@@ -241,3 +241,13 @@ hold variable set, literal polarities, M238 query, CNF, seed and conflict budget
 fixed. Promotion requires status20/SAT or a predeclared terminal structural/work
 gain against the completed static-order arm; metadata generation without an
 order SHA change does not count as adaptation.
+
+**O1C-0237 r215 interim:** The mechanism prerequisite is now stronger than
+metadata adaptation. Pair0's prospectively frozen complementary receipts produce
+an exact `+13.6488457416%` contrast, update all 238 bounded carriers from zero to
+an exactly balanced `±136,488` field, publish changed order SHA `f12f3487…d64`
+in ACK r215, and native r216 consumes that exact SHA in `solver.assume()`.
+Therefore the first complete paired O1 learning-and-actuation cycle is
+`PROVEN`. The performance limb of H140 remains `OPEN`: pair0's two candidate
+blocks are structural GREEN but cost-contended against GREEN static controls,
+and the frozen multi-pair/terminal promotion criteria are unchanged.

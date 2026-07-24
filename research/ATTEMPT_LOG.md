@@ -7238,3 +7238,55 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `c6168404d3eaf99db580449885429f0bafd5417d7bdea6b0dd62095ea675df42`.
 - **Next:** Continue the same live PID read-only through fixed r215 and
   interpret only the complete complementary pair.
+
+## O1C-0237 r215/r216 — first complete paired O1 learning event
+
+- **Recorded:** fixed-prefix analysis `2026-07-24T23:46:19+02:00`; native
+  next-query actuation observed immediately afterward at r216.
+- **Boundary:** Exact selected prefix r0..215 contains 216 status0 receipts and
+  216 ACKs, zero status10/status20/core/model and 24 complete selector
+  ACK→native links. r200..207 and r208..215 are pair0's prospectively frozen
+  complementary +/− phases.
+- **Matched paired readout:** The +phase has candidate/control
+  conflicts/decisions/propagations
+  `32,771/35,221/3,889,959,691` versus
+  `32,776/35,367/3,807,424,938`; the −phase has
+  `32,780/41,380/3,621,648,942` versus
+  `32,771/40,092/3,692,349,628`. Across the adaptive pair,
+  candidate-minus-control C/D/P is therefore
+  `+4/+1,142/+11,834,067`. Both candidate phases are structural GREEN but
+  canonical `STRUCTURAL_GREEN_COST_CONTENDED`; both matched controls are GREEN.
+  Walltime remains load-sensitive and descriptive.
+- **Exact O1 update:** The frozen policy computes plus/minus rewards
+  `89166893056/801185` (`111,293.7624343941`) and
+  `1828660107293/21625146` (`84,561.7461862685`). Their normalized contrast is
+  exactly `463152032640843971/3393342128763928381`
+  (`+13.6488457416%`), rounded by the frozen contract to `136,488 ppm`.
+  Pair completion changes all 238 bounded carriers from zero to an exactly
+  balanced 119×`+136,488` and 119×`-136,488` field.
+- **Closed-loop actuation:** ACK r215 atomically publishes generation1914,
+  full-order SHA
+  `f12f34875b04ee33c40ae846c818494cef5b0977cc8f5cd76786fe981c34ad64`
+  and 238-variable query-order SHA
+  `c0e6c771e5e2209b2e0cc4a0cc454f5553d984aa6e6d77596428fbec8381790c`
+  for r216. The native r216 receipt observes generation1914 and exactly the
+  published full-order SHA as its assumption order. Thus the complete chain
+  `paired solver receipts → exact contrast → bounded carriers → changed order
+  → solver.assume()` is `PROVEN`.
+- **Interpretation:** `PROVEN_FIRST_COMPLETE_PAIRED_O1_LEARNING_EVENT`.
+  Pair0 has taught the bounded state a nonzero 238-coordinate preference field
+  and actuated it prospectively. It does not by itself establish a cumulative
+  performance advantage; that limb remains `OPEN` under the unchanged
+  predeclared multi-pair and terminal comparison.
+- **Boundary integrity/artifact:** Authenticated retrospective mode supplied
+  only exact header+r0..215 and ACK0..215 to the sealed analyzer. It excluded
+  1,702 candidate and 784 ACK bytes already present beyond the selected prefix;
+  zero post-boundary bytes reached scoring. No signal, runtime write or
+  target/reveal read occurred. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R215_FIRST_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260724T234619+0200.json`
+  is 29,477 B, mode0444, SHA
+  `1700ecb5ddd24cd04a38784639c3a274904b06f2d62aa32de4fa01e3ab5b3a7c`.
+- **Next:** Keep the same launchd/native processes untouched. Observe the first
+  carrier-informed pair1 block at fixed r223 and the complete pair1 contrast at
+  r231; ordinary status0 receipts remain append-only and uninterpreted.
