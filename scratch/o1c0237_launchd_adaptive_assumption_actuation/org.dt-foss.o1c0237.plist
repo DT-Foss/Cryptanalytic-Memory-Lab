@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>CUDA_VISIBLE_DEVICES</key>
+		<string>-1</string>
+		<key>MKL_NUM_THREADS</key>
+		<string>1</string>
+		<key>O1_DISABLE_ACCELERATORS</key>
+		<string>1</string>
+		<key>OMP_NUM_THREADS</key>
+		<string>1</string>
+		<key>OPENBLAS_NUM_THREADS</key>
+		<string>1</string>
+		<key>PYTORCH_ENABLE_MPS_FALLBACK</key>
+		<string>0</string>
+		<key>VECLIB_MAXIMUM_THREADS</key>
+		<string>1</string>
+	</dict>
+	<key>KeepAlive</key>
+	<false/>
+	<key>Label</key>
+	<string>org.dt-foss.o1c0237</string>
+	<key>LaunchOnlyOnce</key>
+	<true/>
+	<key>LowPriorityIO</key>
+	<true/>
+	<key>Nice</key>
+	<integer>10</integer>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13</string>
+		<string>-u</string>
+		<string>/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/scratch/o1c0237_launchd_adaptive_assumption_actuation/execute_o1c0237.py</string>
+		<string>--resource-gate</string>
+		<string>/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_RESOURCE_GATE.json</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_CONTROLLER_STDERR.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab/scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_CONTROLLER_STDOUT.log</string>
+	<key>WorkingDirectory</key>
+	<string>/Users/bhkmie/Documents/Krypto karm/Kryptkram codex/o1-cryptanalytic-memory-lab</string>
+</dict>
+</plist>
