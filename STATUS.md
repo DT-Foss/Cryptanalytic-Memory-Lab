@@ -1,6 +1,23 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T07:27:19+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-24T11:26:17+02:00 (`Europe/Berlin`)
+- **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
+  deterministic parity through completed r128, then its Codex-PTY parent was
+  externally terminated before r129 completed. The orphaned native closed on a
+  broken pipe. This is an `IMPLEMENTATION-DEFECT`, not a scientific endpoint;
+  its immutable prefix/abort capsules are `c06a60ff…`/`783d831e…`, commit
+  `c2813b2`, and its archived runtime must not resume. O1C-0237 cold-restarts
+  the byte-identical science under a per-user LaunchAgent with
+  `LaunchOnlyOnce=true`, `KeepAlive=false`, Nice 10, one native thread, no
+  GPU and private runtime. The sealed preflight/gate SHAs are
+  `6ff8fa98…`/`5311d1e6…`; commits are `7136aec`, `2d86198` and `28a1077`.
+  Launchd controller PID48746 has PPID1; native PID48792 is its sole child;
+  protected PID39826 remains read-only and unchanged. r0 is complete status0
+  with exact control parity and r1 is pending. This ordinary receipt has no
+  scientific interpretation. Observe read-only to fixed r7/r63/r127/r191/r199,
+  prove the r199 ACK→r200 native actuation link, then evaluate paired adaptive
+  blocks and Core/SAT/natural terminal. Never signal, restart or mutate either
+  live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

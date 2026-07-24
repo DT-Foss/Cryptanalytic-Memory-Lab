@@ -7042,3 +7042,27 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   proven native per-query order reload and change only the arm-private policy so
   receipt-derived O1 state can atomically publish a new valid permutation
   between ACK and the next command.
+
+## O1C-0236/O1C-0237 — preserve the adaptive science, replace only its host
+
+- **O1C-0236 outcome:** the adaptive engine completed r0..128 with exact
+  pre-adaptive O1C-0213 parity, 129 status0 receipts and no core/model. Its
+  Codex-PTY controller PID90496 was then externally hard-terminated after
+  issuing r129; native PID90514 subsequently exited on `Broken pipe`. No Python
+  traceback, policy error, resource breach or scientific terminal occurred.
+  Classification is narrowly `IMPLEMENTATION-DEFECT`. Prefix analysis SHA is
+  `c06a60ff…`, abort capsule SHA `783d831e…`, commit `c2813b2`; the archived
+  runtime is immutable and may not resume.
+- **Identical retry:** O1C-0237 changes only the process host. The sealed native
+  binary, CNF, M238 query, candidate variables/polarities, seed, 4,096-conflict
+  windows, 512-query schedule and bounded adaptive policy are unchanged.
+  Preflight capsule SHA is `6ff8fa98…`; resource gate SHA `5311d1e6…`.
+- **Durable launch:** at `2026-07-24T11:22:44+02:00`, a per-user LaunchAgent
+  started controller/native PID48746/48792 with PPID1/48746, Nice10, one solver
+  thread and no GPU. Launchd reports `runs = 1` and properties
+  `launch only once`; the plist also fixes `KeepAlive=false`. Protected
+  PID39826 remained read-only. Commits `7136aec`, `2d86198`, `28a1077`.
+- **Live boundary:** r0 completed status0 with exact deterministic control
+  parity; r1 is pending. This is an ordinary receipt, not a result. Next
+  interpretation is fixed at r7, then r63/r127/r191/r199 and the causal
+  ACK-r199→native-r200 actuation boundary.
