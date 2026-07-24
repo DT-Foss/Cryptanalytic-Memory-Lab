@@ -9,17 +9,18 @@ O1C-0237 is the one authorized cold restart of identical CNF/query/order policy,
 now hosted by launchd with `LaunchOnlyOnce=true`, `KeepAlive=false`, Nice 10,
 one native thread and no GPU. It is live as controller/native PID48746/48792;
 the separately protected PID39826 reached its declared 40-hour horizon and has
-no successor. It was never signalled or mutated. The fixed r191 boundary is now
-sealed: 192/192 receipts and ACKs, 7,680/7,680 deterministic control
-equalities, zero mismatches, 192×status0 and no core/model. Capsule SHA is
-`28919fbd…`; ACK r191 durably published frozen static O1 SHA `878a978f…` and
-r192 was issued naturally.
+no successor. It was never signalled or mutated. The full r0..199 matched
+prefix is now sealed at 200/200 receipts/ACKs, 8,000/8,000 deterministic
+equalities and zero mismatches. Static r192..199 is exact GREEN/Kmax replay.
+ACK r199 then changed the published order to `cf412b8e…`; native r200 reported
+selector `updated`, generation1898 and that exact assumption SHA. First
+receipt-derived O1 actuation is `PROVEN`; adaptive performance remains open.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r199; append ordinary status0 receipts without capsules or interpretation | Complete the frozen eight-query static-O1 block and full 200-receipt control-prefix contract without spending another arm |
-| 2 | At r199→r200 prove that ACK r199's changed full/query order is the order reported by native receipt r200 inside `solver.assume()` | First actual bounded receipt-derived O1 actuation |
-| 3 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; stop only naturally on status20/SAT or r511 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
+| 1 | Observe O1C-0237 read-only through r207, then the first complete complementary pair at r215; append ordinary status0 receipts without capsules | First block and first paired estimate of adaptive performance against the frozen static-O1 control |
+| 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; consume Core/SAT/Model, new K or genuine GREEN events immediately | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
+| 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236
 prefix, start another arm, or treat a routine status0 as a result.

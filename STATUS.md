@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T21:44:29+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-24T22:14:04+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -14,18 +14,21 @@
   Launchd controller PID48746 has PPID1; native PID48792 is its sole child.
   The separately protected 40-hour PID39826 ended at its declared natural
   runtime horizon with no `pos_run.py` successor; it was never signalled or
-  mutated. O1C-0237 has now crossed the predeclared r191 boundary with 192
-  durable receipts/ACKs and exact O1C-0213 control-prefix equality over
-  7,680/7,680 committed deterministic fields, zero mismatches, 192×status0 and
-  no core/model. ACK r191 durably published the frozen static O1 order
-  `878a978f…b751` for r192, which was issued naturally. The immutable read-only
-  analysis is 8,728 B / SHA `28919fbd…`; it read no target/reveal, wrote no
-  runtime file and sent no signal. Classification remains narrowly
-  `PRE_ADAPTIVE`: it validates the experiment prefix through r191 and does not
-  yet measure selector performance. Observe read-only to fixed r199, prove the
-  r199 ACK→r200 native actuation link, then evaluate
-  paired adaptive blocks and Core/SAT/natural terminal. Never signal, restart
-  or mutate the live process.
+  mutated. O1C-0237 has now completed the full r0..199 matched prefix:
+  200 durable receipts/ACKs, 8,000/8,000 exact deterministic equalities to
+  O1C-0213 and zero mismatches. The static-O1 r192..199 calibration block is
+  GREEN at RP/RD/RW/K `1.6438845170/3.7510525240/0.9978245143/2.4832030055`
+  and exactly reproduces O1C-0213's structural telemetry. More importantly,
+  ACK r199 durably changed the selector from static SHA `878a978f…b751` to
+  receipt-derived SHA `cf412b8e…6841`; native r200 reported
+  `selector_reload_status=updated`, generation1898 and exactly that assumption
+  SHA in `solver.assume()`. First receipt-derived O1 assumption actuation is
+  therefore `PROVEN`; adaptive performance remains `OPEN` until complete
+  probe blocks. Immutable r199/r200 analyses are
+  `71b0c058…`/`3d30ca26…`; both read no target/reveal, wrote no runtime file
+  and sent no signal. Observe read-only through r207 and the first complete
+  complementary pair at r215, then continue the frozen 19-pair ladder and
+  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

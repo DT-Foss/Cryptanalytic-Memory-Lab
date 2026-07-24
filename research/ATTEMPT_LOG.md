@@ -7160,3 +7160,44 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
 - **Next:** Continue the same live PID read-only through fixed r199. Then seal
   the complete static-O1 block and prove the ACK-r199→native-r200 assumption
   order link before interpreting the first adaptive probe.
+
+## O1C-0237 r199/r200 — static calibration and first dynamic actuation
+
+- **Recorded:** r199 analysis `2026-07-24T22:09:34+02:00`; r200 actuation
+  analysis `2026-07-24T22:14:04+02:00`.
+- **Complete matched prefix:** r0..199 contains 200 durable receipts and ACKs.
+  All 40 committed deterministic fields match O1C-0213 on every receipt:
+  8,000/8,000 equalities, zero mismatches, complete shared projection SHA
+  `4d453b311671c8ade4f68ff6f15cdcbf14993d06a27c94f42a84fc8dc6a0ec9b`.
+- **Static O1 calibration:** r192..199 used the frozen full-order SHA
+  `878a978f…b751` in native `solver.assume()` on all eight receipts. The block
+  is GREEN at RP/RD/RW/K
+  `1.6438845170/3.7510525240/0.9978245143/2.4832030055`, the current exact K
+  maximum. Conflicts/decisions/propagations are exactly
+  `32,774/33,719/3,665,605,496`, identical to O1C-0213. This is the expected
+  static calibration replay, not an adaptive advantage.
+- **First dynamic publication:** Receipt r199 completed the frozen baseline
+  score and ACK r199 atomically published a changed receipt-derived order for
+  r200: full SHA `cf412b8e…6841`, query SHA `0704b320…1913`,
+  selector generation1898, all durability flags true.
+- **Native actuation proof:** Native receipt r200 reports
+  `selector_reload_status=updated`, generation1898 and assumption-order SHA
+  `cf412b8e…6841`, exactly linking the durable ACK publication to
+  `solver.assume()`. Variable count remains238 and the CNF, query, polarities,
+  seed and conflict budget are unchanged. r200 is status0 with delta
+  conflicts/decisions/propagations `4,097/4,280/512,538,498`, no core/model;
+  it is pair0, +phase, row1/8.
+- **Classification:** First bounded receipt-derived O1 assumption actuation is
+  `PROVEN`. Adaptive performance gain remains `OPEN` until complete
+  predeclared blocks/pairs; r200 status0 is only `UNKNOWN-AT-BUDGET`.
+- **Artifacts:** r199 static analysis
+  `O1C0237_R199_STATIC_O1_BOUNDARY_ANALYSIS_20260724T220934+0200.json`,
+  15,917 B, mode0444, SHA
+  `71b0c05802a36edeb4ba3fdf458ffa270d5a1116daecca33b49852875c007005`;
+  r200 actuation analysis
+  `O1C0237_R200_FIRST_DYNAMIC_ACTUATION_ANALYSIS_20260724T221404+0200.json`,
+  16,313 B, mode0444, SHA
+  `3d30ca269e501bec76714774b1571041145200e5ac104f6b45251ed302c532c6`.
+- **Next:** Continue the same live PID read-only. Score the first adaptive
+  half-block at fixed r207 and the first complete complementary pair at r215;
+  ordinary receipts remain append-only and uninterpreted.
