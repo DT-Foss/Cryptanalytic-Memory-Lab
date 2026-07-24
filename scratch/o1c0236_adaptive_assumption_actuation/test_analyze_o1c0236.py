@@ -8,6 +8,7 @@ from pathlib import Path
 import tempfile
 from typing import Any, cast
 import unittest
+from unittest import mock
 
 import analyze_o1c0236 as target
 
@@ -269,6 +270,25 @@ class AnalyzerTests(unittest.TestCase):
             )
             with self.assertRaisesRegex(target.AnalysisError, "gapped"):
                 target.build_analysis(candidate, checkpoint, control)
+
+    def test_checkpoint_is_read_once_per_analysis_snapshot(self) -> None:
+        with tempfile.TemporaryDirectory() as raw_directory:
+            directory = Path(raw_directory)
+            candidate, checkpoint, control = self.build_fixture(
+                directory,
+                candidate_count=64,
+                candidate_green=False,
+            )
+            with mock.patch.object(
+                target,
+                "_read_regular",
+                wraps=target._read_regular,
+            ) as reader:
+                target.build_analysis(candidate, checkpoint, control)
+            checkpoint_reads = [
+                call for call in reader.call_args_list if call.args[0] == checkpoint
+            ]
+            self.assertEqual(len(checkpoint_reads), 1)
 
     def test_atomic_output_refuses_overwrite(self) -> None:
         with tempfile.TemporaryDirectory() as raw_directory:

@@ -255,8 +255,17 @@ def validate_matched_contract(candidate: Trace, control: Trace) -> None:
         )
 
 
-def load_checkpoint(path: Path, candidate_receipt_count: int) -> Mapping[str, Any]:
-    raw = _read_regular(path, "candidate checkpoint")
+def load_checkpoint(
+    path: Path,
+    candidate_receipt_count: int,
+    *,
+    snapshot: bytes | None = None,
+) -> Mapping[str, Any]:
+    raw = (
+        _read_regular(path, "candidate checkpoint")
+        if snapshot is None
+        else snapshot
+    )
     try:
         checkpoint = object_(json.loads(raw), "candidate checkpoint")
     except (UnicodeError, json.JSONDecodeError) as exc:
@@ -497,7 +506,11 @@ def build_analysis(
     validate_matched_contract(candidate, control)
     checkpoint_raw = _read_regular(candidate_checkpoint, "candidate checkpoint")
     checkpoint_sha = sha256_bytes(checkpoint_raw)
-    checkpoint = load_checkpoint(candidate_checkpoint, len(candidate.receipts))
+    checkpoint = load_checkpoint(
+        candidate_checkpoint,
+        len(candidate.receipts),
+        snapshot=checkpoint_raw,
+    )
 
     if len(candidate.receipts) < BLOCK_SIZE or len(control.receipts) < BLOCK_SIZE:
         raise AnalysisError("both arms require r0..r7 to establish separate baselines")
