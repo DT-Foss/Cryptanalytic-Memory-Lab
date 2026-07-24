@@ -7329,3 +7329,57 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `150c484eb60216a85d3a435cb806f9b5755a361ce2a1038f5ee0450291369fd9`.
 - **Next:** Keep O1C-0237 untouched through the complementary r224..231 phase,
   then seal the complete pair1 contrast and carrier transition at fixed r231.
+
+## O1C-0237 r231/r232 — second pair and first multi-pair superposition
+
+- **Recorded:** fixed r231 analysis `2026-07-25T01:08:58+02:00`; native
+  composed-order actuation observed at r232.
+- **Boundary:** Exact r0..231 contains 232 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 40 complete selector ACK→native links.
+  r216..223 is Pair1's −phase and r224..231 its complementary +phase.
+- **Pair1 matched work:** Candidate/control Pair1 totals are
+  conflicts `65,545/65,539`, decisions `83,898/79,398` and propagations
+  `7,478,801,518/7,685,960,578`. Candidate-minus-control is therefore
+  `+6/+4,500/-207,159,060`, or
+  `+0.0091549%/+5.6676491%/-2.6952917%`. Both candidate blocks are structural
+  GREEN but canonical `STRUCTURAL_GREEN_COST_CONTENDED`; both controls are
+  GREEN. This is an exact decision/propagation tradeoff.
+- **Second exact O1 update:** Frozen minus/plus reward scores are
+  `787102966606/7409753` (`106,225.2637309233`) and
+  `3808810550837/46056174` (`82,699.2392124669`). Their normalized contrast is
+  exactly `-8028605780426012183/64473296591418238705`
+  (`-12.4526062802%`), rounded to `-124,526 ppm`.
+- **Holographic superposition:** The policy first decays Pair0's `±136,488`
+  carriers by fixed `31/32`, rounding their magnitude to `132,223`, then
+  superposes Pair1's signed phase contribution `124,526`. The exact resulting
+  field has four levels: `-256,749`×55, `-7,697`×64, `+7,697`×64 and
+  `+256,749`×55. All 238 carriers remain nonzero; 119 are positive, 119
+  negative and their sum is zero. This is retained multi-pair evidence, not a
+  reset or candidate-indexed table.
+- **Native actuation:** ACK r231 atomically publishes generation1930,
+  full-order SHA
+  `d306e1c4a1eab77ff0a2b228069895414a03de014ea6ea20ceb353562bbb30ea`
+  and query-order SHA
+  `83d7ee0abfde8ae65c01d5302a1d07b5dc08b2175dad6b8c4efe9c372439976e`.
+  Native r232 reports `selector_reload_status=updated`, generation1930,
+  assumption source `selector`, count238 and exactly the published full SHA in
+  `solver.assume()`.
+- **Cumulative adaptive readout:** Across r200..231, candidate/control C/D/P is
+  `131,096/160,499/14,990,410,151` versus
+  `131,086/154,857/15,185,735,144`. Candidate-minus-control is
+  `+10/+5,642/-195,324,993`, or
+  `+0.0076286%/+3.6433613%/-1.2862400%`. No aggregate winner is promoted yet.
+- **Classification:** `PROVEN_TWO_PAIR_HOLOGRAPHIC_EVIDENCE_SUPERPOSITION_AND_NATIVE_ACTUATION`.
+  Two independently measured solver contrasts now coexist in one bounded
+  carrier field and jointly determine the next native assumption order.
+  Terminal performance advantage, core/model, bit and key recovery remain
+  `OPEN` under the frozen ladder.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count232 allowed
+  copied-boundary mode to select all and only r0..231 plus ACK0..231, with zero
+  later bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R231_SECOND_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T010858+0200.json`
+  is 43,553 B, mode0444, SHA
+  `4dd2493b0f9478216f3a4d3b2cecf795de5d9efad0a80fe6eb0d17ae1396f0c1`.
+- **Next:** Keep the same processes untouched. Observe the first block under
+  the composed two-pair field at r239 and close Pair2 at r247.

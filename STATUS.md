@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T00:22:24+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T01:14:35+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -36,19 +36,28 @@
   therefore `PROVEN`; a cumulative adaptive performance advantage remains
   `OPEN`. The immutable r215 fixed-prefix analysis is 29,477 B / SHA
   `1700ecb5…a7c`, excludes every later byte from scoring, reads no target/reveal,
-  writes no runtime file and sends no signal. Pair1's first carrier-informed
-  phase r216..223 is now complete. It remains structural GREEN but canonical
-  `STRUCTURAL_GREEN_COST_CONTENDED` at RP/RD/RW/K/structural score
-  `1.6424517683/3.4831192245/1.7425579931/1.3725976220/2.3918309576`;
-  matched static control is GREEN at structural score/K `2.4111419265`.
-  Candidate-minus-control work is `+3` conflicts, `+628` decisions and
-  `-82,328,630` propagations: a real mixed work redistribution, not yet a
-  pair-level advantage. r223 stores the frozen pair1 −score
-  `787102966606/7409753` and publishes the complementary order for r224;
-  the carriers remain the pair0 field until pair1 closes. Immutable r223
-  analysis is 36,923 B / SHA `150c484e…9fd9`. Observe read-only through fixed
-  r231, then continue the frozen 19-pair ladder and Core/SAT/natural terminal.
-  Never signal, restart or mutate the live process.
+  writes no runtime file and sends no signal. Pair1 is now complete through
+  r231. Its carrier-informed −/+ blocks are both structural GREEN but canonical
+  `STRUCTURAL_GREEN_COST_CONTENDED`; matched static controls are GREEN. Across
+  pair1, candidate-minus-control conflicts/decisions/propagations are
+  `+6/+4,500/-207,159,060`, or `+0.00915%/+5.66765%/-2.69529%`.
+  Frozen minus/plus rewards `787102966606/7409753` and
+  `3808810550837/46056174` yield exact contrast
+  `-8028605780426012183/64473296591418238705`
+  (`-12.4526062802%`, `-124,526 ppm`). The policy decays Pair0's carriers by
+  `31/32` and superposes the second phase, producing four exact bounded evidence
+  levels: `-256,749`×55, `-7,697`×64, `+7,697`×64 and `+256,749`×55. All 238
+  carriers remain nonzero and sum to zero. ACK r231 publishes the composed
+  full-order SHA `d306e1c4…30ea`; native r232 reports selector `updated`,
+  generation1930 and that exact SHA in `solver.assume()`. First two-pair
+  holographic evidence superposition and native actuation are therefore
+  `PROVEN`. Across all adaptive r200..231 work, candidate minus static control
+  is now `+10` conflicts, `+5,642` decisions and `-195,324,993` propagations
+  (`+0.00763%/+3.64336%/-1.28624%`): an exact decision/propagation tradeoff,
+  not yet a terminal aggregate advantage. Immutable r231 analysis is 43,553 B /
+  SHA `4dd2493b…f0c1`. Observe read-only through fixed r239, then continue the
+  frozen 19-pair ladder and Core/SAT/natural terminal. Never signal, restart or
+  mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

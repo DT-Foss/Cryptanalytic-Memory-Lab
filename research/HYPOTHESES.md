@@ -251,3 +251,14 @@ Therefore the first complete paired O1 learning-and-actuation cycle is
 `PROVEN`. The performance limb of H140 remains `OPEN`: pair0's two candidate
 blocks are structural GREEN but cost-contended against GREEN static controls,
 and the frozen multi-pair/terminal promotion criteria are unchanged.
+
+**O1C-0237 r231/r232 interim:** Pair1 now supplies the second independent
+contrast, `-12.4526062802%` (`-124,526 ppm`). Fixed `31/32` decay and signed
+phase superposition transform the Pair0 field into four exact levels
+`-256,749/-7,697/+7,697/+256,749` with counts `55/64/64/55`; every carrier
+remains nonzero. ACK r231 publishes the composed order and native r232 consumes
+its exact SHA in `solver.assume()`. Thus bounded multi-pair/holographic evidence
+retention and prospective native actuation are `PROVEN`, not merely proposed.
+H140's performance limb remains `OPEN`: through adaptive r200..231 the candidate
+uses `1.28624%` fewer propagations but `3.64336%` more decisions than the static
+control, with conflicts effectively flat.
