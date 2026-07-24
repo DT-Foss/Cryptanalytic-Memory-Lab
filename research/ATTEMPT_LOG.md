@@ -7066,3 +7066,32 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   parity; r1 is pending. This is an ordinary receipt, not a result. Next
   interpretation is fixed at r7, then r63/r127/r191/r199 and the causal
   ACK-r199→native-r200 actuation boundary.
+
+## O1C-0237 r63 — exact pre-adaptive parity boundary
+
+- **Recorded:** 2026-07-24T14:22:28+02:00
+- **Boundary:** The launchd-hosted retry completed r0..63 with 64 durable
+  receipts and 64 durable ACKs; r64 was issued naturally without intervention.
+- **Exact matched control:** All 40 committed deterministic parity fields equal
+  O1C-0213 for every receipt: 2,560/2,560 exact equalities, zero mismatches,
+  candidate/control prefix projection SHA
+  `8c33bd2447e55beccff57583a93847e168a5400e7b59aa6d693211070aa48d31`.
+- **Endpoint:** 64×status0 at width238, no status10/status20/core/model,
+  nonterminal. Cumulative r63 telemetry is 262,186 conflicts, 777,154 decisions
+  and 23,093,663,552 propagations.
+- **Durability/isolation:** ACK r63→r64 has the complete fsync chain and selector
+  generation1762; snapshot mode copied only checkpoint-bound complete lines,
+  excluded no complete receipt/ACK, sent no process signal, wrote no runtime
+  file and read no target/reveal. Controller/native PID48746/48792 remain live
+  at Nice10 with empty stderr.
+- **Classification:** `PRE_ADAPTIVE`. This proves exact prefix replication and
+  experiment validity through r63. It neither confirms nor falsifies adaptive
+  assumption-order benefit because selector actuation begins only at r192 and
+  dynamic policy actuation only at r200.
+- **Artifact:** `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R63_BOUNDARY_ANALYSIS_20260724T142220+0200.json`, 8,171 B,
+  SHA-256
+  `4863bb2b20b24eb0bca7840d8952b0db2ab31c99dfff11ca5dfcdb206c4e33f2`.
+- **Next:** Continue the same live PID read-only. Ordinary status0 receipts
+  remain append-only and uninterpreted. Next parity boundaries are r127 and
+  r191; r199→r200 is the first receipt-linked dynamic actuation proof.

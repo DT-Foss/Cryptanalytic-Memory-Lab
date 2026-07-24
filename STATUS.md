@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T11:26:17+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-24T14:22:28+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -11,13 +11,19 @@
   `LaunchOnlyOnce=true`, `KeepAlive=false`, Nice 10, one native thread, no
   GPU and private runtime. The sealed preflight/gate SHAs are
   `6ff8fa98…`/`5311d1e6…`; commits are `7136aec`, `2d86198` and `28a1077`.
-  Launchd controller PID48746 has PPID1; native PID48792 is its sole child;
-  protected PID39826 remains read-only and unchanged. r0 is complete status0
-  with exact control parity and r1 is pending. This ordinary receipt has no
-  scientific interpretation. Observe read-only to fixed r7/r63/r127/r191/r199,
-  prove the r199 ACK→r200 native actuation link, then evaluate paired adaptive
-  blocks and Core/SAT/natural terminal. Never signal, restart or mutate either
-  live process.
+  Launchd controller PID48746 has PPID1; native PID48792 is its sole child.
+  The separately protected 40-hour PID39826 ended at its declared natural
+  runtime horizon with no `pos_run.py` successor; it was never signalled or
+  mutated. O1C-0237 has now crossed the predeclared r63 boundary with 64
+  durable receipts/ACKs and exact O1C-0213 control-prefix equality over
+  2,560/2,560 committed deterministic fields, zero mismatches, 64×status0 and
+  no core/model. r64 was issued naturally. The immutable read-only analysis is
+  8,171 B / SHA `4863bb2b…`; it read no target/reveal and wrote no runtime
+  file. Classification is narrowly `PRE_ADAPTIVE`: it validates the experiment
+  and does not yet test adaptive actuation. Observe read-only to fixed
+  r127/r191/r199, prove the r199 ACK→r200 native actuation link, then evaluate
+  paired adaptive blocks and Core/SAT/natural terminal. Never signal, restart
+  or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
