@@ -7127,3 +7127,36 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   remain append-only and uninterpreted. Next parity boundary is r191; r199 and
   the ACK-r199→native-r200 link are the first static-to-dynamic actuation
   boundaries.
+
+## O1C-0237 r191 — exact pre-adaptive parity boundary
+
+- **Recorded:** 2026-07-24T21:44:29+02:00
+- **Boundary:** The launchd-hosted retry completed r0..191 with 192 durable
+  receipts and 192 durable ACKs; r192 was issued naturally without
+  intervention.
+- **Exact matched control:** All 40 committed deterministic parity fields equal
+  O1C-0213 for every receipt: 7,680/7,680 exact equalities, zero mismatches,
+  candidate/control prefix projection SHA
+  `75cf51ff632e95ab1c5014f12422da3c557700edd5e185d7f781191972464c6d`.
+- **Endpoint:** 192×status0 at width238, no status10/status20/core/model,
+  nonterminal. Cumulative r191 telemetry is 786,582 conflicts, 1,711,640
+  decisions and 71,109,864,385 propagations.
+- **Durability/isolation:** ACK r191→r192 has the complete fsync chain and
+  selector generation1890 with frozen static O1 full-order SHA
+  `878a978f…b751` and query-order SHA `db9776f2…277b`. Snapshot mode copied
+  only checkpoint-bound complete lines, excluded no complete receipt/ACK, sent
+  no process signal, wrote no runtime file and read no target/reveal.
+  Controller/native PID48746/48792 remained live at Nice10 with empty stderr.
+- **Classification:** `PRE_ADAPTIVE`. This completes the fixed r191 parity
+  boundary and validates the exact Natural-Order prefix. The analyzer's
+  `complete:false` refers only to the separately frozen 200-receipt
+  pre-adaptive contract ending at r199; it is not an incomplete r191 boundary.
+  Selector performance remains unmeasured until the complete r192..199 block,
+  and receipt-derived dynamic actuation begins at r200.
+- **Artifact:** `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R191_BOUNDARY_ANALYSIS_20260724T214429+0200.json`, 8,728 B,
+  mode0444, SHA-256
+  `28919fbde9f96f9941be67bceca7e55fcb2a0173a43fd8109e93856b4f217901`.
+- **Next:** Continue the same live PID read-only through fixed r199. Then seal
+  the complete static-O1 block and prove the ACK-r199→native-r200 assumption
+  order link before interpreting the first adaptive probe.
