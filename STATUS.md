@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T22:14:04+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-24T23:11:20+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -23,11 +23,17 @@
   receipt-derived SHA `cf412b8e…6841`; native r200 reported
   `selector_reload_status=updated`, generation1898 and exactly that assumption
   SHA in `solver.assume()`. First receipt-derived O1 assumption actuation is
-  therefore `PROVEN`; adaptive performance remains `OPEN` until complete
-  probe blocks. Immutable r199/r200 analyses are
-  `71b0c058…`/`3d30ca26…`; both read no target/reveal, wrote no runtime file
-  and sent no signal. Observe read-only through r207 and the first complete
-  complementary pair at r215, then continue the frozen 19-pair ladder and
+  therefore `PROVEN`. The first complete adaptive +block r200..207 is
+  structurally positive but cost-contended: RP/RD/structural-score
+  `1.6745850880/3.5792888899/2.4482287068`, versus static control
+  `1.6530891948/3.6221437783/2.4469831920`; candidate minus control work is
+  `-5` conflicts, `-146` decisions and `+82,534,753` propagations. Load-sensitive
+  RW `1.7397517924` makes the canonical route
+  `STRUCTURAL_GREEN_COST_CONTENDED`, so adaptive performance remains `OPEN`
+  until the complementary −block closes at r215. The immutable exact r207
+  prefix analysis is 23,010 B / SHA `c6168404…`; it excludes every later byte,
+  reads no target/reveal, writes no runtime file and sends no signal. Observe
+  read-only through r215, then continue the frozen 19-pair ladder and
   Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact

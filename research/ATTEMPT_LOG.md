@@ -7201,3 +7201,40 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
 - **Next:** Continue the same live PID read-only. Score the first adaptive
   half-block at fixed r207 and the first complete complementary pair at r215;
   ordinary receipts remain append-only and uninterpreted.
+
+## O1C-0237 r207 — first complete adaptive block
+
+- **Recorded:** 2026-07-24T23:11:20+02:00
+- **Boundary:** Exact prefix r0..207 contains 208 status0 receipts and ACKs,
+  zero status10/status20/core/model and 16 complete selector ACK→native links.
+  r200..207 is pair0's frozen +phase.
+- **Candidate block:** RP/RD/RW/K are
+  `1.6745850880/3.5792888899/1.7397517924/1.4072287308`; the wall-independent
+  structural score is `2.4482287068`. RP/RD pass and the block is structural
+  GREEN, but load-sensitive RW and canonical K fail, producing
+  `STRUCTURAL_GREEN_COST_CONTENDED`.
+- **Matched static control:** O1C-0213 r200..207 is GREEN at RP/RD/RW/K
+  `1.6530891948/3.6221437783/0.8225995207/2.4469831920`. Candidate/control
+  conflicts, decisions and propagations are
+  `32,771/35,221/3,889,959,691` versus
+  `32,776/35,367/3,807,424,938`, giving candidate-minus-control
+  `-5/-146/+82,534,753`. Structural score is slightly higher in the candidate,
+  while wall-sensitive canonical routing is worse.
+- **Classification:** `FIRST_ADAPTIVE_BLOCK_STRUCTURAL_GREEN_COST_CONTENDED`.
+  This is a positive structural breadcrumb, not a one-block adaptive
+  performance claim. The predeclared complementary −phase r208..215 must close
+  before pair0 interpretation.
+- **Retrospective boundary integrity:** The strict analyzer correctly refused
+  after the live checkpoint advanced. The explicit tested retrospective mode
+  authenticates the current checkpoint/LIVE/ACK triplet, then supplies only
+  exact LF-complete header+r0..207 and ACK0..207 to the sealed analyzer.
+  Selected candidate/ACK prefixes are 357,586/162,634 B with SHAs
+  `896aa8d6…bfe80`/`b38719dd…b62270`; 5,126/2,352 later bytes are excluded and
+  zero post-boundary byte reaches scoring. Runtime files, process state and
+  target/reveal remain untouched.
+- **Artifact:** `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R207_FIRST_ADAPTIVE_BLOCK_ANALYSIS_20260724T231120+0200.json`,
+  23,010 B, mode0444, SHA
+  `c6168404d3eaf99db580449885429f0bafd5417d7bdea6b0dd62095ea675df42`.
+- **Next:** Continue the same live PID read-only through fixed r215 and
+  interpret only the complete complementary pair.

@@ -4,7 +4,7 @@
 from __future__ import annotations
 
 import argparse
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime
 import hashlib
 import json
@@ -134,10 +134,13 @@ class Snapshot:
     control: bytes
     acks: bytes
     attempt_count: int
+    source_checkpoint_attempt_count: int
     candidate_source_bytes: int
+    candidate_source_sha256: str
     candidate_available: int
     candidate_tail_bytes: int
     ack_source_bytes: int
+    ack_source_sha256: str
     ack_available: int
     ack_tail_bytes: int
     footer_copied: bool
@@ -326,10 +329,13 @@ def _build_snapshot(
         control=control_raw,
         acks=selected_ack_bytes,
         attempt_count=count,
+        source_checkpoint_attempt_count=count,
         candidate_source_bytes=len(candidate_raw),
+        candidate_source_sha256=sha256_bytes(candidate_raw),
         candidate_available=len(body),
         candidate_tail_bytes=candidate_tail,
         ack_source_bytes=len(ack_raw),
+        ack_source_sha256=sha256_bytes(ack_raw),
         ack_available=len(ack_lines),
         ack_tail_bytes=ack_tail,
         footer_copied=footer_copied,
@@ -371,6 +377,57 @@ def capture_snapshot(
     if failure is None:
         failure = AnalysisError("bounded snapshot capture failed")
     raise failure
+
+
+def retrospective_fixed_prefix(snapshot: Snapshot, receipt_count: int) -> Snapshot:
+    receipt_count = integer(receipt_count, "retrospective receipt count")
+    if (
+        receipt_count < 200
+        or receipt_count > 512
+        or (receipt_count - COMPARISON_START) % 8 != 0
+    ):
+        raise AnalysisError(
+            "retrospective receipt count is not an r199-or-later fixed block boundary"
+        )
+    if receipt_count > snapshot.source_checkpoint_attempt_count:
+        raise AnalysisError(
+            "retrospective boundary is later than the authenticated checkpoint"
+        )
+    if receipt_count == snapshot.source_checkpoint_attempt_count:
+        return snapshot
+
+    candidate_lines, candidate_tail = _complete_lines(
+        snapshot.candidate,
+        "authenticated candidate snapshot",
+        tolerate_tail=False,
+    )
+    ack_lines, ack_tail = _complete_lines(
+        snapshot.acks,
+        "authenticated ACK snapshot",
+        tolerate_tail=False,
+    )
+    if candidate_tail or ack_tail:
+        raise AnalysisError("authenticated snapshot has an incomplete line")
+    candidate_body = list(candidate_lines[1:])
+    if candidate_body and str(
+        _row(candidate_body[-1], "authenticated candidate final row").get(
+            "schema",
+            "",
+        )
+    ).endswith("-footer-v1"):
+        candidate_body.pop()
+    if (
+        len(candidate_body) != snapshot.source_checkpoint_attempt_count
+        or len(ack_lines) != snapshot.source_checkpoint_attempt_count
+    ):
+        raise AnalysisError("authenticated snapshot row count differs")
+    return replace(
+        snapshot,
+        candidate=candidate_lines[0] + b"".join(candidate_body[:receipt_count]),
+        acks=b"".join(ack_lines[:receipt_count]),
+        attempt_count=receipt_count,
+        footer_copied=False,
+    )
 
 
 def _provenance(path: Path, raw: bytes) -> dict[str, object]:
@@ -475,6 +532,9 @@ def pre_adaptive_parity(snapshot: Snapshot) -> dict[str, object]:
 
 def _adapt(sealed: Mapping[str, object], snapshot: Snapshot) -> dict[str, object]:
     analysis = dict(sealed)
+    retrospective = (
+        snapshot.attempt_count != snapshot.source_checkpoint_attempt_count
+    )
     analysis.update(
         {
             "schema": SCHEMA,
@@ -507,26 +567,73 @@ def _adapt(sealed: Mapping[str, object], snapshot: Snapshot) -> dict[str, object
         }
     )
     analysis["provenance"] = provenance
+    if retrospective:
+        analysis["candidate_policy_state"] = {
+            "available_at_selected_boundary": False,
+            "reason": (
+                "the durable checkpoint is later than the selected retrospective "
+                "prefix"
+            ),
+            "source_checkpoint_attempt_count": (
+                snapshot.source_checkpoint_attempt_count
+            ),
+            "not_used_for_scoring_or_actuation_proof": True,
+        }
     analysis["bounded_snapshot"] = {
-        "mode": "copied-checkpoint-boundary-complete-lines",
-        "checkpoint_attempt_count": snapshot.attempt_count,
+        "mode": (
+            "authenticated-retrospective-fixed-prefix"
+            if retrospective
+            else "copied-checkpoint-boundary-complete-lines"
+        ),
+        "checkpoint_attempt_count": snapshot.source_checkpoint_attempt_count,
+        "selected_receipt_count": snapshot.attempt_count,
+        "selected_last_sequence": snapshot.attempt_count - 1,
+        "retrospective_prefix": retrospective,
         "candidate_source_bytes_read": snapshot.candidate_source_bytes,
+        "candidate_source_sha256": snapshot.candidate_source_sha256,
         "candidate_complete_receipts_available": snapshot.candidate_available,
         "candidate_receipts_selected": snapshot.attempt_count,
-        "candidate_receipts_excluded_after_checkpoint": (
+        "candidate_receipts_excluded_after_selected_boundary": (
             snapshot.candidate_available - snapshot.attempt_count
+        ),
+        "candidate_receipts_excluded_after_checkpoint": (
+            snapshot.candidate_available
+            - snapshot.source_checkpoint_attempt_count
+        ),
+        "candidate_selected_prefix_bytes": len(snapshot.candidate),
+        "candidate_selected_prefix_sha256": sha256_bytes(snapshot.candidate),
+        "candidate_selected_bytes_are_exact_source_prefix": True,
+        "candidate_bytes_excluded_after_selected_prefix": (
+            snapshot.candidate_source_bytes - len(snapshot.candidate)
         ),
         "candidate_trailing_incomplete_bytes_excluded": (
             snapshot.candidate_tail_bytes
         ),
         "ack_source_bytes_read": snapshot.ack_source_bytes,
+        "ack_source_sha256": snapshot.ack_source_sha256,
         "ack_complete_rows_available": snapshot.ack_available,
         "ack_rows_selected": snapshot.attempt_count,
-        "ack_rows_excluded_after_checkpoint": (
+        "ack_rows_excluded_after_selected_boundary": (
             snapshot.ack_available - snapshot.attempt_count
+        ),
+        "ack_rows_excluded_after_checkpoint": (
+            snapshot.ack_available - snapshot.source_checkpoint_attempt_count
+        ),
+        "ack_selected_prefix_bytes": len(snapshot.acks),
+        "ack_selected_prefix_sha256": sha256_bytes(snapshot.acks),
+        "ack_selected_bytes_are_exact_source_prefix": True,
+        "ack_bytes_excluded_after_selected_prefix": (
+            snapshot.ack_source_bytes - len(snapshot.acks)
         ),
         "ack_trailing_incomplete_bytes_excluded": snapshot.ack_tail_bytes,
         "candidate_footer_copied": snapshot.footer_copied,
+        "post_boundary_candidate_bytes_supplied_to_sealed_analyzer": 0,
+        "post_boundary_ack_bytes_supplied_to_sealed_analyzer": 0,
+        "sealed_checkpoint_projection_fields": (
+            ["attempt_count"] if retrospective else []
+        ),
+        "sealed_checkpoint_projection_persisted": False,
+        "later_checkpoint_policy_state_included_in_result": not retrospective,
         "runtime_files_written": False,
         "process_signals_sent": False,
         "target_or_reveal_read": False,
@@ -552,7 +659,9 @@ def _adapt(sealed: Mapping[str, object], snapshot: Snapshot) -> dict[str, object
         pending.update(
             {
                 "publication_durability_chain_complete": True,
-                "native_receipt_observation_pending": True,
+                "native_receipt_observation_pending": not retrospective,
+                "native_receipt_observation_pending_at_selected_boundary": True,
+                "later_native_receipt_observation_out_of_scope": retrospective,
                 "selector_assumption_actuation_pending": selector_pending,
                 "actuation_proof_complete": False,
             }
@@ -573,6 +682,8 @@ def build_analysis(
     candidate_checkpoint: Path = CANDIDATE_CHECKPOINT,
     control_live: Path = CONTROL_LIVE,
     candidate_acks: Path = CANDIDATE_ACKS,
+    *,
+    retrospective_receipts: int | None = None,
 ) -> dict[str, object]:
     snapshot = capture_snapshot(
         candidate_live,
@@ -580,6 +691,13 @@ def build_analysis(
         control_live,
         candidate_acks,
     )
+    if retrospective_receipts is not None:
+        snapshot = retrospective_fixed_prefix(snapshot, retrospective_receipts)
+    checkpoint_for_sealed = snapshot.checkpoint
+    if snapshot.attempt_count != snapshot.source_checkpoint_attempt_count:
+        projected_checkpoint = dict(_checkpoint(snapshot.checkpoint))
+        projected_checkpoint["attempt_count"] = snapshot.attempt_count
+        checkpoint_for_sealed = SCORING.canonical(projected_checkpoint) + b"\n"
     with tempfile.TemporaryDirectory(prefix="o1c0237-analysis-") as raw:
         directory = Path(raw)
         paths = tuple(
@@ -590,7 +708,7 @@ def build_analysis(
             paths,
             (
                 snapshot.candidate,
-                snapshot.checkpoint,
+                checkpoint_for_sealed,
                 snapshot.control,
                 snapshot.acks,
             ),
@@ -614,7 +732,9 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument("--candidate-acks", type=Path, default=CANDIDATE_ACKS)
     parser.add_argument("--control-live", type=Path, default=CONTROL_LIVE)
-    parser.add_argument("--require-receipts", type=int)
+    boundary = parser.add_mutually_exclusive_group()
+    boundary.add_argument("--require-receipts", type=int)
+    boundary.add_argument("--retrospective-prefix-receipts", type=int)
     parser.add_argument("--output", type=Path)
     return parser.parse_args(argv)
 
@@ -634,6 +754,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             arguments.candidate_checkpoint,
             arguments.control_live,
             arguments.candidate_acks,
+            retrospective_receipts=arguments.retrospective_prefix_receipts,
         )
         if (
             arguments.require_receipts is not None

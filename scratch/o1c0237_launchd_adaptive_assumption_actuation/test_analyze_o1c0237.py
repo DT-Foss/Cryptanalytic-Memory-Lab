@@ -300,7 +300,11 @@ class Fixture:
             projection_sha(control_rows),
         )
 
-    def analyze(self) -> dict[str, Any]:
+    def analyze(
+        self,
+        *,
+        retrospective_receipts: int | None = None,
+    ) -> dict[str, Any]:
         return cast(
             dict[str, Any],
             target.build_analysis(
@@ -308,6 +312,7 @@ class Fixture:
                 self.checkpoint,
                 self.control,
                 self.acks,
+                retrospective_receipts=retrospective_receipts,
             ),
         )
 
@@ -406,6 +411,118 @@ class AnalyzerTests(unittest.TestCase):
         self.assertEqual(pending["sequence"], 64)
         self.assertFalse(pending["selector_assumption_actuation_pending"])
         self.assertIsNone(actuation["pending_next_actuation"])
+
+    def test_later_checkpoint_can_authenticate_exact_fixed_prefix(self) -> None:
+        with tempfile.TemporaryDirectory() as raw:
+            fixture = Fixture(Path(raw), 209)
+            later = fixture.candidate_rows[208]
+            later["delta_decisions"] = 1_000_000
+            later["cumulative_decisions"] = (
+                cast(int, fixture.candidate_rows[207]["cumulative_decisions"])
+                + 1_000_000
+            )
+            write_trace(fixture.candidate, fixture.candidate_rows, with_footer=False)
+            checkpoint = json.loads(fixture.checkpoint.read_bytes())
+            write_checkpoint(
+                fixture.checkpoint,
+                fixture.candidate_rows,
+                fixture.ack_rows,
+                checkpoint["pre_adaptive_control"]["projection_sha256"],
+            )
+            candidate_source = fixture.candidate.read_bytes()
+            ack_source = fixture.acks.read_bytes()
+            expected_candidate = canonical_lines(
+                [header(), *fixture.candidate_rows[:208]]
+            )
+            expected_acks = canonical_lines(fixture.ack_rows[:208])
+            self.assertEqual(
+                candidate_source[: len(expected_candidate)],
+                expected_candidate,
+            )
+            self.assertEqual(ack_source[: len(expected_acks)], expected_acks)
+
+            analysis = fixture.analyze(retrospective_receipts=208)
+
+        self.assertEqual(analysis["candidate_endpoint"]["receipt_count"], 208)
+        self.assertEqual(analysis["boundary"]["analysis_sequence_end"], 207)
+        self.assertEqual(analysis["boundary"]["matched_block_count"], 2)
+        self.assertEqual(
+            analysis["aggregate"]["candidate"][
+                "cumulative_r192_through_analysis_end"
+            ]["decisions"],
+            480,
+        )
+        bounded = analysis["bounded_snapshot"]
+        self.assertEqual(bounded["mode"], "authenticated-retrospective-fixed-prefix")
+        self.assertEqual(bounded["checkpoint_attempt_count"], 209)
+        self.assertEqual(bounded["selected_receipt_count"], 208)
+        self.assertEqual(bounded["selected_last_sequence"], 207)
+        self.assertTrue(bounded["retrospective_prefix"])
+        self.assertEqual(
+            bounded["candidate_selected_prefix_bytes"],
+            len(expected_candidate),
+        )
+        self.assertEqual(
+            bounded["candidate_selected_prefix_sha256"],
+            target.sha256_bytes(expected_candidate),
+        )
+        self.assertEqual(
+            bounded["candidate_source_sha256"],
+            target.sha256_bytes(candidate_source),
+        )
+        self.assertTrue(bounded["candidate_selected_bytes_are_exact_source_prefix"])
+        self.assertEqual(
+            bounded["candidate_bytes_excluded_after_selected_prefix"],
+            len(candidate_source) - len(expected_candidate),
+        )
+        self.assertEqual(
+            bounded["ack_selected_prefix_sha256"],
+            target.sha256_bytes(expected_acks),
+        )
+        self.assertEqual(
+            bounded["ack_source_sha256"],
+            target.sha256_bytes(ack_source),
+        )
+        self.assertTrue(bounded["ack_selected_bytes_are_exact_source_prefix"])
+        self.assertEqual(
+            bounded["ack_bytes_excluded_after_selected_prefix"],
+            len(ack_source) - len(expected_acks),
+        )
+        self.assertEqual(
+            bounded["post_boundary_candidate_bytes_supplied_to_sealed_analyzer"],
+            0,
+        )
+        self.assertEqual(
+            bounded["post_boundary_ack_bytes_supplied_to_sealed_analyzer"],
+            0,
+        )
+        self.assertEqual(
+            bounded["sealed_checkpoint_projection_fields"],
+            ["attempt_count"],
+        )
+        self.assertFalse(bounded["sealed_checkpoint_projection_persisted"])
+        policy = analysis["candidate_policy_state"]
+        self.assertFalse(policy["available_at_selected_boundary"])
+        self.assertTrue(policy["not_used_for_scoring_or_actuation_proof"])
+        pending = analysis["assumption_actuation"]["pending_next_publication"]
+        self.assertEqual(pending["sequence"], 208)
+        self.assertTrue(
+            pending["native_receipt_observation_pending_at_selected_boundary"]
+        )
+        self.assertTrue(pending["later_native_receipt_observation_out_of_scope"])
+        self.assertFalse(pending["native_receipt_observation_pending"])
+        self.assertEqual(
+            analysis["provenance"]["candidate_live"]["sha256"],
+            target.sha256_bytes(expected_candidate),
+        )
+
+    def test_retrospective_prefix_requires_a_completed_fixed_block(self) -> None:
+        with tempfile.TemporaryDirectory() as raw:
+            fixture = Fixture(Path(raw), 209)
+            with self.assertRaisesRegex(target.AnalysisError, "fixed block"):
+                fixture.analyze(retrospective_receipts=207)
+            with self.assertRaisesRegex(target.AnalysisError, "later"):
+                fixture.analyze(retrospective_receipts=216)
 
     def test_incomplete_append_tails_are_excluded(self) -> None:
         with tempfile.TemporaryDirectory() as raw:
