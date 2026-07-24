@@ -7095,3 +7095,35 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
 - **Next:** Continue the same live PID read-only. Ordinary status0 receipts
   remain append-only and uninterpreted. Next parity boundaries are r127 and
   r191; r199→r200 is the first receipt-linked dynamic actuation proof.
+
+## O1C-0237 r127 — exact pre-adaptive parity boundary
+
+- **Recorded:** 2026-07-24T17:56:21+02:00
+- **Boundary:** The launchd-hosted retry completed r0..127 with 128 durable
+  receipts and 128 durable ACKs; r128 was issued naturally without
+  intervention.
+- **Exact matched control:** All 40 committed deterministic parity fields equal
+  O1C-0213 for every receipt: 5,120/5,120 exact equalities, zero mismatches,
+  candidate/control prefix projection SHA
+  `62ae8b636e5e3e674a4c114f236c6aec8ba45be20588710e9edd3c4cbc793036`.
+- **Endpoint:** 128×status0 at width238, no status10/status20/core/model,
+  nonterminal. Cumulative r127 telemetry is 524,387 conflicts, 1,293,714
+  decisions and 46,532,702,624 propagations.
+- **Durability/isolation:** ACK r127→r128 has the complete fsync chain and
+  selector generation1826 with unchanged policy SHA `878a978f…b751`.
+  Snapshot mode copied only checkpoint-bound complete lines, excluded no
+  complete receipt/ACK, sent no process signal, wrote no runtime file and read
+  no target/reveal. Controller/native PID48746/48792 remained live at Nice10
+  with empty stderr.
+- **Classification:** `PRE_ADAPTIVE`. This extends exact experiment-prefix
+  validation through r127. It neither confirms nor falsifies adaptive
+  assumption-order benefit because selector actuation begins only at r192 and
+  dynamic receipt-derived policy actuation only at r200.
+- **Artifact:** `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R127_BOUNDARY_ANALYSIS_20260724T175615+0200.json`, 8,189 B,
+  mode0444, SHA-256
+  `0307f43b3d6b5cab8dab2a37ad058fb08b9a217b320f826f9e5927b2d4b21569`.
+- **Next:** Continue the same live PID read-only. Ordinary status0 receipts
+  remain append-only and uninterpreted. Next parity boundary is r191; r199 and
+  the ACK-r199→native-r200 link are the first static-to-dynamic actuation
+  boundaries.

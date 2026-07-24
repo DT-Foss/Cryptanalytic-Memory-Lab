@@ -9,14 +9,14 @@ O1C-0237 is the one authorized cold restart of identical CNF/query/order policy,
 now hosted by launchd with `LaunchOnlyOnce=true`, `KeepAlive=false`, Nice 10,
 one native thread and no GPU. It is live as controller/native PID48746/48792;
 the separately protected PID39826 reached its declared 40-hour horizon and has
-no successor. It was never signalled or mutated. The fixed r63 boundary is now
-sealed: 64/64 receipts and ACKs, 2,560/2,560 deterministic control equalities,
-zero mismatches, 64×status0 and no core/model. Capsule SHA is `4863bb2b…`;
-r64 was issued naturally.
+no successor. It was never signalled or mutated. The fixed r127 boundary is now
+sealed: 128/128 receipts and ACKs, 5,120/5,120 deterministic control
+equalities, zero mismatches, 128×status0 and no core/model. Capsule SHA is
+`0307f43b…`; r128 was issued naturally.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only at fixed r127/r191/r199 boundaries; append ordinary status0 receipts without capsules or interpretation | Complete exact pre-adaptive parity and a durable baseline without spending another arm |
+| 1 | Observe O1C-0237 read-only at fixed r191/r199 boundaries; append ordinary status0 receipts without capsules or interpretation | Complete exact pre-adaptive parity and a durable baseline without spending another arm |
 | 2 | At r199→r200 prove that ACK r199's changed full/query order is the order reported by native receipt r200 inside `solver.assume()` | First actual bounded receipt-derived O1 actuation |
 | 3 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; stop only naturally on status20/SAT or r511 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 
