@@ -3176,3 +3176,23 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   rerun the consumed one-call control. In particular, equal-budget memory-off
   remains `OPEN` for O1C-0158's distinct M242 identity. Result SHA
   `8d4224aa…`, independent audit PASS, commit `30a2bf0`.
+
+## O1C-0235 terminal — static O1 order changes search geometry but saturates
+
+- **Positive breadcrumb:** the one-factor selector crossover remains visibly
+  different for the entire matched horizon: treatment finishes 31/40 GREEN
+  against 21/40 for natural control, with 14 `GREEN|NOT_GREEN` block pairs and
+  only six `NOT_GREEN|GREEN` pairs.
+- **Closed realization:** a single frozen `878a…` permutation does not itself
+  close M238. All 512 receipts are status0; no exact core/model appears, and the
+  early decision advantage reverses to `+2.26556%` over r192..511. Do not rerun
+  this same order/query/budget tuple or rescue it by extending a new static
+  horizon.
+- **Reopen criterion:** the order mechanism may reopen only when receipt-derived
+  O1 state actually changes the arm-private permutation prospectively while
+  variable set, candidate polarities, query mask, seed, conflict budget and
+  native actuator remain byte-identical. That is a new causal mechanism, not a
+  retry of the static arm.
+- **Durable evidence:** O1C-0235 SHA `7e3f0719…`, commit `2269bd1`; natural
+  process exits and terminal parity are sealed. O1C-0232's predeclared
+  first-block causal result remains intact.

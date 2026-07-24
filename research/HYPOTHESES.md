@@ -222,3 +222,22 @@ assets; they do not turn a wrong fixed complement into recovery evidence.
 Any feature is excluded from discovery if it depends on the recovered target key,
 post-result target rank, target-only internal state, outcome-conditioned file
 selection or information unavailable under the billed attacker computation.
+
+## Terminal amendment — O1C-0235
+
+`H-SELECTOR-ASSUMPTION-ACTUATION-139` is now `SUPPORTED` for the predeclared
+first causal block and for a completed same-run structural-regime difference;
+independent target/query generalization remains `OPEN`. O1C-0213 ends naturally
+at 512×status0 with treatment 31 GREEN / 9 NOT_GREEN against control 21 GREEN /
+2 SGCC / 17 NOT_GREEN. The full-horizon decision total is `+2.26556%`, so a
+durable decision-reduction claim is not supported; propagations remain
+`+4.98417%`. No core, model, bit or key is recovered.
+
+New active hypothesis `H-ADAPTIVE-ASSUMPTION-ACTUATION-140`: the static order's
+durable regime shift can be converted into exact search progress only if the
+bounded receipt-derived O1 state changes the actual next-query assumption order
+prospectively. The first test must reuse O1C-0210's native per-query reload and
+hold variable set, literal polarities, M238 query, CNF, seed and conflict budget
+fixed. Promotion requires status20/SAT or a predeclared terminal structural/work
+gain against the completed static-order arm; metadata generation without an
+order SHA change does not count as adaptation.

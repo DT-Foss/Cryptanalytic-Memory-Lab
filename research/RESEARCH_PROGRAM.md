@@ -16,6 +16,28 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0235 terminal amendment — 2026-07-24
+
+The first exact matched assumption-order intervention is complete. O1C-0213
+matches natural order through r191, actuates frozen O1 selector SHA `878a…`
+inside `solver.assume()` for r192..511, and ends naturally at 512×status0. The
+predeclared r192..199 block proves a causal search-geometry change. Over the full
+40 matched post-crossover blocks, treatment is 31 GREEN / 9 NOT_GREEN versus
+natural control 21 GREEN / 2 SGCC / 17 NOT_GREEN. The full-horizon decision
+advantage does not persist (`+2.26556%` treatment versus control), while
+propagations remain `+4.98417%`; no exact core, model or key appears.
+
+This result closes static permutation replay and opens the narrower adaptive
+mechanism. O1C-0210 already reloads a live selector before each query and feeds
+it into `solver.assume()`. The next implementation changes only the arm-private
+policy that currently republishes the same SHA: receipt-derived bounded O1 state
+must atomically emit a new valid permutation between ACK and next command.
+Variable set, candidate-derived polarities, M238 query, CNF, seed, conflict
+budget and one-resident-solver semantics remain fixed. A generation counter with
+an unchanged order SHA is not adaptation. The next experiment targets
+status20/SAT first and uses predeclared matched terminal work/regime metrics only
+as secondary readouts.
+
 ## Effect-first amendment — 2026-07-18
 
 This section controls the next research cycle where older process text conflicts

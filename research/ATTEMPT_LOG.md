@@ -7007,3 +7007,38 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   alteration or new arm; next fixed observation is r255/terminal. O1C-0167
   remains terminal `UNKNOWN-AT-NATURAL-BUDGET`, and all prior `PROVEN` entries
   remain unchanged.
+
+## O1C-0233..0235 — fixed-order causal arm reaches natural terminal
+
+- **Run identity:** the same isolated O1C-0213 controller/native pair
+  PID15998/16108 continued without signal, restart or mutation from the
+  predeclared r192 crossover through r511. All 320 post-crossover receipts used
+  selector SHA `878a978f…` in `solver.assume()`; r0..191 remained the exact
+  natural prefix.
+- **Fixed boundaries:** O1C-0233 seals r255 at treatment/control GREEN census
+  `8/8` versus `2/8`. O1C-0234 seals r319 at `13/16` versus `5/16`. O1C-0235
+  seals the natural terminal at treatment 31 GREEN / 9 NOT_GREEN versus control
+  21 GREEN / 2 SGCC / 17 NOT_GREEN.
+- **Terminal arithmetic:** cumulative r192..511 treatment/control conflicts
+  `1,310,926/1,310,947`; decisions `1,760,609/1,721,605`
+  (`+39,004`, `+2.26556%`); propagations
+  `144,943,225,629/138,061,978,442` (`+6,881,247,187`, `+4.98417%`).
+  Wall `-4.76502%` is descriptive/load-sensitive. The treatment K maximum
+  remains the predeclared r192..199 block at `2.4832030055288343`.
+- **Terminal lifecycle:** exact semantic 512/512/512/512/512 parity, all
+  status0, zero status10/status20/core/model/adoption/public verification.
+  Native16108 and controller15998 exited naturally with code zero; stderr and
+  lock are absent/empty as required. Neither process may restart.
+- **Interpretation:** O1C-0232's exact first-block causal improvement remains
+  supported, and the frozen order produces a durable within-run structural
+  regime-density difference. Its early decision reduction does not persist to
+  the full horizon and it produces no exact core or recovery. This is a precise
+  mechanism boundary, not a global negative result.
+- **Artifacts:** r255 `cc044f10…`/commit `03af3e1`; r319
+  `d3733fe2…`/commit `ab978d2`; terminal capsule 102,373 B,
+  `7e3f07195b744c22b4b3357d0e1e40555cf68fa59c05063d5844ea65678d8784`,
+  commit `2269bd1`.
+- **Next:** do not replay the static selector as new science. Reuse the already
+  proven native per-query order reload and change only the arm-private policy so
+  receipt-derived O1 state can atomically publish a new valid permutation
+  between ACK and the next command.

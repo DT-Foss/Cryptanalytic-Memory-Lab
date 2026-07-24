@@ -1,6 +1,29 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T01:28:56+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-24T07:27:19+02:00 (`Europe/Berlin`)
+- **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
+  sentence below):** O1C-0213 completed naturally at r511 with exact
+  512-query/receipt/ACK/checkpoint/result parity and terminal classification
+  `ASSUMPTION_CROSSOVER_512_ATTEMPTS_STATUS0`. Native PID16108 and controller
+  PID15998 exited naturally with code zero; neither process may restart.
+  r0..191 remains the exact matched natural prefix, and all r192..511 receipts
+  used the frozen selector SHA `878a978f…` in `solver.assume()` with zero
+  selector-contract violations. The completed matched 40-block horizon is
+  treatment 31 GREEN / 9 NOT_GREEN versus natural control 21 GREEN /
+  2 `STRUCTURAL_GREEN_COST_CONTENDED` / 17 NOT_GREEN. Cumulative r192..511
+  treatment/control conflicts are `1,310,926/1,310,947`; decisions
+  `1,760,609/1,721,605` (`+2.26556%`); propagations
+  `144,943,225,629/138,061,978,442` (`+4.98417%`); wall is `-4.76502%` but
+  remains descriptive/load-sensitive. Thus the predeclared r192 first-block
+  causal improvement remains `PROVEN`, the within-run structural regime
+  difference persists to terminal, and the early decision advantage does not
+  persist over the full horizon. No core, model, key bit or recovery occurred.
+  O1C-0233/O1C-0234/O1C-0235 seal r255, r319 and terminal at commits
+  `03af3e1`/`ab978d2`/`2269bd1`; terminal capsule SHA is `7e3f0719…`.
+  Highest-ROI resume is an isolated adaptive-order successor that changes only
+  the arm-private selector policy between ACK and next command; the native
+  per-query reload, variable set, polarities, query, seed and budget semantics
+  remain fixed. No static `878a…` replay is authorized as new science.
 - **Invariant interpretation ledger:** O1C-0155's resident O1 Living Exact
   Search closed-loop mechanism is `PROVEN`; cold O1C-0157 `{9,10}` is only
   `UNKNOWN-AT-BUDGET`. O1C-0158 proves same-query resident proof-state

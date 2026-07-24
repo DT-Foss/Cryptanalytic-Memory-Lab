@@ -1,5 +1,22 @@
 # Ranked Next Actions
 
+## Superseding terminal ranking — O1C-0235
+
+O1C-0213 is no longer live. It completed naturally at 512×status0 and both
+processes exited code zero without intervention. This ranking supersedes every
+later instruction below to continue PID15998/16108 or wait for r255/terminal.
+
+| Rank | Action | SOTA potential | Information gain | Reuse | Cost | Decision unlocked |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | Build O1C-0236 as the minimal adaptive selector-policy successor: reuse the proven O1C-0210 native reload/actuator, atomically publish a receipt-derived valid order between ACK and next command, and keep variables, polarities, M238 query, CNF, seed and budget fixed | Exact Core/SAT plus causal adaptive-search gain | Extreme | Very high | Low | Tests whether O1 can turn the proven static order sensitivity into compounding exact progress instead of a fixed regime shift |
+| 2 | Give O1C-0236 one prospective matched execution only after its actual order SHA is proven to change and reach `solver.assume()`; compare against the completed static O1C-0213 and natural O1C-0167 histories with predeclared status/core and terminal metrics | Reproducible adaptive 256-bit search actuation | Extreme | Extreme | Medium | A status20/core/SAT event advances M238; a terminal null localizes the missing credit signal without another static sweep |
+| 3 | Preserve O1C-0166/O1C-0167/O1C-0213 terminal artifacts and every M242/M240/resident-compounding proof; never restart or reinterpret them | Exact-domain integrity | Extreme | High | None | Prevents local UNKNOWN endpoints from erasing proven architecture and exact attic results |
+
+Resume directly at O1C-0236's arm-private update policy. Do not rerun static
+selector SHA `878a…`, extend the old 512 horizon, reopen completed PIDs, or build
+a new solver. The existing native already reloads a valid order per query; only
+the frozen controller policy blocks genuine adaptation.
+
 Last ranked from terminal O1C-0155, terminal O1C-0158 M242,
 PROVEN O1C-0160 promotion, terminal O1C-0161 M240, terminal O1C-0162,
 terminal O1C-0166 M238 and terminal O1C-0167 M238. O1C-0155 naturally completed 489 queries
