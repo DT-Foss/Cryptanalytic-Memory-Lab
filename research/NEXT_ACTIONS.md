@@ -31,10 +31,18 @@ superposition-and-actuation cycle. Pair1 candidate-minus-control C/D/P is
 `+6/+4,500/-207,159,060`; cumulative adaptive r200..231 is
 `+10/+5,642/-195,324,993`. This is a measured decision/propagation tradeoff;
 terminal aggregate benefit remains open.
+Pair2's first block r232..239 now gives the largest propagation reduction so
+far: versus static control, C/D/P delta is
+`0/+1,736/-424,403,814` (`0%/+4.23518%/-10.82887%`). The frozen canonical
+route is `NOT_GREEN` solely across the structural gates because RP
+`1.4721485286` is below 1.5; do not change that metric. Cumulative adaptive
+r200..239 C/D/P is `+10/+7,378/-619,728,807`
+(`+0.00610%/+3.76723%/-3.24382%`). Pair2 remains incomplete until its
+complementary r240..247 block supplies the −score and third carrier transition.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r239, then close pair2 at r247; append ordinary status0 receipts without capsules | Tests the first block and full pair under the composed two-pair evidence field |
+| 1 | Observe O1C-0237 read-only through fixed r247; append ordinary status0 receipts without capsules | Closes Pair2's complementary block, exact contrast and third carrier transition |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

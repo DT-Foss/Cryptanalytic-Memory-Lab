@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T01:14:35+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T01:56:43+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -55,9 +55,21 @@
   is now `+10` conflicts, `+5,642` decisions and `-195,324,993` propagations
   (`+0.00763%/+3.64336%/-1.28624%`): an exact decision/propagation tradeoff,
   not yet a terminal aggregate advantage. Immutable r231 analysis is 43,553 B /
-  SHA `4dd2493b…f0c1`. Observe read-only through fixed r239, then continue the
-  frozen 19-pair ladder and Core/SAT/natural terminal. Never signal, restart or
-  mutate the live process.
+  SHA `4dd2493b…f0c1`. Pair2's first block r232..239, driven by that composed
+  field, now shows a larger work shift against static control: identical
+  `32,773` conflicts, `+1,736` decisions (`+4.23518%`) and
+  `-424,403,814` propagations (`-10.82887%`). Its frozen canonical route is
+  `NOT_GREEN` because RP `1.4721485286` misses the predeclared 1.5 guard while
+  RD passes; no metric is changed post hoc. Across adaptive r200..239,
+  candidate minus control is now `+10` conflicts, `+7,378` decisions and
+  `-619,728,807` propagations
+  (`+0.00610%/+3.76723%/-3.24382%`). This is a strong propagation reduction
+  with a decision tradeoff, not yet a completed Pair2 or terminal winner.
+  r239 stores the exact Pair2 +score `7227739910844941/84348574623` and ACK
+  publishes complementary SHA `8a77732c…7f0c` for r240. Immutable r239
+  analysis is 50,005 B / SHA `b4c3cb55…f0ed`. Observe read-only through fixed
+  r247, then continue the frozen ladder and Core/SAT/natural terminal. Never
+  signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

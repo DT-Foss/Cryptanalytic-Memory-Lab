@@ -7383,3 +7383,49 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `4dd2493b0f9478216f3a4d3b2cecf795de5d9efad0a80fe6eb0d17ae1396f0c1`.
 - **Next:** Keep the same processes untouched. Observe the first block under
   the composed two-pair field at r239 and close Pair2 at r247.
+
+## O1C-0237 r239 — first block under the two-pair superposition
+
+- **Recorded:** 2026-07-25T01:55:53+02:00.
+- **Boundary:** Exact r0..239 contains 240 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 48 complete selector ACK→native links.
+  r232..239 is Pair2's +phase and holds the four-level two-pair carrier field
+  fixed throughout.
+- **Matched work:** Candidate/control conflicts are exactly `32,773/32,773`,
+  decisions `42,726/40,990` and propagations
+  `3,494,783,764/3,919,187,578`. Candidate-minus-control is
+  `0/+1,736/-424,403,814`, or
+  `0%/+4.2351793%/-10.8288722%`. This is the strongest per-block propagation
+  reduction so far, paired with a smaller decision increase.
+- **Frozen scoring:** Candidate RP/RD/RW/K/structural score is
+  `1.4721485286/3.1347743626/2.0362203947/1.0550041664/2.1482210001`;
+  static control is GREEN at
+  `1.6701088768/3.1484908018/0.8267028547/2.2931032328/2.2931032328`.
+  Candidate is canonical `NOT_GREEN` because RP misses the unchanged 1.5 guard
+  and load-sensitive RW/K also fail. The metric and threshold remain exactly
+  predeclared; the work-vector reduction is reported separately, not promoted
+  into a rewritten GREEN criterion.
+- **Cumulative adaptive work:** Across r200..239, candidate/control C/D/P is
+  `163,869/203,225/18,485,193,915` versus
+  `163,859/195,847/19,104,922,722`. Candidate-minus-control is
+  `+10/+7,378/-619,728,807`, or
+  `+0.0061028%/+3.7672265%/-3.2438174%`.
+- **Pair2 state:** The exact +score
+  `7227739910844941/84348574623` is retained without updating carriers.
+  ACK r239 atomically publishes generation1938 with complementary full/query
+  SHA `8a77732c81dfe172a7fea44eceab58add46f2fc51de2e159f323990952987f0c` /
+  `632619bc8786f135c71bc87e3cc25f0287595806944d45f259da02f078e891ac`
+  for r240. The full Pair2 contrast and third superposition wait for r247.
+- **Classification:** `TWO_PAIR_FIELD_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  The composed field materially changes real solver work in the favorable
+  propagation direction, but a complete Pair2 and terminal aggregate judgment
+  remain `OPEN`.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count240 allowed
+  all and only r0..239 plus ACK0..239 into the sealed analyzer, with zero later
+  bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R239_FIRST_TWO_PAIR_FIELD_BLOCK_ANALYSIS_20260725T015553+0200.json`
+  is 50,005 B, mode0444, SHA
+  `b4c3cb55b5ef8ffe5cc4284d1f73d76d72a8fe6f7f065181ad4777ddff87f0ed`.
+- **Next:** Keep O1C-0237 untouched through complementary r240..247, then seal
+  Pair2's exact contrast, third carrier transition and matched pair-level work.
