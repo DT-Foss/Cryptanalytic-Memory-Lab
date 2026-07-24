@@ -7290,3 +7290,42 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
 - **Next:** Keep the same launchd/native processes untouched. Observe the first
   carrier-informed pair1 block at fixed r223 and the complete pair1 contrast at
   r231; ordinary status0 receipts remain append-only and uninterpreted.
+
+## O1C-0237 r223 — first complete carrier-informed block
+
+- **Recorded:** 2026-07-25T00:21:22+02:00.
+- **Boundary:** Exact r0..223 contains 224 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 32 complete selector ACK→native links.
+  r216..223 is pair1's frozen −phase and uses the nonzero pair0-derived carrier
+  field throughout.
+- **Candidate versus static control:** Candidate RP/RD/RW/K/structural score is
+  `1.6424517683/3.4831192245/1.7425579931/1.3725976220/2.3918309576`,
+  structural GREEN but canonical `STRUCTURAL_GREEN_COST_CONTENDED`. O1C-0213
+  control is GREEN at RP/RD/RW/K/structural score
+  `1.7115504210/3.3966895267/0.8173446635/2.4111419265/2.4111419265`.
+  Candidate/control conflicts, decisions and propagations are
+  `32,772/38,350/3,791,480,189` versus
+  `32,769/37,722/3,873,808,819`, so the exact candidate-minus-control delta is
+  `+3/+628/-82,328,630`. The learned order reduces propagations while spending
+  more decisions; this is a mixed structural tradeoff, not a one-block winner.
+- **Frozen policy state:** Block completion stores pair1's exact −score
+  `787102966606/7409753`. Pair1 is deliberately incomplete, so the existing
+  119/119 `±136,488` carrier field does not update yet. ACK r223 atomically
+  publishes generation1922 with changed full/query order SHA
+  `9533138ee140c42b1652961eca0220237cda3711467520e714ac3b8c30c4805b` /
+  `431631accdad305f8d8111afa173a985e21b37e744d1935ae12bae10c0c3b5cc`
+  for complementary r224.
+- **Classification:** `FIRST_CARRIER_INFORMED_BLOCK_MIXED_STRUCTURAL_TRADEOFF`.
+  The first learned field has now driven a complete prospective block and
+  changed real solver work. Cumulative adaptive performance, pair1 contrast and
+  its second carrier update remain `OPEN` until r231.
+- **Boundary integrity/artifact:** The checkpoint was exactly at attempt_count
+  224, so copied-boundary mode selected all and only r0..223 plus ACK0..223,
+  excluded no complete later row and supplied zero post-boundary bytes to
+  scoring. No signal, runtime write or target/reveal read occurred. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R223_FIRST_CARRIER_INFORMED_BLOCK_ANALYSIS_20260725T002122+0200.json`
+  is 36,923 B, mode0444, SHA
+  `150c484eb60216a85d3a435cb806f9b5755a361ce2a1038f5ee0450291369fd9`.
+- **Next:** Keep O1C-0237 untouched through the complementary r224..231 phase,
+  then seal the complete pair1 contrast and carrier transition at fixed r231.

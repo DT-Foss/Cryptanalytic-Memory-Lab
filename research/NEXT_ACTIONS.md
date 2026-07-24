@@ -22,10 +22,16 @@ proves that order reached `solver.assume()`. This closes the first full adaptive
 learning cycle. Both pair0 phases are structural GREEN but cost-contended
 against GREEN static controls; adaptive-only candidate-minus-control C/D/P is
 `+4/+1,142/+11,834,067`, so cumulative performance remains open.
+Pair1's first carrier-informed phase r216..223 is also structural GREEN but
+canonical cost-contended. Against its matched static control it trades
+`+3` conflicts and `+628` decisions for `-82,328,630` propagations; structural
+score is `2.3918309576` versus `2.4111419265`. This is a mixed exact breadcrumb,
+not a half-pair verdict. The frozen −score `787102966606/7409753` is retained;
+the complementary r224..231 phase must close before pair1 updates carriers.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r223, then close pair1 at r231; append ordinary status0 receipts without capsules | Tests the first carrier-informed probe block and then its complete complementary contrast |
+| 1 | Observe O1C-0237 read-only through fixed r231; append ordinary status0 receipts without capsules | Closes pair1's complementary phase, exact contrast and second carrier transition |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-24T23:50:18+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T00:22:24+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -36,9 +36,19 @@
   therefore `PROVEN`; a cumulative adaptive performance advantage remains
   `OPEN`. The immutable r215 fixed-prefix analysis is 29,477 B / SHA
   `1700ecb5…a7c`, excludes every later byte from scoring, reads no target/reveal,
-  writes no runtime file and sends no signal. Observe read-only through the
-  next fixed boundary r223, then continue the frozen 19-pair ladder and
-  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
+  writes no runtime file and sends no signal. Pair1's first carrier-informed
+  phase r216..223 is now complete. It remains structural GREEN but canonical
+  `STRUCTURAL_GREEN_COST_CONTENDED` at RP/RD/RW/K/structural score
+  `1.6424517683/3.4831192245/1.7425579931/1.3725976220/2.3918309576`;
+  matched static control is GREEN at structural score/K `2.4111419265`.
+  Candidate-minus-control work is `+3` conflicts, `+628` decisions and
+  `-82,328,630` propagations: a real mixed work redistribution, not yet a
+  pair-level advantage. r223 stores the frozen pair1 −score
+  `787102966606/7409753` and publishes the complementary order for r224;
+  the carriers remain the pair0 field until pair1 closes. Immutable r223
+  analysis is 36,923 B / SHA `150c484e…9fd9`. Observe read-only through fixed
+  r231, then continue the frozen 19-pair ladder and Core/SAT/natural terminal.
+  Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
