@@ -57,10 +57,20 @@ C/D/P is now `+11/+1,598/-622,024,104`
 (`+0.00420%/+0.49394%/-2.05875%`). This is the first complete adaptive pair
 with both structural work axes below the static control at equal conflicts;
 terminal endpoint benefit remains open.
+The first full block under that 16-level field is now sealed through r271.
+Candidate/control C/D/P is `32,774/44,014/3,767,094,264` versus
+`32,775/45,078/3,516,723,249`, an exact
+`-1/-1,064/+250,371,015` shift
+(`-0.00305%/-2.36035%/+7.11944%`). Candidate structural score remains
+`+2.83350%` over control and passes RP/RD; this is a favorable
+conflict/decision shift paid by propagation work, not another complete-pair
+winner. Pair4's +score is frozen and its complementary phase remains pending
+through r279. Cumulative adaptive r200..271 C/D/P is now
+`+10/+534/-371,653,089` (`+0.00339%/+0.14487%/-1.10183%`).
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r271, then close Pair4 at r279; append ordinary status0 receipts without capsules | Tests the first block and full pair under the four-pair/16-level evidence field |
+| 1 | Observe O1C-0237 read-only through fixed r279; append ordinary status0 receipts without capsules | Closes Pair4's exact complementary contrast, pair-level work and fifth bounded carrier transition |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

@@ -7591,3 +7591,51 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `efa67db500307bd8c3495db0e03944257e110675c969818e35611ad1b1f62b1e`.
 - **Next:** Keep the same processes untouched. Observe the first block under
   the four-pair/16-level field at r271 and close Pair4 at r279.
+
+## O1C-0237 r271 — first block under the four-pair/16-level field
+
+- **Recorded:** 2026-07-25T05:19:36+02:00.
+- **Boundary:** Exact r0..271 contains 272 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 80 complete selector ACK→native links.
+  r264..271 is Pair4's +phase and holds the 16-level four-pair carrier field
+  fixed throughout.
+- **Matched work:** Candidate/control conflicts are `32,774/32,775`, decisions
+  `44,014/45,078` and propagations
+  `3,767,094,264/3,516,723,249`. Candidate-minus-control is
+  `-1/-1,064/+250,371,015`, or
+  `-0.0030511%/-2.3603532%/+7.1194404%`. The learned field reduces conflicts
+  and decisions while spending more propagations in this block.
+- **Frozen scoring:** Candidate RP/RD/RW/K/structural score is
+  `1.5823844227/3.2182999878/2.0045636126/1.1257693453/2.2566762658`;
+  static control is `NOT_GREEN` at
+  `1.4893019405/3.2336015024/0.8428780642/2.1944951566/2.1944951566`.
+  Candidate is structurally GREEN and its structural score is
+  `+2.8335041%` over control, but its canonical route remains
+  `STRUCTURAL_GREEN_COST_CONTENDED` due load-sensitive RW/K. Control misses
+  only the unchanged RP 1.5 gate. No metric or threshold changed.
+- **Cumulative adaptive work:** Across r200..271, candidate/control C/D/P is
+  `294,961/369,133/33,358,797,130` versus
+  `294,951/368,599/33,730,450,219`. Candidate-minus-control is
+  `+10/+534/-371,653,089`, or
+  `+0.0033904%/+0.1448729%/-1.1018326%`.
+- **Pair4 state:** The exact +score
+  `456997647607808/4832908683` is retained without updating carriers.
+  ACK r271 atomically publishes generation1970 with complementary full/query
+  SHA `4ff95f1287e284fb25fed6c179b5c115c1328307016ce253f7bf24b9b2fd5821` /
+  `db878c3e0b6887bf6cc193b16f0834954224ef07418dc45f1aa01cbfc65f069e`
+  for r272. Native observation of that publication is outside the r271
+  boundary; the full Pair4 contrast and fifth carrier update wait for r279.
+- **Classification:** `FOUR_PAIR_FIELD_CONFLICT_DECISION_REDUCTION_PROPAGATION_TRADEOFF`.
+  The four-pair field preserves a favorable conflict/decision shift in one
+  complete prospective block but gives back propagation work. A complete
+  Pair4, terminal aggregate advantage, Core/SAT/model, bit and key recovery
+  remain `OPEN`.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count272 allowed
+  all and only r0..271 plus ACK0..271 into the sealed analyzer, with zero later
+  bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R271_FIRST_FOUR_PAIR_FIELD_BLOCK_ANALYSIS_20260725T051936+0200.json`
+  is 76,222 B, mode0444, SHA
+  `0773ce75b229972e65a9681b4bb10ea42e75da52cea80fe963e8e5b943a3770f`.
+- **Next:** Keep O1C-0237 untouched through complementary r272..279, then seal
+  Pair4's exact contrast, pair-level work and fifth carrier transition.

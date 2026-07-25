@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T04:35:03+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T05:19:36+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -120,7 +120,24 @@
   `PROVEN_FIRST_COMPLETE_ADAPTIVE_PAIR_STRUCTURAL_WORK_ADVANTAGE_AND_FOUR_PAIR_16_LEVEL_ACTUATION`;
   terminal aggregate advantage, Core/SAT/model, bit and key recovery remain
   `OPEN`. Immutable r263 analysis is 69,702 B / SHA `efa67db5…2b1e`.
-  Observe read-only through fixed r271, close Pair4 at r279, then continue the
+  The first complete block under that four-pair/16-level field is now sealed at
+  r271. Candidate/control C/D/P is
+  `32,774/44,014/3,767,094,264` versus
+  `32,775/45,078/3,516,723,249`: exact delta
+  `-1/-1,064/+250,371,015`, or
+  `-0.00305%/-2.36035%/+7.11944%`. The learned field reduces conflicts and
+  decisions but spends more propagations in this block. Candidate structural
+  score `2.2566762658` is `+2.83350%` over control `2.1944951566`;
+  candidate is structural GREEN but canonical
+  `STRUCTURAL_GREEN_COST_CONTENDED`, while control is `NOT_GREEN` solely at
+  the unchanged RP gate. No threshold changed. Across adaptive r200..271,
+  candidate minus control is `+10/+534/-371,653,089`
+  (`+0.00339%/+0.14487%/-1.10183%`). This is
+  `FOUR_PAIR_FIELD_CONFLICT_DECISION_REDUCTION_PROPAGATION_TRADEOFF`, not yet
+  complete Pair4 or a terminal winner. ACK r271 publishes complementary
+  full/query SHA `4ff95f12…5821` / `db878c3e…069e` for r272; native observation
+  is outside the r271 boundary. Immutable r271 analysis is 76,222 B / SHA
+  `0773ce75…770f`. Observe read-only through fixed r279, then continue the
   frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
   the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
