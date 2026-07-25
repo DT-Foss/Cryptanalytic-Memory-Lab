@@ -60,6 +60,16 @@ No speedup is claimed: cumulative candidate wall is `+344.97%` against control
 under different concurrent machine load, so walltime is descriptive and
 confounded.
 
+The later fixed r303 block keeps conflicts exactly equal and reduces
+propagations `3,942,913,612→3,559,012,941` (`-9.73647%`) while increasing
+decisions `37,070→42,236` (`+13.93580%`). Across adaptive r200..303,
+candidate-minus-control is `+14/+1,176/-783,146,381` C/D/P
+(`+0.00329%/+0.21333%/-1.62304%`). Thus r295 remains the first fixed
+cumulative dual-axis crossover, but it is not a claim that both axes stay
+lower at every later prefix. The r303 artifact SHA-256 is
+`dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
+Complete Pair6 and its next carrier update remain open until r311.
+
 ## Not established
 
 - No exact attacker-valid recovery of an unknown 256-bit ChaCha20 key.

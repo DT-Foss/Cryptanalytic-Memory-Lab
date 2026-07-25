@@ -152,6 +152,18 @@ science boundary, at witness SHA
 This is not a runtime-speedup claim: cumulative candidate wall is `+344.97%`
 under unmatched concurrent load and remains descriptive/confounded.
 
+The next prospective block r296..303 is also frozen. At equal `32,775`
+conflicts, the six-pair field reduces propagations by `383,900,671`
+(`-9.73647%`) while adding `5,166` decisions (`+13.93580%`). Cumulative
+adaptive r200..303 C/D/P becomes
+`+14/+1,176/-783,146,381`
+(`+0.00329%/+0.21333%/-1.62304%`): the propagation effect persists and grows,
+while r295's decision crossover is not sustained at this later prefix. The
+immutable 102,481-byte r303 analysis SHA is
+`dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
+This discloses a solver-work tradeoff, not Pair6 completion, a speedup,
+key-entropy reduction or recovery.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

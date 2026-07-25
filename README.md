@@ -71,14 +71,15 @@ The adaptive policy has now completed six complementary evidence pairs:
   native r296 subsequently reports `updated` and the exact published SHA inside
   `solver.assume()` (an actuation receipt outside the fixed r295 analysis).
 
-Two strict predeclared structural-work gains and the later Pair5/cumulative
-crossover are retained:
+Two strict predeclared structural-work gains, the later Pair5/cumulative
+crossover and the first six-pair-field readout are retained:
 
 | Boundary | Candidate vs static O1 control |
 |---|---|
 | Complete Pair3, r248..263 | Equal `65,546` conflicts; decisions `92,180→85,077` (`-7.70558%`); propagations `7,377,673,172→7,357,129,434` (`-0.27846%`). |
 | First 32-level-field block, r280..287 | Equal `32,775` conflicts; decisions `44,521→40,550` (`-8.91939%`); propagations `3,845,275,892→3,761,586,697` (`-2.17642%`). |
 | Complete Pair5, r280..295 | D/P crossover with a four-conflict tradeoff: conflicts `65,548→65,552` (`+0.00610%`); decisions `103,615→94,653` (`-8.64933%`); propagations `7,206,950,757→7,148,056,632` (`-0.81719%`). This is not a third pass of H-139's equal-or-lower-conflict pair gate. |
+| First six-pair-field block, r296..303 | Equal `32,775` conflicts; propagations `3,942,913,612→3,559,012,941` (`-9.73647%`) with decisions `37,070→42,236` (`+13.93580%`). This is a large propagation reduction with an explicit decision tradeoff, not a dual-axis pass. |
 
 Across the complete adaptive prefix r200..295, candidate/control C/D/P is
 `393,285/510,207/43,909,758,608` versus
@@ -90,6 +91,19 @@ O1 control, with near-identical conflicts. It is a solver-work result, not yet
 a key-entropy or recovery result. No wall-clock speedup is claimed: cumulative
 candidate/control wall is `34,176,042,225/7,680,452,024 µs` (`+344.97%`) under
 confounded concurrent machine load, so wall remains descriptive only.
+
+The next fixed boundary r303 tests the first complete block driven by that
+six-pair field. Candidate/control C/D/P is
+`32,775/42,236/3,559,012,941` versus
+`32,775/37,070/3,942,913,612`: exact delta
+`0/+5,166/-383,900,671`, or
+`0%/+13.93580%/-9.73647%`. Across adaptive r200..303, the exact cumulative
+delta is now `+14/+1,176/-783,146,381`
+(`+0.00329%/+0.21333%/-1.62304%`). The propagation advantage therefore
+strengthens while the r295 decision crossover does not persist through this
+next block. Both fixed observations remain valid; complete Pair6 at r311 is the
+predeclared test of whether the complementary phase resolves or reinforces the
+tradeoff.
 
 The fixed r295 artifact is
 [O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json)
@@ -105,7 +119,11 @@ The ordinary post-boundary native link is frozen separately as
 (5,854 bytes, mode `0444`, SHA-256
 `c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4`);
 it is explicitly mechanism evidence, not a new science boundary.
-The uninterrupted process continues toward the next fixed block boundary r303,
+The latest fixed
+[r303 six-pair-field analysis](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R303_FIRST_SIX_PAIR_FIELD_BLOCK_ANALYSIS_20260725T082019+0200.json)
+is 102,481 bytes, mode `0444`, SHA-256
+`dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
+The uninterrupted process continues toward complete Pair6 at r311,
 the frozen 19-pair horizon at r503, exploit r504..511 and its natural terminal.
 
 ## Architecture
@@ -199,8 +217,9 @@ The repository currently establishes:
 - adaptive six-pair holographic evidence compounding through 62 occupied signed
   levels in 238 fixed coordinates;
 - prospectively fixed blocks with simultaneous decision and propagation
-  reduction, plus the first cumulative adaptive prefix with both axes below the
-  static O1 control.
+  reduction, the first cumulative adaptive prefix with both axes below static
+  O1 control, and a later equal-conflict six-pair block that exchanges
+  `+13.93580%` decisions for `-9.73647%` propagations.
 
 It does not yet claim an attacker-valid recovery of a fresh unknown ChaCha20
 key or a practical break of ChaCha20. That boundary is exact and does not
@@ -265,16 +284,19 @@ PYTHONPATH=src .venv/bin/python -m pytest -q \
   scratch/o1c0236_adaptive_assumption_actuation/test_analyze_o1c0236.py \
   scratch/o1c0237_launchd_adaptive_assumption_actuation/test_analyze_o1c0237.py
 
-# Verify the currently strongest fixed boundary artifact
+# Verify the strongest dual-axis boundary and latest fixed boundary
 artifact=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json
 census=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIX_PAIR_CARRIER_CENSUS_20260725T074951+0200.json
 witness=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R296_SIX_PAIR_NATIVE_ACTUATION_WITNESS_20260725T075720+0200.json
+latest=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R303_FIRST_SIX_PAIR_FIELD_BLOCK_ANALYSIS_20260725T082019+0200.json
 test "$(shasum -a 256 "$artifact" | cut -d ' ' -f 1)" = \
   abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2
 test "$(shasum -a 256 "$census" | cut -d ' ' -f 1)" = \
   ddcb54522df1bfaa7ec8eaacf5f95d3d89c9974766c73dcbfd388080764546c5
 test "$(shasum -a 256 "$witness" | cut -d ' ' -f 1)" = \
   c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4
+test "$(shasum -a 256 "$latest" | cut -d ' ' -f 1)" = \
+  dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2
 jq -e '
   .candidate_endpoint.receipt_count == 296 and
   .candidate_endpoint.status_counts["0"] == 296 and
@@ -307,6 +329,25 @@ jq -e '
     .receipt_r296.assumption_order_sha256 and
   .receipt_r296.selector_reload_status == "updated"
 ' "$witness"
+jq -e '
+  .candidate_endpoint.receipt_count == 304 and
+  .candidate_endpoint.status_counts["0"] == 304 and
+  .candidate_endpoint.core_count == 0 and
+  .candidate_endpoint.model_count == 0 and
+  .matched_blocks[-1].sequence_start == 296 and
+  .matched_blocks[-1].sequence_end == 303 and
+  .matched_blocks[-1].candidate.totals.conflicts == 32775 and
+  .matched_blocks[-1].control.totals.conflicts == 32775 and
+  (.matched_blocks[-1].candidate.totals.decisions -
+    .matched_blocks[-1].control.totals.decisions) == 5166 and
+  (.matched_blocks[-1].candidate.totals.propagations -
+    .matched_blocks[-1].control.totals.propagations) == -383900671 and
+  .aggregate.cumulative_delta_candidate_minus_control.decisions == 1176 and
+  .aggregate.cumulative_delta_candidate_minus_control.propagations == -783146381 and
+  .bounded_snapshot.runtime_files_written == false and
+  .bounded_snapshot.process_signals_sent == false and
+  .bounded_snapshot.target_or_reveal_read == false
+' "$latest"
 
 # Portable package smoke paths
 .venv/bin/o1-crypto-lab benchmark \

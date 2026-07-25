@@ -106,10 +106,24 @@ ACK r295 publishes generation1994 and full/query SHA `a53d242b…508e` /
 `210b4971…844`; native r296 naturally confirms selector `updated`, generation
 1994 and that exact SHA in `solver.assume()`. This is the ordinary actuation
 link, not a new science boundary.
+The first full block under this six-pair field is now fixed through r303.
+Candidate/control C/D/P is
+`32,775/42,236/3,559,012,941` versus
+`32,775/37,070/3,942,913,612`: exact
+`0/+5,166/-383,900,671`
+(`0%/+13.93580%/-9.73647%`). The six-pair field therefore produces a large
+equal-conflict propagation reduction with a decision tradeoff, not another
+dual-axis pass. Across adaptive r200..303 the cumulative delta is
+`+14/+1,176/-783,146,381`
+(`+0.00329%/+0.21333%/-1.62304%`): propagation saving grows, while the first
+r295 decision crossover does not persist through this next block. Pair6's
+frozen +score is `3790638856092/45035675`; ACK r303 publishes the complementary
+full/query SHA `30f56e13…27cb` / `79bf26da…cca0` for r304. Native observation
+is outside the r303 boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r303; r296's ordinary ACK→native actuation link is already exact and needs no capsule | Measures the first complete block under the six-pair carrier field without changing the frozen ladder |
+| 1 | Observe O1C-0237 read-only through complete Pair6 at fixed r311; ordinary receipts and r304 actuation need no separate capsule | Resolves the six-pair-field decision/propagation tradeoff with the already frozen complementary phase |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

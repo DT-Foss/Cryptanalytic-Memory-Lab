@@ -1,5 +1,19 @@
 # Release notes
 
+## Post-`v0.2.0` live continuation
+
+- O1C-0237 reached the predeclared r303 boundary without intervention.
+- The first complete block under the six-pair field holds conflicts equal and
+  reduces propagations by `9.73647%` with a `13.93580%` decision tradeoff.
+- Across adaptive r200..303, cumulative propagation work is `1.62304%` below
+  static O1 control; decisions are `0.21333%` above it. The r295 first
+  cumulative dual-axis crossover remains exact but is not claimed to persist at
+  every later prefix.
+- The immutable 102,481-byte matched analysis has SHA-256
+  `dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
+- Pair6 completion, terminal advantage, Core/SAT/model, entropy reduction and
+  key recovery remain open. The sole live arm continues unchanged to r311.
+
 ## `v0.2.0` — 2026-07-25
 
 Living Exact Search and adaptive O1 assumption-actuation continuation, published

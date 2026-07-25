@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T07:57:20+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T08:20:26+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -215,7 +215,22 @@
   its complete carrier census is 5,006 B, mode0444, SHA `ddcb5452…46c5`;
   the r296 mechanism-only native witness is 5,854 B, mode0444, SHA
   `c888d9c2…b4b4`.
-  Observe read-only through fixed r303, then continue the frozen ladder and
+  The first complete block under that six-pair field is now fixed through r303.
+  At exactly equal `32,775` conflicts, candidate/control D/P is
+  `42,236/3,559,012,941` versus `37,070/3,942,913,612`: exact delta
+  `+5,166/-383,900,671`
+  (`+13.93580%/-9.73647%`). This is a large propagation reduction with a
+  decision tradeoff, not another dual-axis pass. Across adaptive r200..303,
+  cumulative C/D/P is
+  `426,060/552,443/47,468,771,549` versus
+  `426,046/551,267/48,251,917,930`: delta
+  `+14/+1,176/-783,146,381`
+  (`+0.00329%/+0.21333%/-1.62304%`). Thus r295 remains the first fixed
+  cumulative dual-axis crossover, but its decision advantage does not persist
+  through r303; cumulative propagation savings increase. The immutable r303
+  analysis is 102,481 B, mode0444, SHA `dd03fbd4…07cb2`, and records zero
+  signals, runtime writes or target/reveal reads. Observe read-only through
+  complete Pair6 at fixed r311, then continue the frozen ladder and
   Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact

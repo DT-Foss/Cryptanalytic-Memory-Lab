@@ -291,3 +291,18 @@ fixed-prefix/pair structural-work evidence is `PROVEN` on this identity.
 H140's terminal endpoint, cross-identity generalization, Core/SAT/model, key
 bit, entropy and recovery limbs remain `OPEN`; wall is `+344.97%` under
 unmatched load and supports no speedup claim.
+
+**O1C-0237 r303 amendment:** The first complete block under the six-pair field
+does not erase or replay r295. At equal `32,775` conflicts, r296..303 uses
+`383,900,671` fewer propagations (`-9.73647%`) and `5,166` more decisions
+(`+13.93580%`) than static O1 control. Across adaptive r200..303, cumulative
+C/D/P delta is `+14/+1,176/-783,146,381`
+(`+0.00329%/+0.21333%/-1.62304%`). The r295 first fixed cumulative dual-axis
+crossover therefore remains historically true but is not sustained on the
+decision axis through r303; the cumulative propagation reduction strengthens.
+Pair6 is only half complete: its +score `3790638856092/45035675` is frozen,
+while complementary score, contrast and seventh carrier update remain
+prospectively reserved for r311. Classification is
+`FIRST_SIX_PAIR_FIELD_EQUAL_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+No new Core/SAT/model, key bit, entropy, recovery, speedup or cross-identity
+claim follows.

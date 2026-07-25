@@ -7849,3 +7849,63 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and score only the next predeclared complete block at r303,
   then continue the frozen 19-pair ladder through r503, exploit r504..511 and
   natural terminal.
+
+## O1C-0237 r303 — first block under the six-pair/62-level field
+
+- **Recorded:** 2026-07-25T08:20:26+02:00.
+- **Boundary:** Exact r0..303 contains 304 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model/public-verification rows and 112 complete
+  selector ACK→native links. The frozen analyzer admits exactly r0..303 and the
+  matched O1C-0213 control prefix. Candidate and ACK source prefixes contain no
+  incomplete tail or post-boundary byte.
+- **Matched work:** r296..303 holds the six-pair carrier field and full/query
+  order SHA
+  `a53d242b8a51140ec1a47b9f6223eab30f84607eb83ad19c6df8cc78ace5508e` /
+  `210b49710370d2512104a0128dbf146bc571bc5dc672d2a7e07affaf49340844`
+  fixed throughout. Candidate/control C/D/P is
+  `32,775/42,236/3,559,012,941` versus
+  `32,775/37,070/3,942,913,612`. Candidate-minus-control is exactly
+  `0/+5,166/-383,900,671`, or
+  `0%/+13.935797140545%/-9.736471776395%`.
+- **Frozen scoring:** Candidate RP/RD/RW/K/structural score is
+  `1.58121700198/2.86680006462/1.66335554187/1.27999817671/2.12909206082`;
+  static control is GREEN at
+  `1.72314376077/3.47808104915/0.82198966190/2.44810817966/2.44810817966`.
+  Candidate passes RP/RD and is structurally GREEN, but its canonical route is
+  `STRUCTURAL_GREEN_COST_CONTENDED` because load-sensitive RW/K fail. No
+  threshold or metric changed.
+- **Cumulative adaptive work:** Across r200..303, candidate/control C/D/P is
+  `426,060/552,443/47,468,771,549` versus
+  `426,046/551,267/48,251,917,930`. Exact delta is
+  `+14/+1,176/-783,146,381`, or
+  `+0.003286030147%/+0.213326754549%/-1.623036792312%`.
+  Relative to r295, propagation saving grows
+  `399,245,710→783,146,381`, while the first fixed decision crossover changes
+  from `-3,990` to a `+1,176` decision tradeoff. Both boundaries remain exact;
+  r303 does not retroactively reinterpret r295.
+- **Pair6 state/publication:** The first phase score
+  `3790638856092/45035675` is frozen. Pair6 is not complete, so no contrast or
+  seventh carrier update exists yet. ACK r303 atomically publishes generation
+  2002 with complementary full/query SHA
+  `30f56e13f2637adcf289ddc6647a9279911b40613de0fba6965039b032ab27cb` /
+  `79bf26da3afce647c7c6345a37d39460d4f9cc8784b88afceb72059981abcca0`
+  for r304; native observation is outside this boundary.
+- **Classification:**
+  `FIRST_SIX_PAIR_FIELD_EQUAL_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  This is a prospective equal-conflict search-geometry result, not a
+  simultaneous D/P pass, complete Pair6, terminal winner, Core/SAT/model, bit,
+  entropy, key recovery or cross-identity result.
+- **Wall scope:** Candidate/control r296..303 wall is
+  `2,438,726,136/668,055,539 µs` (`+265.04841%`), and cumulative adaptive wall
+  is `36,614,768,361/8,348,507,563 µs` (`+338.57861%`). Both are descriptive
+  and load-confounded; no speedup is claimed.
+- **Boundary integrity/artifact:** The analyzer records zero process signals,
+  zero runtime writes and zero target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R303_FIRST_SIX_PAIR_FIELD_BLOCK_ANALYSIS_20260725T082019+0200.json`
+  is 102,481 B, mode0444, SHA
+  `dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and close complete Pair6 only at fixed r311, then continue
+  the frozen 19-pair ladder through r503, exploit r504..511 and natural
+  terminal.
