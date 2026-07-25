@@ -385,6 +385,61 @@ expected/observed/assumption full-order SHA
 It confirms continuity only and creates no new capsule or boundary. The next
 publication boundary is the precommitted r407 complement.
 
+The precommitted complementary half now completes Pair12—the thirteenth
+adaptive pair—at r407. Exact non-retrospective r0..407 contains 408×status0,
+zero Core/model/terminal and 216 complete durable ACK→native links. Native
+r400..407 authenticates the r399-published full/query SHA
+`813c5b33…4f17` / `a95b8737…f39c` at generations2098..2105.
+Complementary-block candidate/control C/D/P is
+`32,778/51,800/3,095,476,633` versus
+`32,772/45,149/3,243,967,258`, exact
+`+6/+6,651/-148,490,625`
+(`+0.018308%/+14.731223%/-4.577439%`), route
+`NOT_GREEN|NOT_GREEN`.
+
+Complete Pair12 r392..407 candidate/control C/D/P is
+`65,548/115,858/6,614,503,694` versus
+`65,543/93,498/6,590,052,255`, exact
+`+5/+22,360/+24,451,439`
+(`+0.007629%/+23.914950%/+0.371036%`). Pair12 itself is adverse on all
+three C/D/P axes relative to static control: the complementary half reverses
+propagation direction but does not fully erase the first-half cost. Exact
+contrast `-4.7035999911%` (`-47,036 ppm`) raises `completed_pairs` to 13.
+
+The byte-identical r407 checkpoint state keeps all 238 carriers nonzero in 231
+signed levels / 226 magnitudes; positive/negative is `116/122`, range
+`-836,592..+656,915`, minimum magnitude `218`, L1 `54,354,123`, signed sum
+`5`, canonical carrier SHA
+`09ec4c13006ccd286d23dd2d953a6673d14008e193bef562b3cd2b9365468663`.
+Relative to r391, all 238 coordinates changed and 12 flipped sign. r407 is
+therefore the strongest bounded-state differentiation in the published
+ladder.
+
+Across adaptive r200..407, candidate/control C/D/P is
+`852,122/1,186,403/91,724,732,191` versus
+`852,092/1,130,494/93,807,405,720`, exact
+`+30/+55,909/-2,082,673,529`
+(`+0.003521%/+4.945537%/-2.220159%`). r383 retains the maximum cumulative
+propagation advantage, and r391 retains the strongest positive complete-pair
+result.
+
+The immutable r407 analysis/state artifacts are 187,102/7,478 bytes, mode0444,
+with SHA-256
+`51a749ebbe1acad46b2228ff9964451e38d8b7d696bcc379bfbb1a226f8c9df8` /
+`818c0835a5d4189be0f43f6a806925c63440c6c1736199588afbbd2b6c95e01c`.
+ACK r407 publishes generation2106 and full/query order
+`6e862112…e5ddf` / `2e9dfc74…8778` for r408, whose native receipt is pending
+inside the fixed r407 artifact. Outside that boundary, the ordinary later r408
+receipt reports status0, `selector_reload_status=updated` and identical
+expected/observed/assumption generation2106 and full-order SHA
+`6e862112c25932cc69c8319637bb8cc17a4bb759c2f49b7d4e3936d5743e5ddf`.
+It confirms continuity only and creates no new capsule or science boundary.
+The tight classification is
+`PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+This is not key/entropy recovery, terminal efficacy, speedup or cross-identity
+generalization. The next fixed publication boundary is the r415 first
+thirteen-pair-field block.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

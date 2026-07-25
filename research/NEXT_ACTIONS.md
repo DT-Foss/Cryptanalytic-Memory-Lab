@@ -234,11 +234,31 @@ ordinary later r400 status0 receipt confirms `updated`, generation2098 and
 exact expected/observed/assumption full-order SHA `813c5b33…4f17` inside
 `solver.assume()`; this is continuity outside the artifact, not a new capsule
 or boundary.
+The fixed r407 complement has now arrived. Native r400..407 changes block
+C/D/P by `+6/+6,651/-148,490,625`
+(`+0.018308%/+14.731223%/-4.577439%`), route
+`NOT_GREEN|NOT_GREEN`. Complete Pair12 r392..407 is
+`+5/+22,360/+24,451,439`
+(`+0.007629%/+23.914950%/+0.371036%`): the complement recovers local
+propagations, but the pair remains adverse on all three work axes. Its
+`-4.7035999911%` contrast updates the bounded field to thirteen complete pairs,
+231 signed levels and 226 magnitudes; all 238 coordinates change versus r391
+and 12 flip sign. Cumulative r200..407 remains
+`+30/+55,909/-2,082,673,529`
+(`+0.003521%/+4.945537%/-2.220159%`). Preserve the hierarchy: r383 is the
+cumulative propagation maximum, r391 the strongest positive complete-pair work
+gain and r407 the strongest bounded-state differentiation. ACK r407 publishes
+generation2106/r408 order `6e862112…e5ddf` / `2e9dfc74…8778`; native proof
+is pending inside the fixed r407 artifact. The ordinary later r408 status0
+receipt confirms `updated`, generation2106 and exact
+expected/observed/assumption full-order SHA `6e862112…e5ddf` inside
+`solver.assume()`; this is continuity outside the artifact, not a new capsule
+or boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through complete Pair12 at fixed r407; ordinary r400..406 receipts need no capsule | Tests whether the adverse first polarity survives or reverses under its frozen complement |
-| 2 | At r407, score only the already-fixed complete-pair metrics, exact ACK→native chain and bounded-state transition; do not prune or change thresholds from r399 alone | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
+| 1 | Observe O1C-0237 read-only through the first thirteen-pair-field block at fixed r415; ordinary r408..414 receipts need no capsule | Tests the newly differentiated 231-level state natively without changing the frozen metric |
+| 2 | At r415, score only the already-fixed block metrics and exact ACK→native chain; retain adverse Pair12 without prune or resweep | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236

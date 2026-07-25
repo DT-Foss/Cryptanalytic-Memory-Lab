@@ -16,6 +16,50 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r407 thirteen-pair amendment — 2026-07-25
+
+Exact non-retrospective r0..407 freezes 408×status0, zero Core/model/terminal
+rows and 216 durable ACK→native links. Native r400..407 proves generation
+2098..2105 and full/query order `813c5b33…4f17` / `a95b8737…f39c`
+throughout `solver.assume()`. Its candidate-minus-control C/D/P is
+`+6/+6,651/-148,490,625`
+(`+0.018308%/+14.731223%/-4.577439%`), route
+`NOT_GREEN|NOT_GREEN`.
+
+Complete Pair12 r392..407 is
+`+5/+22,360/+24,451,439`
+(`+0.007629%/+23.914950%/+0.371036%`). The complementary half reverses the
+first half's propagation increase, but the completed pair remains adverse on
+conflicts, decisions and propagations. Exact contrast `-4.7035999911%`
+(`-47,036 ppm`) completes the thirteenth pair and updates the carrier field.
+Across adaptive r200..407, candidate/control C/D/P is
+`852,122/1,186,403/91,724,732,191` versus
+`852,092/1,130,494/93,807,405,720`, exact delta
+`+30/+55,909/-2,082,673,529`
+(`+0.003521%/+4.945537%/-2.220159%`).
+
+The paired immutable snapshot freezes thirteen completed pairs in the same
+bounded 238-coordinate state: all carriers remain nonzero at 231 signed
+levels / 226 magnitudes, positive/negative `116/122`, range
+`-836,592..656,915`, minimum absolute `218`, L1 `54,354,123`, sum `5`,
+carrier SHA `09ec4c13…8663`. All 238 coordinates change versus r391 and 12
+flip sign. Analysis/policy SHAs are `51a749eb…c9df8` /
+`818c0835…5e01c`. The narrow classification is
+`PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+
+Keep the hierarchy explicit: r383 retains maximum cumulative propagation
+advantage, r391 retains strongest positive complete-pair work gain, and r407
+provides strongest bounded-state differentiation. The adverse pair is a
+mechanism breadcrumb, not authority to prune, resweep or launch another arm.
+ACK r407 publishes generation2106/r408 full/query order
+`6e862112…e5ddf` / `2e9dfc74…8778`; native proof is outside this exact
+boundary and remains pending here. The ordinary later r408 status0 receipt
+confirms `updated`, generation2106 and exact expected/observed/assumption
+full-order SHA `6e862112…e5ddf` inside `solver.assume()`. This is continuity
+outside the artifact, not a new capsule or science boundary. Keep the resident
+process untouched through the first thirteen-pair-field block at fixed r415,
+then the frozen ladder through r503, exploit r504..511 and natural terminal.
+
 ## O1C-0237 r399 adverse first-half amendment — 2026-07-25
 
 Exact non-retrospective r0..399 freezes 400×status0, zero Core/model/terminal

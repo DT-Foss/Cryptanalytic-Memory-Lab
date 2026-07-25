@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T17:54:09+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T18:37:46+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -384,7 +384,7 @@
   `PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
   The r399 boundary below supersedes this resume point without weakening the
   r391 complete-pair/229-level claim.
-- **Current r399 boundary:** Exact non-retrospective r0..399 ends 400×status0
+- **r399 first-block boundary:** Exact non-retrospective r0..399 ends 400×status0
   with zero Core/model/terminal and 208 complete durable ACK→native links.
   Native r392..399 proves full/query SHA `efc2ef7c…d96e` /
   `a9ee0185…1d1d`, generations2090..2097. Candidate/control block C/D/P is
@@ -418,9 +418,56 @@
   Classification is
   `PROVEN_TWELVE_PAIR_FIELD_R392_R399_NATIVE_ACTUATION_AND_MIXED_ONE_CONFLICT_REDUCTION_WITH_DECISION_PROPAGATION_INCREASE`,
   explicitly subordinate to the retained r391 strongest complete-pair class.
-  Observe read-only through the precommitted complementary r407 boundary, then
-  continue the frozen ladder and Core/SAT/natural terminal. Never signal,
-  restart or mutate the live process.
+  The complete r407 boundary below supersedes this resume point without
+  weakening the narrow r399 native-actuation claim.
+- **Current r407 boundary (strongest bounded-state differentiation):** Exact
+  non-retrospective r0..407 ends 408×status0 with zero Core/model/terminal and
+  216 complete durable ACK→native links. Native r400..407 proves full/query
+  SHA `813c5b33…4f17` / `a95b8737…f39c` at generations2098..2105.
+  Complementary-block candidate/control C/D/P is
+  `32,778/51,800/3,095,476,633` versus
+  `32,772/45,149/3,243,967,258`, exact
+  `+6/+6,651/-148,490,625`
+  (`+0.018308%/+14.731223%/-4.577439%`), route
+  `NOT_GREEN|NOT_GREEN`.
+  Complete Pair12 r392..407 candidate/control C/D/P is
+  `65,548/115,858/6,614,503,694` versus
+  `65,543/93,498/6,590,052,255`, exact
+  `+5/+22,360/+24,451,439`
+  (`+0.007629%/+23.914950%/+0.371036%`). Pair12 itself is adverse on all
+  three C/D/P axes relative to static control: the complementary half reverses
+  propagation direction but does not fully erase the first-half cost. Exact
+  contrast `-4.7035999911%` (`-47,036 ppm`) completes Pair12 and raises
+  `completed_pairs` to 13.
+  The byte-identical checkpoint state keeps all 238 carriers nonzero in 231
+  signed levels / 226 magnitudes; positive/negative is `116/122`, range
+  `-836,592..+656,915`, minimum magnitude `218`, L1 `54,354,123`, signed sum
+  `5`, canonical carrier SHA
+  `09ec4c13006ccd286d23dd2d953a6673d14008e193bef562b3cd2b9365468663`.
+  Relative to r391, all 238 coordinates changed and 12 flipped sign.
+  Across adaptive r200..407, candidate/control C/D/P is
+  `852,122/1,186,403/91,724,732,191` versus
+  `852,092/1,130,494/93,807,405,720`, exact
+  `+30/+55,909/-2,082,673,529`
+  (`+0.003521%/+4.945537%/-2.220159%`). r383 retains the maximum cumulative
+  propagation advantage and r391 retains the strongest positive complete-pair
+  result; r407 is the strongest bounded-state differentiation.
+  Analysis/state artifacts are 187,102/7,478 B, mode0444, SHA
+  `51a749ebbe1acad46b2228ff9964451e38d8b7d696bcc379bfbb1a226f8c9df8` /
+  `818c0835a5d4189be0f43f6a806925c63440c6c1736199588afbbd2b6c95e01c`.
+  ACK r407 publishes generation2106 and full/query SHA
+  `6e862112…e5ddf` / `2e9dfc74…8778` for r408, whose native receipt is
+  pending inside the fixed r407 artifact. Outside that boundary, the ordinary
+  later r408 receipt reports status0, `selector_reload_status=updated` and
+  identical expected/observed/assumption generation2106 and full-order SHA
+  `6e862112c25932cc69c8319637bb8cc17a4bb759c2f49b7d4e3936d5743e5ddf`;
+  it confirms continuity only and creates no new capsule or science boundary.
+  Classification is
+  `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  This is not a key/entropy/recovery, terminal, speedup or cross-identity
+  generalization claim. Observe read-only through the fixed r415 first
+  thirteen-pair-field block, then continue the frozen ladder and
+  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

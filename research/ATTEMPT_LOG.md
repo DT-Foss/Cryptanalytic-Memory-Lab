@@ -8574,3 +8574,73 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
 - **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
   receipts read-only and close Pair12 only at fixed r407, then continue the
   frozen 19-pair ladder through r503, exploit r504..511 and natural terminal.
+
+## O1C-0237 r407 — thirteenth complete pair and 231-level bounded field
+
+- **Recorded:** 2026-07-25T18:28:36+02:00.
+- **Boundary:** Exact non-retrospective r0..407 contains 408 contiguous status0
+  receipts/ACKs, zero Core/model/terminal rows and 216 unique contiguous
+  durable ACK→native links.
+- **Native actuation:** Every r400..407 receipt proves generation2098..2105
+  and full/query SHA
+  `813c5b33790640f7e10ca7c3e0cc28691c8db6c99df2924128acf90a87c84f17` /
+  `a95b873710e2d9c567ce8f80a109dd74d7bb9e66233a79c7be4febbfb392f39c`
+  inside `solver.assume()`.
+- **Complementary block:** Candidate-minus-control r400..407 C/D/P is
+  `+6/+6,651/-148,490,625`
+  (`+0.018308%/+14.731223%/-4.577439%`), route
+  `NOT_GREEN|NOT_GREEN`. The complement reverses the first half's local
+  propagation increase, but adds conflicts and decisions.
+- **Complete Pair12:** Candidate-minus-control r392..407 C/D/P is
+  `+5/+22,360/+24,451,439`
+  (`+0.007629%/+23.914950%/+0.371036%`). Thus the completed pair remains
+  adverse on all three work axes even though its complementary half recovers
+  most of the propagation cost.
+- **Exact learning event:** Plus/minus scores
+  `3639153166439/65917280` and `6765056427849728/111528342429` produce
+  contrast `-4.7035999911%` (policy-rounded `-47,036 ppm`), complete Pair12
+  and update the bounded field to thirteen completed pairs.
+- **Cumulative adaptive work:** r200..407 candidate/control C/D/P is
+  `852,122/1,186,403/91,724,732,191` versus
+  `852,092/1,130,494/93,807,405,720`, exact
+  `+30/+55,909/-2,082,673,529`
+  (`+0.003521%/+4.945537%/-2.220159%`). The cumulative propagation reduction
+  remains above 2.08 billion with explicit conflict and decision costs.
+- **Exact bounded state:** The non-retrospective policy snapshot freezes all
+  238/238 carriers nonzero after thirteen complete pairs: 231 signed levels,
+  226 magnitudes, positive/negative `116/122`, range
+  `-836,592..656,915`, minimum absolute magnitude `218`, L1 `54,354,123`,
+  exact sum `5`, carrier SHA
+  `09ec4c13006ccd286d23dd2d953a6673d14008e193bef562b3cd2b9365468663`.
+  Relative to r391, all 238 carrier coordinates change and 12 flip sign.
+- **Result hierarchy:** r383 retains the maximum cumulative propagation
+  advantage; r391 retains the strongest local complete-pair work gain; r407
+  establishes the strongest exact bounded-state differentiation so far. The
+  completed adverse pair is retained as evidence, not pruned or reswept.
+- **Publication:** ACK r407 durably publishes generation2106 and r408
+  full/query SHA
+  `6e862112c25932cc69c8319637bb8cc17a4bb759c2f49b7d4e3936d5743e5ddf` /
+  `2e9dfc74b6c11ce881d2684446b4aef1341bbf14bf5d76567381469332768778`;
+  native proof is outside this fixed boundary and remains pending here. The
+  ordinary later r408 status0 receipt confirms
+  `selector_reload_status=updated`, generation2106 and exact
+  expected/observed/assumption full-order SHA
+  `6e862112c25932cc69c8319637bb8cc17a4bb759c2f49b7d4e3936d5743e5ddf`
+  inside `solver.assume()`; this is continuity outside the artifact, not a new
+  capsule or science boundary.
+- **Claim-level classification:**
+  `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  Pair12 itself is adverse; r391 remains the strongest positive complete-pair
+  work result.
+  This is not terminal efficacy, Core/SAT/model, key/bit recovery, entropy
+  reduction, cross-identity generalization or speedup.
+- **Artifacts:** Exact analysis 187,102 B, mode0444,
+  `O1C0237_R407_THIRTEENTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T182836+0200.json`,
+  SHA `51a749ebbe1acad46b2228ff9964451e38d8b7d696bcc379bfbb1a226f8c9df8`;
+  policy snapshot 7,478 B, mode0444,
+  `O1C0237_R407_THIRTEEN_PAIR_POLICY_STATE_SNAPSHOT_20260725T182836+0200.json`,
+  SHA `818c0835a5d4189be0f43f6a806925c63440c6c1736199588afbbd2b6c95e01c`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score the first block under the thirteen-pair field
+  only at fixed r415, then continue the frozen ladder through r503, exploit
+  r504..511 and natural terminal.

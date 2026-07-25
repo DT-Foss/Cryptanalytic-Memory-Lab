@@ -3251,3 +3251,37 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `813c5b33…4f17` / `a95b8737…f39c`; the ordinary later r400 status0 receipt
   confirms `updated`, generation2098 and exact full-order SHA inside
   `solver.assume()` without opening a new boundary.
+
+## O1C-0237 r407 — the complement can reverse an axis without rescuing the pair
+
+- **Pair-level breadcrumb:** r400..407 changes C/D/P by
+  `+6/+6,651/-148,490,625`
+  (`+0.018308%/+14.731223%/-4.577439%`). The complement therefore reverses
+  r399's propagation direction exactly as the fixed pair contract was meant
+  to detect, but complete Pair12 r392..407 remains
+  `+5/+22,360/+24,451,439`
+  (`+0.007629%/+23.914950%/+0.371036%`). Waiting for the complement was
+  scientifically necessary; calling the completed pair positive would still
+  be wrong.
+- **State is not the work metric:** exact contrast `-4.7035999911%` updates
+  all 238 bounded coordinates, flips 12 signs and moves the field from
+  229/223 to 231 signed levels / 226 magnitudes while every carrier remains
+  nonzero. A locally adverse work pair can still add a distinct causal memory
+  state; 231 levels are not 231 recovered bits.
+- **Prefix consequence:** adaptive r200..407 retains
+  `2,082,673,529` fewer propagations (`-2.220159%`) at
+  `+30/+55,909` conflicts/decisions. This rebounds from r399 but remains below
+  the r383 cumulative maximum. Preserve the entire non-monotone path instead
+  of selecting either endpoint.
+- **Cheapest discriminator:** observe the newly published thirteen-pair order
+  through fixed r415. Do not resweep Pair12, alter the contrast sign, retune
+  gates or launch another arm; r415 directly tests what the newly updated
+  field does to the next native block.
+- **Durable evidence:** exact r407 analysis/state SHAs
+  `51a749eb…9df8` / `818c0835…e01c`; canonical carrier SHA
+  `09ec4c13…8663`. The boundary records 408×status0, zero Core/model/terminal
+  and 216 complete ACK→native proofs. ACK r407 publishes generation2106/r408
+  order `6e862112…e5ddf` / `2e9dfc74…8778`; native observation is outside the
+  fixed artifact. The ordinary later r408 status0 receipt confirms `updated`,
+  generation2106 and exact full-order SHA inside `solver.assume()` without
+  opening a new boundary.
