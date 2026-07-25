@@ -34,8 +34,8 @@ linked from `RESULTS_INDEX.md`.
   conflicts.
 - Receipt-derived adaptive actuation. O1C-0237 closes
   `receipt → bounded O1 field → changed durable order → solver.assume()`,
-  retains seven paired contrasts in 238 fixed coordinates occupying 108 exact
-  signed carrier levels (62 magnitudes), proves native use of the resulting
+  retains eight paired contrasts in 238 fixed coordinates occupying 150 exact
+  signed carrier levels (109 magnitudes), proves native use of the resulting
   field, and produces prospectively fixed blocks that move solver work on
   different structural axes.
 
@@ -89,8 +89,20 @@ above control and passes RP/RD, but its unchanged canonical route is
 speed evidence. Across adaptive r200..319, cumulative C/D/P is
 `+0.00386%/+0.55750%/-1.87121%`. The r319 artifact SHA-256 is
 `c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
-Pair7 is only half complete at this boundary; its contrast, eighth carrier
-update and terminal consequences remain open.
+Complete Pair7 subsequently closes at r327. The complementary r320..327 block
+reduces conflicts and propagations while increasing decisions; across the
+complete pair, candidate/control C/D/P is
+`65,550/81,643/7,211,361,265` versus
+`65,546/84,423/7,099,277,987`, or
+`+0.00610%/-3.29294%/+1.57880%`. The exact
+`-10.0894780728%` contrast creates the eighth bounded field: 150 signed levels
+/ 109 magnitudes, 238/238 nonzero coordinates, range
+`-872,580..+668,264`, L1 `59,418,325`. Across adaptive r200..327, cumulative
+C/D/P is `+0.00343%/+0.66183%/-1.79207%`. Analysis/policy snapshot SHA-256 is
+`2bb09d86…2481` / `ba554fe9…eda7`. This establishes continued bounded
+compounding and a complete-pair decision reduction with conflict/propagation
+tradeoffs. Terminal efficacy, cross-identity transfer, key-entropy reduction
+and recovery remain unestablished.
 
 ## Not established
 

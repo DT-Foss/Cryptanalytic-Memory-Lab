@@ -16,6 +16,27 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r327 living-actuation amendment — 2026-07-25
+
+The sole live adaptive arm has completed eight complementary contrast pairs
+without restart, process action or state reset. Pair7 r312..327 retains a
+`3.29294%` decision reduction against static O1 control with a four-conflict
+(`+0.00610%`) and `1.57880%` propagation tradeoff. Its exact signed contrast
+is `-10.0894780728%`; the unchanged decay/binding rule expands the bounded
+238-coordinate policy field from 108 to 150 signed levels and from 62 to 109
+magnitudes while keeping every coordinate nonzero.
+
+Across adaptive r200..327, candidate-minus-control C/D/P is
+`+18/+4,502/-1,060,404,274`
+(`+0.00343%/+0.66183%/-1.79207%`). This preserves a greater-than-one-billion
+propagation reduction with a small conflict and decision cost. It is a measured
+full-round exact-search effect and bounded continual-learning result, not a
+terminal speed, entropy or key-recovery claim. ACK r327 publishes the eighth
+field for r328; native observation is outside the fixed r327 artifacts. Keep
+the same resident process untouched; r335 is the next fixed block boundary,
+followed by the frozen pair ladder through r503, exploit r504..511 and natural
+terminal. Launch no parallel science arm.
+
 ## O1C-0237 r319 living-actuation amendment — 2026-07-25
 
 The adaptive successor is now the sole live science arm. O1C-0237 preserves

@@ -27,8 +27,20 @@
   from `7,282` to `3,550`. The exact r319 artifact is 115,641 bytes with
   SHA-256
   `c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
+- Complete Pair7 reaches r327 with `-3.29294%` decisions at
+  `+0.00610%` conflicts and `+1.57880%` propagations. Its exact
+  `-10.0894780728%` contrast expands the bounded 238-coordinate field to 150
+  signed levels / 109 magnitudes, all nonzero.
+- Across adaptive r200..327, candidate-minus-control C/D/P is
+  `+18/+4,502/-1,060,404,274`
+  (`+0.00343%/+0.66183%/-1.79207%`). The exact r327 analysis/policy snapshot
+  are 122,327/7,457 bytes with SHA-256
+  `2bb09d86afdd1d8a10580c3507d4d32669c0b7deeb1c79c1c5f9cef2e8152481` /
+  `ba554fe920822841824beb77ca2caf60fce28143668447e6da5fdffb1116eda7`.
+- ACK r327 publishes generation2026 and the eighth-field full/query order for
+  r328; native observation is outside the fixed r327 artifact.
 - Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
-  open. The sole live arm continues unchanged to complete Pair7 at r327.
+  open. The sole live arm continues unchanged to the fixed r335 boundary.
 
 ## `v0.2.0` — 2026-07-25
 

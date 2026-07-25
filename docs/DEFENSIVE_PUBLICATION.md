@@ -194,6 +194,32 @@ half complete; ACK r319 publishes its frozen complementary order for r320, but
 the contrast/eighth carrier update waits for r327. Immutable r319 analysis SHA
 is `c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
 
+Complete Pair7 is now prospectively fixed through r327. Every r320..327 native
+receipt authenticates the r319-published full/query order SHA
+`f84ef074…012b` / `8b0cf795…ff67` inside `solver.assume()`. The complementary
+block shifts candidate-minus-control C/D/P by
+`-1/+952/-22,181,153`
+(`-0.00305%/+2.19047%/-0.60144%`). Across complete Pair7 r312..327, the exact
+shift is `+4/-2,780/+112,083,278`
+(`+0.00610%/-3.29294%/+1.57880%`): the decision advantage survives the full
+pair with small conflict and propagation tradeoffs.
+
+Frozen −/+ scores `14806397605720064/153638651257` and
+`1884080121922/23937883` yield exact contrast
+`-32483142372493412114279/321950671164713610670233`
+(`-10.0894780728%`, `-100,895 ppm`). The unchanged bounded binding rule
+expands the 238-coordinate field to 150 signed levels / 109 magnitudes, all
+nonzero. Across adaptive r200..327, cumulative C/D/P is
+`+18/+4,502/-1,060,404,274`
+(`+0.00343%/+0.66183%/-1.79207%`). ACK r327 durably publishes generation2026
+and the eighth-field full/query SHA `c6a47324…0821f` / `8d38cb2d…62cb` for
+r328. Immutable analysis/policy snapshot SHA is `2bb09d86…2481` /
+`ba554fe9…eda7`; the canonical compact carrier array SHA is
+`260b2554…a2c2`. This discloses exact bounded-state compounding and
+search-geometry on one frozen full-round identity, not a wall-clock speedup,
+terminal winner, Core/SAT/model, entropy reduction, key recovery or
+cross-identity result.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

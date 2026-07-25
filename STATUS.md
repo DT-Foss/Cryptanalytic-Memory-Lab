@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T09:41:20+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T10:38:49+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -259,17 +259,35 @@
   `+19/+3,550/-1,038,223,121`
   (`+0.00386%/+0.55750%/-1.87121%`). Thus the new state flips the local
   benefit from Pair6's propagation axis to decisions while cumulative
-  propagation work stays lower. Pair7 first-phase score
-  `14806397605720064/153638651257` is frozen. ACK r319 durably publishes
-  generation2018 and complementary full/query SHA `f84ef074…012b` /
-  `8b0cf795…ff67` for r320; native r320 is outside this fixed artifact.
-  Claim-level classification is
-  `PROVEN_SEVEN_PAIR_FIELD_NATIVE_ACTUATION_AND_FIRST_BLOCK_DECISION_REDUCTION_CONFLICT_PROPAGATION_TRADEOFF`.
-  Immutable r319 analysis is 115,641 B, mode0444, SHA
-  `c80c2615…edf61`, with zero signals, runtime writes or target/reveal reads.
-  Observe read-only through complete Pair7 at fixed r327, then continue the
-  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
-  the live process.
+  propagation work stays lower. Complete Pair7 is now fixed through r327.
+  Its complementary r320..327 block shifts C/D/P by
+  `-1/+952/-22,181,153`
+  (`-0.00305%/+2.19047%/-0.60144%`); both candidate and control are structural
+  GREEN, while the candidate's canonical route remains cost-contended only by
+  load-sensitive RW/K. Across complete Pair7 r312..327, candidate/control
+  C/D/P is
+  `65,550/81,643/7,211,361,265` versus
+  `65,546/84,423/7,099,277,987`: delta
+  `+4/-2,780/+112,083,278`
+  (`+0.00610%/-3.29294%/+1.57880%`). The exact Pair7 contrast is
+  `-32483142372493412114279/321950671164713610670233`
+  (`-10.0894780728%`, `-100,895 ppm`). Eighth-phase binding expands the fixed
+  238-coordinate field to 150 signed levels / 109 magnitudes, all nonzero,
+  positive/negative `120/118`, range `-872,580..+668,264`, smallest magnitude
+  `201`, L1 `59,418,325`, signed sum `7`. Across adaptive r200..327,
+  candidate/control C/D/P is
+  `524,385/684,735/58,111,548,428` versus
+  `524,367/680,233/59,171,952,702`: delta
+  `+18/+4,502/-1,060,404,274`
+  (`+0.00343%/+0.66183%/-1.79207%`). Claim-level classification advances to
+  `PROVEN_EIGHT_PAIR_150_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_DECISION_REDUCTION_CONFLICT_PROPAGATION_TRADEOFF`.
+  Immutable r327 analysis/policy snapshot are 122,327/7,457 B, mode0444, SHA
+  `2bb09d86…2481` / `ba554fe9…eda7`, with zero signals, runtime writes or
+  target/reveal reads. ACK r327 publishes generation2026 and full/query SHA
+  `c6a47324…0821f` / `8d38cb2d…62cb`; native observation is outside this
+  fixed artifact. Observe read-only through the first eighth-pair-field block
+  at fixed r335, then continue the frozen ladder and Core/SAT/natural terminal.
+  Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

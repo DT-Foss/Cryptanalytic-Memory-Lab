@@ -8049,3 +8049,90 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and close complete Pair7 only at fixed r327, then continue
   the frozen 19-pair ladder through r503, exploit r504..511 and natural
   terminal.
+
+## O1C-0237 r327 — eighth complete pair and 150-level bounded field
+
+- **Recorded:** 2026-07-25T10:29:54+02:00.
+- **Boundary:** Exact r0..327 contains 328 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model/public-verification rows and 136 complete
+  selector ACK→native links. The analyzer admits exactly r0..327 and the
+  matched O1C-0213 control prefix. Candidate and ACK prefixes contain no
+  incomplete or post-boundary bytes; pre-adaptive parity remains
+  8,000/8,000 with zero mismatch.
+- **Native actuation:** Every receipt r320..327 reports full/query SHA
+  `f84ef074d1fddb15252676614c2fa869a3113c7ff8783b3edb2b0037c51d012b` /
+  `8b0cf7955efc9d3f9989a098f8d0622071aa7742fc6af34b8e692d594582ff67`
+  inside native `solver.assume()`, generations2018..2025. The variable set,
+  polarities, query, CNF, seed and budget remain unchanged.
+- **Complementary block work:** Candidate/control r320..327 C/D/P is
+  `32,771/44,413/3,665,833,554` versus
+  `32,772/43,461/3,688,014,707`. Candidate-minus-control is exactly
+  `-1/+952/-22,181,153`, or
+  `-0.003051385329%/+2.190469616438%/-0.601438843449%`.
+  Candidate RP/RD/RW/K/structural score is
+  `1.572607833663/2.695419340474/1.974053935594/1.042952124423/`
+  `2.058843745853`; control is
+  `1.540886902548/2.720461390660/0.825510487719/2.047418698204/`
+  `2.047418698204`. Both are structural GREEN. Candidate structural score is
+  `+0.558022043022%` over control, but its canonical route is
+  `STRUCTURAL_GREEN_COST_CONTENDED` because RW/K fail; control is `GREEN`.
+  Wall-sensitive fields are not speed evidence.
+- **Complete Pair7 work:** Across r312..327, candidate/control C/D/P is
+  `65,550/81,643/7,211,361,265` versus
+  `65,546/84,423/7,099,277,987`. Exact delta is
+  `+4/-2,780/+112,083,278`, or
+  `+0.006102584445%/-3.292941496985%/+1.578798269419%`.
+  The complementary phase partly reverses r319's local axis mix, while the
+  complete pair retains a decision advantage with small conflict and
+  propagation tradeoffs.
+- **Frozen learning event:** Pair7 −/+ scores are
+  `14806397605720064/153638651257` and
+  `1884080121922/23937883`. Exact contrast is
+  `-32483142372493412114279/321950671164713610670233`
+  (`-10.089478072830%`, policy-rounded `-100,895 ppm`). The unchanged `31/32`
+  decay plus signed phase binding completes eight pairs.
+- **Bounded field:** All 238 carriers remain nonzero. The exact field occupies
+  150 signed levels / 109 absolute magnitudes, with positive/negative/zero
+  counts `120/118/0`, signed sum `7`, L1 `59,418,325`, range
+  `-872,580..+668,264` and smallest absolute magnitude `201`. The canonical
+  compact 238-carrier JSON is 1,716 bytes with SHA
+  `260b255455fde3d4bc835a7d3b344c505a79016f381d497599b1d4e05774a2c2`.
+- **Cumulative adaptive work:** Across r200..327, candidate/control C/D/P is
+  `524,385/684,735/58,111,548,428` versus
+  `524,367/680,233/59,171,952,702`. Exact delta is
+  `+18/+4,502/-1,060,404,274`, or
+  `+0.003432710296%/+0.661832048724%/-1.792072469436%`.
+  The cumulative propagation saving deepens relative to r319 while decision
+  overhead rises modestly; the endpoint remains mixed.
+- **Publication:** ACK r327 has every durability flag true and publishes for
+  r328 generation2026, count238, full/query SHA
+  `c6a47324b715e1f9b80bca6912f096939b2360a6071470c1d11337696b00821f` /
+  `8d38cb2d6902c3f336b7f0073a6f363150e590cb7889010dff376d1bacc362cb`,
+  with `order_changed=true`. Native observation is outside the fixed r327
+  artifact.
+- **Claim-level classification:**
+  `PROVEN_EIGHT_PAIR_150_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_DECISION_REDUCTION_CONFLICT_PROPAGATION_TRADEOFF`.
+  This proves continued bounded compounding, exact native actuation through the
+  Pair7 boundary and a prospectively fixed complete-pair search-geometry shift
+  on the frozen identity. It is not simultaneous D/P gain, terminal winner,
+  Core/SAT/model, bit, entropy, key recovery, cross-identity or speedup
+  evidence.
+- **Wall scope:** Candidate/control r320..327 wall is
+  `2,910,469,907/625,152,812 µs`; cumulative adaptive r200..327 wall is
+  `44,463,191,110/10,217,024,579 µs`. Both are descriptive and
+  load-confounded; no causal speed claim follows.
+- **Boundary integrity/artifacts:** The analyzer records zero process signals,
+  zero runtime writes and zero target/reveal reads. Analysis
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R327_EIGHTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T102954+0200.json`
+  is 122,327 B, mode0444, SHA
+  `2bb09d86afdd1d8a10580c3507d4d32669c0b7deeb1c79c1c5f9cef2e8152481`.
+  Exact policy-state snapshot
+  `O1C0237_R327_EIGHT_PAIR_POLICY_STATE_SNAPSHOT_20260725T102954+0200.json`
+  is 7,457 B, mode0444, SHA
+  `ba554fe920822841824beb77ca2caf60fce28143668447e6da5fdffb1116eda7`
+  and byte-identical to the checkpoint bound by analysis provenance.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score the first complete block under the
+  eight-pair/150-level field only at fixed r335, then continue the frozen
+  19-pair ladder through r503, exploit r504..511 and natural terminal.

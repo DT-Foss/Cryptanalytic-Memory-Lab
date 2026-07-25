@@ -148,13 +148,25 @@ cost-contended by RW/K. Across adaptive r200..319, cumulative C/D/P delta is
 halved while cumulative propagation saving remains above one billion. Pair7's
 first-phase score `14806397605720064/153638651257` is frozen. ACK r319
 publishes generation2018 and the complementary full/query SHA
-`f84ef074…012b` / `8b0cf795…ff67` for r320. Complete Pair7 at r327 is the
-next prospective information-bearing boundary.
+`f84ef074…012b` / `8b0cf795…ff67` for r320. The prospectively fixed r327
+boundary has now arrived without intervention. Complementary r320..327
+shifts C/D/P by `-1/+952/-22,181,153`
+(`-0.00305%/+2.19047%/-0.60144%`), so complete Pair7 r312..327 retains
+`+4/-2,780/+112,083,278`
+(`+0.00610%/-3.29294%/+1.57880%`): a real decision reduction with explicit
+conflict/propagation tradeoffs. Exact contrast `-10.0894780728%`
+(`-100,895 ppm`) expands the fixed 238-coordinate field to 150 signed levels /
+109 magnitudes, all nonzero. Across adaptive r200..327, cumulative C/D/P delta
+is `+18/+4,502/-1,060,404,274`
+(`+0.00343%/+0.66183%/-1.79207%`). ACK r327 publishes generation2026 and
+full/query SHA `c6a47324…0821f` / `8d38cb2d…62cb`; native observation is
+outside the fixed r327 artifacts. The next prospectively fixed
+information-bearing boundary is r335.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through complete Pair7 at fixed r327; ordinary r320..326 receipts need no capsule | Will freeze the complementary score, eighth contrast/carrier update and the cleanest test of whether r319's decision-axis gain survives a complete pair |
-| 2 | At r327, score only the already-fixed pair/block metrics and exact carrier transition against O1C-0213; do not change thresholds after seeing the result | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
+| 1 | Observe O1C-0237 read-only through the first complete block under the eight-pair/150-level field at fixed r335; ordinary r328..334 receipts need no capsule | Tests the first native search-geometry response to the eighth carrier update |
+| 2 | At r335, score only the already-fixed block metrics and exact ACK→native actuation chain against O1C-0213; do not change thresholds after seeing the result | Exact Core/SAT/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236
