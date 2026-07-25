@@ -34,10 +34,10 @@ linked from `RESULTS_INDEX.md`.
   conflicts.
 - Receipt-derived adaptive actuation. O1C-0237 closes
   `receipt → bounded O1 field → changed durable order → solver.assume()`,
-  retains eight paired contrasts in 238 fixed coordinates occupying 150 exact
-  signed carrier levels (109 magnitudes), proves native use of the resulting
-  field, and produces prospectively fixed blocks that move solver work on
-  different structural axes.
+  retains thirteen paired contrasts in 238 fixed coordinates occupying 231
+  exact signed carrier levels (226 magnitudes), proves native use of the
+  resulting field, and produces prospectively fixed blocks that move solver
+  work on different structural axes.
 
 ## Current strongest adaptive readout
 
@@ -320,8 +320,40 @@ It confirms continuity only and creates no new capsule or science boundary.
 The tight classification is
 `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
 It is not a key, entropy, recovery, speedup, terminal or cross-identity
-generalization claim. The next fixed readout is the r415 first
-thirteen-pair-field block.
+generalization claim.
+
+The first block under that thirteen-pair field is now fixed at r415. Exact
+r0..415 contains 416×status0, zero Core/model/terminal and 224 complete
+ACK→native links. Native r408..415 authenticates full/query SHA
+`6e862112…e5ddf` / `2e9dfc74…8778` at generations2106..2113.
+Candidate/control C/D/P is
+`32,774/47,963/3,417,505,255` versus
+`32,771/58,825/3,400,084,400`, exact
+`+3/-10,862/+17,420,855`
+(`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+`NOT_GREEN|NOT_GREEN`. This is the strongest local decision reduction among
+adaptive r200..415 blocks, with conflict and propagation costs; the frozen
+routing gate is unchanged.
+
+Across adaptive r200..415, candidate/control C/D/P is
+`884,896/1,234,366/95,142,237,446` versus
+`884,863/1,189,319/97,207,490,120`, exact
+`+33/+45,047/-2,065,252,674`
+(`+0.003729390877%/+3.787629727600%/-2.124581831555%`). Pair13 is incomplete
+after its negative first half: minus score `3610095713863275/48711134008`,
+plus score and contrast null. Its carriers remain exactly the r407 field
+(`09ec4c13…8663`), so there is no redundant state snapshot. r383, r391, r407
+and r415 respectively retain the cumulative propagation, positive
+complete-pair, bounded-state and single-block decision distinctions.
+
+The immutable r415 analysis is 193,491 bytes, mode0444, SHA-256
+`8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970`.
+ACK r415 publishes generation2114 and pending r416 full/query order
+`ff31ccea…ff61` / `b7389c8d…d128`. Outside that artifact, ordinary r416
+status0 confirms the exact selector order inside native `solver.assume()` and
+ACK r416 republishes it at generation2115 for r417; continuity only. This is
+not a key/entropy/recovery, terminal, speedup or cross-identity generalization
+claim. The next fixed readout is r423.
 
 ## Not established
 

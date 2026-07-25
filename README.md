@@ -47,7 +47,7 @@ candidate-indexed `2^256` table.
 | Causal memory-on/off discriminator | O1C-0168 replays the exact M240 identity in a fresh process: the fresh query is byte-for-byte the archived r0 `status0`, while the resident trajectory reaches exact `status20` at r106. |
 | Exact causal attic | O1C-0170/O1C-0171 promote already-paid exact clauses to an independently enumerated union of `85,504` excluded complete keys; O1C-0178 closes the frozen inventory. |
 | Static assumption-order causality | O1C-0232 changes only the order reaching native `solver.assume()`. In the predeclared r192..199 block, conflicts are equal and decisions fall `50,632→33,719` (`-33.4038%`); the propagation tradeoff is `+2.3360%`. |
-| Living adaptive actuation | O1C-0237 proves the complete loop `receipt → bounded O1 state → changed order → durable publication → native solver.assume()`. Thirteen complete evidence pairs retain all 238 carriers in 231 signed levels. Complete Pair12 is locally adverse on C/D/P, but its complementary half reverses the propagation direction and the cumulative adaptive prefix still retains `2.083B` fewer propagations than static O1 control. |
+| Living adaptive actuation | O1C-0237 proves the complete loop `receipt → bounded O1 state → changed order → durable publication → native solver.assume()`. Thirteen complete evidence pairs retain all 238 carriers in 231 signed levels. The first block under that field produces the strongest local decision reduction among adaptive r200..415 blocks (`-18.4649%`), with explicit conflict/propagation costs; the cumulative prefix retains `2.065B` fewer propagations than static O1 control. |
 
 ### O1C-0237: adaptive bounded-state result
 
@@ -117,6 +117,12 @@ The adaptive policy has now completed thirteen complementary evidence pairs:
   `+5/+22,360/+24,451,439`
   (`+0.00763%/+23.91495%/+0.37104%`). Exact contrast
   `-4.7035999911%` still performs the thirteenth bounded carrier update.
+- Native r408..415 proves the resulting thirteen-pair order
+  `6e862112…e5ddf` / `2e9dfc74…8778`, generations2106..2113. Decisions
+  fall by `10,862` (`-18.46494%`), the strongest local decision reduction
+  among adaptive r200..415 blocks, while conflicts rise by three and
+  propagations by `17,420,855` (`+0.51237%`). Both candidate and control
+  remain `NOT_GREEN`; the frozen routing gate is unchanged.
 
 The r343..r375 boundaries are authenticated retrospective exact-prefix
 analyses and deliberately exclude later checkpoint policy state. r383, r391
@@ -151,6 +157,7 @@ and later axis-specific field readouts are retained:
 | First twelve-pair-field block, r392..399 | Conflicts fall `32,771→32,770` (`-0.00305%`), while decisions rise `48,349→64,058` (`+32.49085%`) and propagations rise `3,346,084,997→3,519,027,061` (`+5.16849%`). Candidate passes RP only and is `NOT_GREEN`; control passes all fixed guards and is `GREEN`. This is an exact adverse first-half readout, not a completed Pair12 or a pruning event. |
 | Complementary twelve-pair-field block, r400..407 | Conflicts rise `32,772→32,778` (`+0.01831%`) and decisions rise `45,149→51,800` (`+14.73122%`), while propagations fall `3,243,967,258→3,095,476,633` (`-4.57744%`). Both routes are `NOT_GREEN`; the complement reverses the first half's propagation direction without reversing its conflict/decision costs. |
 | Complete Pair12, r392..407 | Conflicts rise `65,543→65,548` (`+0.00763%`), decisions rise `93,498→115,858` (`+23.91495%`) and propagations rise `6,590,052,255→6,614,503,694` (`+0.37104%`). The complementary phase recovers most, but not all, of the first-half propagation increase; this pair is adverse on all three structural-work axes and still produces the thirteenth bounded carrier update. |
+| First thirteen-pair-field block, r408..415 | Conflicts rise `32,771→32,774` (`+0.00915%`) and propagations rise `3,400,084,400→3,417,505,255` (`+0.51237%`), while decisions fall `58,825→47,963` (`-18.46494%`). This is the strongest local decision reduction among adaptive r200..415 blocks, with explicit conflict/propagation costs; both routes remain `NOT_GREEN`. |
 
 Across the complete adaptive prefix r200..295, candidate/control C/D/P is
 `393,285/510,207/43,909,758,608` versus
@@ -483,6 +490,42 @@ the fixed artifact. The ordinary later r408 status0 receipt now confirms
 expected/observed/assumption full-order SHA `6e862112…e5ddf` inside
 `solver.assume()`; this is actuation continuity, not a new science boundary.
 
+The first full block driven by the thirteen-pair field is now fixed at r415.
+Exact r0..415 contains 416 status0 receipts, zero Core/model/terminal and 224
+complete durable ACK→native links. Native r408..415 authenticates full/query
+SHA `6e862112…e5ddf` / `2e9dfc74…8778` at generations2106..2113.
+Candidate/control C/D/P is
+`32,774/47,963/3,417,505,255` versus
+`32,771/58,825/3,400,084,400`: exact delta
+`+3/-10,862/+17,420,855`
+(`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+`NOT_GREEN|NOT_GREEN`. The decision reduction is the strongest local one among
+adaptive r200..415 blocks. It is an axis-specific result with conflict and
+propagation costs, not a reason to change the frozen routing gate.
+
+Across adaptive r200..415, candidate/control C/D/P is
+`884,896/1,234,366/95,142,237,446` versus
+`884,863/1,189,319/97,207,490,120`: exact delta
+`+33/+45,047/-2,065,252,674`
+(`+0.003729390877%/+3.787629727600%/-2.124581831555%`). Pair13 remains
+deliberately incomplete after its negative first half: minus score
+`3610095713863275/48711134008`, plus score and contrast null. Therefore the
+238 carriers remain byte-for-byte the r407 field with canonical SHA
+`09ec4c13…8663`, and no redundant state snapshot is published. The retained
+hierarchy is unchanged: r383 has the maximum cumulative propagation advantage,
+r391 the strongest positive complete-pair result, r407 the strongest
+bounded-state differentiation, and r415 the strongest single-block decision
+reduction.
+
+ACK r415 publishes generation2114 and pending r416 full/query order
+`ff31ccea…ff61` / `b7389c8d…d128`; native r416 is pending inside the fixed
+artifact. Outside that boundary, the ordinary later r416 status0 receipt
+confirms the exact full/query order in native `solver.assume()` from the
+selector, and ACK r416 republishes it at generation2115 for r417. This is
+continuity only, not a new capsule or science boundary. There is no recovery,
+terminal, speedup or cross-identity generalization claim; the next fixed
+boundary is r423.
+
 The fixed r295 artifact is
 [O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json)
 (95,988 bytes, mode `0444`, SHA-256
@@ -581,9 +624,14 @@ is 7,478 bytes, mode `0444`, SHA-256
 `818c0835a5d4189be0f43f6a806925c63440c6c1736199588afbbd2b6c95e01c`;
 the canonical compact carrier array hashes to
 `09ec4c13006ccd286d23dd2d953a6673d14008e193bef562b3cd2b9365468663`.
-The uninterrupted process continues toward the first thirteen-pair-field block
-at fixed r415, the frozen 19-pair horizon at r503, exploit r504..511 and its
-natural terminal.
+The exact-checkpoint
+[r415 first thirteen-pair-field analysis](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R415_FIRST_THIRTEEN_PAIR_FIELD_BLOCK_ANALYSIS_20260725T191217+0200.json)
+is 193,491 bytes, mode `0444`, SHA-256
+`8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970`.
+It copies the 416-receipt checkpoint boundary, supplies zero post-boundary
+bytes to the sealed analyzer and records zero process signals, runtime writes
+or target/reveal reads. The uninterrupted process continues toward fixed r423,
+the frozen 19-pair horizon at r503, exploit r504..511 and its natural terminal.
 
 ## Architecture
 
@@ -779,6 +827,7 @@ state12=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R391_TWELV
 field12=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R399_FIRST_TWELVE_PAIR_FIELD_BLOCK_ANALYSIS_20260725T174629+0200.json
 pair13=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R407_THIRTEENTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T182836+0200.json
 state13=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R407_THIRTEEN_PAIR_POLICY_STATE_SNAPSHOT_20260725T182836+0200.json
+field13=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R415_FIRST_THIRTEEN_PAIR_FIELD_BLOCK_ANALYSIS_20260725T191217+0200.json
 test "$(shasum -a 256 "$artifact" | cut -d ' ' -f 1)" = \
   abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2
 test "$(shasum -a 256 "$census" | cut -d ' ' -f 1)" = \
@@ -823,6 +872,8 @@ test "$(shasum -a 256 "$pair13" | cut -d ' ' -f 1)" = \
   51a749ebbe1acad46b2228ff9964451e38d8b7d696bcc379bfbb1a226f8c9df8
 test "$(shasum -a 256 "$state13" | cut -d ' ' -f 1)" = \
   818c0835a5d4189be0f43f6a806925c63440c6c1736199588afbbd2b6c95e01c
+test "$(shasum -a 256 "$field13" | cut -d ' ' -f 1)" = \
+  8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970
 jq -e '
   .candidate_endpoint.receipt_count == 296 and
   .candidate_endpoint.status_counts["0"] == 296 and
@@ -1435,6 +1486,80 @@ jq -e '
 ' "$state13"
 test "$(jq -c -j '.policy_state.carriers' "$state13" | shasum -a 256 | cut -d ' ' -f 1)" = \
   09ec4c13006ccd286d23dd2d953a6673d14008e193bef562b3cd2b9365468663
+jq -e '
+  .classification == "MATCHED_ADAPTIVE_PREFIX" and
+  .candidate_endpoint.receipt_count == 416 and
+  .candidate_endpoint.status_counts["0"] == 416 and
+  .candidate_endpoint.status_counts["10"] == 0 and
+  .candidate_endpoint.status_counts["20"] == 0 and
+  .candidate_endpoint.core_count == 0 and
+  .candidate_endpoint.model_count == 0 and
+  .candidate_endpoint.terminal == false and
+  .matched_blocks[-1].sequence_start == 408 and
+  .matched_blocks[-1].sequence_end == 415 and
+  .matched_blocks[-1].candidate.totals.conflicts == 32774 and
+  .matched_blocks[-1].candidate.totals.decisions == 47963 and
+  .matched_blocks[-1].candidate.totals.propagations == 3417505255 and
+  .matched_blocks[-1].control.totals.conflicts == 32771 and
+  .matched_blocks[-1].control.totals.decisions == 58825 and
+  .matched_blocks[-1].control.totals.propagations == 3400084400 and
+  .matched_blocks[-1].route_pair == "NOT_GREEN|NOT_GREEN" and
+  ((.matched_blocks[-1].candidate.totals.decisions -
+    .matched_blocks[-1].control.totals.decisions) ==
+    ([.matched_blocks[] | select(.sequence_start >= 200) |
+      (.candidate.totals.decisions - .control.totals.decisions)] | min)) and
+  (.aggregate.candidate.cumulative_r192_through_analysis_end.conflicts -
+    .matched_blocks[0].candidate.totals.conflicts) == 884896 and
+  (.aggregate.candidate.cumulative_r192_through_analysis_end.decisions -
+    .matched_blocks[0].candidate.totals.decisions) == 1234366 and
+  (.aggregate.candidate.cumulative_r192_through_analysis_end.propagations -
+    .matched_blocks[0].candidate.totals.propagations) == 95142237446 and
+  (.aggregate.control.cumulative_r192_through_analysis_end.conflicts -
+    .matched_blocks[0].control.totals.conflicts) == 884863 and
+  (.aggregate.control.cumulative_r192_through_analysis_end.decisions -
+    .matched_blocks[0].control.totals.decisions) == 1189319 and
+  (.aggregate.control.cumulative_r192_through_analysis_end.propagations -
+    .matched_blocks[0].control.totals.propagations) == 97207490120 and
+  .aggregate.cumulative_delta_candidate_minus_control.conflicts == 33 and
+  .aggregate.cumulative_delta_candidate_minus_control.decisions == 45047 and
+  .aggregate.cumulative_delta_candidate_minus_control.propagations == -2065252674 and
+  .candidate_policy_state.completed_pairs == 13 and
+  .candidate_policy_state.current_pair_index == 13 and
+  .candidate_policy_state.current_pair_minus_score ==
+    "3610095713863275/48711134008" and
+  .candidate_policy_state.current_pair_plus_score == null and
+  .candidate_policy_state.last_policy_event.pair_complete == false and
+  .candidate_policy_state.last_policy_event.polarity == -1 and
+  .candidate_policy_state.carrier_summary.count == 238 and
+  .candidate_policy_state.carrier_summary.nonzero == 238 and
+  .candidate_policy_state.carrier_summary.minimum == -836592 and
+  .candidate_policy_state.carrier_summary.maximum == 656915 and
+  .candidate_policy_state.carrier_summary.l1 == 54354123 and
+  .assumption_actuation.completed_actuation_proof_count == 224 and
+  ([.assumption_actuation.selector_native_links[] |
+    select(.sequence >= 408 and .sequence <= 415) |
+    select(.actuation_proof_complete == true and
+      .full_order_sha256 ==
+        "6e862112c25932cc69c8319637bb8cc17a4bb759c2f49b7d4e3936d5743e5ddf" and
+      .query_order_sha256 ==
+        "2e9dfc74b6c11ce881d2684446b4aef1341bbf14bf5d76567381469332768778" and
+      .query_order_count == 238)] | length) == 8 and
+  .assumption_actuation.pending_next_actuation.sequence == 416 and
+  .assumption_actuation.pending_next_actuation.selector_generation == 2114 and
+  .assumption_actuation.pending_next_actuation.full_order_sha256 ==
+    "ff31cceae3c914244f3092cc22229243a5b66a72f1ac20c8e99bc497b571ff61" and
+  .assumption_actuation.pending_next_actuation.query_order_sha256 ==
+    "b7389c8d2667d916d8bd02df5fde328eb4466ab3eb829433589cdd6b134bd128" and
+  .boundary.next_fixed_boundary_sequence_end == 423 and
+  .bounded_snapshot.mode == "copied-checkpoint-boundary-complete-lines" and
+  .bounded_snapshot.retrospective_prefix == false and
+  .bounded_snapshot.checkpoint_attempt_count == 416 and
+  .bounded_snapshot.post_boundary_candidate_bytes_supplied_to_sealed_analyzer == 0 and
+  .bounded_snapshot.post_boundary_ack_bytes_supplied_to_sealed_analyzer == 0 and
+  .bounded_snapshot.runtime_files_written == false and
+  .bounded_snapshot.process_signals_sent == false and
+  .bounded_snapshot.target_or_reveal_read == false
+' "$field13"
 
 # Portable package smoke paths
 .venv/bin/o1-crypto-lab benchmark \

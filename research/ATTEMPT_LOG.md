@@ -8644,3 +8644,55 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and score the first block under the thirteen-pair field
   only at fixed r415, then continue the frozen ladder through r503, exploit
   r504..511 and natural terminal.
+
+## O1C-0237 r415 — first block under the thirteen-pair field
+
+- **Recorded:** 2026-07-25T19:12:17+02:00.
+- **Boundary:** Exact non-retrospective r0..415 contains 416 contiguous status0
+  receipts/ACKs, zero status10/status20/Core/model/terminal rows and 224
+  complete durable ACK→native links.
+- **Native block:** Candidate/control r408..415 C/D/P is
+  `32,774/47,963/3,417,505,255` versus
+  `32,771/58,825/3,400,084,400`, exact
+  `+3/-10,862/+17,420,855`
+  (`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+  `NOT_GREEN|NOT_GREEN`. This is the strongest local decision reduction across
+  adaptive r200..415, paid for by three conflicts and 17,420,855
+  propagations; it changes neither route nor gate.
+- **Cumulative adaptive work:** r200..415 candidate/control C/D/P is
+  `884,896/1,234,366/95,142,237,446` versus
+  `884,863/1,189,319/97,207,490,120`, exact
+  `+33/+45,047/-2,065,252,674`
+  (`+0.003729390877%/+3.787629727600%/-2.124581831555%`). The live prefix therefore
+  retains more than 2.06 billion fewer propagations with explicit conflict and
+  decision costs.
+- **Prospective pair state:** This is only Pair13's negative-polarity half.
+  Minus score is `3610095713863275/48711134008`; plus score and contrast are
+  null. Thirteen pairs remain complete and the canonical carrier field is
+  byte-identical to r407, SHA `09ec4c13…8663`; no redundant state snapshot is
+  created.
+- **Result hierarchy:** r383 retains maximum cumulative propagation advantage,
+  r391 the strongest positive complete-pair work gain, and r407 the strongest
+  bounded-state differentiation. r415 adds the strongest local decision
+  reduction and the exact evidence that decision and propagation objectives
+  can counter-rotate sharply under one learned field. It proves no terminal
+  efficacy, Core/SAT/model, key/bit recovery, entropy reduction,
+  cross-identity generalization or speedup.
+- **Publication:** ACK r415 durably publishes generation2114 and r416
+  full/query SHA
+  `ff31cceae3c914244f3092cc22229243a5b66a72f1ac20c8e99bc497b571ff61` /
+  `b7389c8d2667d916d8bd02df5fde328eb4466ab3eb829433589cdd6b134bd128`;
+  native proof is outside this fixed boundary and remains pending here. The
+  ordinary later r416 status0 receipt confirms the exact selector-sourced
+  full/query order inside `solver.assume()`; ACK r416 republishes it for r417
+  at generation2115. This is continuity outside the artifact, not a new
+  capsule or boundary.
+- **Artifact:** Exact analysis 193,491 B, mode0444,
+  `O1C0237_R415_FIRST_THIRTEEN_PAIR_FIELD_BLOCK_ANALYSIS_20260725T191217+0200.json`,
+  SHA `8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970`.
+  No state snapshot is warranted because Pair13 is incomplete and the carrier
+  bytes are unchanged.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score the prospectively fixed complementary
+  r416..423 block only at r423; do not prune, resweep or retune after this
+  first half.

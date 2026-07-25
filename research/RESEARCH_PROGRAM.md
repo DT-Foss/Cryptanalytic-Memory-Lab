@@ -16,6 +16,46 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r415 thirteen-pair-field amendment — 2026-07-25
+
+Exact non-retrospective r0..415 freezes 416×status0, zero
+Core/model/terminal rows and 224 durable ACK→native links. Native r408..415
+under the unchanged thirteen-pair field has candidate/control C/D/P
+`32,774/47,963/3,417,505,255` versus
+`32,771/58,825/3,400,084,400`, exact delta
+`+3/-10,862/+17,420,855`
+(`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+`NOT_GREEN|NOT_GREEN`. This is the strongest local decision reduction across
+adaptive r200..415, but the conflict and propagation costs are explicit and
+neither route nor gate changes.
+
+Across the standard adaptive r200..415 population, candidate/control C/D/P is
+`884,896/1,234,366/95,142,237,446` versus
+`884,863/1,189,319/97,207,490,120`, delta
+`+33/+45,047/-2,065,252,674`
+(`+0.003729390877%/+3.787629727600%/-2.124581831555%`). Pair13 is only its
+negative-polarity half: minus score is `3610095713863275/48711134008`, plus
+score and contrast are null. The thirteen-pair carrier field remains
+byte-identical to r407 at SHA `09ec4c13…8663`, so there is no new state
+snapshot.
+
+Keep the established hierarchy: r383 retains maximum cumulative propagation
+advantage, r391 strongest positive complete-pair work gain, r407 strongest
+bounded-state differentiation, and r415 strongest local decision reduction.
+The narrow classification therefore remains
+`PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+The r415 artifact is 193,491 B, mode0444, SHA `8d7281a2…6970`. It proves no
+terminal efficacy, Core/SAT/model, key/bit recovery, entropy reduction,
+cross-identity generalization or speedup.
+
+ACK r415 publishes generation2114/r416 full/query order
+`ff31ccea…ff61` / `b7389c8d…d128`. The ordinary later r416 status0 receipt
+confirms that exact selector-sourced order inside `solver.assume()` and ACK
+publishes it for r417 at generation2115; this is continuity outside the fixed
+artifact, not a new capsule or science boundary. Keep the resident process
+untouched through Pair13's prospectively fixed complementary block at r423;
+do not prune, resweep or retune after the first half.
+
 ## O1C-0237 r407 thirteen-pair amendment — 2026-07-25
 
 Exact non-retrospective r0..407 freezes 408×status0, zero Core/model/terminal

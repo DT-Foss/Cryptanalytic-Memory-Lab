@@ -3285,3 +3285,41 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   fixed artifact. The ordinary later r408 status0 receipt confirms `updated`,
   generation2106 and exact full-order SHA inside `solver.assume()` without
   opening a new boundary.
+
+## O1C-0237 r415 — decision and propagation can counter-rotate
+
+- **First-half breadcrumb:** Under the unchanged thirteen-pair field,
+  r408..415 candidate/control C/D/P is
+  `32,774/47,963/3,417,505,255` versus
+  `32,771/58,825/3,400,084,400`, or
+  `+3/-10,862/+17,420,855`
+  (`+0.0091544353%/-18.4649383765%/+0.5123653695%`). This is the strongest
+  local decision reduction across adaptive r200..415, but it carries explicit
+  conflict and propagation costs and leaves both routes `NOT_GREEN`.
+- **Mechanistic consequence:** The same bounded learned field can rotate
+  decision and propagation objectives in opposite directions. A decision-only
+  headline would overstate the block; a propagation-only rejection would
+  discard a uniquely strong decision signal. Preserve all three native work
+  axes and let the precommitted complement decide the pair.
+- **State boundary:** Pair13 has only minus score
+  `3610095713863275/48711134008`; plus score and contrast are null. The
+  thirteen-pair carrier field remains byte-identical to r407 at
+  `09ec4c13…8663`, so no new state snapshot is created.
+- **Prefix consequence:** r200..415 retains `2,065,252,674` fewer
+  propagations (`-2.124581831555%`) at `+33/+45,047`
+  conflicts/decisions. The hierarchy is unchanged: r383 retains maximum
+  cumulative propagation advantage, r391 strongest positive complete-pair
+  work gain and r407 strongest bounded-state differentiation; r415 is the
+  strongest local decision-reduction record.
+- **Cheapest discriminator:** Observe the already-fixed complementary
+  r416..423 block and score only at r423. Do not prune this first half,
+  resweep it, retune the gate or launch another arm.
+- **Durable evidence:** Exact 193,491-byte mode0444 artifact
+  `O1C0237_R415_FIRST_THIRTEEN_PAIR_FIELD_BLOCK_ANALYSIS_20260725T191217+0200.json`
+  hashes to `8d7281a2…6970`; it records 416×status0, zero
+  Core/model/terminal and 224 complete ACK→native proofs. ACK r415 publishes
+  generation2114/r416 order `ff31ccea…ff61` / `b7389c8d…d128`, whose native
+  observation is outside this boundary. The ordinary later r416 status0
+  receipt confirms that exact selector-sourced order in `solver.assume()` and
+  ACK publishes it for r417 at generation2115; this is continuity, not a new
+  capsule or boundary.

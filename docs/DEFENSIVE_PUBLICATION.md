@@ -437,8 +437,42 @@ It confirms continuity only and creates no new capsule or science boundary.
 The tight classification is
 `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
 This is not key/entropy recovery, terminal efficacy, speedup or cross-identity
-generalization. The next fixed publication boundary is the r415 first
-thirteen-pair-field block.
+generalization.
+
+The first thirteen-pair-field block is now fixed at r415. Exact
+non-retrospective r0..415 contains 416×status0, zero Core/model/terminal and
+224 complete durable ACK→native links. Native r408..415 authenticates
+full/query SHA `6e862112…e5ddf` / `2e9dfc74…8778` at
+generations2106..2113. Candidate/control C/D/P is
+`32,774/47,963/3,417,505,255` versus
+`32,771/58,825/3,400,084,400`, exact
+`+3/-10,862/+17,420,855`
+(`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+`NOT_GREEN|NOT_GREEN`. The decision reduction is the strongest local one among
+adaptive r200..415 blocks, but conflicts and propagations rise; no frozen gate
+is changed.
+
+Across adaptive r200..415, candidate/control C/D/P is
+`884,896/1,234,366/95,142,237,446` versus
+`884,863/1,189,319/97,207,490,120`, exact
+`+33/+45,047/-2,065,252,674`
+(`+0.003729390877%/+3.787629727600%/-2.124581831555%`). Pair13 is incomplete
+after its negative first half: minus score `3610095713863275/48711134008`,
+plus score and contrast null. The carriers remain exactly the r407 state
+(`09ec4c13…8663`), so no redundant policy snapshot is published. The retained
+hierarchy remains r383 for maximum cumulative propagation advantage, r391 for
+the strongest positive complete pair, r407 for bounded-state differentiation
+and r415 for single-block decision reduction.
+
+The immutable r415 analysis is 193,491 bytes, mode0444, SHA-256
+`8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970`.
+ACK r415 publishes generation2114 and pending r416 full/query order
+`ff31ccea…ff61` / `b7389c8d…d128`. Outside that fixed artifact, ordinary r416
+status0 confirms the exact selector order inside native `solver.assume()` and
+ACK r416 republishes it at generation2115 for r417. This is mechanism
+continuity, not a new capsule or publication boundary. No recovery, terminal,
+speedup or cross-identity generalization is claimed. The next fixed publication
+boundary is r423.
 
 ## Reproduction and integrity
 

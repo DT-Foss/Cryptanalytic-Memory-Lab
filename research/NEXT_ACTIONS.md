@@ -254,11 +254,30 @@ receipt confirms `updated`, generation2106 and exact
 expected/observed/assumption full-order SHA `6e862112…e5ddf` inside
 `solver.assume()`; this is continuity outside the artifact, not a new capsule
 or boundary.
+The fixed r415 boundary has now arrived. Native r408..415 under the unchanged
+thirteen-pair field changes C/D/P by
+`+3/-10,862/+17,420,855`
+(`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+`NOT_GREEN|NOT_GREEN`. This is the strongest local decision reduction across
+adaptive r200..415, but it adds conflicts and propagations and changes no
+route or gate. Cumulative r200..415 is
+`+33/+45,047/-2,065,252,674`
+(`+0.003729390877%/+3.787629727600%/-2.124581831555%`). Pair13 remains half
+complete with minus score `3610095713863275/48711134008`, null plus/contrast
+and carrier bytes identical to r407 SHA `09ec4c13…8663`; no state snapshot is
+created. Preserve the hierarchy: r383 is the cumulative propagation maximum,
+r391 the strongest positive complete-pair work gain, r407 the strongest
+bounded-state differentiation, and r415 the strongest local decision
+reduction. ACK r415 publishes generation2114/r416 order
+`ff31ccea…ff61` / `b7389c8d…d128`. The ordinary later r416 status0 receipt
+confirms that exact selector-sourced order inside `solver.assume()` and ACK
+publishes it for r417 at generation2115; this is continuity outside the r415
+artifact, not a new boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through the first thirteen-pair-field block at fixed r415; ordinary r408..414 receipts need no capsule | Tests the newly differentiated 231-level state natively without changing the frozen metric |
-| 2 | At r415, score only the already-fixed block metrics and exact ACK→native chain; retain adverse Pair12 without prune or resweep | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
+| 1 | Observe O1C-0237 read-only through Pair13's prospectively fixed complementary r416..423 block; ordinary receipts need no capsule | Tests whether the strong decision reduction survives, reverses or converts into joint work under the same frozen pair contract |
+| 2 | At r423, score only the fixed complete-pair metrics, contrast/state transition and exact ACK→native chain; do not prune or resweep r408..415 | Exact Core/SAT/recovery first, otherwise the causal interpretation of the decision/propagation counter-rotation |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236

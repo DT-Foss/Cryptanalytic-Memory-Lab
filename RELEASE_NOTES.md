@@ -174,8 +174,40 @@
 - The tight r407 class is
   `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
   It establishes neither key/entropy recovery nor terminal efficacy, speedup
-  or cross-identity generalization. The sole live arm continues unchanged to
-  the fixed r415 first thirteen-pair-field block.
+  or cross-identity generalization.
+- Native r408..415 proves the thirteen-pair full/query order
+  `6e862112…e5ddf` / `2e9dfc74…8778` at generations2106..2113. Exact
+  non-retrospective r0..415 ends 416×status0 with zero Core/model/terminal and
+  224 complete ACK→native links.
+- The fixed block's candidate/control C/D/P is
+  `32,774/47,963/3,417,505,255` versus
+  `32,771/58,825/3,400,084,400`, exact
+  `+3/-10,862/+17,420,855`
+  (`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+  `NOT_GREEN|NOT_GREEN`. This is the strongest local decision reduction among
+  adaptive r200..415 blocks, with explicit conflict/propagation costs; the
+  frozen routing gate remains unchanged.
+- Across adaptive r200..415, candidate/control C/D/P is
+  `884,896/1,234,366/95,142,237,446` versus
+  `884,863/1,189,319/97,207,490,120`, exact
+  `+33/+45,047/-2,065,252,674`
+  (`+0.003729390877%/+3.787629727600%/-2.124581831555%`).
+- Pair13 is incomplete after its negative first half: minus score
+  `3610095713863275/48711134008`, plus score and contrast null. The carriers
+  are exactly the r407 field (`09ec4c13…8663`), so no redundant state snapshot
+  is published. r383/r391/r407/r415 respectively retain the cumulative
+  propagation, positive complete-pair, bounded-state and single-block decision
+  distinctions.
+- The immutable r415 analysis is 193,491 bytes, mode0444, SHA-256
+  `8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970`.
+  ACK r415 publishes generation2114 and r416 full/query order
+  `ff31ccea…ff61` / `b7389c8d…d128`, pending inside the fixed artifact. The
+  ordinary later r416 status0 receipt confirms the exact order from the
+  selector in native `solver.assume()`; ACK r416 republishes it at
+  generation2115 for r417. This is continuity only, not a new capsule or
+  boundary.
+- There is no recovery, terminal, speedup or generalization claim. The sole
+  live arm continues unchanged to fixed r423.
 
 ## `v0.2.0` — 2026-07-25
 

@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T18:37:46+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T19:21:49+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -420,7 +420,7 @@
   explicitly subordinate to the retained r391 strongest complete-pair class.
   The complete r407 boundary below supersedes this resume point without
   weakening the narrow r399 native-actuation claim.
-- **Current r407 boundary (strongest bounded-state differentiation):** Exact
+- **r407 complete-pair boundary (strongest bounded-state differentiation):** Exact
   non-retrospective r0..407 ends 408×status0 with zero Core/model/terminal and
   216 complete durable ACK→native links. Native r400..407 proves full/query
   SHA `813c5b33…4f17` / `a95b8737…f39c` at generations2098..2105.
@@ -465,9 +465,42 @@
   Classification is
   `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
   This is not a key/entropy/recovery, terminal, speedup or cross-identity
-  generalization claim. Observe read-only through the fixed r415 first
-  thirteen-pair-field block, then continue the frozen ladder and
-  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
+  generalization claim.
+- **Current r415 boundary (strongest single-block decision reduction):** Exact
+  non-retrospective r0..415 ends 416×status0 with zero Core/model/terminal and
+  224 complete durable ACK→native links. Native r408..415 proves full/query
+  SHA `6e862112…e5ddf` / `2e9dfc74…8778` at generations2106..2113.
+  Candidate/control C/D/P is
+  `32,774/47,963/3,417,505,255` versus
+  `32,771/58,825/3,400,084,400`, exact
+  `+3/-10,862/+17,420,855`
+  (`+0.0091544353%/-18.4649383765%/+0.5123653695%`), route
+  `NOT_GREEN|NOT_GREEN`. This is the strongest local decision reduction among
+  adaptive r200..415 blocks, with explicit conflict/propagation costs; no gate
+  changes.
+  Across adaptive r200..415, candidate/control C/D/P is
+  `884,896/1,234,366/95,142,237,446` versus
+  `884,863/1,189,319/97,207,490,120`, exact
+  `+33/+45,047/-2,065,252,674`
+  (`+0.003729390877%/+3.787629727600%/-2.124581831555%`).
+  Pair13 is incomplete after its negative first half: minus score
+  `3610095713863275/48711134008`, plus score and contrast null. Its carriers
+  are exactly the r407 field, canonical SHA `09ec4c13…8663`; no redundant
+  snapshot. The retained hierarchy is r383 maximum cumulative propagation
+  advantage, r391 strongest positive complete pair, r407 strongest
+  bounded-state differentiation and r415 strongest single-block decision
+  reduction.
+  The immutable 193,491-byte mode0444 analysis has SHA
+  `8d7281a24a1843486272baac6f2404992bfd628dfdf72cd195e776fb49486970`.
+  ACK r415 publishes generation2114 and pending r416 full/query SHA
+  `ff31ccea…ff61` / `b7389c8d…d128`. Outside the fixed artifact, ordinary
+  r416 status0 confirms that exact selector order in native `solver.assume()`;
+  ACK r416 republishes it at generation2115 for r417. This is continuity only,
+  not a new capsule or boundary.
+  There is no key/entropy/recovery, terminal, speedup or cross-identity
+  generalization claim. Observe read-only through fixed r423, then continue
+  the frozen ladder and Core/SAT/natural terminal. Never signal, restart or
+  mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
