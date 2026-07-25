@@ -82,10 +82,21 @@ plus fifth-phase superposition creates 32 exact nonzero carrier levels spanning
 (`+0.00305%/+1.21096%/-0.91734%`): cumulative propagation remains lower while
 decisions remain modestly higher. The next information-bearing points are the
 first full block under this 32-level field at r287 and complete Pair5 at r295.
+The r287 block is now complete. At identical `32,775` conflicts, candidate
+decisions fall `44,521→40,550` (`-3,971`, `-8.91939%`) and propagations fall
+`3,845,275,892→3,761,586,697` (`-83,689,195`, `-2.17642%`). Candidate
+structural score is `2.2464525487`, `+0.13939%` over static control
+`2.2433255079`; its canonical cost-contention label remains due only to
+load-sensitive RW/K. Across adaptive r200..287, cumulative C/D/P delta is now
+`+10/+1,001/-424,040,780`
+(`+0.00277%/+0.21995%/-1.03558%`): relative to r279, decision overhead
+contracts by `3,971` while propagation saving grows by `83,689,195`.
+Pair5's −score is frozen and the complementary phase r288..295 is the sole
+next information-bearing boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r287, then close Pair5 at r295; append ordinary status0 receipts without capsules | Measures the first 32-level-field block, then the next exact complementary contrast and sixth bounded carrier transition |
+| 1 | Observe O1C-0237 read-only through fixed r295; append ordinary status0 receipts without capsules | Closes Pair5's exact complementary contrast, full pair-level work and sixth bounded carrier transition |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

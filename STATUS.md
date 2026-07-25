@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T06:12:45+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T06:51:59+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -161,9 +161,31 @@
   `PROVEN_FIVE_PAIR_32_LEVEL_HOLOGRAPHIC_SUPERPOSITION_AND_NATIVE_ACTUATION`;
   terminal aggregate advantage, Core/SAT/model, bit and key recovery remain
   `OPEN`. Immutable r279 analysis is 82,894 B / SHA `14db3a34…ec5c`.
-  Observe read-only through fixed r287, then close Pair5 at r295 and continue
-  the frozen ladder and Core/SAT/natural terminal. Never signal, restart or
-  mutate the live process.
+  The first complete block under that five-pair/32-level field is now sealed at
+  r287. Candidate/control C/D/P is
+  `32,775/40,550/3,761,586,697` versus
+  `32,775/44,521/3,845,275,892`: exact delta
+  `0/-3,971/-83,689,195`, or
+  `0%/-8.91939%/-2.17642%`. This is simultaneous decision and propagation
+  reduction at identical conflicts. Candidate structural score
+  `2.2464525487` is `+0.13939%` over control `2.2433255079`; the candidate is
+  structural GREEN but canonical `STRUCTURAL_GREEN_COST_CONTENDED` solely
+  because load-sensitive RW/K fail, while control is GREEN. Across adaptive
+  r200..287, candidate/control C/D/P is
+  `360,508/456,104/40,523,288,673` versus
+  `360,498/455,103/40,947,329,453`: cumulative delta
+  `+10/+1,001/-424,040,780`
+  (`+0.00277%/+0.21995%/-1.03558%`). Thus the decision overhead contracts
+  `4,972→1,001` while the cumulative propagation saving deepens. Pair5's
+  exact −score `1926882722258/20563353` is frozen. ACK r287 publishes
+  complementary full/query SHA `033d4365…00ab` / `25877111…1b19` at
+  generation1986 for r288; native observation is outside the r287 boundary.
+  Classification is
+  `FIRST_FIVE_PAIR_FIELD_EQUAL_CONFLICT_DECISION_PROPAGATION_REDUCTION`;
+  Pair5 completion and its sixth bounded-state transition wait for r295.
+  Immutable r287 analysis is 89,325 B / SHA `98d60302…9967`. Observe
+  read-only through fixed r295, then continue the frozen ladder and
+  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
