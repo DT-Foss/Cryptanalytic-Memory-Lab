@@ -16,6 +16,26 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r319 living-actuation amendment — 2026-07-25
+
+The adaptive successor is now the sole live science arm. O1C-0237 preserves
+exact O1C-0213 parity through r199, then changes only the order of the same 238
+assumption literals from receipt-derived bounded state. Seven complete
+complementary contrasts through r311 occupy 108 signed levels / 62 magnitudes
+in 238/238 nonzero coordinates. Native r312..319 proves exact use of that
+seven-pair field inside `solver.assume()`.
+
+At the fixed r319 block, candidate/control C/D/P shifts by
+`+5/-3,732/+134,264,431`
+(`+0.01526%/-9.11088%/+3.93592%`): the learned state rotates the local benefit
+from Pair6's propagation axis to decisions. Across adaptive r200..319,
+cumulative C/D/P is `+19/+3,550/-1,038,223,121`
+(`+0.00386%/+0.55750%/-1.87121%`). This is exact causal search-geometry on one
+frozen full-round identity, not a speedup, entropy or recovery claim. Pair7 is
+half complete; r327 is the next prospectively fixed boundary. Keep the same
+resident process untouched through the 19-pair ladder, exploit phase and
+natural terminal. Launch no parallel science arm.
+
 ## O1C-0235 terminal amendment — 2026-07-24
 
 The first exact matched assumption-order intervention is complete. O1C-0213

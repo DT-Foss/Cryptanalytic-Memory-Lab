@@ -34,9 +34,10 @@ linked from `RESULTS_INDEX.md`.
   conflicts.
 - Receipt-derived adaptive actuation. O1C-0237 closes
   `receipt → bounded O1 field → changed durable order → solver.assume()`,
-  retains six paired contrasts in 238 fixed coordinates occupying 62 exact
-  signed carrier levels (32 magnitudes), and produces prospectively fixed
-  blocks with simultaneous decision and propagation reduction.
+  retains seven paired contrasts in 238 fixed coordinates occupying 108 exact
+  signed carrier levels (62 magnitudes), proves native use of the resulting
+  field, and produces prospectively fixed blocks that move solver work on
+  different structural axes.
 
 ## Current strongest adaptive readout
 
@@ -77,6 +78,19 @@ and complete carrier census SHAs are `c2f4296e…bf49` and `6d78a01e…1c54`.
 This supports continued bounded compounding and a propagation-work effect on
 the frozen identity; simultaneous work reduction, terminal efficacy,
 key-entropy reduction and recovery remain unestablished.
+
+The first complete block under that seven-pair field is fixed at r319 and
+proves exact native use across r312..319. Candidate/control C/D/P changes by
+`+5/-3,732/+134,264,431`
+(`+0.01526%/-9.11088%/+3.93592%`): decisions fall while conflicts and
+propagations rise. Candidate structural score `2.2781957350` is `6.34722%`
+above control and passes RP/RD, but its unchanged canonical route is
+`STRUCTURAL_GREEN_COST_CONTENDED`; wall-sensitive RW/K are not treated as
+speed evidence. Across adaptive r200..319, cumulative C/D/P is
+`+0.00386%/+0.55750%/-1.87121%`. The r319 artifact SHA-256 is
+`c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
+Pair7 is only half complete at this boundary; its contrast, eighth carrier
+update and terminal consequences remain open.
 
 ## Not established
 

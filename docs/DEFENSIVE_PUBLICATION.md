@@ -178,6 +178,22 @@ The seventh order is durably published for r312 but its native actuation is
 outside this boundary. No simultaneous D/P, speedup, entropy or recovery claim
 is made.
 
+The next prospectively fixed r312..319 block proves exact native use of that
+seven-pair field. Candidate/control C/D/P is
+`32,779/37,230/3,545,527,711` versus
+`32,774/40,962/3,411,263,280`, an exact
+`+5/-3,732/+134,264,431` shift
+(`+0.01526%/-9.11088%/+3.93592%`). Candidate structural score is
+`2.2781957350`, `+6.34722%` over control, and passes RP/RD; canonical
+route remains `STRUCTURAL_GREEN_COST_CONTENDED` because RW/K are
+load-sensitive failures. Across adaptive r200..319, cumulative C/D/P is
+`+19/+3,550/-1,038,223,121`
+(`+0.00386%/+0.55750%/-1.87121%`). This is a decision-axis gain with explicit
+conflict/propagation cost, not a simultaneous-work or speed claim. Pair7 is
+half complete; ACK r319 publishes its frozen complementary order for r320, but
+the contrast/eighth carrier update waits for r327. Immutable r319 analysis SHA
+is `c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

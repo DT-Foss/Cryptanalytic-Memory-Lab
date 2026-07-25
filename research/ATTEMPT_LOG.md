@@ -7980,3 +7980,72 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and score the first complete block under the seven-pair
   field only at fixed r319, then continue the 19-pair ladder through r503,
   exploit r504..511 and natural terminal.
+
+## O1C-0237 r319 — native seven-pair field and first-block axis flip
+
+- **Recorded:** 2026-07-25T09:41:20+02:00.
+- **Boundary:** Exact r0..319 contains 320 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model/public-verification rows and 128 complete
+  selector ACK→native links. The analyzer admits exactly r0..319 and the
+  matched O1C-0213 control prefix. Candidate and ACK prefixes have no
+  incomplete or post-boundary bytes; pre-adaptive parity remains
+  8,000/8,000 with zero mismatch.
+- **Native actuation:** Every receipt r312..319 reports full/query SHA
+  `1745ca4a22a89da8303c62297b5173a03273c3a84d2015e0004741d61ed16e2a` /
+  `a1488c7fa110d747030ebe91f602a0a70424df16db1988e2634438981c60521b`
+  inside native `solver.assume()`, generations2010..2017. This closes the
+  seventh-order native-actuation link without changing variables, polarities,
+  query, CNF, seed or budget.
+- **Matched work:** Candidate/control r312..319 C/D/P is
+  `32,779/37,230/3,545,527,711` versus
+  `32,774/40,962/3,411,263,280`. Candidate-minus-control is exactly
+  `+5/-3,732/+134,264,431`, or
+  `+0.015255995606%/-9.110883257653%/+3.935915230794%`.
+  The seven-pair field therefore changes the local work geometry from Pair6's
+  propagation reduction/decision cost to a decision reduction with a small
+  conflict and material propagation cost.
+- **Frozen scoring:** Candidate RP/RD/RW/K/structural score is
+  `1.507518188734/3.442861151370/1.757984733473/1.295913264559/`
+  `2.278195735000`; control is
+  `1.472064901590/3.117473956153/0.836659703039/2.142224076158/`
+  `2.142224076158`. Candidate structural score is `+6.347219245423%` over
+  control and passes RP/RD, but its canonical route remains
+  `STRUCTURAL_GREEN_COST_CONTENDED` because load-sensitive RW/K fail. Control
+  is `NOT_GREEN` solely because RP misses the unchanged 1.5 gate. No metric,
+  gate or threshold changed.
+- **Cumulative adaptive work:** Across r200..319, candidate/control C/D/P is
+  `491,614/640,322/54,445,714,874` versus
+  `491,595/636,772/55,483,937,995`. Exact delta is
+  `+19/+3,550/-1,038,223,121`, or
+  `+0.003864970148%/+0.557499387536%/-1.871213829656%`.
+  Relative to r311, decision overhead contracts `7,282→3,550` while
+  propagation saving contracts `1,172,487,552→1,038,223,121`; the cumulative
+  result remains mixed and cumulative propagation work remains lower.
+- **Pair7 state/publication:** Pair index7 is half complete with first-phase
+  polarity `-1` and frozen score
+  `14806397605720064/153638651257`. No paired contrast or eighth carrier
+  update exists yet. ACK r319 atomically publishes generation2018 with
+  complementary full/query SHA
+  `f84ef074d1fddb15252676614c2fa869a3113c7ff8783b3edb2b0037c51d012b` /
+  `8b0cf7955efc9d3f9989a098f8d0622071aa7742fc6af34b8e692d594582ff67`
+  for r320; native observation is outside this boundary.
+- **Claim-level classification:**
+  `PROVEN_SEVEN_PAIR_FIELD_NATIVE_ACTUATION_AND_FIRST_BLOCK_DECISION_REDUCTION_CONFLICT_PROPAGATION_TRADEOFF`.
+  This proves exact native use and the prospective first-block search-geometry
+  shift on the frozen identity. It is not complete Pair7, an eighth carrier
+  mutation, simultaneous D/P gain, terminal winner, Core/SAT/model, bit,
+  entropy, key recovery, cross-identity or speedup evidence.
+- **Wall scope:** Candidate/control r312..319 wall is
+  `2,495,843,391/589,643,317 µs` (`+323.28020%`), and cumulative adaptive wall
+  is `41,552,721,203/9,591,871,767 µs` (`+333.20764%`). Both are descriptive
+  and load-confounded; no causal speed claim follows.
+- **Boundary integrity/artifact:** The analyzer records zero process signals,
+  zero runtime writes and zero target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R319_FIRST_SEVEN_PAIR_FIELD_BLOCK_ANALYSIS_20260725T094113+0200.json`
+  is 115,641 B, mode0444, SHA
+  `c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and close complete Pair7 only at fixed r327, then continue
+  the frozen 19-pair ladder through r503, exploit r504..511 and natural
+  terminal.

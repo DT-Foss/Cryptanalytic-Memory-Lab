@@ -133,11 +133,28 @@ cumulative delta is `+14/+7,282/-1,172,487,552`
 reinforces the propagation reduction and decision tradeoff rather than
 restoring the r295 dual-axis crossover. ACK r311 publishes generation2010 and
 full/query SHA `1745ca4a…6e2a` / `a1488c7f…521b` for r312.
+The first complete block under that seven-pair/108-level field is now fixed
+through r319, with exact native use of the published order throughout
+r312..319. Candidate/control C/D/P is
+`32,779/37,230/3,545,527,711` versus
+`32,774/40,962/3,411,263,280`: exact
+`+5/-3,732/+134,264,431`
+(`+0.01526%/-9.11088%/+3.93592%`). The local work axis flips: decisions fall
+strongly while propagations rise. Candidate structural score `2.2781957350`
+is `+6.34722%` over control and passes RP/RD, but its canonical route remains
+cost-contended by RW/K. Across adaptive r200..319, cumulative C/D/P delta is
+`+19/+3,550/-1,038,223,121`
+(`+0.00386%/+0.55750%/-1.87121%`): Pair6's decision overhead is more than
+halved while cumulative propagation saving remains above one billion. Pair7's
+first-phase score `14806397605720064/153638651257` is frozen. ACK r319
+publishes generation2018 and the complementary full/query SHA
+`f84ef074…012b` / `8b0cf795…ff67` for r320. Complete Pair7 at r327 is the
+next prospective information-bearing boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through the first seven-pair-field block at fixed r319; ordinary receipts and r312 actuation need no separate capsule | Tests whether the 108-level field changes the now-stable Pair6 propagation/decision tradeoff |
-| 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
+| 1 | Observe O1C-0237 read-only through complete Pair7 at fixed r327; ordinary r320..326 receipts need no capsule | Will freeze the complementary score, eighth contrast/carrier update and the cleanest test of whether r319's decision-axis gain survives a complete pair |
+| 2 | At r327, score only the already-fixed pair/block metrics and exact carrier transition against O1C-0213; do not change thresholds after seeing the result | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236

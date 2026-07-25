@@ -18,8 +18,17 @@
 - The r311 analysis/census are 109,147/4,874 bytes with SHA-256
   `c2f4296ebb621beb665307cc74bfe76b989f6aa6e4258fdde76073cd2434bf49` /
   `6d78a01e5216ce4c9760248ecff2aea49e30248ca2a445adec63722033be1c54`.
+- The first complete native block under that seven-pair field reaches r319:
+  decisions fall `9.11088%` while conflicts rise `0.01526%` and propagations
+  rise `3.93592%`. Candidate structural score is `6.34722%` above control,
+  with canonical cost contention retained.
+- Across adaptive r200..319, decisions are `0.55750%` above control and
+  propagations `1.87121%` below it; the r311 decision overhead has contracted
+  from `7,282` to `3,550`. The exact r319 artifact is 115,641 bytes with
+  SHA-256
+  `c80c2615381b0d40483cd3cf756753a1342d9f6d1037d52e4ece6678efdedf61`.
 - Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
-  open. The sole live arm continues unchanged to r319.
+  open. The sole live arm continues unchanged to complete Pair7 at r327.
 
 ## `v0.2.0` — 2026-07-25
 

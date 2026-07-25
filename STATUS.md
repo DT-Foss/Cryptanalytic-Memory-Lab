@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T09:01:10+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T09:41:20+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -245,10 +245,31 @@
   (`+0.00305%/+1.22220%/-2.25164%`). Immutable r311 analysis/census are
   109,147/4,874 B, mode0444, SHA `c2f4296e…bf49` / `6d78a01e…1c54`.
   ACK r311 publishes generation2010 and full/query SHA `1745ca4a…6e2a` /
-  `a1488c7f…521b` for r312; native observation is outside the fixed boundary.
-  Observe read-only through the first seven-pair-field block at fixed r319,
-  then continue the frozen ladder and Core/SAT/natural terminal. Never signal,
-  restart or mutate the live process.
+  `a1488c7f…521b` for r312; native r312 then consumes it, and every receipt
+  through r319 proves the same seven-pair field inside `solver.assume()`.
+  The first complete block under that field is now fixed through r319.
+  Candidate/control C/D/P is
+  `32,779/37,230/3,545,527,711` versus
+  `32,774/40,962/3,411,263,280`: exact delta
+  `+5/-3,732/+134,264,431`
+  (`+0.01526%/-9.11088%/+3.93592%`). Candidate RP/RD pass; structural score
+  `2.2781957350` is `+6.34722%` over control `2.1422240762`, while canonical
+  route is `STRUCTURAL_GREEN_COST_CONTENDED` versus control `NOT_GREEN`.
+  Across adaptive r200..319, cumulative C/D/P delta is
+  `+19/+3,550/-1,038,223,121`
+  (`+0.00386%/+0.55750%/-1.87121%`). Thus the new state flips the local
+  benefit from Pair6's propagation axis to decisions while cumulative
+  propagation work stays lower. Pair7 first-phase score
+  `14806397605720064/153638651257` is frozen. ACK r319 durably publishes
+  generation2018 and complementary full/query SHA `f84ef074…012b` /
+  `8b0cf795…ff67` for r320; native r320 is outside this fixed artifact.
+  Claim-level classification is
+  `PROVEN_SEVEN_PAIR_FIELD_NATIVE_ACTUATION_AND_FIRST_BLOCK_DECISION_REDUCTION_CONFLICT_PROPAGATION_TRADEOFF`.
+  Immutable r319 analysis is 115,641 B, mode0444, SHA
+  `c80c2615…edf61`, with zero signals, runtime writes or target/reveal reads.
+  Observe read-only through complete Pair7 at fixed r327, then continue the
+  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
+  the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
