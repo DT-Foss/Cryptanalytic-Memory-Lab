@@ -67,10 +67,25 @@ conflict/decision shift paid by propagation work, not another complete-pair
 winner. Pair4's +score is frozen and its complementary phase remains pending
 through r279. Cumulative adaptive r200..271 C/D/P is now
 `+10/+534/-371,653,089` (`+0.00339%/+0.14487%/-1.10183%`).
+Pair4 is now complete through r279. Candidate/control C/D/P across r264..279 is
+`65,546/90,435/7,169,999,110` versus
+`65,547/87,061/6,888,326,591`, an exact
+`-1/+3,374/+281,672,519` shift
+(`-0.00153%/+3.87544%/+4.08913%`). This pair is locally worse on both
+structural work axes despite one fewer conflict; it does not erase Pair3's
+prospectively fixed work advantage. Exact contrast `+11.2366856950%`
+(`112,367 ppm`) is incorporated by the unchanged learning rule. Fixed decay
+plus fifth-phase superposition creates 32 exact nonzero carrier levels spanning
+`±52,643` through `±521,919`; native r280 consumes resulting full-order SHA
+`8dacd263…bfc5`. Across adaptive r200..279, C/D/P is now
+`+10/+4,972/-340,351,585`
+(`+0.00305%/+1.21096%/-0.91734%`): cumulative propagation remains lower while
+decisions remain modestly higher. The next information-bearing points are the
+first full block under this 32-level field at r287 and complete Pair5 at r295.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r279; append ordinary status0 receipts without capsules | Closes Pair4's exact complementary contrast, pair-level work and fifth bounded carrier transition |
+| 1 | Observe O1C-0237 read-only through fixed r287, then close Pair5 at r295; append ordinary status0 receipts without capsules | Measures the first 32-level-field block, then the next exact complementary contrast and sixth bounded carrier transition |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

@@ -7639,3 +7639,65 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `0773ce75b229972e65a9681b4bb10ea42e75da52cea80fe963e8e5b943a3770f`.
 - **Next:** Keep O1C-0237 untouched through complementary r272..279, then seal
   Pair4's exact contrast, pair-level work and fifth carrier transition.
+
+## O1C-0237 r279/r280 — fifth pair and exact 32-level superposition
+
+- **Recorded:** fixed r279 analysis `2026-07-25T06:06:28+02:00`; native
+  five-pair-order actuation observed at r280.
+- **Boundary:** Exact r0..279 contains 280 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 88 complete selector ACK→native links.
+  r264..271 is Pair4's +phase and r272..279 its complementary −phase.
+- **Pair4 matched work:** Candidate/control C/D/P is
+  `65,546/90,435/7,169,999,110` versus
+  `65,547/87,061/6,888,326,591`. Candidate-minus-control is therefore
+  `-1/+3,374/+281,672,519`, or
+  `-0.0015256%/+3.8754437%/+4.0891284%`. Pair4 is a local structural-work
+  disadvantage. This is retained as the exact prospective result and does not
+  reinterpret Pair3's simultaneous decision/propagation reduction.
+- **Fifth exact O1 update:** Frozen plus/minus reward scores are
+  `456997647607808/4832908683` (`94,559.5453138439`) and
+  `3581262512280/47461921` (`75,455.4901450365`). Their normalized contrast is
+  exactly `547758944530902018991/4874737617456003550801`
+  (`+11.2366856950%`), rounded to `112,367 ppm`.
+- **Thirty-two-level holographic field:** Fixed `31/32` decay and the fifth
+  signed phase expand the previous 16-level state to
+  `-521,919`×11, `-398,517`×7, `-297,185`×7, `-295,493`×4,
+  `-293,064`×9, `-281,498`×5, `-173,783`×8, `-172,091`×8,
+  `-169,663`×4, `-158,097`×6, `-70,759`×12, `-68,330`×3,
+  `-66,637`×7, `-56,764`×12, `-55,071`×4, `-52,643`×14,
+  `+52,643`×7, `+55,071`×6, `+56,764`×6, `+66,637`×6,
+  `+68,330`×10, `+70,759`×12, `+158,097`×12, `+169,663`×5,
+  `+172,091`×3, `+173,783`×6, `+281,498`×8, `+293,064`×7,
+  `+295,493`×6, `+297,185`×6, `+398,517`×5 and `+521,919`×12.
+  All 238 carriers remain nonzero; 117 are positive, 121 negative, L1 is
+  `46,782,602` and deterministic integer rounding leaves signed sum `6`.
+  This is five retained solver contrasts in one bounded field, not a reset or
+  candidate-indexed table.
+- **Native actuation:** ACK r279 atomically publishes generation1978,
+  full-order SHA
+  `8dacd2631c828e5dceb0b069eb8312299122dd104e92dee3e9de06f07b34bfc5`
+  and query-order SHA
+  `abacd1b6b4c2fa83bce58104b44503230ead812cbbb4b00022a5e039b460fdca`.
+  Native r280 reports `selector_reload_status=updated`, generation1978,
+  assumption source `selector`, count238 and exactly the published full SHA in
+  `solver.assume()`.
+- **Cumulative adaptive readout:** Across r200..279, candidate/control C/D/P is
+  `327,733/415,554/36,761,701,976` versus
+  `327,723/410,582/37,102,053,561`. Candidate-minus-control is
+  `+10/+4,972/-340,351,585`, or
+  `+0.0030514%/+1.2109639%/-0.9173389%`. This remains a mixed aggregate work
+  tradeoff: lower propagations, higher decisions, essentially equal conflicts.
+- **Classification:** `PROVEN_FIVE_PAIR_32_LEVEL_HOLOGRAPHIC_SUPERPOSITION_AND_NATIVE_ACTUATION`.
+  The frozen persistent identity retains five solver-derived contrasts in one
+  bounded state and natively actuates the resulting 32-level field. Pair4 local
+  work advantage is not supported; terminal aggregate advantage,
+  Core/SAT/model, bit and key recovery remain `OPEN`.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count280 allowed
+  all and only r0..279 plus ACK0..279 into the sealed analyzer, with zero later
+  bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R279_FIFTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T060621+0200.json`
+  is 82,894 B, mode0444, SHA
+  `14db3a34b4d933ae1f04f954983225ec7d4c2ea1cc33a8d120b341151ac6ec5c`.
+- **Next:** Keep the same processes untouched. Observe the first block under
+  the five-pair/32-level field at r287 and close Pair5 at r295.

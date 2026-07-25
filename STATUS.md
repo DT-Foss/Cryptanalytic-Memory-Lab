@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T05:19:36+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T06:12:45+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -137,9 +137,33 @@
   complete Pair4 or a terminal winner. ACK r271 publishes complementary
   full/query SHA `4ff95f12…5821` / `db878c3e…069e` for r272; native observation
   is outside the r271 boundary. Immutable r271 analysis is 76,222 B / SHA
-  `0773ce75…770f`. Observe read-only through fixed r279, then continue the
-  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
-  the live process.
+  `0773ce75…770f`. Pair4 is now complete through r279. Across r264..279,
+  candidate/control C/D/P is `65,546/90,435/7,169,999,110` versus
+  `65,547/87,061/6,888,326,591`: exact candidate-minus-control
+  `-1/+3,374/+281,672,519`, or
+  `-0.00153%/+3.87544%/+4.08913%`. This pair is a local work disadvantage;
+  it neither erases Pair3's exact work advantage nor supports a terminal
+  aggregate winner. Exact +/− rewards
+  `456997647607808/4832908683` and `3581262512280/47461921` yield contrast
+  `547758944530902018991/4874737617456003550801`
+  (`+11.2366856950%`, `112,367 ppm`). Fixed `31/32` decay and fifth-phase
+  superposition expand the bounded state to 32 exact nonzero levels spanning
+  `±52,643` through `±521,919`; all 238 carriers remain nonzero, with
+  117 positive, 121 negative, L1 `46,782,602` and signed sum `6`. ACK r279
+  publishes full/query SHA `8dacd263…bfc5` / `abacd1b6…fdca` at
+  generation1978; native r280 reports selector `updated`, generation1978,
+  count238 and exactly that full SHA in `solver.assume()`. Five-pair/32-level
+  holographic evidence superposition and native actuation are therefore
+  `PROVEN`. Across adaptive r200..279, candidate minus control is
+  `+10/+4,972/-340,351,585`
+  (`+0.00305%/+1.21096%/-0.91734%`), still a mixed aggregate work tradeoff.
+  Classification is
+  `PROVEN_FIVE_PAIR_32_LEVEL_HOLOGRAPHIC_SUPERPOSITION_AND_NATIVE_ACTUATION`;
+  terminal aggregate advantage, Core/SAT/model, bit and key recovery remain
+  `OPEN`. Immutable r279 analysis is 82,894 B / SHA `14db3a34…ec5c`.
+  Observe read-only through fixed r287, then close Pair5 at r295 and continue
+  the frozen ladder and Core/SAT/natural terminal. Never signal, restart or
+  mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
