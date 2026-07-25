@@ -120,10 +120,23 @@ r295 decision crossover does not persist through this next block. Pair6's
 frozen +score is `3790638856092/45035675`; ACK r303 publishes the complementary
 full/query SHA `30f56e13…27cb` / `79bf26da…cca0` for r304. Native observation
 is outside the r303 boundary.
+Pair6 is now complete through r311. Across r296..311, candidate/control C/D/P
+is `65,550/92,885/6,990,428,555` versus
+`65,550/81,613/7,763,670,397`: exact
+`0/+11,272/-773,241,842`
+(`0%/+13.81153%/-9.95975%`). Its frozen +/− contrast is
+`+12.6116384999%` (`126,116 ppm`). Fixed decay plus seventh-phase binding
+creates 108 exact signed levels across 62 magnitudes in the unchanged 238
+coordinates; all carriers remain nonzero. Across adaptive r200..311,
+cumulative delta is `+14/+7,282/-1,172,487,552`
+(`+0.00305%/+1.22220%/-2.25164%`). The complementary phase therefore
+reinforces the propagation reduction and decision tradeoff rather than
+restoring the r295 dual-axis crossover. ACK r311 publishes generation2010 and
+full/query SHA `1745ca4a…6e2a` / `a1488c7f…521b` for r312.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through complete Pair6 at fixed r311; ordinary receipts and r304 actuation need no separate capsule | Resolves the six-pair-field decision/propagation tradeoff with the already frozen complementary phase |
+| 1 | Observe O1C-0237 read-only through the first seven-pair-field block at fixed r319; ordinary receipts and r312 actuation need no separate capsule | Tests whether the 108-level field changes the now-stable Pair6 propagation/decision tradeoff |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

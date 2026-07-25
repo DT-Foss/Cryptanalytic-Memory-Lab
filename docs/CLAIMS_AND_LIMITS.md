@@ -68,7 +68,15 @@ candidate-minus-control is `+14/+1,176/-783,146,381` C/D/P
 cumulative dual-axis crossover, but it is not a claim that both axes stay
 lower at every later prefix. The r303 artifact SHA-256 is
 `dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
-Complete Pair6 and its next carrier update remain open until r311.
+Complete Pair6 at r311 reinforces this tradeoff: conflicts remain equal at
+`65,550`, propagations fall `9.95975%`, and decisions rise `13.81153%`.
+Across adaptive r200..311, cumulative C/D/P is
+`+0.00305%/+1.22220%/-2.25164%`. Seven exact pair contrasts now occupy 108
+signed levels / 62 magnitudes in the same 238 nonzero coordinates. Analysis
+and complete carrier census SHAs are `c2f4296e…bf49` and `6d78a01e…1c54`.
+This supports continued bounded compounding and a propagation-work effect on
+the frozen identity; simultaneous work reduction, terminal efficacy,
+key-entropy reduction and recovery remain unestablished.
 
 ## Not established
 

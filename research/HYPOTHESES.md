@@ -306,3 +306,20 @@ prospectively reserved for r311. Classification is
 `FIRST_SIX_PAIR_FIELD_EQUAL_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
 No new Core/SAT/model, key bit, entropy, recovery, speedup or cross-identity
 claim follows.
+
+**O1C-0237 r311 amendment:** Complete Pair6 reinforces rather than resolves the
+r303 tradeoff. At exactly equal `65,550` conflicts across r296..311, candidate
+propagations fall `9.95975%` and decisions rise `13.81153%` versus static O1
+control. Across adaptive r200..311, cumulative C/D/P delta is
+`+14/+7,282/-1,172,487,552`
+(`+0.00305%/+1.22220%/-2.25164%`). The exact Pair6 +/− contrast
+`1900325998364134927687/15068034168374075002673`
+(`+12.6116384999%`, `126,116 ppm`) enters the unchanged `31/32` decay/binding
+rule and expands the fixed 238-coordinate field from 62 to 108 occupied signed
+levels (62 magnitudes), with 238/238 nonzero carriers. Classification advances
+to
+`PROVEN_SEVEN_PAIR_108_SIGNED_LEVEL_SUPERPOSITION_AND_EQUAL_CONFLICT_PROPAGATION_REDUCTION_TRADEOFF`.
+The propagation-work limb is supported on this frozen identity; simultaneous
+D/P improvement at this pair, terminal efficacy, cross-identity
+generalization, Core/SAT/model, bit, entropy, recovery and speedup remain
+`OPEN`.

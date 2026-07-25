@@ -164,6 +164,20 @@ immutable 102,481-byte r303 analysis SHA is
 This discloses a solver-work tradeoff, not Pair6 completion, a speedup,
 key-entropy reduction or recovery.
 
+Pair6 is subsequently complete at fixed r311. Across r296..311, conflicts stay
+equal at `65,550`, propagations fall by `773,241,842` (`-9.95975%`) and
+decisions rise by `11,272` (`+13.81153%`). The exact `+12.6116384999%`
+contrast compounds into a seven-pair field with 108 signed levels / 62
+magnitudes across the unchanged 238 nonzero coordinates. Cumulative adaptive
+r200..311 C/D/P is
+`+14/+7,282/-1,172,487,552`
+(`+0.00305%/+1.22220%/-2.25164%`). Immutable analysis/census SHAs are
+`c2f4296ebb621beb665307cc74bfe76b989f6aa6e4258fdde76073cd2434bf49` and
+`6d78a01e5216ce4c9760248ecff2aea49e30248ca2a445adec63722033be1c54`.
+The seventh order is durably published for r312 but its native actuation is
+outside this boundary. No simultaneous D/P, speedup, entropy or recovery claim
+is made.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

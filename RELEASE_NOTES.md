@@ -11,8 +11,15 @@
   every later prefix.
 - The immutable 102,481-byte matched analysis has SHA-256
   `dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
-- Pair6 completion, terminal advantage, Core/SAT/model, entropy reduction and
-  key recovery remain open. The sole live arm continues unchanged to r311.
+- Pair6 subsequently completes at r311 with equal conflicts,
+  `-9.95975%` propagations and a `+13.81153%` decision tradeoff. Its
+  `+12.6116384999%` contrast expands the bounded field to 108 signed levels /
+  62 magnitudes in the same 238 coordinates.
+- The r311 analysis/census are 109,147/4,874 bytes with SHA-256
+  `c2f4296ebb621beb665307cc74bfe76b989f6aa6e4258fdde76073cd2434bf49` /
+  `6d78a01e5216ce4c9760248ecff2aea49e30248ca2a445adec63722033be1c54`.
+- Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
+  open. The sole live arm continues unchanged to r319.
 
 ## `v0.2.0` — 2026-07-25
 

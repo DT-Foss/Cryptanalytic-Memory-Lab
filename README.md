@@ -57,19 +57,22 @@ mismatches. From r200 onward, the only experimental difference is the
 receipt-derived order of the same 238 assumption literals. CNF, query,
 variables, polarities, seed and 4,096-conflict window remain fixed.
 
-The adaptive policy has now completed six complementary evidence pairs:
+The adaptive policy has now completed seven complementary evidence pairs:
 
 - Pair0 closes the first full learning cycle and creates a balanced
   `±136,488` carrier field.
 - Fixed `31/32` decay plus signed phase binding compounds subsequent pair
-  contrasts into 4, 8, 16, 32 and now 62 occupied signed evidence levels
-  (32 magnitudes).
-- All `238/238` carriers remain live after six pairs. The current field spans
-  `±18,129` through `±692,090`, has L1 `56,945,052` and still uses exactly 238
-  state coordinates—no candidate table and no stream-length state growth.
+  contrasts into 4, 8, 16, 32, 62 and now 108 occupied signed evidence levels
+  (62 magnitudes).
+- All `238/238` carriers remain live after seven pairs. The current field spans
+  `-796,578` through `+585,671`, reaches a smallest absolute carrier of `1,266`,
+  has L1 `58,442,222` and still uses exactly 238 state coordinates—no
+  candidate table and no stream-length state growth.
 - ACK r295 durably publishes the sixth-pair full/query order at generation1994;
   native r296 subsequently reports `updated` and the exact published SHA inside
   `solver.assume()` (an actuation receipt outside the fixed r295 analysis).
+- Pair6 closes at r311 with exact contrast `+12.6116384999%`; ACK r311 publishes
+  the resulting seventh-pair order at generation2010 for native r312.
 
 Two strict predeclared structural-work gains, the later Pair5/cumulative
 crossover and the first six-pair-field readout are retained:
@@ -80,6 +83,7 @@ crossover and the first six-pair-field readout are retained:
 | First 32-level-field block, r280..287 | Equal `32,775` conflicts; decisions `44,521→40,550` (`-8.91939%`); propagations `3,845,275,892→3,761,586,697` (`-2.17642%`). |
 | Complete Pair5, r280..295 | D/P crossover with a four-conflict tradeoff: conflicts `65,548→65,552` (`+0.00610%`); decisions `103,615→94,653` (`-8.64933%`); propagations `7,206,950,757→7,148,056,632` (`-0.81719%`). This is not a third pass of H-139's equal-or-lower-conflict pair gate. |
 | First six-pair-field block, r296..303 | Equal `32,775` conflicts; propagations `3,942,913,612→3,559,012,941` (`-9.73647%`) with decisions `37,070→42,236` (`+13.93580%`). This is a large propagation reduction with an explicit decision tradeoff, not a dual-axis pass. |
+| Complete Pair6, r296..311 | Equal `65,550` conflicts; propagations `7,763,670,397→6,990,428,555` (`-9.95975%`) with decisions `81,613→92,885` (`+13.81153%`). The complementary phase reinforces the propagation/decision tradeoff and produces the seventh carrier update. |
 
 Across the complete adaptive prefix r200..295, candidate/control C/D/P is
 `393,285/510,207/43,909,758,608` versus
@@ -101,9 +105,20 @@ six-pair field. Candidate/control C/D/P is
 delta is now `+14/+1,176/-783,146,381`
 (`+0.00329%/+0.21333%/-1.62304%`). The propagation advantage therefore
 strengthens while the r295 decision crossover does not persist through this
-next block. Both fixed observations remain valid; complete Pair6 at r311 is the
-predeclared test of whether the complementary phase resolves or reinforces the
-tradeoff.
+next block. Both fixed observations remain valid.
+
+Complete Pair6 at r311 reinforces the same geometry. Candidate/control C/D/P
+across r296..311 is `65,550/92,885/6,990,428,555` versus
+`65,550/81,613/7,763,670,397`: exact delta
+`0/+11,272/-773,241,842`, or
+`0%/+13.81153%/-9.95975%`. Its frozen +/− reward scores are
+`3790638856092/45035675` and `3654799270247959/55954816625`, yielding exact
+contrast `1900325998364134927687/15068034168374075002673`
+(`+12.6116384999%`, `126,116 ppm`). Across adaptive r200..311,
+candidate-minus-control is now `+14/+7,282/-1,172,487,552`
+(`+0.00305%/+1.22220%/-2.25164%`). This is sustained equal-conflict
+propagation reduction with a decision tradeoff, not a speedup, key-entropy or
+recovery result.
 
 The fixed r295 artifact is
 [O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json)
@@ -123,7 +138,16 @@ The latest fixed
 [r303 six-pair-field analysis](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R303_FIRST_SIX_PAIR_FIELD_BLOCK_ANALYSIS_20260725T082019+0200.json)
 is 102,481 bytes, mode `0444`, SHA-256
 `dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2`.
-The uninterrupted process continues toward complete Pair6 at r311,
+The latest fixed
+[r311 complete-Pair6 analysis](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R311_SEVENTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T085942+0200.json)
+is 109,147 bytes, mode `0444`, SHA-256
+`c2f4296ebb621beb665307cc74bfe76b989f6aa6e4258fdde76073cd2434bf49`.
+Its complete seventh-pair field is independently frozen in the
+[r311 carrier census](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R311_SEVEN_PAIR_CARRIER_CENSUS_20260725T090110+0200.json)
+(4,874 bytes, mode `0444`, SHA-256
+`6d78a01e5216ce4c9760248ecff2aea49e30248ca2a445adec63722033be1c54`).
+The uninterrupted process continues toward the first seven-pair-field block at
+r319,
 the frozen 19-pair horizon at r503, exploit r504..511 and its natural terminal.
 
 ## Architecture
@@ -214,12 +238,12 @@ The repository currently establishes:
 - an exact causal M240 memory-on/off discriminator;
 - exact Full-Round domain exclusions and an 85,504-key causal attic;
 - native assumption-order causality under a matched full-round relation;
-- adaptive six-pair holographic evidence compounding through 62 occupied signed
-  levels in 238 fixed coordinates;
+- adaptive seven-pair holographic evidence compounding through 108 occupied
+  signed levels in 238 fixed coordinates;
 - prospectively fixed blocks with simultaneous decision and propagation
   reduction, the first cumulative adaptive prefix with both axes below static
-  O1 control, and a later equal-conflict six-pair block that exchanges
-  `+13.93580%` decisions for `-9.73647%` propagations.
+  O1 control, and a later complete equal-conflict pair that exchanges
+  `+13.81153%` decisions for `-9.95975%` propagations.
 
 It does not yet claim an attacker-valid recovery of a fresh unknown ChaCha20
 key or a practical break of ChaCha20. That boundary is exact and does not
@@ -289,6 +313,8 @@ artifact=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXT
 census=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIX_PAIR_CARRIER_CENSUS_20260725T074951+0200.json
 witness=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R296_SIX_PAIR_NATIVE_ACTUATION_WITNESS_20260725T075720+0200.json
 latest=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R303_FIRST_SIX_PAIR_FIELD_BLOCK_ANALYSIS_20260725T082019+0200.json
+pair7=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R311_SEVENTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T085942+0200.json
+census7=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R311_SEVEN_PAIR_CARRIER_CENSUS_20260725T090110+0200.json
 test "$(shasum -a 256 "$artifact" | cut -d ' ' -f 1)" = \
   abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2
 test "$(shasum -a 256 "$census" | cut -d ' ' -f 1)" = \
@@ -297,6 +323,10 @@ test "$(shasum -a 256 "$witness" | cut -d ' ' -f 1)" = \
   c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4
 test "$(shasum -a 256 "$latest" | cut -d ' ' -f 1)" = \
   dd03fbd4f09b3350afcb2af349f74c7885546e62fa84f7203e2c34a783607cb2
+test "$(shasum -a 256 "$pair7" | cut -d ' ' -f 1)" = \
+  c2f4296ebb621beb665307cc74bfe76b989f6aa6e4258fdde76073cd2434bf49
+test "$(shasum -a 256 "$census7" | cut -d ' ' -f 1)" = \
+  6d78a01e5216ce4c9760248ecff2aea49e30248ca2a445adec63722033be1c54
 jq -e '
   .candidate_endpoint.receipt_count == 296 and
   .candidate_endpoint.status_counts["0"] == 296 and
@@ -348,6 +378,26 @@ jq -e '
   .bounded_snapshot.process_signals_sent == false and
   .bounded_snapshot.target_or_reveal_read == false
 ' "$latest"
+jq -e '
+  .candidate_endpoint.receipt_count == 312 and
+  .candidate_endpoint.status_counts["0"] == 312 and
+  .candidate_policy_state.completed_pairs == 7 and
+  .candidate_policy_state.carrier_summary.nonzero == 238 and
+  .aggregate.cumulative_delta_candidate_minus_control.decisions == 7282 and
+  .aggregate.cumulative_delta_candidate_minus_control.propagations == -1172487552 and
+  .assumption_actuation.pending_next_actuation.full_order_sha256 ==
+    "1745ca4a22a89da8303c62297b5173a03273c3a84d2015e0004741d61ed16e2a" and
+  .bounded_snapshot.runtime_files_written == false and
+  .bounded_snapshot.process_signals_sent == false and
+  .bounded_snapshot.target_or_reveal_read == false
+' "$pair7"
+jq -e '
+  (.carriers | length) == 238 and
+  ([.carriers[] | select(. != 0)] | length) == 238 and
+  ([.carriers[]] | unique | length) == 108 and
+  ([.carriers[] | if . < 0 then -. else . end] | unique | length) == 62 and
+  ([.carriers[] | if . < 0 then -. else . end] | add) == 58442222
+' "$census7"
 
 # Portable package smoke paths
 .venv/bin/o1-crypto-lab benchmark \

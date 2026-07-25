@@ -7909,3 +7909,74 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and close complete Pair6 only at fixed r311, then continue
   the frozen 19-pair ladder through r503, exploit r504..511 and natural
   terminal.
+
+## O1C-0237 r311 — seventh complete pair and 108-level bounded field
+
+- **Recorded:** fixed analysis `2026-07-25T08:59:49+02:00`; exact carrier
+  census `2026-07-25T09:01:10+02:00`.
+- **Boundary:** Exact r0..311 contains 312 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model/public-verification rows and 120 complete
+  selector ACK→native links. The analyzer admits exactly r0..311 and the
+  matched O1C-0213 control prefix, with no incomplete or post-boundary bytes.
+- **Complete Pair6 work:** r296..303 uses full/query SHA
+  `a53d242b8a51140ec1a47b9f6223eab30f84607eb83ad19c6df8cc78ace5508e` /
+  `210b49710370d2512104a0128dbf146bc571bc5dc672d2a7e07affaf49340844`;
+  r304..311 uses
+  `30f56e13f2637adcf289ddc6647a9279911b40613de0fba6965039b032ab27cb` /
+  `79bf26da3afce647c7c6345a37d39460d4f9cc8784b88afceb72059981abcca0`.
+  Candidate/control C/D/P is
+  `65,550/92,885/6,990,428,555` versus
+  `65,550/81,613/7,763,670,397`. Candidate-minus-control is exactly
+  `0/+11,272/-773,241,842`, or
+  `0%/+13.811525124674%/-9.959745873534%`.
+- **Frozen learning signal:** Pair6 +/− scores are
+  `3790638856092/45035675` and `3654799270247959/55954816625`. Their normalized
+  contrast is exactly
+  `1900325998364134927687/15068034168374075002673`
+  (`+12.611638499949%`), rounded once by the predeclared policy to
+  `126,116 ppm`.
+- **Seven-pair bounded state:** Fixed `31/32` decay and seventh-phase signed
+  binding leave 238/238 carriers nonzero. Positive/negative/zero counts are
+  `119/119/0`, signed sum `6`, L1 `58,442,222`, extrema
+  `-796,578/+585,671` and smallest nonzero magnitude `1,266`. The 238
+  coordinates occupy 108 signed levels across 62 magnitudes. Canonical compact
+  carrier-vector SHA is
+  `b83dd4cc867ba7e453d325e5a22f17179e692c32c5089a2bb76e3bceac899ee7`.
+  This is seven retained solver-derived contrasts in fixed coordinate state,
+  not a candidate-indexed table or stream-length state growth.
+- **Cumulative adaptive work:** Across r200..311, candidate/control C/D/P is
+  `458,835/603,092/50,900,187,163` versus
+  `458,821/595,810/52,072,674,715`. Exact delta is
+  `+14/+7,282/-1,172,487,552`, or
+  `+0.003051298873%/+1.222201708598%/-2.251636887134%`.
+  Pair6 therefore deepens cumulative propagation savings while paying a
+  decision overhead; the first r295 dual-axis crossover remains exact but is
+  not sustained through this later prefix.
+- **Publication:** ACK r311 atomically publishes generation2010 with full/query
+  SHA `1745ca4a22a89da8303c62297b5173a03273c3a84d2015e0004741d61ed16e2a` /
+  `a1488c7fa110d747030ebe91f602a0a70424df16db1988e2634438981c60521b`
+  for r312. Native observation is outside the r311 boundary.
+- **Classification:**
+  `PROVEN_SEVEN_PAIR_108_SIGNED_LEVEL_SUPERPOSITION_AND_EQUAL_CONFLICT_PROPAGATION_REDUCTION_TRADEOFF`.
+  This proves continued bounded-state compounding and exact search-geometry
+  shift on the frozen identity. It is not a simultaneous D/P pass, terminal
+  winner, Core/SAT/model, bit, entropy, key recovery, cross-identity or speedup
+  result.
+- **Wall scope:** Pair6 candidate/control wall is
+  `4,880,835,587/1,321,776,426 µs` (`+269.26333%`), and cumulative adaptive
+  wall is `39,056,877,812/9,002,228,450 µs` (`+333.85788%`). Both are
+  descriptive and load-confounded; no speedup is claimed.
+- **Boundary integrity/artifacts:** The analyzer records zero process signals,
+  zero runtime writes and zero target/reveal reads. Boundary analysis
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R311_SEVENTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T085942+0200.json`
+  is 109,147 B, mode0444, SHA
+  `c2f4296ebb621beb665307cc74bfe76b989f6aa6e4258fdde76073cd2434bf49`.
+  Carrier census
+  `O1C0237_R311_SEVEN_PAIR_CARRIER_CENSUS_20260725T090110+0200.json`
+  is 4,874 B, mode0444, SHA
+  `6d78a01e5216ce4c9760248ecff2aea49e30248ca2a445adec63722033be1c54`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score the first complete block under the seven-pair
+  field only at fixed r319, then continue the 19-pair ladder through r503,
+  exploit r504..511 and natural terminal.

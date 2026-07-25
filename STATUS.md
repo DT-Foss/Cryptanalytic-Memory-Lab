@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T08:20:26+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T09:01:10+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -229,9 +229,26 @@
   cumulative dual-axis crossover, but its decision advantage does not persist
   through r303; cumulative propagation savings increase. The immutable r303
   analysis is 102,481 B, mode0444, SHA `dd03fbd4…07cb2`, and records zero
-  signals, runtime writes or target/reveal reads. Observe read-only through
-  complete Pair6 at fixed r311, then continue the frozen ladder and
-  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
+  signals, runtime writes or target/reveal reads. Complete Pair6 is now fixed
+  through r311. At equal `65,550` conflicts, candidate/control D/P is
+  `92,885/6,990,428,555` versus `81,613/7,763,670,397`: exact delta
+  `+11,272/-773,241,842`
+  (`+13.81153%/-9.95975%`). Exact +/− reward contrast is
+  `+12.6116384999%` (`126,116 ppm`). The unchanged `31/32` decay/binding rule
+  turns seven pair contrasts into 108 exact signed levels / 62 magnitudes in
+  the same 238 coordinates; all remain nonzero, positive/negative is `119/119`,
+  L1 is `58,442,222`, and the range is `-796,578..+585,671`. Across adaptive
+  r200..311, cumulative C/D/P is
+  `458,835/603,092/50,900,187,163` versus
+  `458,821/595,810/52,072,674,715`: delta
+  `+14/+7,282/-1,172,487,552`
+  (`+0.00305%/+1.22220%/-2.25164%`). Immutable r311 analysis/census are
+  109,147/4,874 B, mode0444, SHA `c2f4296e…bf49` / `6d78a01e…1c54`.
+  ACK r311 publishes generation2010 and full/query SHA `1745ca4a…6e2a` /
+  `a1488c7f…521b` for r312; native observation is outside the fixed boundary.
+  Observe read-only through the first seven-pair-field block at fixed r319,
+  then continue the frozen ladder and Core/SAT/natural terminal. Never signal,
+  restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
