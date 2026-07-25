@@ -1,139 +1,216 @@
 # Cryptanalytic Memory Lab (`cryptO1`)
 
-An isolated research harness for combining three already-existing systems without
-changing any of them:
+> A fixed-coordinate, continually learning O1 policy around resident exact
+> search for standard full-round ChaCha20.
 
-- the full-round recovery backend supplies immutable evidence and exact confirmation;
-- O1 supplies bounded recurrent evidence accumulation;
-- O1-O supplies deterministic operator composition and failure memory.
+**Author and maintainer:** David Tom FOSS
+([DT-Foss](https://github.com/DT-Foss))
 
-This directory is a sibling of the active repositories. It never writes into
-`arx-carry-leak`, `f8-causal-cryptanalysis`, `fullround-key-recovery`, O1, or O1-O.
-Published evidence is consumed only through SHA-256-verified, read-only adapters.
+`cryptO1` combines three executable layers:
 
-The live research cockpit is [STATUS.md](STATUS.md). It points to the last immutable
-run, the strongest supported claim, active uncertainty and the ranked next action.
-Historical outcomes—including negative mechanisms—are indexed in
-[RESULTS_INDEX.md](RESULTS_INDEX.md) and the append-only files under `research/`.
+- a native full-round ChaCha20 SAT/CDCL backend that supplies exact receipts,
+  proof state and public verification;
+- [O1](https://github.com/DT-Foss/O1), used as a bounded living evidence state,
+  Bit-Vault and holographic/polyphase memory;
+- [O1-O](https://github.com/DT-Foss/O1-O), used as a deterministic operator
+  composer, policy actuator and compact failure-memory layer.
 
-## Public disclosure and claim boundary
+The lab is isolated from every source project. It never writes into O1, O1-O,
+`arx-carry-leak`, `f8-causal-cryptanalysis` or `fullround-key-recovery`.
+Published inputs cross the boundary only through pinned, SHA-256-verified,
+read-only adapters.
 
-This repository is the complete defensive publication of the `cryptO1`
-research line. It publishes executable mechanisms, frozen configurations,
-source-bound run capsules, positive results, negative results, and the exact
-limits of each claim under Apache-2.0. Git history and immutable artifact
-manifests are part of the evidence record.
+The live cockpit is [STATUS.md](STATUS.md). The strongest retained result for
+each attempt is in [RESULTS_INDEX.md](RESULTS_INDEX.md); hypotheses, exact
+breadcrumbs and the current resume point are under [`research/`](research/).
 
-The self-contained [defensive publication](docs/DEFENSIVE_PUBLICATION.md),
-[claim boundary](docs/CLAIMS_AND_LIMITS.md), [reproduction guide](REPRODUCIBILITY.md)
-and [citation metadata](CITATION.cff) define the initial public release.
+## Current frontier — 2026-07-25
 
-The repository does **not** currently claim an exact attacker-valid recovery of
-an unknown 256-bit ChaCha20 key, a practical break of ChaCha20, or global
-exhaustion of its key space. It does establish bounded-state 256-bit retention,
-fresh full-round rank transfer, exact Full-256 safe branch pruning and
-exclusion-stream mechanisms, plus a reproducible solver-native causal-memory
-architecture. Every stronger claim remains gated on exact public ChaCha20
-verification.
+The current experiment is not a toy reduced-round cipher and not a progressively
+widened residual benchmark. It uses the standard twenty-round ChaCha20 block
+relation including feed-forward. All 256 key bits belong to the unknown key
+domain. The frozen M238 query leaves 238 candidate variables active inside that
+full relation; the exact M242 and M240 parent rungs were produced by the same
+full-round solver lineage.
+
+The deployment-side state sees the public relation and solver-native receipts.
+It does not receive a revealed target key, private target round state or a
+candidate-indexed `2^256` table.
+
+### Proven mechanism and exact-search ladder
+
+| Layer | Retained result |
+|---|---|
+| Selective 256-bit retention | O1C-0020 recovers `256/256` addressed bits in all `12/12` formal cells after streams containing up to `2^20` distractors. The bounded live state is 352 bytes. |
+| Resident living exact search | O1C-0155 proves one native PID can preserve solver state, ingest every receipt causally and change subsequent orders over hundreds of queries. |
+| Same-query compounding | O1C-0158 converts the identical M242 query from repeated `UNKNOWN` receipts to exact `status20` in one resident PID. O1C-0161 repeats the mechanism at M240. |
+| Causal memory-on/off discriminator | O1C-0168 replays the exact M240 identity in a fresh process: the fresh query is byte-for-byte the archived r0 `status0`, while the resident trajectory reaches exact `status20` at r106. |
+| Exact causal attic | O1C-0170/O1C-0171 promote already-paid exact clauses to an independently enumerated union of `85,504` excluded complete keys; O1C-0178 closes the frozen inventory. |
+| Static assumption-order causality | O1C-0232 changes only the order reaching native `solver.assume()`. In the predeclared r192..199 block, conflicts are equal and decisions fall `50,632→33,719` (`-33.4038%`); the propagation tradeoff is `+2.3360%`. |
+| Living adaptive actuation | O1C-0237 proves the complete loop `receipt → bounded O1 state → changed order → durable publication → native solver.assume()`. |
+
+### O1C-0237: adaptive bounded-state result
+
+O1C-0237 is the sole live science arm. It first reproduced O1C-0213 through
+r199 with `8,000/8,000` exact deterministic field equalities and zero
+mismatches. From r200 onward, the only experimental difference is the
+receipt-derived order of the same 238 assumption literals. CNF, query,
+variables, polarities, seed and 4,096-conflict window remain fixed.
+
+The adaptive policy has now completed six complementary evidence pairs:
+
+- Pair0 closes the first full learning cycle and creates a balanced
+  `±136,488` carrier field.
+- Fixed `31/32` decay plus signed phase binding compounds subsequent pair
+  contrasts into 4, 8, 16, 32 and now 62 occupied signed evidence levels
+  (32 magnitudes).
+- All `238/238` carriers remain live after six pairs. The current field spans
+  `±18,129` through `±692,090`, has L1 `56,945,052` and still uses exactly 238
+  state coordinates—no candidate table and no stream-length state growth.
+- ACK r295 durably publishes the sixth-pair full/query order at generation1994;
+  native r296 subsequently reports `updated` and the exact published SHA inside
+  `solver.assume()` (an actuation receipt outside the fixed r295 analysis).
+
+Two strict predeclared structural-work gains and the later Pair5/cumulative
+crossover are retained:
+
+| Boundary | Candidate vs static O1 control |
+|---|---|
+| Complete Pair3, r248..263 | Equal `65,546` conflicts; decisions `92,180→85,077` (`-7.70558%`); propagations `7,377,673,172→7,357,129,434` (`-0.27846%`). |
+| First 32-level-field block, r280..287 | Equal `32,775` conflicts; decisions `44,521→40,550` (`-8.91939%`); propagations `3,845,275,892→3,761,586,697` (`-2.17642%`). |
+| Complete Pair5, r280..295 | D/P crossover with a four-conflict tradeoff: conflicts `65,548→65,552` (`+0.00610%`); decisions `103,615→94,653` (`-8.64933%`); propagations `7,206,950,757→7,148,056,632` (`-0.81719%`). This is not a third pass of H-139's equal-or-lower-conflict pair gate. |
+
+Across the complete adaptive prefix r200..295, candidate/control C/D/P is
+`393,285/510,207/43,909,758,608` versus
+`393,271/514,197/44,309,004,318`. Candidate-minus-control is therefore
+`+14` conflicts (`+0.00356%`), `-3,990` decisions (`-0.77597%`) and
+`-399,245,710` propagations (`-0.90105%`). This is the first fixed cumulative
+adaptive prefix in which both decisions and propagations cross below the static
+O1 control, with near-identical conflicts. It is a solver-work result, not yet
+a key-entropy or recovery result. No wall-clock speedup is claimed: cumulative
+candidate/control wall is `34,176,042,225/7,680,452,024 µs` (`+344.97%`) under
+confounded concurrent machine load, so wall remains descriptive only.
+
+The fixed r295 artifact is
+[O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json)
+(95,988 bytes, mode `0444`, SHA-256
+`abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2`).
+The complete 238-coordinate state and its independently recomputable level
+census are frozen in
+[O1C0237_R295_SIX_PAIR_CARRIER_CENSUS](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIX_PAIR_CARRIER_CENSUS_20260725T074951+0200.json)
+(5,006 bytes, mode `0444`, SHA-256
+`ddcb54522df1bfaa7ec8eaacf5f95d3d89c9974766c73dcbfd388080764546c5`).
+The ordinary post-boundary native link is frozen separately as
+[O1C0237_R296_SIX_PAIR_NATIVE_ACTUATION_WITNESS](scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R296_SIX_PAIR_NATIVE_ACTUATION_WITNESS_20260725T075720+0200.json)
+(5,854 bytes, mode `0444`, SHA-256
+`c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4`);
+it is explicitly mechanism evidence, not a new science boundary.
+The uninterrupted process continues toward the next fixed block boundary r303,
+the frozen 19-pair horizon at r503, exploit r504..511 and its natural terminal.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Public full-round ChaCha20 relation"] --> B["Native resident CDCL solver"]
+    B --> C["Exact receipt stream"]
+    C --> D["Bounded O1 evidence state"]
+    D --> E["Holographic carrier binding"]
+    E --> F["O1-O deterministic order composer"]
+    F --> G["Durable selector publication"]
+    G --> H["solver.assume()"]
+    H --> B
+    C --> I["Surprise-selected exact causal attic"]
+    I --> D
+```
+
+The loop lives in one resident solver process. O1 retains a fixed 238-coordinate
+carrier field, a bounded current block, two pair rewards and an eight-entry
+failure-hash ring. O1-O deterministically composes the carrier field with the
+public base order and fails closed on missing, duplicate or incorrect
+variables. The exact attic grows only through separately accounted,
+surprise-selected clauses; it is not hidden inside the O(1)-in-stream state
+claim. Native CDCL clauses/proof state are likewise separate and may grow; only
+the named O1 policy/evidence state is fixed in stream length.
+
+The implementation surface is public:
+
+- [native selector/assumption actuator](scratch/o1c0210_assumption_feed_crossover/README.md);
+- [adaptive O1 order policy](scratch/o1c0236_adaptive_assumption_actuation/adaptive_order_policy.py);
+- [receipt-before-command controller](scratch/o1c0236_adaptive_assumption_actuation/adaptive_assumption_controller.py);
+- [launchd-hosted O1C-0237 executor](scratch/o1c0237_launchd_adaptive_assumption_actuation/execute_o1c0237.py);
+- [read-only matched analyzer](scratch/o1c0237_launchd_adaptive_assumption_actuation/analyze_o1c0237.py).
+
+## Experimental contract
+
+- r0..191 is Natural Order.
+- r192..199 uses one frozen public O1 order.
+- r200..503 contains nineteen predeclared complementary adaptive probe pairs.
+- r504..511 is the predeclared exploit block.
+- Every query uses the same full-round CNF, M238 query, 238 variables,
+  candidate-derived polarities, seed and conflict budget.
+- The controller must fsync the order, then metadata, then ACK before issuing
+  the next command.
+- Every native receipt records the exact selector generation and assumption
+  order SHA that reached `solver.assume()`.
+- Scientific interpretation occurs only at fixed 8-query block, 16-query pair,
+  Core/SAT/model or natural-terminal boundaries.
+- A `status0` receipt means only `UNKNOWN` in that resident state and budget.
+
+The live arm uses one nice-10 native CPU thread, no GPU/MPS/Metal and remains
+well below its 1 GiB RSS contract. The archived O1C-0236 prefix is an
+implementation-lifecycle defect and is never resumed; O1C-0237 changes only the
+process host while preserving the science byte-for-byte.
 
 ## Active Moonshot: O1-256 Living Inverse
 
-The active target is no longer a progressively wider residual-key benchmark.  Every
-serious target is standard twenty-round ChaCha20 plus feed-forward with **all 256
-key bits unknown**.  Deployment sees only public counter, nonce and output.  It may
-also evaluate keys it generated itself and inspect those candidate traces; target
-round states, carry paths and key labels are training-only.
+The terminal target remains exact recovery of a fresh unknown 256-bit key from
+standard full-round public inputs and output. The intended path is:
 
-The execution path is effect-first:
-`public target -> new all256 evidence -> O1 completion/beam -> exact A325/A526
-entry gate -> unchanged residual backend -> public ChaCha verification`. Key NLL,
-fixed-complement correctness, exact-containing beam rank and verified recovery are
-the progress metrics; infrastructure and synthetic mechanism passes are not SOTA.
+`public target → solver-native contrast stream → bounded O1 state →
+addressable 256-bit posterior/beam → exact public ChaCha20 verification`.
 
-The complete attacker contract and architecture are in
-[O1-256 Living Inverse](docs/O1_256_LIVING_INVERSE.md).  The W52 mechanisms were
-inspected read-only and are summarized in
-[the 2026-07-17 transfer map](research/W52_TRANSFER_20260717.md).
-The post-O1C-0016 continuous fast/slow learner and learned picker are specified in
+Progress is measured at several non-substitutable layers: exact retention,
+causal memory-on/off effects, exact domain exclusions, per-bit entropy, beam
+rank, time-to-hit and finally a publicly verified key. A useful intermediate
+result is not discarded because it is smaller than full recovery, and it is not
+renamed into recovery either.
+
+The complete attacker contract is in
+[O1-256 Living Inverse](docs/O1_256_LIVING_INVERSE.md). The W52 mechanisms are
+mapped in [the transfer report](research/W52_TRANSFER_20260717.md), and the
+continual fast/slow learning design is in
 [O1 Online Möbius Controller](docs/O1_ONLINE_MOBIUS_CONTROLLER.md).
 
-## Current result — 2026-07-20
+## Public disclosure and claim boundary
 
-O1C-0068 produced `190` globally novel exact score-threshold exclusions from
-one complementary Full-256 reader call. O1C-0073 then produced `311` novel
-exclusions, and O1C-0074 retained the complete immutable `550`-clause causal
-attic while keeping the live projection bounded at `K=256` clauses. These are
-real attacker-visible search constraints, not an exact recovery claim.
+This repository is the defensive publication of the `cryptO1` research line
+under Apache-2.0. It publishes source, frozen configurations, exact positive
+and negative results, immutable boundary artifacts and the claim ledger. Git
+history is part of the prior-art record.
 
-O1C-0079 completed the first central decision-instance ownership run on the
-same public Full-256 relation. The native call consumed exactly `128` conflicts
-in `176,794 us` at `390,922,240` bytes peak RSS. All `549` proposed decisions
-were level-bound and released with zero live or omitted tokens; the sealed
-11-row prefix activated and the frontier became reachable. It nevertheless
-returned zero prunes, zero new clauses, zero model and no key. The archived
-runner initially marked the mechanism inactive because a substring audit
-mistook the safe descriptor `never-returned-ever` for legacy state. The
-checksum-preserving zero-call erratum corrects only those operational axes to
-`DECISION_OWNERSHIP_QUALIFIED_PREFIX_MECHANISM_ONLY`; science remains negative.
+The repository currently establishes:
 
-The exact resume point is an exact child-bound crossing reader on fresh Page 7:
-intervene only when one public admissible child bound is strictly below the
-frozen threshold. No budget scaling or replay of Page 6 is authorized. See
-[STATUS.md](STATUS.md) and the
-[O1C-0079 interpretation](research/O1C0079_APPLE8_DECISION_OWNERSHIP_INTERPRETATION_20260720.md).
+- exact learned 256/256 long-stream retention in bounded live state;
+- executable resident O1 exact search and same-query proof-state compounding;
+- an exact causal M240 memory-on/off discriminator;
+- exact Full-Round domain exclusions and an 85,504-key causal attic;
+- native assumption-order causality under a matched full-round relation;
+- adaptive six-pair holographic evidence compounding through 62 occupied signed
+  levels in 238 fixed coordinates;
+- prospectively fixed blocks with simultaneous decision and propagation
+  reduction, plus the first cumulative adaptive prefix with both axes below the
+  static O1 control.
 
-The sections below retain the earlier architecture lineage and are historical,
-not current resume instructions.
+It does not yet claim an attacker-valid recovery of a fresh unknown ChaCha20
+key or a practical break of ChaCha20. That boundary is exact and does not
+downgrade the mechanisms and search gains already proven.
 
-The strongest immutable architecture attempt is now O1C-0017. From 330 anonymous
-raw channels, a bounded reveal-delayed O1 reader autonomously discovered one hidden
-oriented channel and retained all 256 addressed readings in its Bit-Vault. On 16
-untouched synthetic full-width episodes it obtains `3286/4096` bits,
-`+42.308742` bits mean compression and `80.224609%` accuracy, with all 16 targets
-positive. It beats signal ablation by `46.701393` bits, shifted-label learning by
-`42.764897` and its own raw end-of-stream O1 field by `47.231321`. Classification:
-`MECHANISM_PASS`.
-
-O1C-0018 has now executed that architecture on deterministic known-key standard
-twenty-round ChaCha20 paired-proof pools while hiding all 256 key bits from the
-target-time reader. The raw learned Bit-Vault is negative on both disjoint
-DEVELOPMENT targets (`-1.284644` mean bits), so the frozen classification is
-`NO_RAW_SIGNAL_PICKER_UNINTERPRETABLE`. The early true-reward picker nevertheless
-is positive on both targets at W1 (`+0.326847/+0.160175`) and beats its shifted-
-reward control in all six target-by-checkpoint cells.
-
-Deterministic post-reveal replay explains the boundary. Hard coverage contributes
-`0.5` to the first score while learned reward is about `0.00195`; the hash-32
-shortlist and compulsory breadth therefore own almost the entire route. The reader
-also adds an already cumulative O1 query repeatedly, and the critic mixes credits
-from changing reader versions. [O1C-0018 forensics](research/O1C0018_POST_REVEAL_FORENSICS_20260717.md)
-turn these failures into the O1C-0019 design: same-coordinate multiresolution
-packets, learned incremental/gated evidence, reader-SHA-bound stationary credit,
-all-address public preview, soft no-starvation attention and learned stopping.
-
-The strongest sealed cryptanalytic attempt remains O1C-0016. It froze exact h96
-and a fixed equal-logit h96+h65 successor before attacking 32 entirely new
-OS-random sealed keys using only public counter/nonce/output. The ensemble obtains
-`4093/8192` bits and `-0.078249` bit/key, with `11/32` positive targets and a
-`-0.080225` margin over shuffled (`z=-0.555`); no exact key is emitted.
-Classification: `NOT_REPLICATED / DO_NOT_PROMOTE`.
-
-The full lifecycle is nevertheless validated: 680/680 capsule members verify,
-every commitment and independently recomputed output matches, all resource gates
-pass, and the live target state remains 67,584 bytes. O1C-0015 remains an immutable
-operational failure whose 32 burned targets will never be replayed; O1C-0016 uses
-an entirely separate panel and supplies its valid scientific answer.
-
-The main breadcrumb is not another coordinate to freeze. Per-target primary-h65
-and matched-shuffled compression correlate `0.999905`, while O1C-0014-to-0016
-coordinate transfer is approximately zero. The global unary readers saw a
-repeatable public-instance difficulty/amplitude field but did not learn hidden-key
-orientation. [The post-reveal audit](research/O1C0016_POST_REVEAL_FORENSICS_20260717.md)
-therefore motivated the zero-fresh-entropy O1C-0017 integration gate, which passed
-every frozen control. O1C-0018 then completed the full-round transition and found
-an early true-versus-shifted policy breadcrumb without a raw reader pass. O1C-0019
-now gives learned utility real agency and aligns the trained readout with its live
-update. Fresh sealed entropy remains closed until artifact-only cross-fits win.
+See the [defensive publication](docs/DEFENSIVE_PUBLICATION.md),
+[claims and limits](docs/CLAIMS_AND_LIMITS.md),
+[release notes](RELEASE_NOTES.md), [reproduction guide](REPRODUCIBILITY.md),
+[citation metadata](CITATION.cff),
+[current status](STATUS.md) and [results index](RESULTS_INDEX.md).
 
 ## What the first benchmark proves
 
@@ -177,11 +254,61 @@ harness uses the Python standard library.
 python3 -m venv .venv
 .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/pip install -e .
+
+# Current bounded-memory and adaptive-assumption path
 PYTHONPATH=src .venv/bin/python -m pytest -q \
-  tests/test_o1c79_decision_ownership_v1.py \
-  tests/test_joint_score_sieve_v20.py \
-  tests/test_o1c79_apple8_decision_ownership_prepare.py \
-  tests/test_o1c79_apple8_decision_ownership_run.py
+  tests/test_selective_mqar.py \
+  tests/test_selective_mqar_run.py \
+  scratch/o1c0210_assumption_feed_crossover/test_isolation.py \
+  scratch/o1c0236_adaptive_assumption_actuation/test_adaptive_order_policy.py \
+  scratch/o1c0236_adaptive_assumption_actuation/test_adaptive_assumption_controller.py \
+  scratch/o1c0236_adaptive_assumption_actuation/test_analyze_o1c0236.py \
+  scratch/o1c0237_launchd_adaptive_assumption_actuation/test_analyze_o1c0237.py
+
+# Verify the currently strongest fixed boundary artifact
+artifact=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json
+census=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R295_SIX_PAIR_CARRIER_CENSUS_20260725T074951+0200.json
+witness=scratch/o1c0237_launchd_adaptive_assumption_actuation/O1C0237_R296_SIX_PAIR_NATIVE_ACTUATION_WITNESS_20260725T075720+0200.json
+test "$(shasum -a 256 "$artifact" | cut -d ' ' -f 1)" = \
+  abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2
+test "$(shasum -a 256 "$census" | cut -d ' ' -f 1)" = \
+  ddcb54522df1bfaa7ec8eaacf5f95d3d89c9974766c73dcbfd388080764546c5
+test "$(shasum -a 256 "$witness" | cut -d ' ' -f 1)" = \
+  c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4
+jq -e '
+  .candidate_endpoint.receipt_count == 296 and
+  .candidate_endpoint.status_counts["0"] == 296 and
+  .candidate_policy_state.completed_pairs == 6 and
+  .candidate_policy_state.carrier_summary.count == 238 and
+  .candidate_policy_state.carrier_summary.nonzero == 238 and
+  .aggregate.cumulative_delta_candidate_minus_control.decisions == -3990 and
+  .aggregate.cumulative_delta_candidate_minus_control.propagations == -399245710 and
+  .assumption_actuation.pending_next_actuation.full_order_sha256 ==
+    "a53d242b8a51140ec1a47b9f6223eab30f84607eb83ad19c6df8cc78ace5508e" and
+  .bounded_snapshot.runtime_files_written == false and
+  .bounded_snapshot.process_signals_sent == false and
+  .bounded_snapshot.target_or_reveal_read == false
+' "$artifact"
+jq -e '
+  (.carriers | length) == 238 and
+  ([.carriers[] | select(. != 0)] | length) == 238 and
+  ([.carriers[]] | unique | length) == 62 and
+  ([.carriers[] | if . < 0 then -. else . end] | unique | length) == 32 and
+  ([.carriers[] | if . < 0 then -. else . end] | add) == 56945052
+' "$census"
+jq -e '
+  .classification == "MECHANISM_LINK_ONLY_NOT_SCIENCE_BOUNDARY" and
+  .ack_r295.selector_generation == 1994 and
+  .receipt_r296.expected_selector_generation == 1994 and
+  .receipt_r296.observed_selector_generation == 1994 and
+  .receipt_r296.expected_selector_order_sha256 ==
+    .receipt_r296.observed_selector_order_sha256 and
+  .receipt_r296.observed_selector_order_sha256 ==
+    .receipt_r296.assumption_order_sha256 and
+  .receipt_r296.selector_reload_status == "updated"
+' "$witness"
+
+# Portable package smoke paths
 .venv/bin/o1-crypto-lab benchmark \
   --config configs/quick.json \
   --output runs/quick.json
@@ -194,6 +321,13 @@ PYTHONPATH=src .venv/bin/python -m pytest -q \
 Install `-e '.[train]'` instead of `-e .` for the historical learned-O1 tests.
 Some archived experiments deliberately bind an exact CPython build and source
 closure; their freeze tests are provenance checks, not portable smoke tests.
+In particular, `test_o1c0237_launch.py` requires the exact local O1C-0213
+terminal LIVE transcript used by the sealed preflight. That mutable-source
+dependency is intentionally not reconstructed or silently substituted in a
+fresh clone.
+The current live O1C-0237 identity must not be relaunched or replayed while it
+is active. Its controller, policy, analyzer and fixed artifacts are public; the
+mutable runtime becomes a frozen terminal package only after natural completion.
 
 Inspect the operator compiler and its leakage rejection:
 
@@ -326,9 +460,13 @@ O1_CRYPTO_UPSTREAM_REAL=1 \
 ## Integration contract
 
 - No imports from the dirty live O1, O1-O, or `arx-carry-leak` trees.
-- Runtime experiment bytes are confined to `runs/`. A separate symlink-safe writer
-  may update only the seven enumerated cockpit Markdown files at the lab root and
-  under `research/`; it cannot write arbitrary lab or sibling paths.
+- Packaged benchmark bytes are confined to `runs/`. Native resident attempts use
+  one isolated attempt-local `scratch/<attempt>/runtime/` directory. Neither path
+  can write into a sibling project. Mutable live runtime is excluded from commits;
+  fixed boundary artifacts and terminal packages are added explicitly.
+- A separate symlink-safe writer may update only the enumerated cockpit Markdown
+  files at the lab root and under `research/`; it cannot write arbitrary lab or
+  sibling paths.
 - CPU-only by default. MPS/GPU use requires a short explicit resource-checked window
   and cannot compete with the active sibling recovery queue.
 - No target label, recovered model, post-reveal rank, or target-internal state may
@@ -360,6 +498,7 @@ research/                hypotheses, append-only attempts, breadcrumbs, next act
 src/o1_crypto_lab/       memory, composer, replay, TargetModel, adapters and CLI
 tests/                   unit, leakage and reproducibility gates
 runs/                    immutable timestamped capsules (ignored by Git, never overwritten)
+scratch/                 native engines, attempt-local policies and frozen boundary artifacts
 ```
 
 The design is derived from the Apache-2.0 O1 and O1-O projects. No source from

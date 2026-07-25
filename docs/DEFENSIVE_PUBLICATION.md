@@ -2,17 +2,27 @@
 
 ## Publication identity
 
-- **Author:** David Tom Foss
+- **Author:** David Tom FOSS
 - **Initial public release:** 2026-07-20 (`Europe/Berlin`)
+- **Living exact-search continuation disclosure:** 2026-07-25
 - **Canonical repository:**
   `https://github.com/DT-Foss/Cryptanalytic-Memory-Lab`
 - **Initial disclosure tag:** `v0.1.0-prior-art`
+- **Living exact-search continuation tag:** `v0.2.0`
 - **License:** Apache-2.0, with the third-party notice in `NOTICE`
 
 This repository is intentionally disclosed as enabling prior art. The tagged
 source tree, complete experiment capsules, result files, configuration files,
 tests and artifact manifests are the disclosure. Later work may extend the
-research line, but it does not alter the contents or date of this release.
+research line, but it does not alter the contents or dates of earlier tags.
+
+The 2026-07-25 continuation adds the complete resident exact-search lineage
+through O1C-0237: exact M242/M240 proof-state compounding, the frozen M240
+memory-on/off discriminator, the 85,504-key exact causal attic, native
+assumption-order causality and receipt-derived adaptive holographic actuation.
+Its commits and immutable boundary artifacts extend the prior-art record
+without altering the initial `v0.1.0-prior-art` snapshot. The continuation is
+fixed independently as `v0.2.0`.
 
 ## Problem disclosed
 
@@ -88,6 +98,60 @@ validator false negative caused by matching the safe phrase
 [zero-call erratum](../research/O1C0079_APPLE8_DECISION_OWNERSHIP_ZERO_CALL_ERRATUM_20260720.json)
 corrects only the operational axes and leaves the scientific result negative.
 
+### Resident O1 exact search and proof-state compounding
+
+O1C-0155 implements one resident receipt-before-command solver loop whose
+bounded O1 state and native proof state survive across queries. O1C-0158 holds
+one byte-identical M242 query in that resident process until it changes from
+`UNKNOWN` receipts to exact `status20`. O1C-0161 repeats the result for M240.
+
+O1C-0168 is the matched causal discriminator for the M240 identity. A fresh
+process returns r0/status0 with exact scientific equality to the archived
+resident r0 receipt, while the unchanged one-PID trajectory reaches
+r106/status20. This proves a memory-on/off effect for that frozen identity; it
+does not claim identical behavior for every query.
+
+### Exact causal attic
+
+O1C-0170 and O1C-0171 enumerate the complete falsifying subcubes of
+already-paid exact clauses and raise the exact union to `85,504` excluded
+complete keys. O1C-0178 closes the paid exact-core inventory at its frozen
+repository snapshot. No new solver call is used for those promotions.
+
+### Native assumption-order causality
+
+O1C-0232 fixes one full-round M238 CNF/query/variable/polarity/seed/budget
+identity and changes only the assumption order that reaches native
+`solver.assume()`. In the predeclared r192..199 block, conflicts remain
+`32,774=32,774` and decisions fall `50,632→33,719`; propagations rise
+`2.3360%`. The causal order effect is therefore established without changing
+the search problem.
+
+### Receipt-derived adaptive holographic actuation
+
+O1C-0237 reproduces the matched prefix through r199 with `8,000/8,000`
+deterministic equalities and zero mismatches. It then feeds each solver receipt
+into a bounded O1 carrier field, composes the changed field into a valid order,
+fsyncs publication and records the exact SHA used by the next native
+`solver.assume()` call.
+
+After six complementary pairs, all 238 carriers remain nonzero and occupy 62
+exact signed levels (32 magnitudes) between `±18,129` and `±692,090`. Complete
+Pair3 holds conflicts equal while reducing both decisions and propagations.
+Complete Pair5 r280..295 reduces decisions `8.64933%` and propagations
+`0.81719%` with conflicts differing by only `+4` (`+0.00610%`). Across the
+entire adaptive r200..295 prefix, decisions are `0.77597%` and propagations
+`0.90105%` below static O1 control at a `+0.00356%` conflict difference—the
+first fixed cumulative dual-axis crossover. The immutable r295 analysis SHA is
+`abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2`;
+the independently checkable 238-coordinate carrier census SHA is
+`ddcb54522df1bfaa7ec8eaacf5f95d3d89c9974766c73dcbfd388080764546c5`.
+The ordinary r296 ACK→native link is frozen separately, without creating a
+science boundary, at witness SHA
+`c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4`.
+This is not a runtime-speedup claim: cumulative candidate wall is `+344.97%`
+under unmatched concurrent load and remains descriptive/confounded.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules
@@ -109,11 +173,12 @@ private key or API token is part of the publication.
 
 ## Explicit limits
 
-As of this release, the project has not recovered an unrestricted unknown
+As of the 2026-07-25 continuation, the project has not recovered an unrestricted unknown
 256-bit ChaCha20 key, established a practical ChaCha20 break, proved global
 key-space exhaustion or demonstrated a generic full-round distinguisher. The
 strongest claims are bounded retention, finite-panel ranking, exact safe branch
-exclusion, causal exclusion memory and deterministic solver-reader composition.
+exclusion, resident proof-state compounding, exact causal memory,
+assumption-order causality and adaptive structural-search gains.
 The complete boundary is maintained in
 [CLAIMS_AND_LIMITS.md](CLAIMS_AND_LIMITS.md).
 

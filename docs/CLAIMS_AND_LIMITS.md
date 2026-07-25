@@ -13,23 +13,65 @@ linked from `RESULTS_INDEX.md`.
   O1C-0044 and O1C-0057 under their frozen candidate-panel contracts.
 - Exact score-threshold Full-256 branch pruning and immutable no-good streams,
   including O1C-0068's `190` and O1C-0073's `311` globally novel exclusions.
-- A complete `550`-clause causal attic with a bounded `K=256` live projection.
+- A complete historical `550`-clause causal attic with a bounded `K=256` live
+  projection, followed by an independently enumerated current exact union of
+  `85,504` excluded complete keys from already-paid exact clauses.
 - Central decision-instance ownership over prefix, rank and frontier readers;
   O1C-0079 records `549/549/549` proposals, level bindings and releases with
   zero live or omitted tokens.
+- Executable resident O1 Living Exact Search: one native PID ingests causal
+  receipts, preserves solver proof state and changes later assumption orders.
+  The 238-coordinate O1 policy/evidence state is fixed in stream length; native
+  CDCL proof state and the separately accounted exact attic are not part of
+  that bounded-state claim and may grow.
+- Same-query resident compounding to exact M242 and M240 cores. O1C-0168
+  separately proves the causal memory-on/off effect for its frozen M240
+  identity: a fresh process exactly reproduces r0/status0 while the retained
+  one-PID trajectory reaches r106/status20.
+- Native assumption-order causality under one fixed Full-Round M238 relation.
+  O1C-0232 changes only the order reaching `solver.assume()` and reduces
+  decisions `50,632→33,719` in the predeclared r192..199 block at equal
+  conflicts.
+- Receipt-derived adaptive actuation. O1C-0237 closes
+  `receipt → bounded O1 field → changed durable order → solver.assume()`,
+  retains six paired contrasts in 238 fixed coordinates occupying 62 exact
+  signed carrier levels (32 magnitudes), and produces prospectively fixed
+  blocks with simultaneous decision and propagation reduction.
+
+## Current strongest adaptive readout
+
+At fixed boundary r295, O1C-0237 has completed six complementary adaptive
+pairs under exactly the same CNF, M238 query, 238 variables, literal
+polarities, seed and 4,096-conflict budget as the static O1 control. Complete
+Pair5 r280..295 moves conflicts `65,548→65,552` (`+0.00610%`), decisions
+`103,615→94,653` (`-8.64933%`) and propagations
+`7,206,950,757→7,148,056,632` (`-0.81719%`).
+
+Across adaptive r200..295, candidate-minus-control is `+14` conflicts
+(`+0.00356%`), `-3,990` decisions (`-0.77597%`) and `-399,245,710`
+propagations (`-0.90105%`). This is the first fixed cumulative adaptive prefix
+with both structural work axes below control at near-identical conflicts. It is
+exact solver-search evidence on the frozen identity, not a recovered key or an
+entropy claim. The complete carrier vector/census is frozen at SHA-256
+`ddcb54522df1bfaa7ec8eaacf5f95d3d89c9974766c73dcbfd388080764546c5`.
+The separate mechanism-only r296 witness freezes exact native actuation at
+SHA-256 `c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4`.
+No speedup is claimed: cumulative candidate wall is `+344.97%` against control
+under different concurrent machine load, so walltime is descriptive and
+confounded.
 
 ## Not established
 
 - No exact attacker-valid recovery of an unknown 256-bit ChaCha20 key.
 - No practical break, reduced security claim, global key-space exhaustion or
   generic distinguisher for ChaCha20.
-- No evidence that runtime reduction, decision-count change, trace change,
-  lower propagation count or successful instrumentation alone reduces key
-  entropy.
+- No claim that runtime reduction, decision-count change, trace change or lower
+  propagation count alone proves reduced key entropy. Those are exact search
+  effects and inputs to the still-open posterior/recovery layer.
 - No conversion of post-reveal ceilings, fixed true-bit complements or target
   secrets into attacker-valid evidence.
 
-## O1C-0079 correction
+## Historical O1C-0079 correction
 
 The checksum-sealed O1C-0079 runner result is preserved byte-for-byte. Its
 post-call classifier searched all serialized telemetry for `returned-ever` and
@@ -44,5 +86,6 @@ key. The erratum supersedes only the interpretation, never the raw evidence.
 
 A recovery claim requires a key generated without truth/reveal input and an
 independent byte-exact verification against the public standard twenty-round
-ChaCha20 relation. Until that gate passes, all results are reported as
-retention, rank, pruning, exclusion, mechanism-only or negative evidence.
+ChaCha20 relation. Until that gate passes, results retain their exact layer:
+retention, rank, pruning, exclusion, causal memory, search-work gain,
+mechanism-only or local negative evidence.

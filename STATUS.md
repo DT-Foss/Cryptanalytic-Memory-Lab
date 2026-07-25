@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T06:51:59+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T07:57:20+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -182,9 +182,40 @@
   generation1986 for r288; native observation is outside the r287 boundary.
   Classification is
   `FIRST_FIVE_PAIR_FIELD_EQUAL_CONFLICT_DECISION_PROPAGATION_REDUCTION`;
-  Pair5 completion and its sixth bounded-state transition wait for r295.
-  Immutable r287 analysis is 89,325 B / SHA `98d60302…9967`. Observe
-  read-only through fixed r295, then continue the frozen ladder and
+  immutable r287 analysis is 89,325 B / SHA `98d60302…9967`. Pair5 is now
+  complete through r295. Across r280..295, candidate/control C/D/P is
+  `65,552/94,653/7,148,056,632` versus
+  `65,548/103,615/7,206,950,757`: exact delta
+  `+4/-8,962/-58,894,125`, or
+  `+0.00610%/-8.64933%/-0.81719%`. Thus the complete pair retains the r287
+  dual-axis reduction with only four additional conflicts across 16 windows.
+  Exact −/+ reward scores `1926882722258/20563353` and
+  `1755245234299/27319317` yield contrast
+  `-5515797518910404413/29578282421882434111`
+  (`-18.6481332494%`, `-186,481 ppm`). Fixed `31/32` decay and sixth-phase
+  binding produce 62 occupied signed carrier levels across 32 magnitudes,
+  spanning `±18,129` through `±692,090`; all 238 carriers remain nonzero, with
+  126 positive, 112 negative, L1 `56,945,052` and signed sum `6`. Across the
+  full adaptive r200..295 prefix, candidate/control C/D/P is
+  `393,285/510,207/43,909,758,608` versus
+  `393,271/514,197/44,309,004,318`: cumulative delta
+  `+14/-3,990/-399,245,710`
+  (`+0.00356%/-0.77597%/-0.90105%`). This is the first fixed cumulative
+  adaptive prefix with both decision and propagation work below static O1
+  control at near-identical conflicts; it is not a terminal or recovery claim.
+  Cumulative wall is `+344.97%` under unmatched concurrent load, remains
+  descriptive/confounded and does not support a speedup claim.
+  ACK r295 atomically publishes generation1994 and full/query SHA
+  `a53d242b…508e` / `210b4971…844`. Outside the exact boundary, native r296
+  then naturally reports selector `updated`, expected/observed generation1994,
+  count238 and the identical full SHA in `solver.assume()`; ACK r296 republishes
+  it unchanged at generation1995. The ledger claim-level classification is
+  `PROVEN_SIX_PAIR_62_SIGNED_LEVEL_SUPERPOSITION_AND_FIRST_CUMULATIVE_DECISION_PROPAGATION_CROSSOVER`.
+  Immutable r295 analysis is 95,988 B, mode0444, SHA `abb4eff6…f9e2`;
+  its complete carrier census is 5,006 B, mode0444, SHA `ddcb5452…46c5`;
+  the r296 mechanism-only native witness is 5,854 B, mode0444, SHA
+  `c888d9c2…b4b4`.
+  Observe read-only through fixed r303, then continue the frozen ladder and
   Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact

@@ -7751,3 +7751,101 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `98d603025d1132e551f4d1d7957d6edb9db1ed8e83f138ce5aa97d4173229967`.
 - **Next:** Keep O1C-0237 untouched through complementary r288..295, then seal
   Pair5's exact contrast, pair-level work and sixth carrier transition.
+
+## O1C-0237 r295/r296 — sixth pair, cumulative dual-axis crossover and actuation
+
+- **Recorded:** fixed analysis `2026-07-25T07:39:30+02:00`; ordinary native
+  actuation receipt observed read-only at `2026-07-25T07:45:01+02:00`.
+- **Boundary:** Exact r0..295 contains 296 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 104 complete selector ACK→native links.
+  The frozen analyzer admits exactly r0..295 and matched O1C-0213 control bytes;
+  it excludes no incomplete line and reads no target/reveal.
+- **Complete Pair5 work:** r280..287 uses full/query SHA
+  `8dacd2631c828e5dceb0b069eb8312299122dd104e92dee3e9de06f07b34bfc5` /
+  `abacd1b6b4c2fa83bce58104b44503230ead812cbbb4b00022a5e039b460fdca`;
+  r288..295 uses
+  `033d43659c101d1a20e4977384c05a275763ab0b69fe40ffe35df64c16f700ab` /
+  `25877111ecf34e8c286087f11b6a2aec8f362855653228420464fa195d411b19`.
+  Candidate/control C/D/P totals are
+  `65,552/94,653/7,148,056,632` versus
+  `65,548/103,615/7,206,950,757`. Candidate-minus-control is exactly
+  `+4/-8,962/-58,894,125`, or
+  `+0.006102398243%/-8.649326834918%/-0.817185061835%`.
+  Pair5 therefore preserves the dual decision/propagation reduction seen in
+  its first phase with only four additional conflicts over sixteen windows.
+- **Frozen learning signal:** Pair5 −/+ scores are
+  `1926882722258/20563353` (`93,704.6950591180`) and
+  `1755245234299/27319317` (`64,249.2355976176`). Their normalized contrast is
+  exactly `-5515797518910404413/29578282421882434111`
+  (`-18.648133249379%`), rounded once by the predeclared policy to
+  `-186,481 ppm`.
+- **Six-pair bounded state:** Fixed `31/32` decay and sixth-phase signed binding
+  leave 238/238 carriers nonzero, with positive/negative/zero counts
+  `126/112/0`, signed sum `6`, L1 `56,945,052` and extrema
+  `-692,090/+692,090`. The 238 coordinates occupy 62 signed levels across 32
+  magnitudes; only `+239,831` and `-354,833` lack their opposite sign.
+  Exact signed multiplicities are:
+  - negative:
+    `-692090×5, -572544×3, -474379×4, -472740×3, -470387×3,`
+    `-459182×4, -354833×4, -353194×3, -350842×1, -339637×3,`
+    `-319128×6, -255029×6, -252676×1, -251036×4, -241471×7,`
+    `-237479×10, -199582×4, -135483×1, -133131×2, -131491×3,`
+    `-121926×4, -120286×3, -117933×2, -101417×3, -99778×1,`
+    `-97425×6, -86220×1, -33325×5, -22120×3, -19768×1,`
+    `-18129×6`;
+  - positive:
+    `18129×4, 19768×5, 22120×3, 33325×3, 86220×3, 97425×5,`
+    `99778×2, 101417×4, 117933×6, 120286×2, 121926×3,`
+    `131491×5, 133131×4, 135483×4, 199582×4, 237479×6,`
+    `239831×4, 241471×3, 251036×2, 252676×7, 255029×10,`
+    `319128×10, 339637×7, 350842×2, 353194×2, 459182×5,`
+    `470387×2, 472740×4, 474379×2, 572544×1, 692090×2`.
+  This is six retained solver-derived pair contrasts in a fixed 238-coordinate
+  field, not a candidate-indexed table or state growth in stream length.
+- **Cumulative adaptive crossover:** Across r200..295, candidate/control C/D/P
+  is `393,285/510,207/43,909,758,608` versus
+  `393,271/514,197/44,309,004,318`. Candidate-minus-control is exactly
+  `+14/-3,990/-399,245,710`, or
+  `+0.003559886185%/-0.775967187673%/-0.901048705890%`. This is the first
+  prospectively fixed cumulative adaptive prefix with both decisions and
+  propagations below static O1 control at near-identical conflicts. Walltime is
+  intentionally descriptive/load-sensitive: candidate/control is
+  `34,176,042,225/7,680,452,024 µs` because concurrent machine load differs.
+- **Publication and native actuation:** ACK r295 atomically publishes
+  generation1994, full-order SHA
+  `a53d242b8a51140ec1a47b9f6223eab30f84607eb83ad19c6df8cc78ace5508e`
+  and query-order SHA
+  `210b49710370d2512104a0128dbf146bc571bc5dc672d2a7e07affaf49340844`.
+  The exact r295 artifact correctly records native observation as pending.
+  Outside that fixed analysis, r296 naturally returns status0 with
+  `selector_reload_status=updated`, expected/observed generation `1994`,
+  assumption source `selector`, count238 and expected/observed/actual full SHA
+  all equal to `a53d242b…5508e` inside `solver.assume()`. ACK r296 republishes
+  the same order at generation1995. This proves sixth-pair actuation without
+  promoting r296 into a separate science boundary.
+- **Classification:**
+  `PROVEN_SIX_PAIR_62_SIGNED_LEVEL_SUPERPOSITION_AND_FIRST_CUMULATIVE_DECISION_PROPAGATION_CROSSOVER`.
+  Pair3 remains the exact complete-pair equal-conflict work winner; Pair5 and
+  the cumulative prefix add independent work evidence. Terminal advantage,
+  broader identities, Core/SAT/model, key bit, entropy and recovery remain
+  `OPEN`.
+- **Boundary integrity/artifact:** The analyzer reports zero process signals,
+  zero runtime writes, zero target/reveal reads and exact selected prefixes.
+  Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R295_SIXTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T073930+0200.json`
+  is 95,988 B, mode0444, SHA
+  `abb4eff6b8937cf120102cb32d7a1da600114d073694b28b1fcfc0ed4fcef9e2`.
+  Companion
+  `O1C0237_R295_SIX_PAIR_CARRIER_CENSUS_20260725T074951+0200.json` freezes the
+  complete 238-vector and recomputable census in 5,006 B, mode0444, SHA
+  `ddcb54522df1bfaa7ec8eaacf5f95d3d89c9974766c73dcbfd388080764546c5`.
+  Mechanism-only
+  `O1C0237_R296_SIX_PAIR_NATIVE_ACTUATION_WITNESS_20260725T075720+0200.json`
+  freezes ACK295, receipt296 and ACK296 in 5,854 B, mode0444, SHA
+  `c888d9c256915608e18f078b655df812816e750ed3832ebd737416069c17b4b4`;
+  it explicitly creates no new science boundary.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score only the next predeclared complete block at r303,
+  then continue the frozen 19-pair ladder through r503, exploit r504..511 and
+  natural terminal.

@@ -2,20 +2,23 @@ cff-version: 1.2.0
 message: "If you use this software or its experimental record, cite this repository and the exact tagged version."
 title: "Cryptanalytic Memory Lab (cryptO1)"
 type: software
-version: 0.1.0
-date-released: 2026-07-20
+version: 0.2.0
+date-released: 2026-07-25
 authors:
-  - family-names: "Foss"
+  - family-names: "FOSS"
     given-names: "David Tom"
 repository-code: "https://github.com/DT-Foss/Cryptanalytic-Memory-Lab"
 url: "https://github.com/DT-Foss/Cryptanalytic-Memory-Lab"
 license: Apache-2.0
 abstract: >-
-  A reproducible bounded-state research harness for solver-native causal
-  evidence streams over standard full-round ChaCha20 relations. The published
-  record includes exact retention, ranking, safe pruning, exclusion-memory,
-  mechanism-only and negative results; it does not claim exact unknown-key
-  recovery or a practical break of ChaCha20.
+  A reproducible fixed-coordinate O1 policy/evidence architecture around
+  resident exact search over standard full-round ChaCha20.
+  The published record includes exact 256-bit retention on the synthetic
+  bounded-state benchmark, resident proof-state compounding, exact domain
+  exclusions, native assumption-order causality and adaptive six-pair
+  holographic evidence compounding, publication and native actuation with a
+  fixed cumulative decision/propagation crossover. It does not yet claim exact
+  unknown-key recovery, wall-clock speedup or a practical break of ChaCha20.
 keywords:
   - cryptanalysis
   - ChaCha20

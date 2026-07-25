@@ -1,5 +1,35 @@
 # Release notes
 
+## `v0.2.0` — 2026-07-25
+
+Living Exact Search and adaptive O1 assumption-actuation continuation, published
+by David Tom FOSS.
+
+This release extends the defensive publication with:
+
+- the executable one-PID resident exact-search lineage and exact M242/M240
+  proof-state compounding results;
+- the frozen M240 memory-on/off discriminator;
+- the independently enumerated exact union of `85,504` excluded complete keys;
+- static assumption-order causality at the native `solver.assume()` boundary;
+- O1C-0237's deterministic
+  `receipt → fixed-coordinate O1 state → durable order → solver.assume()` loop;
+- six completed complementary adaptive pairs in 238 fixed policy coordinates;
+- the r295 complete-Pair5 result: decisions `-8.64933%` and propagations
+  `-0.81719%` with a `+0.00610%` conflict tradeoff against static O1 control;
+- the first fixed cumulative adaptive prefix with both decisions
+  (`-0.77597%`) and propagations (`-0.90105%`) below control at
+  `+0.00356%` conflicts;
+- the immutable 95,988-byte r295 matched analysis, 5,006-byte complete carrier
+  census and 5,854-byte mechanism-only r296 native-actuation witness; and
+- a fully rewritten current README, updated claim boundary, result index,
+  citation metadata and append-only science ledger.
+
+The release does not claim wall-clock speedup: cumulative candidate wall is
+`+344.97%` under unmatched concurrent load and is descriptive/confounded. It
+also does not claim an attacker-valid unknown-key recovery, reduced ChaCha20
+security or a practical break. The full-recovery moonshot remains open.
+
 ## `v0.1.0-prior-art` — 2026-07-20
 
 Initial public defensive publication of the Cryptanalytic Memory Lab
