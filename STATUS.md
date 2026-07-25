@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T01:56:43+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T02:54:54+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -64,12 +64,26 @@
   candidate minus control is now `+10` conflicts, `+7,378` decisions and
   `-619,728,807` propagations
   (`+0.00610%/+3.76723%/-3.24382%`). This is a strong propagation reduction
-  with a decision tradeoff, not yet a completed Pair2 or terminal winner.
-  r239 stores the exact Pair2 +score `7227739910844941/84348574623` and ACK
-  publishes complementary SHA `8a77732c…7f0c` for r240. Immutable r239
-  analysis is 50,005 B / SHA `b4c3cb55…f0ed`. Observe read-only through fixed
-  r247, then continue the frozen ladder and Core/SAT/natural terminal. Never
-  signal, restart or mutate the live process.
+  with a decision tradeoff. Pair2 is now complete through r247:
+  candidate-minus-control C/D/P is
+  `+1/+3,059/-406,155,373`
+  (`+0.00153%/+3.99953%/-5.30900%`). Exact plus/minus rewards
+  `7227739910844941/84348574623` and `281319769975/2569446` yield contrast
+  `-839049000764696937/6881439566231067613`
+  (`-12.1929284227%`, `-121,929 ppm`). Fixed decay and third-phase
+  superposition expand the bounded state to eight exact nonzero levels:
+  `-370,655`×33, `-129,385`×31, `-126,797`×22, `-114,473`×29,
+  `+114,473`×33, `+126,797`×26, `+129,385`×35 and `+370,655`×29.
+  ACK r247 publishes composed SHA `b7bebd29…76eb2`; native r248 reports
+  selector `updated`, generation1946 and exactly that SHA in `solver.assume()`.
+  Three-pair/eight-level holographic evidence superposition and native actuation
+  are therefore `PROVEN`. Across adaptive r200..247, candidate minus control is
+  `+11/+8,701/-601,480,366`
+  (`+0.00559%/+3.76111%/-2.63391%`), still an exact work tradeoff rather than a
+  terminal winner. Immutable r247 analysis is 56,646 B / SHA
+  `32470ce7…4578`. Observe read-only through fixed r255, then continue the
+  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
+  the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

@@ -7429,3 +7429,54 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `b4c3cb55b5ef8ffe5cc4284d1f73d76d72a8fe6f7f065181ad4777ddff87f0ed`.
 - **Next:** Keep O1C-0237 untouched through complementary r240..247, then seal
   Pair2's exact contrast, third carrier transition and matched pair-level work.
+
+## O1C-0237 r247/r248 — third pair and exact eight-level superposition
+
+- **Recorded:** fixed r247 analysis `2026-07-25T02:48:05+02:00`; native
+  composed-order actuation observed at r248.
+- **Boundary:** Exact r0..247 contains 248 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 56 complete selector ACK→native links.
+  r232..239 is Pair2's +phase and r240..247 its complementary −phase.
+- **Pair2 matched work:** Candidate/control Pair2 totals are
+  conflicts `65,545/65,544`, decisions `79,543/76,484` and propagations
+  `7,244,163,281/7,650,318,654`. Candidate-minus-control is
+  `+1/+3,059/-406,155,373`, or
+  `+0.0015257%/+3.9995293%/-5.3089994%`.
+- **Third exact O1 update:** Frozen plus/minus reward scores are
+  `7227739910844941/84348574623` (`85,688.9395363190`) and
+  `281319769975/2569446` (`109,486.5468957122`). Their normalized contrast is
+  exactly `-839049000764696937/6881439566231067613`
+  (`-12.1929284227%`), rounded to `-121,929 ppm`.
+- **Eight-level holographic field:** Fixed decay and the third signed phase
+  expand the previous four-level state to
+  `-370,655`×33, `-129,385`×31, `-126,797`×22, `-114,473`×29,
+  `+114,473`×33, `+126,797`×26, `+129,385`×35 and `+370,655`×29.
+  All 238 carriers remain nonzero, with 123 positive, 115 negative and total
+  sum zero. This is three retained contrast dimensions in one bounded field,
+  not a reset or candidate-indexed table.
+- **Native actuation:** ACK r247 atomically publishes generation1946,
+  full-order SHA
+  `b7bebd299066cfbbde420b99537837caa1e76d2305499c99cdac4325c5c76eb2`
+  and query-order SHA
+  `4668a3ccbaa2d08ef0ee6e2d9d93b52e1ea303eda34b87e05555dc90bc67c765`.
+  Native r248 reports `selector_reload_status=updated`, generation1946,
+  assumption source `selector`, count238 and exactly the published full SHA in
+  `solver.assume()`.
+- **Cumulative adaptive readout:** Across r200..247, candidate/control C/D/P is
+  `196,641/240,042/22,234,573,432` versus
+  `196,630/231,341/22,836,053,798`. Candidate-minus-control is
+  `+11/+8,701/-601,480,366`, or
+  `+0.0055943%/+3.7611145%/-2.6339068%`.
+- **Classification:** `PROVEN_THREE_PAIR_EIGHT_LEVEL_HOLOGRAPHIC_SUPERPOSITION_AND_NATIVE_ACTUATION`.
+  Three independent solver contrasts coexist in one bounded carrier field and
+  jointly determine the next native assumption order. Terminal performance
+  advantage, core/model, bit and key recovery remain `OPEN`.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count248 allowed
+  copied-boundary mode to select all and only r0..247 plus ACK0..247, with zero
+  later bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R247_THIRD_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T024805+0200.json`
+  is 56,646 B, mode0444, SHA
+  `32470ce755f697068cca0c394975492347cd06ea25ee18688af4844ba1ff4578`.
+- **Next:** Keep the same processes untouched. Observe the first block under
+  the three-pair/eight-level field at r255 and close Pair3 at r263.

@@ -31,18 +31,18 @@ superposition-and-actuation cycle. Pair1 candidate-minus-control C/D/P is
 `+6/+4,500/-207,159,060`; cumulative adaptive r200..231 is
 `+10/+5,642/-195,324,993`. This is a measured decision/propagation tradeoff;
 terminal aggregate benefit remains open.
-Pair2's first block r232..239 now gives the largest propagation reduction so
-far: versus static control, C/D/P delta is
-`0/+1,736/-424,403,814` (`0%/+4.23518%/-10.82887%`). The frozen canonical
-route is `NOT_GREEN` solely across the structural gates because RP
-`1.4721485286` is below 1.5; do not change that metric. Cumulative adaptive
-r200..239 C/D/P is `+10/+7,378/-619,728,807`
-(`+0.00610%/+3.76723%/-3.24382%`). Pair2 remains incomplete until its
-complementary r240..247 block supplies the −score and third carrier transition.
+Pair2 is complete through r247. Its full candidate-minus-control C/D/P is
+`+1/+3,059/-406,155,373` (`+0.00153%/+3.99953%/-5.30900%`), and its exact
+contrast is `-12.1929284227%` (`-121,929 ppm`). Fixed decay plus third-phase
+superposition expands four levels to eight exact nonzero levels spanning
+`±114,473` through `±370,655`. Native r248 consumes composed SHA
+`b7bebd29…76eb2`, proving three-pair/eight-level actuation. Cumulative adaptive
+r200..247 C/D/P is `+11/+8,701/-601,480,366`
+(`+0.00559%/+3.76111%/-2.63391%`). Terminal aggregate benefit remains open.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r247; append ordinary status0 receipts without capsules | Closes Pair2's complementary block, exact contrast and third carrier transition |
+| 1 | Observe O1C-0237 read-only through fixed r255, then close Pair3 at r263; append ordinary status0 receipts without capsules | Tests the first block and full pair under the three-pair/eight-level evidence field |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

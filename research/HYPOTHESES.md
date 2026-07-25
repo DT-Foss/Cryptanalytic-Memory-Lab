@@ -262,3 +262,14 @@ retention and prospective native actuation are `PROVEN`, not merely proposed.
 H140's performance limb remains `OPEN`: through adaptive r200..231 the candidate
 uses `1.28624%` fewer propagations but `3.64336%` more decisions than the static
 control, with conflicts effectively flat.
+
+**O1C-0237 r247/r248 interim:** Pair2 supplies the third independent contrast,
+`-12.1929284227%` (`-121,929 ppm`). Fixed decay and signed third-phase
+superposition expand the four-level field to eight exact nonzero levels spanning
+`±114,473` through `±370,655`; all 238 carriers remain active. ACK r247
+publishes the composed order and native r248 consumes its exact SHA in
+`solver.assume()`. Therefore three-pair/eight-level bounded holographic evidence
+retention and prospective native actuation are `PROVEN`. H140's performance
+limb remains `OPEN`: through adaptive r200..247 the candidate uses `2.63391%`
+fewer propagations and `3.76111%` more decisions than static control, with
+conflicts effectively flat.
