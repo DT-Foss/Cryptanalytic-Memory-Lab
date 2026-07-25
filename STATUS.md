@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T02:54:54+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T03:40:17+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -81,9 +81,25 @@
   `+11/+8,701/-601,480,366`
   (`+0.00559%/+3.76111%/-2.63391%`), still an exact work tradeoff rather than a
   terminal winner. Immutable r247 analysis is 56,646 B / SHA
-  `32470ce7…4578`. Observe read-only through fixed r255, then continue the
-  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
-  the live process.
+  `32470ce7…4578`. The first complete block under that three-pair/eight-level
+  field is now sealed at r255. Candidate/control C/D/P is
+  `32,772/42,078/3,774,094,965` versus
+  `32,772/43,617/3,768,168,634`: exact delta
+  `0/-1,539/+5,926,331`, or `0%/-3.52844%/+0.15727%`. Thus the learned field
+  removes decisions with almost-flat propagation work in this block. Candidate
+  RP/RD and structural score are `1.6274757001/3.1205265960/2.2535707680`;
+  structural score is `+6.69765%` over control `2.1121090804`. The canonical
+  route remains `STRUCTURAL_GREEN_COST_CONTENDED` solely because load-sensitive
+  RW/K fail; no threshold changed. Across adaptive r200..255, candidate minus
+  control is `+11/+7,162/-595,554,035`
+  (`+0.00420%/+2.32022%/-1.96748%`). This is
+  `FIRST_THREE_PAIR_FIELD_DECISION_REDUCTION_NEAR_FLAT_PROPAGATION_TRADEOFF`,
+  not yet the complete Pair3 or a terminal winner. ACK r255 durably publishes
+  complementary full/query SHA `d4b7daa4…6f42` / `c2e73099…6d66` for r256;
+  native observation is outside the r255 boundary. Immutable r255 analysis is
+  63,069 B / SHA `68002276…261b`. Observe read-only through fixed r263, then
+  continue the frozen ladder and Core/SAT/natural terminal. Never signal,
+  restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

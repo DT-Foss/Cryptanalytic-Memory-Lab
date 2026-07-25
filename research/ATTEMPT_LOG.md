@@ -7480,3 +7480,52 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `32470ce755f697068cca0c394975492347cd06ea25ee18688af4844ba1ff4578`.
 - **Next:** Keep the same processes untouched. Observe the first block under
   the three-pair/eight-level field at r255 and close Pair3 at r263.
+
+## O1C-0237 r255 — first block under the three-pair/eight-level field
+
+- **Recorded:** 2026-07-25T03:40:17+02:00.
+- **Boundary:** Exact r0..255 contains 256 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 64 complete selector ACK→native links.
+  r248..255 is Pair3's −phase and holds the eight-level three-pair carrier field
+  fixed throughout.
+- **Matched work:** Candidate/control conflicts are exactly `32,772/32,772`,
+  decisions `42,078/43,617` and propagations
+  `3,774,094,965/3,768,168,634`. Candidate-minus-control is
+  `0/-1,539/+5,926,331`, or
+  `0%/-3.5284407%/+0.1572735%`. This is the first learned-field block to
+  reduce decisions against the static control, with propagation work remaining
+  within 0.16%.
+- **Frozen scoring:** Candidate RP/RD/RW/K/structural score is
+  `1.6274757001/3.1205265960/2.0503410746/1.0991199444/2.2535707680`;
+  static control is GREEN at
+  `1.6214202138/2.7512946547/0.8628183891/2.1121090804/2.1121090804`.
+  Candidate is structurally GREEN and its structural score is
+  `+6.6976507%` over control. Its canonical route is
+  `STRUCTURAL_GREEN_COST_CONTENDED` solely because load-sensitive RW/K fail.
+  The metric and thresholds remain exactly predeclared.
+- **Cumulative adaptive work:** Across r200..255, candidate/control C/D/P is
+  `262,187/315,839/29,674,273,893` versus
+  `262,176/308,677/30,269,827,928`. Candidate-minus-control is
+  `+11/+7,162/-595,554,035`, or
+  `+0.0041957%/+2.3202247%/-1.9674840%`.
+- **Pair3 state:** The exact −score
+  `249698205607680/2647927973` is retained without updating carriers.
+  ACK r255 atomically publishes generation1954 with complementary full/query
+  SHA `d4b7daa438a1ff9ad0fab31a8057b83382e45b256dad3c500d5d956d8be46f42` /
+  `c2e73099c491167a57417cdc6aa2657ebafba15d2b43cef3ab2ea19aaa6b6d66`
+  for r256. Native observation of that publication is outside the r255
+  boundary; the full Pair3 contrast and fourth carrier update wait for r263.
+- **Classification:** `FIRST_THREE_PAIR_FIELD_DECISION_REDUCTION_NEAR_FLAT_PROPAGATION_TRADEOFF`.
+  The three-pair field now shows a favorable decision shift with almost-flat
+  propagation work in one complete prospective block. A complete Pair3,
+  terminal aggregate advantage, core/model, bit and key recovery remain
+  `OPEN`.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count256 allowed
+  all and only r0..255 plus ACK0..255 into the sealed analyzer, with zero later
+  bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R255_FIRST_THREE_PAIR_FIELD_BLOCK_ANALYSIS_20260725T034017+0200.json`
+  is 63,069 B, mode0444, SHA
+  `680022760e049d6c4653da69ee5f16e9f02f3e83af9671e91fce43333053261b`.
+- **Next:** Keep O1C-0237 untouched through complementary r256..263, then seal
+  Pair3's exact contrast, pair-level work and fourth carrier transition.

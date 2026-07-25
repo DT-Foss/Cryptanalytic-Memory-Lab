@@ -39,10 +39,18 @@ superposition expands four levels to eight exact nonzero levels spanning
 `b7bebd29…76eb2`, proving three-pair/eight-level actuation. Cumulative adaptive
 r200..247 C/D/P is `+11/+8,701/-601,480,366`
 (`+0.00559%/+3.76111%/-2.63391%`). Terminal aggregate benefit remains open.
+The first full block under that field is now sealed through r255. At identical
+`32,772` conflicts, candidate decisions fall `43,617→42,078`
+(`-1,539`, `-3.52844%`) while propagations move only
+`3,768,168,634→3,774,094,965` (`+5,926,331`, `+0.15727%`). Candidate
+structural score is `2.2535707680`, `+6.69765%` over static control
+`2.1121090804`; its canonical cost-contention label is due only to
+load-sensitive RW/K. Pair3's −score is frozen; the complementary phase and
+fourth carrier update remain pending through r263.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r255, then close Pair3 at r263; append ordinary status0 receipts without capsules | Tests the first block and full pair under the three-pair/eight-level evidence field |
+| 1 | Observe O1C-0237 read-only through fixed r263; append ordinary status0 receipts without capsules | Closes Pair3's exact complementary contrast, pair-level work and fourth bounded carrier transition |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
