@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T15:48:55+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T16:22:42+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -330,10 +330,31 @@
   r343/r351/r359/r367/r375 artifact SHAs are
   `64e87b96…c665` / `3eca224e…550a` / `abcc6fc3…fd2a` /
   `9c336b2c…d102` / `9568ef79…b8c1`; all are mode0444 and record zero
-  signals, runtime writes or target/reveal reads. The later policy-state census
-  is intentionally not claimed from retrospective prefixes. Observe read-only
-  through the eleventh-order block at fixed r383, then continue the frozen ladder and
-  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
+  signals, runtime writes or target/reveal reads. Those retrospective prefixes
+  intentionally claim no later policy-state census.
+- **Current r383 boundary:** r383 landed exactly on checkpoint attempt_count384,
+  so the full eleven-pair bounded state is again frozen byte-for-byte rather
+  than projected retrospectively. All 238 carriers remain nonzero in 218 signed
+  levels / 206 magnitudes; positive/negative is `114/124`, range
+  `-825,084..+586,217`, minimum magnitude `1,042`, L1 `57,227,466`, signed
+  sum `12`, canonical carrier SHA `946b9bff…fa33`. Native r376..383 proves
+  full/query SHA `bf06036d…32d2f` / `e9811b36…a8294`; block candidate/control
+  C/D/P is `32,773/52,123/3,287,378,687` versus
+  `32,776/46,489/3,571,060,172`, exact
+  `-3/+5,634/-283,681,485`
+  (`-0.00915%/+12.11900%/-7.94390%`). Across adaptive r200..383, delta is
+  `+24/+29,993/-2,183,021,242`
+  (`+0.00318%/+3.02904%/-2.60355%`). Exact analysis/state artifacts are
+  167,563/7,419 B, mode0444, SHA `9645af1b…b9f9` / `f3fefc8b…e70d`.
+  ACK r383 publishes generation2082 and r384 full/query SHA
+  `bb8bd769…e7ed5` / `4a70c720…e100`. Native proof is outside the fixed
+  r383 artifact, and the ordinary later r384 receipt now confirms `updated`,
+  generation2082 and exact full-order SHA `bb8bd769…e7ed5` inside
+  `solver.assume()` without opening a new science boundary. Classification is
+  `PROVEN_ELEVEN_PAIR_218_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_183B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  Observe read-only through the complementary r391 boundary, then continue the
+  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
+  the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

@@ -294,6 +294,31 @@ bytes or policy state to sealed analysis. This advances the disclosure to
 eleven-pair living actuation and a 1.899-billion cumulative propagation
 reduction with explicit conflict/decision tradeoffs, not recovery or speedup.
 
+The first eleven-pair-field block is now fixed at r383. Native r376..383
+changes candidate-minus-control C/D/P by
+`-3/+5,634/-283,681,485`
+(`-0.00915%/+12.11900%/-7.94390%`). Across adaptive r200..383, exact delta is
+`+24/+29,993/-2,183,021,242`
+(`+0.00318%/+3.02904%/-2.60355%`). Unlike the retrospective r343..r375
+prefixes, r383 coincides with a complete checkpoint. The byte-identical
+bounded state therefore discloses all 238 carriers: all are nonzero in 218
+signed levels / 206 magnitudes, canonical array SHA `946b9bff…fa33`.
+
+The r383 analysis/state artifacts are 167,563/7,419 bytes, mode0444, SHA-256
+`9645af1b5f5bfd1a822157f24742df52906204da144c974b0b467cdd4e5eb9f9` /
+`f3fefc8bfd5ad47b84d0fe5e1878c6788e6ad3455cbf51b50b5d99e10493e70d`.
+They establish eleven-pair bounded compounding and a 2.183-billion cumulative
+propagation reduction with explicit decision/conflict tradeoffs. They do not
+establish key entropy, recovered bits, a terminal solver winner, speedup or a
+ChaCha20 break.
+
+ACK r383 publishes generation2082 and complementary r384 full/query SHA
+`bb8bd769…e7ed5` / `4a70c720…e100`. Outside the fixed artifact, the ordinary
+r384 receipt subsequently records `selector_reload_status=updated`,
+generation2082 and exact full-order SHA in native `solver.assume()`. This is a
+continuity witness for the disclosed actuator, not a new boundary or endpoint
+claim.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

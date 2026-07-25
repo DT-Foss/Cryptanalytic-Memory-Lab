@@ -8406,3 +8406,54 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and score the first block under the eleventh learned
   order only at fixed r383, then continue the frozen 19-pair ladder through
   r503, exploit r504..511 and natural terminal.
+
+## O1C-0237 r383 — first eleventh-order block and exact eleven-pair census
+
+- **Recorded:** 2026-07-25T16:10:57+02:00.
+- **Boundary:** Exact non-retrospective r0..383 contains 384 contiguous status0
+  receipts/ACKs, zero Core/model/terminal rows and 192 unique contiguous
+  durable ACK→native links.
+- **Native actuation:** Every r376..383 receipt proves full/query SHA
+  `bf06036db7c825630d72d6bb6f296d859e19faf20bfd6cf55851c0cc97332d2f` /
+  `e9811b36af4e2f1218ff7b3c630040862cd676380d228db6180006d923fa8294`
+  inside `solver.assume()`.
+- **Fixed block:** Candidate/control r376..383 C/D/P is
+  `32,773/52,123/3,287,378,687` versus
+  `32,776/46,489/3,571,060,172`, exact
+  `-3/+5,634/-283,681,485`
+  (`-0.009153%/+12.118996%/-7.943901%`). Candidate is `NOT_GREEN`; control
+  is `GREEN`. This is a large propagation reduction with an explicit decision
+  tradeoff, not a dual-axis win. Wall remains load-confounded.
+- **Cumulative adaptive work:** r200..383 candidate/control C/D/P is
+  `753,802/1,020,176/81,664,863,093` versus
+  `753,778/990,183/83,847,884,335`, exact
+  `+24/+29,993/-2,183,021,242`
+  (`+0.003184%/+3.029036%/-2.603550%`). This is the deepest cumulative
+  propagation reduction yet, with conflict and decision costs retained.
+- **Exact bounded state:** The non-retrospective policy snapshot freezes all
+  238/238 carriers nonzero after eleven complete pairs: 218 signed levels,
+  206 magnitudes, positive/negative `114/124`, range
+  `-825,084..586,217`, minimum absolute magnitude `1,042`, L1
+  `57,227,466`, exact sum `12`, carrier SHA
+  `946b9bff8ccc46f6ac94875f4934dabd6764337126084589041e37181fbcfa33`.
+- **Publication:** ACK r383 durably publishes generation2082 and r384
+  full/query SHA
+  `bb8bd769207acee3bb40977a592e3f32dafe6081e91b7a12f2f9caf9ae9e7ed5` /
+  `4a70c720f4ec6de3ec49da4617b2368a81512061c10f4bdefa2b6de71441e100`;
+  native proof is outside this fixed boundary. The ordinary later r384 receipt
+  confirms `selector_reload_status=updated`, generation2082 and exact
+  full-order SHA in `solver.assume()`; this is no separate science event.
+- **Claim-level classification:**
+  `PROVEN_ELEVEN_PAIR_218_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_183B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  This is not key/bit recovery, entropy reduction, terminal efficacy,
+  cross-identity generalization or speedup.
+- **Artifacts:** Exact analysis 167,563 B, mode0444,
+  `O1C0237_R383_FIRST_ELEVEN_PAIR_FIELD_BLOCK_ANALYSIS_20260725T161057+0200.json`,
+  SHA `9645af1b5f5bfd1a822157f24742df52906204da144c974b0b467cdd4e5eb9f9`;
+  policy snapshot 7,419 B, mode0444,
+  `O1C0237_R383_ELEVEN_PAIR_POLICY_STATE_SNAPSHOT_20260725T161057+0200.json`,
+  SHA `f3fefc8bfd5ad47b84d0fe5e1878c6788e6ad3455cbf51b50b5d99e10493e70d`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and close the twelfth adaptive pair only at fixed r391,
+  then continue the frozen 19-pair ladder through r503, exploit r504..511 and
+  natural terminal.

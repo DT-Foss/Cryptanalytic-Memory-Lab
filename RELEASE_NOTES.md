@@ -66,8 +66,22 @@
   `64e87b96…c665` / `3eca224e…550a` / `abcc6fc3…fd2a` /
   `9c336b2c…d102` / `9568ef79…b8c1`. They exclude all later rows before
   sealed analysis and do not import later checkpoint policy state.
+- The first eleven-pair-field block r376..383 reduces conflicts by three and
+  propagations by `283,681,485` (`-7.94390%`) at a `+12.11900%` decision
+  tradeoff. Across adaptive r200..383, propagation saving reaches
+  `2,183,021,242` (`-2.60355%`).
+- r383 landed exactly on a complete checkpoint. Its byte-identical bounded
+  state retains all 238 carriers in 218 signed levels / 206 magnitudes.
+  Analysis/state artifacts are 167,563/7,419 bytes, mode0444, SHA-256
+  `9645af1b…b9f9` / `f3fefc8b…e70d`; the canonical carrier array is
+  `946b9bff…fa33`.
+- ACK r383 publishes generation2082 and the complementary r384 full/query
+  order `bb8bd769…e7ed5` / `4a70c720…e100`. The ordinary r384 receipt later
+  confirms `updated`, generation2082 and exact full-order SHA in native
+  `solver.assume()`; this is mechanism continuity, not a new science boundary.
 - Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
-  open. The sole live arm continues unchanged to the next fixed r383 block.
+  open. The sole live arm continues unchanged to the complementary r391
+  boundary.
 
 ## `v0.2.0` — 2026-07-25
 

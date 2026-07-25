@@ -170,6 +170,34 @@ The mode0444 159,217-byte r375 exact-prefix artifact has SHA-256
 `9568ef798405171ee00369e1bc26dc3e4699f7c32b1189803899f054020eb8c1`
 and excludes the one later source row before sealed analysis.
 
+The first block under the eleven-pair field is now exact through r383.
+Candidate/control C/D/P is
+`32,773/52,123/3,287,378,687` versus
+`32,776/46,489/3,571,060,172`, exact
+`-3/+5,634/-283,681,485`
+(`-0.00915%/+12.11900%/-7.94390%`). Across adaptive r200..383,
+candidate/control is
+`753,802/1,020,176/81,664,863,093` versus
+`753,778/990,183/83,847,884,335`, exact
+`+24/+29,993/-2,183,021,242`
+(`+0.00318%/+3.02904%/-2.60355%`).
+
+r383 is an exact checkpoint boundary, not a retrospective policy projection.
+Its independently frozen 238-coordinate state has 238/238 nonzero carriers in
+218 signed levels / 206 magnitudes, canonical carrier SHA
+`946b9bff8ccc46f6ac94875f4934dabd6764337126084589041e37181fbcfa33`.
+This supports
+`PROVEN_ELEVEN_PAIR_218_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_183B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+It does not establish that carrier differentiation equals key entropy,
+correct-bit information or recovery. The 167,563-byte analysis and 7,419-byte
+state are mode0444 with SHA-256 `9645af1b…b9f9` / `f3fefc8b…e70d`.
+ACK r383 also publishes generation2082 and the complementary r384 full/query
+order `bb8bd769…e7ed5` / `4a70c720…e100`. The fixed r383 artifacts end before
+native r384; the ordinary later r384 receipt confirms `updated`,
+generation2082 and exact full-order SHA inside `solver.assume()`. This extends
+the already-proven actuation chain and is not promoted to a new science
+boundary.
+
 ## Not established
 
 - No exact attacker-valid recovery of an unknown 256-bit ChaCha20 key.

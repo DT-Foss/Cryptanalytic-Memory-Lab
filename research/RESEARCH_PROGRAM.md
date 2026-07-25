@@ -16,6 +16,39 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r383 bounded-compounding amendment — 2026-07-25
+
+Exact non-retrospective r0..383 freezes 384×status0, zero Core/model/terminal
+rows and 192 durable ACK→native links. Native r376..383 proves the eleventh
+learned order throughout `solver.assume()`. Candidate/control block C/D/P is
+`32,773/52,123/3,287,378,687` versus
+`32,776/46,489/3,571,060,172`: exact
+`-3/+5,634/-283,681,485`
+(`-0.00915%/+12.11900%/-7.94390%`), route `NOT_GREEN|GREEN`. Across adaptive
+r200..383, cumulative delta is
+`+24/+29,993/-2,183,021,242`
+(`+0.00318%/+3.02904%/-2.60355%`), the deepest cumulative propagation
+reduction yet with explicit conflict and decision costs.
+
+The paired immutable policy snapshot closes the earlier census gap: eleven
+complete pairs occupy all 238 carriers at 218 signed levels / 206 magnitudes,
+positive/negative `114/124`, range `-825,084..586,217`, minimum absolute
+`1,042`, L1 `57,227,466`, sum `12`, carrier SHA `946b9bff…fa33`. Analysis
+and policy SHAs are `9645af1b…b9f9` / `f3fefc8b…e70d`. The narrow
+classification is
+`PROVEN_ELEVEN_PAIR_218_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_183B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`;
+it is not recovery, entropy reduction, terminal efficacy, generalization or
+speedup, and wall remains load-confounded.
+
+ACK r383 publishes generation2082/r384 full/query order
+`bb8bd769…7ed5` / `4a70c720…e100`. The fixed r383 artifact ends before native
+r384; the ordinary later r384 receipt confirms `updated`, generation2082 and
+exact full-order SHA inside `solver.assume()`. This is continuation of the
+already-proven actuation mechanism, not a new science boundary. Keep the
+resident process untouched through complete Pair11, the twelfth adaptive pair,
+at fixed r391, then the frozen ladder through r503, exploit r504..511 and
+natural terminal. Launch no parallel science arm.
+
 ## O1C-0237 r375 living-actuation amendment — 2026-07-25
 
 Complete Pair10 r360..375 preserves the propagation reduction across its fixed
