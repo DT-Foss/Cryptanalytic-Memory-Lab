@@ -16,6 +16,40 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r399 adverse first-half amendment — 2026-07-25
+
+Exact non-retrospective r0..399 freezes 400×status0, zero Core/model/terminal
+rows and 208 durable ACK→native links. Native r392..399 proves generation
+2090..2097 and the twelve-pair full/query order `efc2ef7c…d96e` /
+`a9ee0185…1d1d` throughout `solver.assume()`. Candidate/control C/D/P is
+`32,770/64,058/3,519,027,061` versus
+`32,771/48,349/3,346,084,997`, exact
+`-1/+15,709/+172,942,064`
+(`-0.003051%/+32.490848%/+5.168490%`), route `NOT_GREEN|GREEN`. Across adaptive
+r200..399, cumulative delta is
+`+24/+49,258/-1,934,182,904`
+(`+0.002929%/+4.538465%/-2.135722%`).
+
+This adverse block is Pair12's first half, not a complete-pair verdict. The
+r391 bounded field remains at twelve complete pairs, 238/238 nonzero carriers
+and 229 signed levels. The live state contains only plus score
+`3639153166439/65917280`; minus score and contrast are null, so the carrier
+field has not updated. Preserve the r391 complete-pair conflict/propagation
+reduction and twelve-pair bounded-compounding class. r399 is a breadcrumb
+whose fixed discriminator is the complementary phase at r407, not grounds to
+prune after observing one polarity.
+
+ACK r399 publishes generation2098/r400 full/query order
+`813c5b33…4f17` / `a95b8737…f39c`; native proof is outside this exact
+boundary and remains pending here. The ordinary later r400 status0 receipt
+confirms `updated`, generation2098 and exact expected/observed/assumption
+full-order SHA `813c5b33…4f17` inside `solver.assume()`. This is continuity
+outside the artifact, not a new capsule or science boundary. Analysis SHA is
+`2a1fffaf…691d` (180,575 B, mode0444); no redundant policy snapshot is needed
+before the pair closes. Keep the resident process untouched through fixed
+r407, then the frozen ladder through r503, exploit r504..511 and natural
+terminal. Launch no parallel science arm.
+
 ## O1C-0237 r391 bounded-compounding amendment — 2026-07-25
 
 Exact non-retrospective r0..391 freezes 392×status0, zero Core/model/terminal

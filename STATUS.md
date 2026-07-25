@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T17:10:16+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T17:54:09+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -353,7 +353,7 @@
   `solver.assume()` without opening a new science boundary. Classification is
   `PROVEN_ELEVEN_PAIR_218_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_183B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
   The complementary r391 boundary below now supersedes this resume point.
-- **Current r391 boundary:** r391 landed exactly on checkpoint
+- **r391 complete-pair boundary (strongest complete-pair claim):** r391 landed exactly on checkpoint
   attempt_count392 and closes complete Pair11, the twelfth adaptive pair.
   Endpoint is 392×status0 with zero Core/model/terminal and 200 complete
   ACK→native links. Native r384..391 proves full/query SHA
@@ -382,8 +382,44 @@
   `updated`, generation2090 and exact full-order SHA inside `solver.assume()`
   without opening a new science boundary. Classification is
   `PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
-  Observe read-only through the first twelve-pair-field block at fixed r399,
-  then continue the frozen ladder and Core/SAT/natural terminal. Never signal,
+  The r399 boundary below supersedes this resume point without weakening the
+  r391 complete-pair/229-level claim.
+- **Current r399 boundary:** Exact non-retrospective r0..399 ends 400×status0
+  with zero Core/model/terminal and 208 complete durable ACK→native links.
+  Native r392..399 proves full/query SHA `efc2ef7c…d96e` /
+  `a9ee0185…1d1d`, generations2090..2097. Candidate/control block C/D/P is
+  `32,770/64,058/3,519,027,061` versus
+  `32,771/48,349/3,346,084,997`, exact
+  `-1/+15,709/+172,942,064`
+  (`-0.003051%/+32.490848%/+5.168490%`), route `NOT_GREEN|GREEN`.
+  Candidate RP/RD/RW/K is
+  `1.518767888598/1.957684928996/2.081603411691/0.828359983617`: only RP
+  passes, while the control passes all unchanged gates. Across adaptive
+  r200..399, candidate/control C/D/P is
+  `819,344/1,134,603/88,629,255,558` versus
+  `819,320/1,085,345/90,563,438,462`, exact
+  `+24/+49,258/-1,934,182,904`
+  (`+0.002929%/+4.538465%/-2.135722%`).
+  The artifact embeds only the twelve-pair carrier summary. Under the frozen
+  update-only-on-`pair_complete` rule, `pair_complete=false` leaves the exact
+  r391 229-level vector unchanged. Pair12 is only half complete with +score
+  `3639153166439/65917280` and null −score, so no redundant policy snapshot is
+  published. The adverse first half cannot prune the precommitted r407
+  complement because earlier pairs reversed first-half signs. The 180,575-byte
+  mode0444 artifact SHA is
+  `2a1fffaff5f972e3eb1049a0229a2242b48afbef67bbdd7eddc36842d8fe691d`.
+  ACK r399 publishes generation2098 and pending r400 full/query SHA
+  `813c5b33…4f17` / `a95b8737…f39c`; native r400 is pending inside this fixed
+  artifact. Outside that boundary, the ordinary later r400 receipt reports
+  status0, `selector_reload_status=updated`, generation2098 and identical
+  expected/observed/assumption full-order SHA
+  `813c5b33790640f7e10ca7c3e0cc28691c8db6c99df2924128acf90a87c84f17`;
+  it confirms continuity only and creates no new capsule or boundary.
+  Classification is
+  `PROVEN_TWELVE_PAIR_FIELD_R392_R399_NATIVE_ACTUATION_AND_MIXED_ONE_CONFLICT_REDUCTION_WITH_DECISION_PROPAGATION_INCREASE`,
+  explicitly subordinate to the retained r391 strongest complete-pair class.
+  Observe read-only through the precommitted complementary r407 boundary, then
+  continue the frozen ladder and Core/SAT/natural terminal. Never signal,
   restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact

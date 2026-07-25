@@ -95,9 +95,44 @@
   generation2090 and the r392 order `efc2ef7c…d96e` / `a9ee0185…1d1d`;
   the ordinary r392 receipt confirms `updated`, generation2090 and exact
   full-order SHA in native `solver.assume()`.
+- Native r392..399 proves that twelve-pair order through generations2090..2097
+  and reaches 400×status0 with zero Core/model/terminal and 208 durable
+  ACK→native links. Candidate/control C/D/P is
+  `32,770/64,058/3,519,027,061` versus
+  `32,771/48,349/3,346,084,997`: exact
+  `-1/+15,709/+172,942,064`
+  (`-0.003051%/+32.490848%/+5.168490%`), route `NOT_GREEN|GREEN`.
+- Candidate RP `1.518767888598` passes, while RD/RW/K
+  `1.957684928996/2.081603411691/0.828359983617` fail; the control passes all
+  unchanged gates. This is an adverse first block with a one-conflict
+  reduction, not a favorable pair result.
+- Across adaptive r200..399, candidate/control C/D/P is
+  `819,344/1,134,603/88,629,255,558` versus
+  `819,320/1,085,345/90,563,438,462`: exact
+  `+24/+49,258/-1,934,182,904`
+  (`+0.002929%/+4.538465%/-2.135722%`). The r391 complete-pair/229-level
+  claim remains the strongest complete-pair result.
+- The narrow r399 class is
+  `PROVEN_TWELVE_PAIR_FIELD_R392_R399_NATIVE_ACTUATION_AND_MIXED_ONE_CONFLICT_REDUCTION_WITH_DECISION_PROPAGATION_INCREASE`,
+  explicitly subordinate to the retained r391 strongest complete-pair class.
+- The artifact embeds only the twelve-pair carrier summary. Under the frozen
+  update-only-on-`pair_complete` rule, `pair_complete=false` leaves the exact
+  r391 229-level vector unchanged. Pair12 is only half complete with frozen
+  +score `3639153166439/65917280` and null −score, so no redundant policy
+  snapshot is published. The adverse first half cannot prune the precommitted
+  r407 complement; earlier pairs have reversed first-half signs.
+- The immutable 180,575-byte r399 analysis is mode0444 with SHA-256
+  `2a1fffaff5f972e3eb1049a0229a2242b48afbef67bbdd7eddc36842d8fe691d`.
+  ACK r399 publishes generation2098 and pending r400 full/query SHA
+  `813c5b33…4f17` / `a95b8737…f39c`; native r400 remains pending inside the
+  fixed artifact. Outside that boundary, the ordinary later r400 receipt
+  reports status0, `selector_reload_status=updated`, generation2098 and identical
+  expected/observed/assumption full-order SHA
+  `813c5b33790640f7e10ca7c3e0cc28691c8db6c99df2924128acf90a87c84f17`.
+  This confirms continuity only and creates no new capsule or boundary.
 - Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
-  open. The sole live arm continues unchanged to the first twelve-pair-field
-  block at r399.
+  open. The sole live arm continues unchanged to the complementary fixed r407
+  boundary.
 
 ## `v0.2.0` — 2026-07-25
 

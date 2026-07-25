@@ -3221,3 +3221,33 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   `940175ef…63d9` / `a03ad3de…b1c3`; canonical carrier SHA
   `1d1c4f56…86ed`. The ordinary r392 receipt confirms the published
   generation2090 full-order SHA natively without creating a new boundary.
+
+## O1C-0237 r399 — an adverse first half is not a pair verdict
+
+- **Exact first-half breadcrumb:** native r392..399 uses the twelve-pair
+  full/query order `efc2ef7c…d96e` / `a9ee0185…1d1d` throughout. Against the
+  static O1 control, candidate-minus-control C/D/P is
+  `-1/+15,709/+172,942,064`
+  (`-0.003051%/+32.490848%/+5.168490%`), route `NOT_GREEN|GREEN`.
+  The one-conflict reduction does not outweigh the decision/propagation cost,
+  and no threshold is changed to make the block positive.
+- **Prefix consequence:** across adaptive r200..399 the exact delta is
+  `+24/+49,258/-1,934,182,904`
+  (`+0.002929%/+4.538465%/-2.135722%`). The propagation advantage remains
+  real but has contracted again; it is neither discarded nor called monotone.
+- **Why this does not prune:** Pair12 has only its +score
+  `3639153166439/65917280`; the −score and contrast are still null, so the
+  frozen pair-update rule leaves the r391 twelve-pair carrier vector unchanged.
+  Pair9 converted a first-block propagation increase into a complete-pair
+  reduction, and Pair11 preserved a complete-pair gain despite its adverse
+  complement. The precommitted complementary block—not a selected half—is
+  therefore the valid decision unit.
+- **Cheapest discriminator:** keep the sole live arm untouched and score
+  complete Pair12 only at fixed r407. Do not resweep r392..399, change gates,
+  start another arm or construct a redundant policy snapshot.
+- **Durable evidence:** the exact 180,575-byte mode0444 artifact hashes to
+  `2a1fffaf…691d`; it records 400×status0, zero Core/model/terminal and 208
+  complete ACK→native proofs. ACK r399 publishes generation2098/r400 order
+  `813c5b33…4f17` / `a95b8737…f39c`; the ordinary later r400 status0 receipt
+  confirms `updated`, generation2098 and exact full-order SHA inside
+  `solver.assume()` without opening a new boundary.

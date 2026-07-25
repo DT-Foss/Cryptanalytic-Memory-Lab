@@ -8521,3 +8521,56 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and score the first block under the twelfth learned order
   only at fixed r399, then continue the frozen 19-pair ladder through r503,
   exploit r504..511 and natural terminal.
+
+## O1C-0237 r399 — adverse first block under the twelve-pair field
+
+- **Recorded:** 2026-07-25T17:46:29+02:00.
+- **Boundary:** Exact non-retrospective r0..399 contains 400 contiguous status0
+  receipts/ACKs, zero Core/model/terminal rows and 208 unique contiguous
+  durable ACK→native links.
+- **Native actuation:** Every r392..399 receipt proves generation2090..2097
+  and full/query SHA
+  `efc2ef7c47232b88592aa6536bd449fb08319d45a1896aa474de77120eafd96e` /
+  `a9ee0185b79ec834e9f9b2f07c4ca6230ce7280baef558478fbf41e4042f1d1d`
+  inside `solver.assume()`.
+- **Fixed block:** Candidate/control r392..399 C/D/P is
+  `32,770/64,058/3,519,027,061` versus
+  `32,771/48,349/3,346,084,997`, exact
+  `-1/+15,709/+172,942,064`
+  (`-0.003051%/+32.490848%/+5.168490%`), route `NOT_GREEN|GREEN`. The
+  twelve-pair field saves one conflict but adds decisions and propagations in
+  this phase. Wall remains load-confounded.
+- **Cumulative adaptive work:** r200..399 candidate-minus-control C/D/P is
+  `+24/+49,258/-1,934,182,904`
+  (`+0.002929%/+4.538465%/-2.135722%`). The exact cumulative propagation
+  reduction remains above 1.9 billion, with conflict and decision costs.
+- **Bounded-state interpretation:** Twelve complete pairs and the r391
+  238/238-nonzero, 229-level carrier field remain unchanged. Pair12 is only
+  half complete: current plus score is `3639153166439/65917280`, minus score
+  is null, and no pair contrast or carrier update exists yet. The adverse first
+  half is therefore a valid breadcrumb, not grounds to prune the mechanism or
+  revoke r391's complete-pair result.
+- **Publication:** ACK r399 durably publishes generation2098 and r400
+  full/query SHA
+  `813c5b33790640f7e10ca7c3e0cc28691c8db6c99df2924128acf90a87c84f17` /
+  `a95b873710e2d9c567ce8f80a109dd74d7bb9e66233a79c7be4febbfb392f39c`;
+  native proof is outside this fixed boundary and remains pending here. The
+  ordinary later r400 status0 receipt confirms
+  `selector_reload_status=updated`, generation2098 and exact
+  expected/observed/assumption full-order SHA
+  `813c5b33790640f7e10ca7c3e0cc28691c8db6c99df2924128acf90a87c84f17`
+  inside `solver.assume()`; this is continuity outside the artifact, not a new
+  capsule or science boundary.
+- **Claim boundary:** The strongest positive class remains
+  `PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`
+  from r391. r399 adds an exact adverse first-half breadcrumb only; it proves
+  no terminal efficacy, Core/SAT/model, key/bit recovery, entropy reduction,
+  cross-identity generalization or speedup.
+- **Artifact:** Exact analysis 180,575 B, mode0444,
+  `O1C0237_R399_FIRST_TWELVE_PAIR_FIELD_BLOCK_ANALYSIS_20260725T174629+0200.json`,
+  SHA `2a1fffaff5f972e3eb1049a0229a2242b48afbef67bbdd7eddc36842d8fe691d`.
+  No redundant policy snapshot is created because the carrier field cannot
+  update before the complementary half closes Pair12.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and close Pair12 only at fixed r407, then continue the
+  frozen 19-pair ladder through r503, exploit r504..511 and natural terminal.

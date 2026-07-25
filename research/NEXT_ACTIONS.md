@@ -219,11 +219,26 @@ r391 artifact. The ordinary later r392 status0 receipt confirms `updated`,
 expected/observed generation2090 and exact expected/observed/assumption
 full-order SHA inside `solver.assume()`; this is continuity, not a new
 science boundary.
+The fixed r399 boundary has now arrived. Native r392..399 changes C/D/P by
+`-1/+15,709/+172,942,064`
+(`-0.003051%/+32.490848%/+5.168490%`), route `NOT_GREEN|GREEN`, and cumulative
+r200..399 becomes
+`+24/+49,258/-1,934,182,904`
+(`+0.002929%/+4.538465%/-2.135722%`). This is adverse but only Pair12's first
+half: plus score `3639153166439/65917280` is present, minus score is null and
+the twelve-pair/229-level carriers are unchanged. Preserve r391's complete-pair
+positive class and use the already-fixed r407 complement as the discriminator.
+ACK r399 publishes generation2098/r400 order `813c5b33…4f17` /
+`a95b8737…f39c`; native proof is pending inside the fixed r399 artifact. The
+ordinary later r400 status0 receipt confirms `updated`, generation2098 and
+exact expected/observed/assumption full-order SHA `813c5b33…4f17` inside
+`solver.assume()`; this is continuity outside the artifact, not a new capsule
+or boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through the first twelfth-order block at fixed r399; ordinary r392..398 receipts need no capsule | Tests the newly published twelve-pair field natively without changing the frozen metric |
-| 2 | At r399, score only the already-fixed block metrics and exact ACK→native chain against O1C-0213; do not change thresholds after seeing the result | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
+| 1 | Observe O1C-0237 read-only through complete Pair12 at fixed r407; ordinary r400..406 receipts need no capsule | Tests whether the adverse first polarity survives or reverses under its frozen complement |
+| 2 | At r407, score only the already-fixed complete-pair metrics, exact ACK→native chain and bounded-state transition; do not prune or change thresholds from r399 alone | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236
