@@ -474,6 +474,47 @@ continuity, not a new capsule or publication boundary. No recovery, terminal,
 speedup or cross-identity generalization is claimed. The next fixed publication
 boundary is r423.
 
+Complete Pair13—the fourteenth adaptive pair—is now fixed at r423. Exact
+non-retrospective r0..423 contains 424×status0, zero Core/model/terminal and
+232 complete durable ACK→native links. Native r416..423 authenticates
+full/query SHA `ff31ccea…ff61` / `b7389c8d…d128` at
+generations2114..2121. Complement candidate/control C/D/P is
+`32,772/54,306/3,251,829,561` versus
+`32,774/57,591/3,411,245,392`, exact
+`-2/-3,285/-159,415,831`
+(`-0.0061023982%/-5.7040162525%/-4.6732443047%`), route
+`NOT_GREEN|NOT_GREEN`; walltime remains descriptive only.
+
+Across complete Pair13 r408..423, candidate/control C/D/P is
+`65,546/102,269/6,669,334,816` versus
+`65,545/116,416/6,811,329,792`, exact
+`+1/-14,147/-141,994,976`
+(`+0.001525669387%/-12.152109675646%/-2.084688017409%`). It is the strongest
+completed-pair decision reduction and strongest simultaneous D/P reduction
+among fourteen pairs, with one explicit extra conflict. Exact frozen contrast
+is `-14.236945740460%` (`-142,369 ppm`).
+
+Across adaptive r200..423, exact C/D/P delta is
+`+31/+41,762/-2,224,668,505`
+(`+0.003378242159%/+3.349239319598%/-2.210988335005%`), a new cumulative
+propagation maximum `41,647,263` beyond r383. The byte-identical state keeps
+all 238 carriers nonzero in 237 signed levels / 234 magnitudes, range
+`-875,013..+778,755`, minimum magnitude `913`, L1 `61,419,400`, signed sum
+`2`, canonical carrier SHA `343d428f…c915`; all 238 changed from r407 and 38
+flipped sign.
+
+The immutable r423 analysis/state artifacts are 199,994/7,460 bytes, mode0444,
+SHA-256 `bbf04032…bcfb` / `d2af1d8d…aa2b`. The claim is
+`PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`.
+ACK r423 publishes generation2122 and pending r424 full/query order
+`c17a92bf…e74a` / `1b7c1e68…e521`; ordinary later r424 status0 confirms
+exact native selector actuation and ACK republishes generation2123. This is
+continuity only. r415 retains the single-block decision distinction, r391 the
+positive-contrast complete-pair designation and r423 the
+cumulative/state/complete-pair-D records. No recovery, terminal, speedup or
+cross-identity generalization is claimed. The next fixed boundary is r431;
+r439 completes Pair14.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

@@ -93,7 +93,7 @@ Hypotheses receive stable IDs. Status values are `OPEN`, `ACTIVE`, `SUPPORTED`,
 | `H-M240-MATCHED-MEMORY-CONTROL-136` | `SUPPORTED` | 0 | O1C-0161 reaches exact M240 because proof state survives 107 identical query windows; a fresh memory-off restart of the same deterministic identity reproduces r0/status0 rather than the resident r106/status20 endpoint | O1C-0168 freezes binary, formula, parent clause, M240 query `{225,246}`, selector order/generation, seed and 4,096-conflict boundary; it audits all 107 resident receipts and allows exactly one fresh query before durable ACK+STOP | Canonical equality to archived r0 on every scientific receipt field except PID/wall, paired with the already-proven resident r106 status20; any mismatch remains a local deterministic-contract result | Achieved once after O1C-0155 freed a core: fresh PID94781 returns r0/status0 and scientific SHA `8fe82d22…`, exactly equal to archived r0 with `mismatch_fields=[]`; archived identical one-PID trajectory is `106×status0 → r106 status20`. The causal memory-on/off benefit is `PROVEN` only for this frozen M240 identity/equal-total-budget geometry; M242 remains OPEN. Result SHA `8d4224aa…`, independent audit PASS, commit `30a2bf0`; no cross-query, key or recovery generalization and no rerun |
 | `H-PRODUCTIVE-COMPOUNDING-SCORE-137` | `SUPPORTED` | 0 | A self-normalized eight-receipt score can describe resident proof-compounding regimes before an endpoint | O1C-0169 computes exact-median RP/RD/RW and K; O1C-0197 separately freezes strict pilot envelope `L15>1 && U15<1` | Additional identities and actual endpoints are required before any routing or predictive claim | Completed O1C-0167 ends with canonical 64-block history 21 GREEN / 2 `STRUCTURAL_GREEN_COST_CONTENDED` / 41 NOT_GREEN and retained r456..463 K maximum `2.1388214351741381`. The trajectory/motifs remain supported descriptive evidence, but the 512×status0 terminal proves neither prediction, causality, route nor stop/switch authority |
 | `H-PAID-M244-ATTIC-INVENTORY-138` | `SUPPORTED` | 0 | Naturally completed and live exact M244 status-20 receipts already paid by earlier runs contain nonredundant complete-key exclusions omitted from the 68,096-key attic | Systematically inventory every accepted same-formula M244 clause, deduplicate by clause SHA, reconstruct each full falsifying subcube and take an exact literal union against the sealed O1C-0161 attic; count fully subsumed controls as zero rather than dropping them silently | A reproducible exact union above 68,096 with clause-level marginals, membership fingerprints and zero new solver calls | O1C-0170 promotes two natural terminals for `+3,584`; O1C-0171 promotes six further receipts for `+13,824`. Exact attic is now `85,504`, total cycle gain `+17,408`, full-key SHA `b806410c…`. O1C-0178 closes the broader paid exact-core inventory at its frozen snapshot with 21 unique clauses and zero further keys; this is snapshot completeness, not future-artifact completeness. Capsules `71bd4fa1…` / `60baa5ef…` / repaired `3086503f…`, commits `1c7281b` / `2628e53` / repair `594a1da`; O1C-0178 generator `41ae22cc…` |
-| `H-SELECTOR-ASSUMPTION-ACTUATION-139` | `SUPPORTED`; receipt-derived adaptive pair work and thirteen-pair/231-level bounded compounding `PROVEN` on the frozen identity; broader generalization `OPEN` | 0 | A causally authenticated living selector can change the order that actually reaches `solver.assume()` at a frozen sequence boundary without changing the query mask, variable set or candidate literals, then compound solver-derived evidence into lower matched structural work | O1C-0232 proves static r192 actuation after exact natural prefix; O1C-0237 preserves exact r0..199 parity, then runs the frozen 19-pair adaptive policy in one resident PID with matched O1C-0213 control and predeclared 8/16-query boundaries | Exact ACK→native order links, bounded carrier transitions and at least one complete adaptive pair with equal-or-lower conflicts plus lower decisions and propagations; malformed inputs fail closed and endpoint/generalization remain separate | Achieved on the frozen persistent identity. O1C-0237 proves receipt-derived actuation from r200, thirteen complete contrasts and 224 durable links through exact non-retrospective r415. r391 retains the strongest positive complete-pair work gain at `-0.003051%/+9.849735%/-2.993795%`; r407 freezes the strongest bounded-state differentiation at 231 signed levels / 226 magnitudes. The r415 first half produces the strongest local decision reduction across adaptive r200..415, `-18.4649383765%`, with `+0.0091544353%` conflicts and `+0.5123653695%` propagations and no route/gate change. Cumulative r200..415 remains `+0.003729390877%/+3.787629727600%/-2.124581831555%`, or 2,065,252,674 fewer propagations. Pair13 has only its minus score; carriers remain byte-identical to r407 at SHA `09ec4c13…8663`. Current boundary class remains `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`; r383 retains maximum cumulative propagation advantage and no first half or adverse pair is pruned or reswept. Wall remains descriptive/load-sensitive; terminal aggregate benefit, broader identities, Core/SAT/model, key bit, entropy and recovery remain open |
+| `H-SELECTOR-ASSUMPTION-ACTUATION-139` | `SUPPORTED`; receipt-derived adaptive pair work and fourteen-pair/237-level bounded compounding `PROVEN` on the frozen identity; broader generalization `OPEN` | 0 | A causally authenticated living selector can change the order that actually reaches `solver.assume()` at a frozen sequence boundary without changing the query mask, variable set or candidate literals, then compound solver-derived evidence into lower matched structural work | O1C-0232 proves static r192 actuation after exact natural prefix; O1C-0237 preserves exact r0..199 parity, then runs the frozen 19-pair adaptive policy in one resident PID with matched O1C-0213 control and predeclared 8/16-query boundaries | Exact ACK→native order links, bounded carrier transitions and at least one complete adaptive pair with equal-or-lower conflicts plus lower decisions and propagations; malformed inputs fail closed and endpoint/generalization remain separate | Achieved on the frozen persistent identity. O1C-0237 proves receipt-derived actuation from r200, fourteen complete contrasts and 232 durable links through exact non-retrospective r423. Complete Pair13 has `+1/-14,147/-141,994,976` C/D/P, the strongest completed-pair simultaneous D/P reduction so far with one conflict of cost. r423 also freezes 238/238 nonzero carriers at 237 signed levels / 234 magnitudes and a new cumulative propagation maximum of `-2,224,668,505` at `+31/+41,762` conflicts/decisions. Its fixed r416..423 complement is a direct triple-axis work win despite route `NOT_GREEN|NOT_GREEN`, a post-run scoring breadcrumb rather than authority to retune the live gate. Current class is `PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`; r415 retains the single-block decision record and r391 the positive complete-pair benchmark. Wall remains descriptive/load-sensitive; terminal aggregate benefit, broader identities, Core/SAT/model, key bit, entropy and recovery remain open |
 | `H-PAGE22-LIVE-COMPOUNDING-109` | `ACTIVE` | 0 | The proof-dense typed Page 22 and evolved `62360d82…` bank can compound a third retained Full-256 gain while a bounded local-prunable breadcrumb sidecar exposes the first bridge from consumed-coordinate probe geometry toward a posterior | Version producer/adapter/runner together, preserve at most the locally prunable probe rows without changing decisions, certify exact Page 22 before intent, then consume lineage 35 once | Further globally novel clauses or a retained, attacker-computable signed breadcrumb that can be scored as key/posterior/search evidence | Clause gain and key evidence remain separate metrics. Never replay Page 21/22, reveal truth before freeze, or let telemetry change action behavior |
 | `H-PROOF-RELATION-041` | `SUPPORTED` | 0 | H16 branch-difference clause multisets contain portable target-specific signed key-to-internal relations without target-key input | O1C-0039 froze H16/`|J|=0.5` on four BUILD keys, then opened two DEVELOPMENT labels only after both bounded fields and search arms froze | Above-chance primary relation accuracy on both targets and a pooled margin over key- and factor-rotated endpoint controls | Achieved: 55.09%/56.99%, pooled 55.84% versus 52.88%/49.51%; preserve exact field and test aggregate candidate rank rather than resweeping extraction |
 | `H-FACTOR-SEARCH-042` | `REFUTED` | 0 | Aggregating the transferred relation field over a complete attacker-computable forward execution ranks the true key and can become reversible live CDCL guidance | O1C-0040 scores 4,096 deterministic decoys per consumed DEVELOPMENT target with raw and one frozen structural-surprise objective | Positive true-key rank on both targets plus geometric margin over endpoint rotations | Raw ranks 1905/4097 and 2292/4097; surprise 1078/4097 and 1461/4097, dominated by key rotation 107/4097 and 423/4097. Close occurrence scoring |
@@ -208,9 +208,9 @@ completed and must never restart. This historical O1C-0213 continuation was
 superseded by its natural 512×status0 terminal and both PID15998/16108 exits.
 The only current live science resume is O1C-0237 controller/native
 PID48746/48792 under the unchanged 512-window budget; it is frozen through
-native r415 and must be observed read-only through Pair13's prospectively
-fixed complementary r416..423 block at the fixed r423 boundary. No new arm
-may launch.
+native r423 and fourteen complete adaptive pairs. Observe it read-only through
+the first fourteen-pair-field block at fixed r431; Pair14 completes at r439.
+No new arm may launch.
 
 ## Leakage kill conditions
 
@@ -564,4 +564,44 @@ selector-sourced order in `solver.assume()` and ACK publishes it for r417 at
 generation2115; this is continuity outside the boundary. The prospectively
 fixed complementary r416..423 block at r423 is the next discriminator.
 Terminal efficacy, cross-identity generalization, Core/SAT/model, bit,
+entropy, recovery and speedup remain `OPEN`.
+
+**O1C-0237 r423 amendment:** Exact non-retrospective r0..423 freezes
+424×status0, zero Core/model/terminal rows and 232 durable ACK→native links.
+Native r416..423 consumes full/query order `ff31ccea…ff61` /
+`b7389c8d…d128` at generations2114..2121 and changes block C/D/P by
+`-2/-3,285/-159,415,831`
+(`-0.006102398243%/-5.704016252539%/-4.673244304671%`). It is a direct
+three-axis work win despite frozen route `NOT_GREEN|NOT_GREEN`; this is a
+post-run scoring breadcrumb, not authority to change the live gate.
+
+Complete Pair13 r408..423 changes C/D/P by
+`+1/-14,147/-141,994,976`
+(`+0.001525669387%/-12.152109675646%/-2.084688017409%`), the strongest
+completed-pair simultaneous D/P reduction among fourteen pairs, with one
+conflict of cost. Minus/plus scores are
+`3610095713863275/48711134008` and `3375592803987/60668872`; exact contrast
+is `-1137322527930592141373/7988528920907726878452`,
+`-14.236945740460%` (`-142,369 ppm`).
+
+Across adaptive r200..423, candidate/control C/D/P is
+`917,668/1,288,672/98,394,067,007` versus
+`917,637/1,246,910/100,618,735,512`, delta
+`+31/+41,762/-2,224,668,505`
+(`+0.003378242159%/+3.349239319598%/-2.210988335005%`). This is the new
+cumulative propagation maximum, `41,647,263` beyond r383. The exact bounded
+snapshot retains 238/238 nonzero carriers at 237 signed levels / 234
+magnitudes, positive/negative `124/114`, range `-875,013..778,755`, minimum
+absolute magnitude `913`, L1 `61,419,400`, sum `2`, carrier SHA
+`343d428f…0c915`; every coordinate changes versus r407 and 38 flip sign.
+
+Classification advances to
+`PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`.
+r415 retains the single-block decision record, r391 the positive complete-pair
+benchmark, and r423 the cumulative propagation, state-differentiation and
+pair-D/P records. ACK r423 publishes generation2122/r424 order
+`c17a92bf…e74a` / `1b7c1e68…e521`; the ordinary later r424 status0 confirms
+that exact order in `solver.assume()` and ACK republishes it at generation2123.
+The first fourteen-pair-field block at fixed r431 is next; Pair14 completes at
+r439. Terminal efficacy, cross-identity generalization, Core/SAT/model, bit,
 entropy, recovery and speedup remain `OPEN`.

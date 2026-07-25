@@ -207,7 +207,56 @@
   generation2115 for r417. This is continuity only, not a new capsule or
   boundary.
 - There is no recovery, terminal, speedup or generalization claim. The sole
-  live arm continues unchanged to fixed r423.
+  live arm continued unchanged to fixed r423.
+- Native r416..423 proves the complementary full/query order
+  `ff31ccea…ff61` / `b7389c8d…d128` at generations2114..2121. Exact
+  non-retrospective r0..423 ends 424×status0 with zero Core/model/terminal and
+  232 complete ACK→native links.
+- Complement candidate/control C/D/P is
+  `32,772/54,306/3,251,829,561` versus
+  `32,774/57,591/3,411,245,392`: exact
+  `-2/-3,285/-159,415,831`
+  (`-0.0061023982%/-5.7040162525%/-4.6732443047%`), route
+  `NOT_GREEN|NOT_GREEN`; walltime remains descriptive only.
+- Complete Pair13 r408..423 candidate/control C/D/P is
+  `65,546/102,269/6,669,334,816` versus
+  `65,545/116,416/6,811,329,792`: exact
+  `+1/-14,147/-141,994,976`
+  (`+0.001525669387%/-12.152109675646%/-2.084688017409%`). This is the
+  strongest completed-pair decision reduction and strongest simultaneous
+  D/P reduction among fourteen pairs, with one explicit extra conflict.
+- Frozen minus/plus scores
+  `3610095713863275/48711134008` and `3375592803987/60668872` give exact
+  contrast `-14.236945740460%` (`-142,369 ppm`) and complete the fourteenth
+  bounded update.
+- Across adaptive r200..423, candidate/control C/D/P is
+  `917,668/1,288,672/98,394,067,007` versus
+  `917,637/1,246,910/100,618,735,512`, exact
+  `+31/+41,762/-2,224,668,505`
+  (`+0.003378242159%/+3.349239319598%/-2.210988335005%`). This sets a new
+  cumulative propagation maximum, `41,647,263` beyond r383, with explicit
+  conflict/decision tradeoffs.
+- The exact r423 state keeps all 238 carriers nonzero in 237 signed levels /
+  234 magnitudes; positive/negative `124/114`, range
+  `-875,013..+778,755`, minimum magnitude `913`, L1 `61,419,400`, signed sum
+  `2`, canonical carrier SHA `343d428f…c915`. All 238 coordinates changed
+  from r407 and 38 flipped sign, establishing the strongest bounded-state
+  differentiation.
+- The tight class is
+  `PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`.
+  r415 retains the strongest single-block decision reduction, r391 the
+  positive-contrast complete-pair designation and r423 the cumulative,
+  complete-pair-decision and state records.
+- The r423 analysis/state artifacts are 199,994/7,460 bytes, mode0444,
+  SHA-256
+  `bbf04032a98dd120da7c1967081d2027e12e5481052f1aeae0f3716fbe73bcfb` /
+  `d2af1d8dc8f0b79a05fa784267d81ab7fc27e9bdb8bf844c26b24277222caa2b`.
+  ACK r423 publishes generation2122 and r424 full/query order
+  `c17a92bf…e74a` / `1b7c1e68…e521`. Ordinary later r424 status0 confirms
+  the exact selector order in native `solver.assume()` and ACK republishes it
+  at generation2123; continuity only.
+- No recovery, terminal, speedup or generalization claim is added. The next
+  fixed boundary is r431; r439 completes Pair14.
 
 ## `v0.2.0` — 2026-07-25
 

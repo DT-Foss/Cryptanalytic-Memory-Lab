@@ -3323,3 +3323,39 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
   receipt confirms that exact selector-sourced order in `solver.assume()` and
   ACK publishes it for r417 at generation2115; this is continuity, not a new
   capsule or boundary.
+
+## O1C-0237 r423 — a fixed gate can miss a direct native-work win
+
+- **Complement breadcrumb:** r416..423 reduces all three matched work axes:
+  `-2/-3,285/-159,415,831` C/D/P
+  (`-0.006102398243%/-5.704016252539%/-4.673244304671%`). Yet the unchanged
+  canonical route is `NOT_GREEN|NOT_GREEN`. This does not invalidate the
+  precommitted gate or authorize live retuning; it identifies a concrete
+  gate/raw-work mismatch for post-run scoring work.
+- **The complement rescues the pair:** r408..415 alone traded
+  `-10,862` decisions for `+17,420,855` propagations and `+3` conflicts.
+  After the fixed complement, complete Pair13 is
+  `+1/-14,147/-141,994,976`
+  (`+0.001525669387%/-12.152109675646%/-2.084688017409%`). It is the
+  strongest completed-pair simultaneous D/P reduction among fourteen pairs,
+  with one explicit conflict of cost. Scoring only r415 would have missed it.
+- **State is still not recovery:** Exact contrast `-14.236945740460%`
+  changes every carrier versus r407, flips 38 signs and expands the bounded
+  field to 237 signed levels / 234 magnitudes, SHA `343d428f…0c915`.
+  This is the strongest state differentiation observed, not 237 recovered
+  bits.
+- **Prefix consequence:** adaptive r200..423 reaches a new cumulative
+  propagation maximum of `-2,224,668,505` (`-2.210988335005%`), beating r383
+  by `41,647,263`, at `+31/+41,762` conflicts/decisions. Preserve all axes;
+  neither the positive prefix nor the route mismatch is a recovery claim.
+- **Cheapest discriminator:** Keep the sole live arm untouched and observe the
+  first block under the fourteen-pair field at fixed r431; complete Pair14 only
+  at r439. Gate redesign belongs after the frozen run, using already captured
+  native metrics rather than a new arm.
+- **Durable evidence:** Exact analysis/state SHAs
+  `bbf04032…bcfb` / `d2af1d8d…aa2b`, both mode0444; the boundary records
+  424×status0, zero Core/model/terminal and 232 complete ACK→native proofs.
+  ACK r423 publishes generation2122/r424 order `c17a92bf…e74a` /
+  `1b7c1e68…e521`. The ordinary later r424 status0 confirms that exact order
+  inside `solver.assume()` and ACK republishes it at generation2123; this is
+  continuity, not another boundary.

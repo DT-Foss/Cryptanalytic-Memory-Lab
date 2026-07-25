@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T19:21:49+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T20:04:39+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -466,7 +466,7 @@
   `PROVEN_THIRTEEN_PAIR_231_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_083B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
   This is not a key/entropy/recovery, terminal, speedup or cross-identity
   generalization claim.
-- **Current r415 boundary (strongest single-block decision reduction):** Exact
+- **r415 boundary (retained strongest single-block decision reduction):** Exact
   non-retrospective r0..415 ends 416×status0 with zero Core/model/terminal and
   224 complete durable ACK→native links. Native r408..415 proves full/query
   SHA `6e862112…e5ddf` / `2e9dfc74…8778` at generations2106..2113.
@@ -498,9 +498,54 @@
   ACK r416 republishes it at generation2115 for r417. This is continuity only,
   not a new capsule or boundary.
   There is no key/entropy/recovery, terminal, speedup or cross-identity
-  generalization claim. Observe read-only through fixed r423, then continue
-  the frozen ladder and Core/SAT/natural terminal. Never signal, restart or
-  mutate the live process.
+  generalization claim. The complete r423 boundary below supersedes this
+  resume point without weakening r415's single-block distinction.
+- **Current r423 complete-pair boundary (cumulative/state/complete-pair-D
+  record):** Exact non-retrospective r0..423 ends 424×status0 with zero
+  Core/model/terminal and 232 complete durable ACK→native links. Native
+  r416..423 proves full/query SHA `ff31ccea…ff61` /
+  `b7389c8d…d128` at generations2114..2121. Complement candidate/control
+  C/D/P is `32,772/54,306/3,251,829,561` versus
+  `32,774/57,591/3,411,245,392`, exact
+  `-2/-3,285/-159,415,831`
+  (`-0.0061023982%/-5.7040162525%/-4.6732443047%`), route
+  `NOT_GREEN|NOT_GREEN`.
+  Complete Pair13 r408..423 candidate/control is
+  `65,546/102,269/6,669,334,816` versus
+  `65,545/116,416/6,811,329,792`, exact
+  `+1/-14,147/-141,994,976`
+  (`+0.001525669387%/-12.152109675646%/-2.084688017409%`). This is the
+  strongest completed-pair decision reduction and strongest simultaneous
+  D/P reduction among fourteen pairs, with one explicit extra conflict.
+  Exact minus/plus scores
+  `3610095713863275/48711134008` / `3375592803987/60668872` yield contrast
+  `-1137322527930592141373/7988528920907726878452`
+  (`-14.236945740460%`, `-142,369 ppm`).
+  Across adaptive r200..423, candidate/control C/D/P is
+  `917,668/1,288,672/98,394,067,007` versus
+  `917,637/1,246,910/100,618,735,512`, exact
+  `+31/+41,762/-2,224,668,505`
+  (`+0.003378242159%/+3.349239319598%/-2.210988335005%`), a new cumulative
+  propagation maximum `41,647,263` beyond r383.
+  The byte-identical checkpoint state keeps all 238 carriers nonzero in 237
+  signed levels / 234 magnitudes; positive/negative `124/114`, range
+  `-875,013..+778,755`, minimum magnitude `913`, L1 `61,419,400`, signed sum
+  `2`, canonical carrier SHA `343d428f…c915`. All 238 coordinates changed
+  from r407 and 38 flipped sign. Classification is
+  `PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`.
+  r415 retains the strongest single-block decision reduction, r391 the
+  positive-contrast complete-pair designation, and r423 the cumulative,
+  complete-pair-decision and state records.
+  Analysis/state artifacts are 199,994/7,460 B, mode0444, SHA
+  `bbf04032a98dd120da7c1967081d2027e12e5481052f1aeae0f3716fbe73bcfb` /
+  `d2af1d8dc8f0b79a05fa784267d81ab7fc27e9bdb8bf844c26b24277222caa2b`.
+  ACK r423 publishes generation2122 and pending r424 full/query SHA
+  `c17a92bf…e74a` / `1b7c1e68…e521`. Outside the fixed artifact, ordinary
+  r424 status0 confirms exact native selector actuation and ACK republishes
+  generation2123; continuity only. There is no key/entropy/recovery, terminal,
+  speedup or cross-identity generalization claim. Observe read-only through
+  fixed r431, then r439 to complete Pair14; never signal, restart or mutate
+  the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
@@ -3581,6 +3626,14 @@ discovery runs scratch-first.
 | `O1C-0001` capsule manifest | `376e3b27f107d132421e29c2669f468a57c8417924928ce41badadf14d3dd05f` |
 
 ## Resume here
+
+**Current resume (supersedes historical resume text below):** O1C-0237 is the
+sole live science arm. Preserve it unchanged and observe read-only to fixed
+r431; r439 then completes Pair14. Do not signal, pause, restart or mutate the
+controller, native process, selector, checkpoint or runtime artifacts. The
+fixed r423 result and ordinary r424 continuity receipt are already consumed;
+do not create another boundary before r431 unless Core/SAT/model/terminal
+occurs.
 
 Resume from the [ranked actions](research/NEXT_ACTIONS.md). O1C-0155's former
 [Q062 milestone](research/O1C0155_RESIDENT_PROOF_LOOP_MILESTONE_Q062_20260722.json)

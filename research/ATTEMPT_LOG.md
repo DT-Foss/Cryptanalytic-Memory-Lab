@@ -8696,3 +8696,74 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and score the prospectively fixed complementary
   r416..423 block only at r423; do not prune, resweep or retune after this
   first half.
+
+## O1C-0237 r423 — fourteenth complete pair and 237-level bounded field
+
+- **Recorded:** 2026-07-25T19:53:15+02:00.
+- **Boundary:** Exact non-retrospective r0..423 contains 424 contiguous status0
+  receipts/ACKs, zero status10/status20/Core/model/terminal rows and 232
+  complete durable ACK→native links. Native r416..423 consumes the exact
+  selector-sourced full/query order `ff31ccea…ff61` / `b7389c8d…d128` at
+  generations2114..2121.
+- **Complementary block:** Candidate/control r416..423 C/D/P is
+  `32,772/54,306/3,251,829,561` versus
+  `32,774/57,591/3,411,245,392`, exact
+  `-2/-3,285/-159,415,831`
+  (`-0.006102398243%/-5.704016252539%/-4.673244304671%`). This is a direct
+  three-axis native-work win, while the prospectively frozen canonical route
+  remains `NOT_GREEN|NOT_GREEN`. Preserve that gate/raw-work mismatch as a
+  post-run scoring breadcrumb; do not alter the live gate.
+- **Complete Pair13:** Candidate/control r408..423 C/D/P is
+  `65,546/102,269/6,669,334,816` versus
+  `65,545/116,416/6,811,329,792`, exact
+  `+1/-14,147/-141,994,976`
+  (`+0.001525669387%/-12.152109675646%/-2.084688017409%`). This is the
+  strongest completed-pair simultaneous decision/propagation reduction among
+  fourteen pairs and the strongest pair-level decision reduction, with the
+  one-conflict cost stated explicitly.
+- **Frozen update:** Pair13 minus/plus scores are
+  `3610095713863275/48711134008` and
+  `3375592803987/60668872`. Their exact contrast is
+  `-1137322527930592141373/7988528920907726878452`,
+  `-14.236945740460%` (`-142,369 ppm`), closing fourteen complete pairs under
+  the unchanged update rule.
+- **Cumulative adaptive work:** r200..423 candidate/control C/D/P is
+  `917,668/1,288,672/98,394,067,007` versus
+  `917,637/1,246,910/100,618,735,512`, exact
+  `+31/+41,762/-2,224,668,505`
+  (`+0.003378242159%/+3.349239319598%/-2.210988335005%`). This is the new
+  cumulative propagation maximum, improving r383 by `41,647,263`
+  propagations while retaining explicit conflict and decision costs.
+- **Exact bounded state:** The mode0444 policy snapshot freezes all 238/238
+  carriers nonzero after fourteen pairs: 237 signed levels, 234 magnitudes,
+  positive/negative `124/114`, range `-875,013..778,755`, minimum absolute
+  magnitude `913`, L1 `61,419,400`, exact sum `2`, canonical carrier SHA
+  `343d428fedb88e25c96f7b6b3f73fe5210f2cface3f8f8e157ae8c7deee0c915`.
+  Relative to r407, all 238 coordinates change and 38 flip sign. This is the
+  strongest bounded-state differentiation so far.
+- **Result hierarchy:** r415 retains the strongest single-block decision
+  reduction; r391 retains the positive complete-pair work benchmark; r423
+  establishes the cumulative propagation, bounded-state differentiation and
+  complete-pair decision/propagation records.
+- **Publication:** ACK r423 durably publishes generation2122 and r424
+  full/query SHA
+  `c17a92bff40cd9ed2a97c7fe43eb4e6d2d21d819d9b3b50416f9b14938eee74a` /
+  `1b7c1e68dc082282b13e69011782eb9dcbfd46ea51072e5552059a8f12a5e521`;
+  native proof is outside the fixed artifact. The ordinary later r424 status0
+  receipt confirms the exact selector order inside `solver.assume()` and ACK
+  republishes it for r425 at generation2123. This is continuity, not a new
+  capsule or boundary.
+- **Claim-level classification:**
+  `PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`.
+  This is not terminal efficacy, Core/SAT/model, key/bit recovery, entropy
+  reduction, cross-identity generalization or speedup.
+- **Artifacts:** Exact analysis 199,994 B, mode0444,
+  `O1C0237_R423_FOURTEENTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T195315+0200.json`,
+  SHA `bbf04032a98dd120da7c1967081d2027e12e5481052f1aeae0f3716fbe73bcfb`;
+  policy snapshot 7,460 B, mode0444,
+  `O1C0237_R423_FOURTEEN_PAIR_POLICY_STATE_SNAPSHOT_20260725T195315+0200.json`,
+  SHA `d2af1d8dc8f0b79a05fa784267d81ab7fc27e9bdb8bf844c26b24277222caa2b`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score the first block under the fourteen-pair field
+  at fixed r431; r439 completes Pair14. Do not retune the live gate or launch
+  another science arm.

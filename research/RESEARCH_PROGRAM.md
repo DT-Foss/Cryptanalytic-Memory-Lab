@@ -16,6 +16,56 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r423 fourteen-pair amendment — 2026-07-25
+
+Exact non-retrospective r0..423 freezes 424×status0, zero
+Core/model/terminal rows and 232 durable ACK→native links. Native r416..423
+consumes full/query order `ff31ccea…ff61` / `b7389c8d…d128` at
+generations2114..2121. Candidate/control C/D/P is
+`32,772/54,306/3,251,829,561` versus
+`32,774/57,591/3,411,245,392`, exact
+`-2/-3,285/-159,415,831`
+(`-0.006102398243%/-5.704016252539%/-4.673244304671%`). This is a direct
+three-axis native-work win while the frozen route remains
+`NOT_GREEN|NOT_GREEN`; retain the mismatch for post-run scoring work without
+changing the live gate.
+
+Complete Pair13 r408..423 is
+`+1/-14,147/-141,994,976`
+(`+0.001525669387%/-12.152109675646%/-2.084688017409%`), the strongest
+completed-pair simultaneous decision/propagation reduction among fourteen
+pairs, with one conflict of cost. Its minus/plus scores are
+`3610095713863275/48711134008` and `3375592803987/60668872`; exact contrast
+is `-1137322527930592141373/7988528920907726878452`,
+`-14.236945740460%` (`-142,369 ppm`).
+
+Across adaptive r200..423, candidate/control C/D/P is
+`917,668/1,288,672/98,394,067,007` versus
+`917,637/1,246,910/100,618,735,512`, delta
+`+31/+41,762/-2,224,668,505`
+(`+0.003378242159%/+3.349239319598%/-2.210988335005%`). This is the new
+cumulative propagation maximum, improving r383 by `41,647,263`. The exact
+bounded snapshot retains 238/238 nonzero carriers at 237 signed levels / 234
+magnitudes, positive/negative `124/114`, range `-875,013..778,755`, minimum
+absolute magnitude `913`, L1 `61,419,400`, sum `2`, carrier SHA
+`343d428f…0c915`; all coordinates change versus r407 and 38 flip sign.
+
+Classification advances to
+`PROVEN_FOURTEEN_PAIR_237_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR13_DECISION_PROPAGATION_REDUCTION_ONE_CONFLICT_TRADEOFF`.
+r415 retains the single-block decision record, r391 the positive complete-pair
+benchmark, and r423 the cumulative propagation, state-differentiation and
+pair-D/P records. Analysis/state artifacts are 199,994/7,460 B, mode0444, SHA
+`bbf04032…bcfb` / `d2af1d8d…aa2b`. They prove no terminal efficacy,
+Core/SAT/model, key/bit recovery, entropy reduction, cross-identity
+generalization or speedup.
+
+ACK r423 publishes generation2122/r424 full/query order
+`c17a92bf…e74a` / `1b7c1e68…e521`. The ordinary later r424 status0 confirms
+that exact selector order inside `solver.assume()` and ACK republishes it for
+r425 at generation2123; this is continuity outside the fixed artifacts.
+Observe the resident process read-only through fixed r431 under the new
+fourteen-pair field; complete Pair14 only at r439.
+
 ## O1C-0237 r415 thirteen-pair-field amendment — 2026-07-25
 
 Exact non-retrospective r0..415 freezes 416×status0, zero

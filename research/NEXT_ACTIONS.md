@@ -273,11 +273,32 @@ reduction. ACK r415 publishes generation2114/r416 order
 confirms that exact selector-sourced order inside `solver.assume()` and ACK
 publishes it for r417 at generation2115; this is continuity outside the r415
 artifact, not a new boundary.
+The fixed r423 complement has now arrived. Native r416..423 changes C/D/P by
+`-2/-3,285/-159,415,831`
+(`-0.006102398243%/-5.704016252539%/-4.673244304671%`), a direct three-axis
+work win despite unchanged route `NOT_GREEN|NOT_GREEN`. Preserve that
+gate/raw-work mismatch for post-run scoring work; do not retune the live gate.
+Complete Pair13 r408..423 is
+`+1/-14,147/-141,994,976`
+(`+0.001525669387%/-12.152109675646%/-2.084688017409%`), the strongest
+completed-pair simultaneous D/P reduction among fourteen pairs with one
+conflict of cost. Exact contrast `-14.236945740460%` updates all 238 carriers
+to 237 signed levels / 234 magnitudes; 38 signs flip versus r407. Cumulative
+r200..423 is now
+`+31/+41,762/-2,224,668,505`
+(`+0.003378242159%/+3.349239319598%/-2.210988335005%`), a new propagation
+maximum `41,647,263` beyond r383. Preserve the hierarchy: r415 retains the
+single-block decision record, r391 the positive complete-pair benchmark, and
+r423 the cumulative propagation, state-differentiation and pair-D/P records.
+ACK r423 publishes generation2122/r424 order `c17a92bf…e74a` /
+`1b7c1e68…e521`; ordinary r424 confirms it inside `solver.assume()` and ACK
+republishes it at generation2123. This is continuity outside the r423
+artifacts, not a new boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through Pair13's prospectively fixed complementary r416..423 block; ordinary receipts need no capsule | Tests whether the strong decision reduction survives, reverses or converts into joint work under the same frozen pair contract |
-| 2 | At r423, score only the fixed complete-pair metrics, contrast/state transition and exact ACK→native chain; do not prune or resweep r408..415 | Exact Core/SAT/recovery first, otherwise the causal interpretation of the decision/propagation counter-rotation |
+| 1 | Observe O1C-0237 read-only through the first fourteen-pair-field block at fixed r431; ordinary receipts need no capsule | Measures whether the newly differentiated 237-level field preserves the pair-D/P and cumulative propagation advantage |
+| 2 | Complete Pair14 only at fixed r439 and score the predeclared pair metrics, contrast/state transition and ACK→native chain | Separates a first-half fluctuation from another learned pair update without resweep or gate change |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236
