@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T10:38:49+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T15:48:55+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -285,9 +285,55 @@
   `2bb09d86…2481` / `ba554fe9…eda7`, with zero signals, runtime writes or
   target/reveal reads. ACK r327 publishes generation2026 and full/query SHA
   `c6a47324…0821f` / `8d38cb2d…62cb`; native observation is outside this
-  fixed artifact. Observe read-only through the first eighth-pair-field block
-  at fixed r335, then continue the frozen ladder and Core/SAT/natural terminal.
-  Never signal, restart or mutate the live process.
+  fixed artifact. The first complete block under that eight-pair field is now
+  fixed through r335 and proves native use of the published order throughout
+  r328..335. Candidate/control C/D/P is
+  `32,771/43,418/3,402,332,192` versus
+  `32,773/41,587/3,560,935,370`: delta
+  `-2/+1,831/-158,603,178`
+  (`-0.00610%/+4.40282%/-4.45398%`). Candidate RD passes but RP
+  `1.4941218258` narrowly misses the unchanged 1.5 gate; route is
+  `NOT_GREEN` versus control `GREEN`. Across adaptive r200..335,
+  candidate/control C/D/P is
+  `557,156/728,153/61,513,880,620` versus
+  `557,140/721,820/62,732,888,072`: delta
+  `+16/+6,333/-1,219,007,452`
+  (`+0.00287%/+0.87737%/-1.94317%`). Pair8's first-phase score
+  `3580098192922/43513025` is frozen. ACK r335 publishes generation2034 and
+  complementary full/query SHA `fb9830b9…d8d4f` / `536a4cec…dedf` for r336;
+  native observation is outside the fixed artifact. Claim-level
+  classification is
+  `PROVEN_EIGHT_PAIR_FIELD_NATIVE_ACTUATION_AND_FIRST_BLOCK_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  Immutable r335 analysis is 128,710 B, mode0444, SHA
+  `510471d7…1668`, with zero signals, runtime writes or target/reveal reads.
+  Five later fixed boundaries are now frozen as authenticated retrospective
+  exact prefixes; the sealed analyzer received zero post-boundary bytes and
+  no later checkpoint policy state. Complete Pair8 r328..343 changes C/D/P by
+  `-1/+4,607/-417,728,968`
+  (`-0.00153%/+5.29443%/-5.92737%`) with exact contrast
+  `+6.1474335914%`. The first ninth-order block r344..351 is adverse at
+  `0/+7,143/+63,394,142`; complete Pair9 r344..359 then changes C/D/P by
+  `+1/+12,536/-205,640,071`
+  (`+0.00153%/+14.15474%/-2.97576%`) with exact contrast
+  `-4.0525134701%`. Native r360..367 proves the resulting tenth learned order
+  and changes C/D/P by `+5/+2,336/-90,086,446`
+  (`+0.01526%/+5.42902%/-2.59124%`).
+  Complete Pair10 r360..375 then changes C/D/P by
+  `+9/+2,714/-215,566,444`
+  (`+0.01373%/+3.08827%/-3.01622%`) with exact contrast
+  `-6.5172268669%`. Across adaptive r200..375, candidate/control C/D/P is
+  `721,029/968,053/78,377,484,406` versus
+  `721,002/943,694/80,276,824,163`: delta
+  `+27/+24,359/-1,899,339,757`
+  (`+0.00374%/+2.58124%/-2.36599%`). The exact claim class is
+  `PROVEN_ELEVEN_PAIR_LIVING_ACTUATION_AND_1_899B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  r343/r351/r359/r367/r375 artifact SHAs are
+  `64e87b96…c665` / `3eca224e…550a` / `abcc6fc3…fd2a` /
+  `9c336b2c…d102` / `9568ef79…b8c1`; all are mode0444 and record zero
+  signals, runtime writes or target/reveal reads. The later policy-state census
+  is intentionally not claimed from retrospective prefixes. Observe read-only
+  through the eleventh-order block at fixed r383, then continue the frozen ladder and
+  Core/SAT/natural terminal. Never signal, restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
@@ -2768,7 +2814,7 @@ O1C-0017 result boundary are documented in
 | O1C-0155 resident proof loop | native `74006` | 2026-07-22 | continual receipt-before-command exact search | natural terminal at 489 queries: final width244, `0/1/488` SAT/UNSAT/UNKNOWN, zero accepted shrinks; PID gone | complete |
 | O1C-0168 matched memory-off control | native `94781` | 2026-07-23 04:19 | one fresh exact M240 r0 replay | exact scientific match to archived r0/status0, ACK/STOP/footer complete, PID reaped; narrow frozen-identity causal bridge PROVEN | complete |
 | O1C-0167 resident M238 | O1C-0231 natural terminal evidence frozen | 2026-07-23 23:32 | repeated exact `{200,18}` M238 query from injected proven M240 | naturally completed 512×status0 with exact command/receipt/ACK/checkpoint/result parity PASS, final width240/generation0, no status10/status20/core/model/key/bit/recovery and graceful `attempt_limit_512_status0`. Final score history 21 GREEN / 2 `STRUCTURAL_GREEN_COST_CONTENDED` / 41 NOT_GREEN; retained K maximum r456..463 `2.1388214351741381`. Controller49928/native50123 reaped, lock absent, stderr empty, sealed mode0444. Local `UNKNOWN-AT-NATURAL-BUDGET`; never restart | complete |
-| O1C-0213 assumption-crossover arm | controller `15998`, native `16108` | 2026-07-23 20:34 | isolated natural-prefix control followed by actual r192 selector crossover | `LIVE/OPEN`; one-thread CPU-only, nice10, no GPU/MPS/Metal. O1C-0232 seals 3,840/3,840 r0..191 control fields, 12/12 r192 actuator checks, the exact r192..199 causal decision improvement and prospective persistence through r223. Post-seal r224..239 is an explicitly unsealed six-GREEN continuation. Continue identical 512-window budget without restart/signal; next fixed readout r255/terminal; no concurrent science | active |
+| O1C-0213 assumption-crossover arm | O1C-0235 terminal evidence frozen | 2026-07-23 20:34 | isolated natural-prefix control followed by actual r192 selector crossover | naturally completed 512×status0 with exact command/receipt/ACK/checkpoint/result parity; no Core/model/key/bit/recovery. O1C-0232's predeclared r192..199 causal result remains proven, while the full r192..511 treatment closes at decisions `+2.26556%` and propagations `+4.98417%` versus control. Controller15998/native16108 exited naturally; never restart | complete |
 | O1C-0166 resident M238 | terminal evidence frozen | 2026-07-23 12:32 | repeated exact `{25,235}` M238 query from injected proven M240 | natural terminal 512×status0 at r511, final width240, zero status10/status20/core/model/recovery; `UNKNOWN-AT-NATURAL-BUDGET`; never restart | complete |
 | Sibling W52 (external, read-only) | — | — | no live process after reboot | last durable checkpoint 417,495/16,777,216 cells (2.488464%) | unknown |
 

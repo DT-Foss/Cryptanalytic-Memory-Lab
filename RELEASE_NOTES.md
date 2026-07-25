@@ -39,8 +39,35 @@
   `ba554fe920822841824beb77ca2caf60fce28143668447e6da5fdffb1116eda7`.
 - ACK r327 publishes generation2026 and the eighth-field full/query order for
   r328; native observation is outside the fixed r327 artifact.
+- The first native block under that field reaches r335 with two fewer conflicts
+  (`-0.00610%`) and `-4.45398%` propagations at a `+4.40282%` decision
+  tradeoff. Across adaptive r200..335, cumulative propagation saving deepens to
+  `1,219,007,452` (`-1.94317%`).
+- The immutable 128,710-byte r335 analysis has SHA-256
+  `510471d7f9b9ca364438bbdb8964220450980396bf2f6665225fa2ab10c31668`.
+  At r335 Pair8 is half complete; ACK r335 publishes its complementary order
+  for r336.
+- Complete Pair8 r328..343 retains one fewer conflict and
+  `-5.92737%` propagations at `+5.29443%` decisions. Exact contrast
+  `+6.1474335914%` publishes the ninth learned order.
+- The first ninth-order block r344..351 is adverse on both D/P; its
+  complementary phase converts Pair9 r344..359 to `-2.97576%` propagations at
+  `+14.15474%` decisions and one extra conflict. Exact contrast
+  `-4.0525134701%` publishes the tenth learned order.
+- Native r360..367 proves that tenth order. Across adaptive r200..367,
+  propagation saving reaches `1,773,859,759` (`-2.31555%`) at
+  `+0.00334%` conflicts and `+2.66799%` decisions.
+- Complete Pair10 r360..375 retains `-3.01622%` propagations at
+  `+3.08827%` decisions and nine extra conflicts. Exact contrast
+  `-6.5172268669%` publishes the eleventh learned order. Across adaptive
+  r200..375, saving reaches `1,899,339,757` propagations (`-2.36599%`).
+- Immutable retrospective exact-prefix artifacts r343/r351/r359/r367/r375 are
+  133,268/139,765/146,274/152,743/159,217 bytes, mode0444, with SHA-256
+  `64e87b96…c665` / `3eca224e…550a` / `abcc6fc3…fd2a` /
+  `9c336b2c…d102` / `9568ef79…b8c1`. They exclude all later rows before
+  sealed analysis and do not import later checkpoint policy state.
 - Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
-  open. The sole live arm continues unchanged to the fixed r335 boundary.
+  open. The sole live arm continues unchanged to the next fixed r383 block.
 
 ## `v0.2.0` — 2026-07-25
 

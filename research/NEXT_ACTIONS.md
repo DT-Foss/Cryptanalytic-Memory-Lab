@@ -160,13 +160,44 @@ conflict/propagation tradeoffs. Exact contrast `-10.0894780728%`
 is `+18/+4,502/-1,060,404,274`
 (`+0.00343%/+0.66183%/-1.79207%`). ACK r327 publishes generation2026 and
 full/query SHA `c6a47324…0821f` / `8d38cb2d…62cb`; native observation is
-outside the fixed r327 artifacts. The next prospectively fixed
-information-bearing boundary is r335.
+outside the fixed r327 artifacts. The fixed r335 boundary has now arrived.
+Native r328..335 proves that exact order throughout. Candidate/control C/D/P
+is `32,771/43,418/3,402,332,192` versus
+`32,773/41,587/3,560,935,370`: exact
+`-2/+1,831/-158,603,178`
+(`-0.00610%/+4.40282%/-4.45398%`). The eight-pair field therefore reduces
+conflicts and propagations while adding decisions. Across adaptive r200..335,
+cumulative delta is `+16/+6,333/-1,219,007,452`
+(`+0.00287%/+0.87737%/-1.94317%`). Pair8's first-phase score
+`3580098192922/43513025` is frozen; ACK r335 publishes generation2034 and
+complementary full/query SHA `fb9830b9…d8d4f` / `536a4cec…dedf` for r336.
+Complete Pair8 r328..343 subsequently preserves one fewer conflict and
+`-5.92737%` propagations at `+5.29443%` decisions; exact contrast
+`+6.1474335914%` publishes the ninth learned order. Its first block r344..351
+is adverse at `0/+7,143/+63,394,142`, but the complementary phase closes
+Pair9 r344..359 at `+1/+12,536/-205,640,071`
+(`+0.00153%/+14.15474%/-2.97576%`) and exact contrast
+`-4.0525134701%`. Native r360..367 proves the resulting tenth order.
+Across adaptive r200..367, cumulative C/D/P delta is
+`+23/+23,981/-1,773,859,759`
+(`+0.00334%/+2.66799%/-2.31555%`). These later artifacts are authenticated
+retrospective exact prefixes and intentionally do not import post-boundary
+policy state. The next prospectively fixed boundary was complete Pair10 at
+r375, and it has now arrived. Native r368..375 changes block C/D/P by
+`+4/+378/-125,479,998`
+(`+0.01221%/+0.84275%/-3.41877%`), and complete Pair10 r360..375 changes
+`+9/+2,714/-215,566,444`
+(`+0.01373%/+3.08827%/-3.01622%`). Exact contrast
+`-6.5172268669%` publishes the eleventh learned order. Across adaptive
+r200..375, cumulative delta reaches
+`+27/+24,359/-1,899,339,757`
+(`+0.00374%/+2.58124%/-2.36599%`). The first block under that order at r383 is
+the next prospectively fixed boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through the first complete block under the eight-pair/150-level field at fixed r335; ordinary r328..334 receipts need no capsule | Tests the first native search-geometry response to the eighth carrier update |
-| 2 | At r335, score only the already-fixed block metrics and exact ACK→native actuation chain against O1C-0213; do not change thresholds after seeing the result | Exact Core/SAT/recovery first, otherwise causal adaptive-search geometry at identical budget |
+| 1 | Observe O1C-0237 read-only through the first eleventh-order block at fixed r383; ordinary r376..382 receipts need no capsule | Tests the first native search-geometry response to the eleventh completed contrast |
+| 2 | At r383, score only the already-fixed block metrics and exact ACK→native chain against O1C-0213; do not change thresholds after seeing the result | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236

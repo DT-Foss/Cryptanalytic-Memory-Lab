@@ -16,6 +16,72 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r375 living-actuation amendment — 2026-07-25
+
+Complete Pair10 r360..375 preserves the propagation reduction across its fixed
+complementary phase. Candidate/control C/D/P changes by
+`+9/+2,714/-215,566,444`
+(`+0.01373%/+3.08827%/-3.01622%`), and exact contrast
+`-6.5172268669%` durably publishes the eleventh learned order. Across adaptive
+r200..375, cumulative C/D/P reaches
+`+27/+24,359/-1,899,339,757`
+(`+0.00374%/+2.58124%/-2.36599%`): the propagation saving sets another maximum
+while decision-overhead percentage retreats from r367.
+
+The r375 retrospective exact prefix excludes exactly one later candidate/ACK
+row, supplies zero post-boundary bytes to sealed analysis and imports no later
+policy state. Preserve the exact living-actuation claim without inventing a
+post-r327 carrier census. Keep the resident process untouched through the
+first eleventh-order block at r383, then the frozen ladder through r503,
+exploit r504..511 and natural terminal. Launch no parallel science arm.
+
+## O1C-0237 r367 living-actuation amendment — 2026-07-25
+
+The resident adaptive arm has now completed ten scheduled contrast pairs and
+proved the resulting tenth learned order natively through r367. Complete Pair8
+r328..343 reduces conflicts by one and propagations by `5.92737%` while adding
+`5.29443%` decisions; exact contrast is `+6.1474335914%`. The first block under
+its ninth order is adverse, but the complementary phase closes Pair9 at
+`-2.97576%` propagations, `+14.15474%` decisions and one extra conflict; exact
+contrast is `-4.0525134701%`.
+
+Native r360..367 then proves the tenth learned order and reduces propagations
+by `90,086,446` (`-2.59124%`) at `+5` conflicts and `+2,336` decisions. Across
+adaptive r200..367, cumulative candidate-minus-control C/D/P is
+`+23/+23,981/-1,773,859,759`
+(`+0.00334%/+2.66799%/-2.31555%`). This is the deepest cumulative propagation
+saving yet; the decision axis remains the next mechanism bottleneck.
+
+The r343/r351/r359/r367 artifacts are authenticated retrospective exact
+prefixes: zero post-boundary bytes or later checkpoint policy state enter
+sealed analysis. Therefore retain the exact scheduled contrast and native
+actuation claims, but do not invent a post-r327 carrier census. Keep the same
+resident process untouched through complete Pair10 at r375, then the frozen
+ladder through r503, exploit r504..511 and natural terminal. Launch no parallel
+science arm and do not change the metric after the adverse r351 block.
+
+## O1C-0237 r335 living-actuation amendment — 2026-07-25
+
+The first complete block driven by the eight-pair/150-level field is fixed
+through r335. Native r328..335 authenticates the r327-published order in
+`solver.assume()`. Against static O1 control, candidate conflicts fall by two
+(`-0.00610%`) and propagations by `158,603,178` (`-4.45398%`), while decisions
+rise by `1,831` (`+4.40282%`). Across adaptive r200..335, cumulative
+candidate-minus-control C/D/P is
+`+16/+6,333/-1,219,007,452`
+(`+0.00287%/+0.87737%/-1.94317%`).
+
+This is another exact causal change in full-round search geometry: propagation
+saving deepens beyond 1.2 billion, but the decision axis remains a tradeoff.
+Candidate RP `1.4941218258` narrowly misses the unchanged gate and the canonical
+route is `NOT_GREEN`; do not reinterpret the block as GREEN or alter the gate.
+At r335 Pair8 is half complete with first-phase score
+`3580098192922/43513025`.
+ACK r335 publishes the complementary order for r336. Keep the same resident
+process untouched through complete Pair8 at r343, then the frozen ladder
+through r503, exploit r504..511 and natural terminal. Launch no parallel
+science arm.
+
 ## O1C-0237 r327 living-actuation amendment — 2026-07-25
 
 The sole live adaptive arm has completed eight complementary contrast pairs

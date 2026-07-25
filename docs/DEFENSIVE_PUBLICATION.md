@@ -220,6 +220,80 @@ search-geometry on one frozen full-round identity, not a wall-clock speedup,
 terminal winner, Core/SAT/model, entropy reduction, key recovery or
 cross-identity result.
 
+The first native block under that eight-pair field is now fixed through r335.
+All r328..335 receipts authenticate full/query SHA
+`c6a47324…0821f` / `8d38cb2d…62cb` inside `solver.assume()`.
+Candidate/control C/D/P is
+`32,771/43,418/3,402,332,192` versus
+`32,773/41,587/3,560,935,370`, an exact
+`-2/+1,831/-158,603,178` shift
+(`-0.00610%/+4.40282%/-4.45398%`). Candidate structural score
+`2.1050111702` is `4.94475%` below control `2.2145133591`; RD passes, but RP
+`1.4941218258` misses the unchanged gate, so candidate is `NOT_GREEN` and
+control is `GREEN`. Across adaptive r200..335, cumulative C/D/P delta is
+`+16/+6,333/-1,219,007,452`
+(`+0.00287%/+0.87737%/-1.94317%`). At r335 Pair8 remains half complete with
+frozen first-phase score `3580098192922/43513025`. ACK r335 publishes
+generation2034
+and complementary full/query SHA `fb9830b9…d8d4f` /
+`536a4cec…dedf` for r336. The 128,710-byte mode0444 r335 analysis has SHA-256
+`510471d7f9b9ca364438bbdb8964220450980396bf2f6665225fa2ab10c31668`.
+This discloses a prospectively fixed conflict/propagation reduction with a
+decision tradeoff; it does not claim complete Pair8, a terminal winner,
+Core/SAT/model, entropy reduction, key recovery, cross-identity transfer or
+wall-clock speedup.
+
+Complete Pair8 r328..343 retains the first block's conflict/propagation
+reduction across its prospective complement: candidate/control C/D/P is
+`65,544/91,623/6,629,730,344` versus
+`65,545/87,016/7,047,459,312`, exact
+`-1/+4,607/-417,728,968`
+(`-0.00153%/+5.29443%/-5.92737%`). Exact +/− scores produce
+`+6.1474335914%` contrast and ACK r343 publishes the ninth learned order.
+Native r344..351 authenticates that order but produces an adverse
+`0/+7,143/+63,394,142` block.
+
+The prospectively complementary r352..359 phase reverses the propagation axis:
+complete Pair9 r344..359 changes C/D/P by
+`+1/+12,536/-205,640,071`
+(`+0.00153%/+14.15474%/-2.97576%`). Exact contrast
+`-4.0525134701%` publishes the tenth learned order, and native r360..367
+authenticates it inside `solver.assume()`. That block changes C/D/P by
+`+5/+2,336/-90,086,446`
+(`+0.01526%/+5.42902%/-2.59124%`). Across adaptive r200..367, cumulative
+candidate-minus-control is
+`+23/+23,981/-1,773,859,759`
+(`+0.00334%/+2.66799%/-2.31555%`).
+
+Immutable r343/r351/r359/r367 artifacts are respectively
+133,268/139,765/146,274/152,743 bytes, mode0444, SHA-256
+`64e87b96…c665` / `3eca224e…550a` / `abcc6fc3…fd2a` /
+`9c336b2c…d102`. Each is an authenticated retrospective exact prefix: later
+rows are excluded, zero post-boundary bytes enter the sealed analyzer, and no
+later checkpoint policy state is imported. This discloses ten scheduled
+living-actuation pairs and a 1.773-billion cumulative propagation reduction
+with explicit conflict/decision tradeoffs—not a post-r327 carrier census,
+terminal benefit, speedup, entropy reduction, recovery or cross-identity
+result.
+
+Complete Pair10 r360..375 is now fixed. The complementary r368..375 block
+changes C/D/P by `+4/+378/-125,479,998`
+(`+0.01221%/+0.84275%/-3.41877%`); across the complete pair the exact shift is
+`+9/+2,714/-215,566,444`
+(`+0.01373%/+3.08827%/-3.01622%`). Exact +/− scores produce
+`-6.5172268669%` contrast and ACK r375 publishes the eleventh learned order.
+Across adaptive r200..375, candidate/control C/D/P is
+`721,029/968,053/78,377,484,406` versus
+`721,002/943,694/80,276,824,163`, exact
+`+27/+24,359/-1,899,339,757`
+(`+0.00374%/+2.58124%/-2.36599%`). The 159,217-byte mode0444 retrospective
+exact-prefix artifact has SHA-256
+`9568ef798405171ee00369e1bc26dc3e4699f7c32b1189803899f054020eb8c1`;
+it excludes the one later candidate/ACK row and supplies zero post-boundary
+bytes or policy state to sealed analysis. This advances the disclosure to
+eleven-pair living actuation and a 1.899-billion cumulative propagation
+reduction with explicit conflict/decision tradeoffs, not recovery or speedup.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

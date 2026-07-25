@@ -104,6 +104,72 @@ compounding and a complete-pair decision reduction with conflict/propagation
 tradeoffs. Terminal efficacy, cross-identity transfer, key-entropy reduction
 and recovery remain unestablished.
 
+The next prospectively fixed block reaches r335 and proves native use of the
+resulting eight-pair/150-level field throughout r328..335. Candidate/control
+C/D/P is `32,771/43,418/3,402,332,192` versus
+`32,773/41,587/3,560,935,370`: exact candidate-minus-control delta
+`-2/+1,831/-158,603,178`
+(`-0.00610%/+4.40282%/-4.45398%`). This is a fixed conflict/propagation
+reduction with a decision tradeoff. Candidate RD passes, but RP
+`1.4941218258` narrowly misses the unchanged 1.5 gate; RW/K also fail, so the
+canonical route is `NOT_GREEN`, while control is `GREEN`. Across adaptive
+r200..335, cumulative C/D/P delta is
+`+16/+6,333/-1,219,007,452`
+(`+0.00287%/+0.87737%/-1.94317%`). Pair8 is only half complete. Its frozen
+first-phase score is `3580098192922/43513025`, and ACK r335 publishes the
+complementary order for r336. The immutable r335 analysis SHA-256 is
+`510471d7f9b9ca364438bbdb8964220450980396bf2f6665225fa2ab10c31668`.
+This establishes an exact causal search-geometry effect under the compounded
+field on the frozen identity, not a simultaneous decision/propagation gain,
+terminal winner, speedup, entropy reduction or key recovery.
+
+Complete Pair8 is fixed through r343. Across r328..343, candidate/control
+C/D/P is `65,544/91,623/6,629,730,344` versus
+`65,545/87,016/7,047,459,312`: exact delta
+`-1/+4,607/-417,728,968`
+(`-0.00153%/+5.29443%/-5.92737%`). Exact phase scores yield contrast
+`+6.1474335914%` and the ninth learned order, whose native use is proved at
+r344..351. That first block is adverse on both work axes:
+`0/+7,143/+63,394,142`.
+
+The complementary r352..359 block then makes complete Pair9 a propagation
+reduction: candidate/control r344..359 is
+`65,547/101,100/6,704,871,188` versus
+`65,546/88,564/6,910,511,259`, exact delta
+`+1/+12,536/-205,640,071`
+(`+0.00153%/+14.15474%/-2.97576%`). Exact contrast
+`-4.0525134701%` creates the tenth learned order. Native r360..367 proves that
+order and shifts C/D/P by `+5/+2,336/-90,086,446`
+(`+0.01526%/+5.42902%/-2.59124%`). Across adaptive r200..367, cumulative
+delta reaches `+23/+23,981/-1,773,859,759`
+(`+0.00334%/+2.66799%/-2.31555%`).
+
+The r343/r351/r359/r367 analyses are authenticated retrospective exact
+prefixes: all later candidate/ACK rows are excluded before sealed analysis,
+zero post-boundary bytes are supplied, and later checkpoint policy state is
+not imported. They prove scheduled contrast work, durable publication and
+native actuation, but they do not establish an exact post-r327 carrier census.
+The strongest claim is
+`PROVEN_TEN_PAIR_LIVING_ACTUATION_AND_1_773B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+It is not simultaneous cumulative D/P reduction, terminal efficacy,
+cross-identity transfer, speedup, entropy reduction or key recovery.
+
+Complete Pair10 is now fixed through r375. Its complementary r368..375 block
+changes C/D/P by `+4/+378/-125,479,998`
+(`+0.01221%/+0.84275%/-3.41877%`). Across the complete r360..375 pair,
+candidate/control is `65,553/90,595/6,931,334,446` versus
+`65,544/87,881/7,146,900,890`, exact
+`+9/+2,714/-215,566,444`
+(`+0.01373%/+3.08827%/-3.01622%`). Exact contrast
+`-6.5172268669%` publishes the eleventh learned order. Across adaptive
+r200..375, cumulative delta is
+`+27/+24,359/-1,899,339,757`
+(`+0.00374%/+2.58124%/-2.36599%`). The strongest claim therefore advances to
+`PROVEN_ELEVEN_PAIR_LIVING_ACTUATION_AND_1_899B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+The mode0444 159,217-byte r375 exact-prefix artifact has SHA-256
+`9568ef798405171ee00369e1bc26dc3e4699f7c32b1189803899f054020eb8c1`
+and excludes the one later source row before sealed analysis.
+
 ## Not established
 
 - No exact attacker-valid recovery of an unknown 256-bit ChaCha20 key.
