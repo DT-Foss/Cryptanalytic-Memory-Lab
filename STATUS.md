@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T16:22:42+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T17:10:16+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -332,7 +332,7 @@
   `9c336b2c…d102` / `9568ef79…b8c1`; all are mode0444 and record zero
   signals, runtime writes or target/reveal reads. Those retrospective prefixes
   intentionally claim no later policy-state census.
-- **Current r383 boundary:** r383 landed exactly on checkpoint attempt_count384,
+- **r383 boundary:** r383 landed exactly on checkpoint attempt_count384,
   so the full eleven-pair bounded state is again frozen byte-for-byte rather
   than projected retrospectively. All 238 carriers remain nonzero in 218 signed
   levels / 206 magnitudes; positive/negative is `114/124`, range
@@ -352,9 +352,39 @@
   generation2082 and exact full-order SHA `bb8bd769…e7ed5` inside
   `solver.assume()` without opening a new science boundary. Classification is
   `PROVEN_ELEVEN_PAIR_218_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_2_183B_CUMULATIVE_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
-  Observe read-only through the complementary r391 boundary, then continue the
-  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
-  the live process.
+  The complementary r391 boundary below now supersedes this resume point.
+- **Current r391 boundary:** r391 landed exactly on checkpoint
+  attempt_count392 and closes complete Pair11, the twelfth adaptive pair.
+  Endpoint is 392×status0 with zero Core/model/terminal and 200 complete
+  ACK→native links. Native r384..391 proves full/query SHA
+  `bb8bd769…e7ed5` / `4a70c720…e100`. Its complementary block alone changes
+  candidate-minus-control C/D/P by `+1/+3,556/+75,896,274`
+  (`+0.00305%/+7.59618%/+2.25247%`), route
+  `STRUCTURAL_GREEN_COST_CONTENDED|NOT_GREEN`. Across complete Pair11
+  r376..391, candidate/control is
+  `65,545/102,492/6,732,744,091` versus
+  `65,547/93,302/6,940,529,302`, exact
+  `-2/+9,190/-207,785,211`
+  (`-0.00305%/+9.84974%/-2.99379%`). Exact contrast is
+  `+6.7178556598%` (`67,179 ppm`).
+  Across adaptive r200..391, candidate/control is
+  `786,574/1,070,545/85,110,228,497` versus
+  `786,549/1,036,996/87,217,353,465`, delta
+  `+25/+33,549/-2,107,124,968`
+  (`+0.00318%/+3.23521%/-2.41595%`). The exact twelve-pair state keeps all
+  238 carriers nonzero in 229 signed levels / 223 magnitudes; positive/negative
+  is `118/120`, range `-815,026..+629,552`, minimum magnitude `5,707`, L1
+  `54,596,843`, sum `7`, canonical carrier SHA `1d1c4f56…86ed`.
+  Analysis/state artifacts are 174,140/7,476 B, mode0444, SHA
+  `940175ef…63d9` / `a03ad3de…b1c3`. ACK r391 publishes generation2090 and
+  r392 full/query SHA `efc2ef7c…d96e` / `a9ee0185…1d1d`. Native proof is
+  outside this fixed boundary; the ordinary later r392 receipt confirms
+  `updated`, generation2090 and exact full-order SHA inside `solver.assume()`
+  without opening a new science boundary. Classification is
+  `PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  Observe read-only through the first twelve-pair-field block at fixed r399,
+  then continue the frozen ladder and Core/SAT/natural terminal. Never signal,
+  restart or mutate the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification

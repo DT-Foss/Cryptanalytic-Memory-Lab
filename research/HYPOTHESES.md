@@ -208,8 +208,8 @@ completed and must never restart. This historical O1C-0213 continuation was
 superseded by its natural 512×status0 terminal and both PID15998/16108 exits.
 The only current live science resume is O1C-0237 controller/native
 PID48746/48792 under the unchanged 512-window budget; it is frozen through
-native r383 and must be observed read-only to complete Pair11, the twelfth
-adaptive pair, at the fixed r391 boundary. No new arm may launch.
+native r391 and must be observed read-only through the first block under the
+twelfth learned order at the fixed r399 boundary. No new arm may launch.
 
 ## Leakage kill conditions
 
@@ -448,3 +448,31 @@ inside `solver.assume()`, preserving the proven actuation chain without a new
 science boundary. Complete Pair11 (the twelfth adaptive pair) at r391,
 terminal efficacy, cross-identity generalization, Core/SAT/model, bit, entropy,
 recovery and speedup remain `OPEN`.
+
+**O1C-0237 r391 amendment:** Exact non-retrospective r0..391 freezes
+392×status0, zero Core/model/terminal rows and 200 durable ACK→native links.
+Native r384..391 proves the complementary Pair11 order and changes block
+C/D/P by `+1/+3,556/+75,896,274`
+(`+0.00305%/+7.59618%/+2.25247%`), route
+`STRUCTURAL_GREEN_COST_CONTENDED|NOT_GREEN`. Complete Pair11 r376..391
+therefore changes C/D/P by `-2/+9,190/-207,785,211`
+(`-0.00305%/+9.84974%/-2.99379%`): the fixed pair retains conflict and
+propagation reductions with an explicit decision tradeoff. Exact contrast
+`+6.717855659758%` (`+67,179 ppm`) publishes the twelfth learned order.
+
+Across adaptive r200..391, cumulative delta is
+`+25/+33,549/-2,107,124,968`
+(`+0.00318%/+3.23521%/-2.41595%`). The immutable policy snapshot freezes all
+238 carriers nonzero at 229 signed levels / 223 magnitudes,
+positive/negative `118/120`, range `-815,026..629,552`, minimum absolute
+magnitude `5,707`, L1 `54,596,843`, sum `7`, carrier SHA
+`1d1c4f56…86ed`. Classification advances to
+`PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+ACK r391 publishes generation2090/r392 order `efc2ef7c…d96e` /
+`a9ee0185…1d1d`; native proof is outside this fixed boundary and remains
+pending here. The ordinary later r392 status0 receipt confirms `updated`,
+expected/observed generation2090 and exact expected/observed/assumption
+full-order SHA in `solver.assume()`; this preserves mechanism continuity
+without opening another science boundary. The first twelfth-order block at
+fixed r399, terminal efficacy, cross-identity generalization, Core/SAT/model,
+bit, entropy, recovery and speedup remain `OPEN`.

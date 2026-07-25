@@ -79,9 +79,25 @@
   order `bb8bd769…e7ed5` / `4a70c720…e100`. The ordinary r384 receipt later
   confirms `updated`, generation2082 and exact full-order SHA in native
   `solver.assume()`; this is mechanism continuity, not a new science boundary.
+- Native r384..391 completes Pair11. The complementary block alone is adverse
+  at `+1/+3,556/+75,896,274` C/D/P, but the predeclared complete pair
+  r376..391 retains two fewer conflicts and `207,785,211` fewer propagations
+  (`-2.99379%`) at a `+9.84974%` decision tradeoff.
+- Exact contrast `+6.7178556598%` completes the twelfth carrier update. The
+  fixed 238-coordinate state now contains 229 signed levels / 223 magnitudes,
+  all nonzero, with canonical carrier SHA `1d1c4f56…86ed`.
+- Across adaptive r200..391, candidate-minus-control is
+  `+25/+33,549/-2,107,124,968`
+  (`+0.00318%/+3.23521%/-2.41595%`). The cumulative propagation advantage
+  remains exact but is below the r383 maximum.
+- Exact r391 analysis/state artifacts are 174,140/7,476 bytes, mode0444,
+  SHA-256 `940175ef…63d9` / `a03ad3de…b1c3`. ACK r391 publishes
+  generation2090 and the r392 order `efc2ef7c…d96e` / `a9ee0185…1d1d`;
+  the ordinary r392 receipt confirms `updated`, generation2090 and exact
+  full-order SHA in native `solver.assume()`.
 - Terminal advantage, Core/SAT/model, entropy reduction and key recovery remain
-  open. The sole live arm continues unchanged to the complementary r391
-  boundary.
+  open. The sole live arm continues unchanged to the first twelve-pair-field
+  block at r399.
 
 ## `v0.2.0` — 2026-07-25
 

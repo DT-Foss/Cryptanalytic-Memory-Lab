@@ -319,6 +319,28 @@ generation2082 and exact full-order SHA in native `solver.assume()`. This is a
 continuity witness for the disclosed actuator, not a new boundary or endpoint
 claim.
 
+Complete Pair11 r376..391 is now fixed. Native r384..391 proves the
+complementary order in `solver.assume()`. That second block alone changes
+C/D/P by `+1/+3,556/+75,896,274`, but the complete predeclared pair changes
+C/D/P by `-2/+9,190/-207,785,211`
+(`-0.00305%/+9.84974%/-2.99379%`). Exact contrast
+`+6.7178556598%` produces the twelfth carrier update. Across adaptive
+r200..391, the exact delta is `+25/+33,549/-2,107,124,968`
+(`+0.00318%/+3.23521%/-2.41595%`).
+
+The exact r391 checkpoint discloses all 238 bounded coordinates after twelve
+pairs: 238/238 are nonzero in 229 signed levels / 223 magnitudes, canonical
+carrier SHA `1d1c4f56…86ed`. Analysis/state artifacts are 174,140/7,476
+bytes, mode0444, SHA-256 `940175ef…63d9` / `a03ad3de…b1c3`. ACK r391
+durably publishes generation2090 and r392 full/query order
+`efc2ef7c…d96e` / `a9ee0185…1d1d`; its native observation is outside this
+fixed boundary. The ordinary later r392 receipt confirms `updated`,
+generation2090 and exact full-order SHA inside `solver.assume()`, without
+opening a new boundary. The disclosed result is twelve-pair bounded
+compounding plus a complete-pair conflict/propagation reduction with a
+decision tradeoff—not key entropy, recovered bits, a terminal solver winner,
+speedup or a ChaCha20 break.
+
 ## Reproduction and integrity
 
 Every substantive attempt has a monotone O1C identifier. Complete capsules

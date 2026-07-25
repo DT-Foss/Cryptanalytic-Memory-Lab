@@ -3196,3 +3196,28 @@ pattern, but a scalar Hamming distance can never be the only proposed evidence.
 - **Durable evidence:** O1C-0235 SHA `7e3f0719…`, commit `2269bd1`; natural
   process exits and terminal parity are sealed. O1C-0232's predeclared
   first-block causal result remains intact.
+
+## O1C-0237 r391 — an adverse complementary block can preserve the paired gain
+
+- **Breadcrumb:** r384..391 alone is adverse at
+  `+1/+3,556/+75,896,274` C/D/P, but the prospectively fixed complete Pair11
+  r376..391 remains `-2/+9,190/-207,785,211`
+  (`-0.00305%/+9.84974%/-2.99379%`). A single phase is therefore not the
+  decision unit for this alternating policy; score and retain the complete
+  complementary pair before pruning a learned field.
+- **State consequence:** exact `+6.7178556598%` contrast updates the same 238
+  bounded coordinates from 218 signed levels / 206 magnitudes to 229 / 223,
+  all nonzero. This is continued carrier differentiation, not key entropy or
+  recovered-bit evidence.
+- **Non-monotone cumulative path:** the absolute adaptive propagation advantage
+  remains `2,107,124,968` through r391 but retreats from the r383 maximum
+  `2,183,021,242`. Preserve both facts: the complete local pair is positive on
+  conflicts/propagations, while prefix-level advantage is not claimed
+  monotone.
+- **Cheapest discriminator:** observe the newly published twelve-pair order
+  read-only through fixed r399. Do not resweep Pair11, change thresholds, start
+  another arm or judge ordinary r392..398 receipts as standalone results.
+- **Durable evidence:** exact r391 analysis/state SHAs
+  `940175ef…63d9` / `a03ad3de…b1c3`; canonical carrier SHA
+  `1d1c4f56…86ed`. The ordinary r392 receipt confirms the published
+  generation2090 full-order SHA natively without creating a new boundary.

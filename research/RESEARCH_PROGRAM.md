@@ -16,6 +16,49 @@ Research priority is proportional to expected frontier impact, information gain,
 reuse and downstream leverage, divided by implementation cost, compute cost and
 contamination risk. Green tests and document count are not research outcomes.
 
+## O1C-0237 r391 bounded-compounding amendment — 2026-07-25
+
+Exact non-retrospective r0..391 freezes 392×status0, zero Core/model/terminal
+rows and 200 durable ACK→native links. Native r384..391 proves the
+complementary Pair11 order throughout `solver.assume()`. Its
+candidate/control block C/D/P is
+`32,772/50,369/3,445,365,404` versus
+`32,771/46,813/3,369,469,130`, exact
+`+1/+3,556/+75,896,274`
+(`+0.00305%/+7.59618%/+2.25247%`), route
+`STRUCTURAL_GREEN_COST_CONTENDED|NOT_GREEN`.
+
+Complete Pair11 r376..391 is
+`65,545/102,492/6,732,744,091` versus
+`65,547/93,302/6,940,529,302`, exact
+`-2/+9,190/-207,785,211`
+(`-0.00305%/+9.84974%/-2.99379%`). Thus the prospective complementary phase
+preserves conflict and propagation reductions with the measured decision
+tradeoff. Exact contrast `+6.717855659758%` (`+67,179 ppm`) publishes the
+twelfth learned order. Across adaptive r200..391, cumulative delta is
+`+25/+33,549/-2,107,124,968`
+(`+0.00318%/+3.23521%/-2.41595%`).
+
+The paired immutable policy snapshot freezes twelve complete pairs in the same
+bounded 238-coordinate field: all carriers remain nonzero at 229 signed levels /
+223 magnitudes, positive/negative `118/120`, range `-815,026..629,552`,
+minimum absolute `5,707`, L1 `54,596,843`, sum `7`, carrier SHA
+`1d1c4f56…86ed`. Analysis/policy SHAs are `940175ef…63d9` /
+`a03ad3de…b1c3`. The narrow classification is
+`PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`;
+it is not terminal efficacy, Core/SAT/model, key/bit recovery, entropy
+reduction, generalization or speedup, and wall remains load-confounded.
+
+ACK r391 publishes generation2090/r392 full/query order
+`efc2ef7c…d96e` / `a9ee0185…1d1d`. Native proof is outside this exact
+boundary and remains pending here. The ordinary later r392 status0 receipt
+confirms `updated`, expected/observed generation2090 and exact
+expected/observed/assumption full-order SHA inside `solver.assume()`. This is
+mechanism continuity, not another science boundary. Keep the resident process
+untouched through the first twelfth-order block at fixed r399, then the frozen
+ladder through r503, exploit r504..511 and natural terminal. Launch no parallel
+science arm.
+
 ## O1C-0237 r383 bounded-compounding amendment — 2026-07-25
 
 Exact non-retrospective r0..383 freezes 384×status0, zero Core/model/terminal

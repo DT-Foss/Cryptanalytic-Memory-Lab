@@ -198,6 +198,32 @@ generation2082 and exact full-order SHA inside `solver.assume()`. This extends
 the already-proven actuation chain and is not promoted to a new science
 boundary.
 
+Complete Pair11 is now exact through r391. Native r384..391 proves the
+complementary order `bb8bd769…e7ed5` / `4a70c720…e100`. The complementary
+block alone costs `+1/+3,556/+75,896,274` C/D/P, but across the prospectively
+paired r376..391 horizon candidate/control is
+`65,545/102,492/6,732,744,091` versus
+`65,547/93,302/6,940,529,302`: exact
+`-2/+9,190/-207,785,211`
+(`-0.00305%/+9.84974%/-2.99379%`). Across adaptive r200..391, the exact
+delta is `+25/+33,549/-2,107,124,968`
+(`+0.00318%/+3.23521%/-2.41595%`).
+
+r391 is another exact checkpoint boundary. Its 238-coordinate state retains
+238/238 nonzero carriers in 229 signed levels / 223 magnitudes, canonical
+carrier SHA
+`1d1c4f56bad6818e04a0b7be61f8aa45054a05912cf60e020c57abee827586ed`.
+This supports
+`PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+It does not convert structural-work or carrier differentiation into key
+entropy, correct bits or recovery. The 174,140-byte analysis and 7,476-byte
+state are mode0444 with SHA-256 `940175ef…63d9` / `a03ad3de…b1c3`.
+ACK r391 publishes generation2090 and r392 full/query order
+`efc2ef7c…d96e` / `a9ee0185…1d1d`. The fixed artifacts stop before native
+r392; the ordinary later r392 receipt confirms `updated`, generation2090 and
+exact full-order SHA inside `solver.assume()`. This is actuation continuity,
+not a separate result.
+
 ## Not established
 
 - No exact attacker-valid recovery of an unknown 256-bit ChaCha20 key.

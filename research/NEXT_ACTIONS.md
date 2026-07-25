@@ -202,13 +202,28 @@ carriers nonzero at 218 signed levels / 206 magnitudes, SHA
 `bb8bd769…7ed5` / `4a70c720…e100`. The ordinary later r384 receipt confirms
 `updated`, generation2082 and exact full-order SHA in native
 `solver.assume()`; this is continuity evidence, not a separate boundary.
-Complete Pair11, the twelfth adaptive pair, at r391 is the next prospectively
-fixed boundary.
+The prospectively fixed r391 boundary has now arrived. Native r384..391 changes
+the complementary block C/D/P by `+1/+3,556/+75,896,274`
+(`+0.00305%/+7.59618%/+2.25247%`), route
+`STRUCTURAL_GREEN_COST_CONTENDED|NOT_GREEN`. Complete Pair11 r376..391
+retains `-2/+9,190/-207,785,211`
+(`-0.00305%/+9.84974%/-2.99379%`), so conflict and propagation reductions
+survive with a decision tradeoff. Exact contrast `+6.717855659758%` publishes
+the twelfth learned order. Cumulative r200..391 is
+`+25/+33,549/-2,107,124,968`
+(`+0.00318%/+3.23521%/-2.41595%`). The exact bounded field is now 238/238
+nonzero carriers at 229 signed levels / 223 magnitudes, SHA
+`1d1c4f56…86ed`. ACK r391 publishes generation2090/r392 order
+`efc2ef7c…d96e` / `a9ee0185…1d1d`; native proof remains outside the fixed
+r391 artifact. The ordinary later r392 status0 receipt confirms `updated`,
+expected/observed generation2090 and exact expected/observed/assumption
+full-order SHA inside `solver.assume()`; this is continuity, not a new
+science boundary.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through complete Pair11 at fixed r391; ordinary r384..390 receipts need no capsule | Tests whether the large first-phase propagation reduction survives the complementary phase and yields the twelfth learned order |
-| 2 | At r391, score only the already-fixed complete-pair metrics, exact ACK→native chain and bounded-state transition against O1C-0213; do not change thresholds after seeing the result | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
+| 1 | Observe O1C-0237 read-only through the first twelfth-order block at fixed r399; ordinary r392..398 receipts need no capsule | Tests the newly published twelve-pair field natively without changing the frozen metric |
+| 2 | At r399, score only the already-fixed block metrics and exact ACK→native chain against O1C-0213; do not change thresholds after seeing the result | Exact Core/SAT/recovery first, otherwise the next causal living-search geometry readout |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 
 Do not edit the sealed O1C-0236 science engine, relaunch the archived O1C-0236

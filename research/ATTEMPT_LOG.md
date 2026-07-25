@@ -8457,3 +8457,67 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   receipts read-only and close the twelfth adaptive pair only at fixed r391,
   then continue the frozen 19-pair ladder through r503, exploit r504..511 and
   natural terminal.
+
+## O1C-0237 r391 — twelfth complete pair and 229-level bounded field
+
+- **Recorded:** 2026-07-25T16:58:09+02:00.
+- **Boundary:** Exact non-retrospective r0..391 contains 392 contiguous status0
+  receipts/ACKs, zero Core/model/terminal rows and 200 unique contiguous
+  durable ACK→native links.
+- **Native actuation:** Every r384..391 receipt proves full/query SHA
+  `bb8bd769207acee3bb40977a592e3f32dafe6081e91b7a12f2f9caf9ae9e7ed5` /
+  `4a70c720f4ec6de3ec49da4617b2368a81512061c10f4bdefa2b6de71441e100`
+  inside `solver.assume()`.
+- **Complementary block:** Candidate/control r384..391 C/D/P is
+  `32,772/50,369/3,445,365,404` versus
+  `32,771/46,813/3,369,469,130`, exact
+  `+1/+3,556/+75,896,274`
+  (`+0.003051%/+7.596181%/+2.252470%`), route
+  `STRUCTURAL_GREEN_COST_CONTENDED|NOT_GREEN`. Candidate crosses the fixed
+  structural RP/RD gates but pays RW/K, decisions and propagations; wall
+  remains load-confounded.
+- **Complete Pair11:** Candidate/control r376..391 C/D/P is
+  `65,545/102,492/6,732,744,091` versus
+  `65,547/93,302/6,940,529,302`, exact
+  `-2/+9,190/-207,785,211`
+  (`-0.003051%/+9.849735%/-2.993795%`). The fixed complementary phase
+  preserves Pair11's conflict and propagation reductions with the explicit
+  decision tradeoff.
+- **Exact learning event:** The immutable plus/minus scores produce contrast
+  `+6.717855659758%` (policy-rounded `+67,179 ppm`), durably publishing the
+  twelfth learned order.
+- **Cumulative adaptive work:** r200..391 candidate/control C/D/P is
+  `786,574/1,070,545/85,110,228,497` versus
+  `786,549/1,036,996/87,217,353,465`, exact
+  `+25/+33,549/-2,107,124,968`
+  (`+0.003178%/+3.235210%/-2.415947%`). The propagation saving remains above
+  2.1 billion with conflict and decision costs retained.
+- **Exact bounded state:** The non-retrospective policy snapshot freezes all
+  238/238 carriers nonzero after twelve complete pairs: 229 signed levels,
+  223 magnitudes, positive/negative `118/120`, range
+  `-815,026..629,552`, minimum absolute magnitude `5,707`, L1
+  `54,596,843`, exact sum `7`, carrier SHA
+  `1d1c4f56bad6818e04a0b7be61f8aa45054a05912cf60e020c57abee827586ed`.
+- **Publication:** ACK r391 durably publishes generation2090 and r392
+  full/query SHA
+  `efc2ef7c47232b88592aa6536bd449fb08319d45a1896aa474de77120eafd96e` /
+  `a9ee0185b79ec834e9f9b2f07c4ca6230ce7280baef558478fbf41e4042f1d1d`;
+  native proof is outside this fixed boundary and remains pending here. The
+  ordinary later r392 receipt confirms `selector_reload_status=updated`,
+  expected/observed generation2090 and exact expected/observed/assumption
+  full-order SHA in `solver.assume()` at status0; this is mechanism continuity,
+  not a separate science boundary.
+- **Claim-level classification:**
+  `PROVEN_TWELVE_PAIR_229_SIGNED_LEVEL_BOUNDED_COMPOUNDING_AND_COMPLETE_PAIR_CONFLICT_PROPAGATION_REDUCTION_DECISION_TRADEOFF`.
+  This is not terminal efficacy, Core/SAT/model, key/bit recovery, entropy
+  reduction, cross-identity generalization or speedup.
+- **Artifacts:** Exact analysis 174,140 B, mode0444,
+  `O1C0237_R391_TWELFTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T165809+0200.json`,
+  SHA `940175ef76cc65ee581a5337bdb26ab7c1f42a6c95b9d3eef3b11ab6284963d9`;
+  policy snapshot 7,476 B, mode0444,
+  `O1C0237_R391_TWELVE_PAIR_POLICY_STATE_SNAPSHOT_20260725T165809+0200.json`,
+  SHA `a03ad3de675ac6ab6b5e8fd7b245418ec5ed63e4bd200ab1b96b96f5602cb1c3`.
+- **Next:** Keep controller/native PID48746/48792 untouched. Observe ordinary
+  receipts read-only and score the first block under the twelfth learned order
+  only at fixed r399, then continue the frozen 19-pair ladder through r503,
+  exploit r504..511 and natural terminal.
