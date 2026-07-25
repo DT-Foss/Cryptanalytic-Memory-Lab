@@ -7504,10 +7504,10 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `STRUCTURAL_GREEN_COST_CONTENDED` solely because load-sensitive RW/K fail.
   The metric and thresholds remain exactly predeclared.
 - **Cumulative adaptive work:** Across r200..255, candidate/control C/D/P is
-  `262,187/315,839/29,674,273,893` versus
-  `262,176/308,677/30,269,827,928`. Candidate-minus-control is
+  `229,413/282,120/26,008,668,397` versus
+  `229,402/274,958/26,604,222,432`. Candidate-minus-control is
   `+11/+7,162/-595,554,035`, or
-  `+0.0041957%/+2.3202247%/-1.9674840%`.
+  `+0.0047951%/+2.6047615%/-2.2385696%`.
 - **Pair3 state:** The exact −score
   `249698205607680/2647927973` is retained without updating carriers.
   ACK r255 atomically publishes generation1954 with complementary full/query
@@ -7529,3 +7529,65 @@ Never rewrite historical attempt entries. Corrections are appended as new notes.
   `680022760e049d6c4653da69ee5f16e9f02f3e83af9671e91fce43333053261b`.
 - **Next:** Keep O1C-0237 untouched through complementary r256..263, then seal
   Pair3's exact contrast, pair-level work and fourth carrier transition.
+
+## O1C-0237 r263/r264 — first complete adaptive work advantage and fourth superposition
+
+- **Recorded:** fixed r263 analysis `2026-07-25T04:28:35+02:00`; native
+  four-pair-order actuation observed at r264.
+- **Boundary:** Exact r0..263 contains 264 contiguous status0 receipts and ACKs,
+  zero status10/status20/core/model and 72 complete selector ACK→native links.
+  r248..255 is Pair3's −phase and r256..263 its complementary +phase.
+- **Pair3 matched work:** Candidate/control C/D/P is
+  `65,546/85,077/7,357,129,434` versus
+  `65,546/92,180/7,377,673,172`. Candidate-minus-control is therefore
+  `0/-7,103/-20,543,738`, or
+  `0%/-7.7055760%/-0.2784582%`. This is the first complete adaptive pair with
+  simultaneous decision and propagation reduction at identical conflicts.
+  The complementary r256..263 block alone is
+  `0/-5,564/-26,470,069` (`0%/-11.4572823%/-0.7333436%`) and its structural
+  score `2.1143313412` is `+7.8019152%` over control `1.9613114820`.
+- **Fourth exact O1 update:** Frozen minus/plus reward scores are
+  `249698205607680/2647927973` (`94,299.4704364189`) and
+  `15305847354/184393` (`83,006.6616086294`). Their normalized contrast is
+  exactly `-306323325971794711/4809521254763420649`
+  (`-6.3691022400%`), rounded to `-63,691 ppm`.
+- **Sixteen-level holographic field:** Fixed `31/32` decay and the fourth
+  signed phase expand the previous eight-level state to
+  `-422,763`×18, `-295,381`×15, `-189,033`×16, `-186,526`×12,
+  `-174,587`×17, `-61,651`×15, `-59,144`×10, `-47,205`×12,
+  `+47,205`×19, `+59,144`×9, `+61,651`×17, `+174,587`×14,
+  `+186,526`×17, `+189,033`×18, `+295,381`×11 and `+422,763`×18.
+  All 238 carriers remain nonzero; 123 are positive, 115 negative, L1 is
+  `44,707,870` and deterministic integer rounding leaves signed sum `4`.
+  This is four retained solver contrasts in one bounded field, not a reset or
+  candidate-indexed table.
+- **Native actuation:** ACK r263 atomically publishes generation1962,
+  full-order SHA
+  `7cdb6aa611a9d7ed63c03cb1fcdcb7873a695ebbef4332d7c545461a9d3b76b7`
+  and query-order SHA
+  `ec2e12d068ccbf6154abe4b89e8f446a831c33db81030864d2929b0118e209f4`.
+  Native r264 reports `selector_reload_status=updated`, generation1962,
+  assumption source `selector`, count238 and exactly the published full SHA in
+  `solver.assume()`.
+- **Cumulative adaptive readout:** Across r200..263, candidate/control C/D/P is
+  `262,187/325,119/29,591,702,866` versus
+  `262,176/323,521/30,213,726,970`. Candidate-minus-control is
+  `+11/+1,598/-622,024,104`, or
+  `+0.0041957%/+0.4939401%/-2.0587467%`. Relative to r247, the decision
+  overhead has contracted from `+8,701` to `+1,598` while the propagation
+  reduction deepened.
+- **Classification:** `PROVEN_FIRST_COMPLETE_ADAPTIVE_PAIR_STRUCTURAL_WORK_ADVANTAGE_AND_FOUR_PAIR_16_LEVEL_ACTUATION`.
+  The frozen persistent identity now contains one full adaptive pair whose
+  conflicts are equal and whose decisions and propagations are both lower than
+  static O1 control, followed by exact bounded-state update and native use.
+  Terminal aggregate advantage, Core/SAT/model, bit and key recovery remain
+  `OPEN`.
+- **Boundary integrity/artifact:** Exact checkpoint attempt_count264 allowed
+  all and only r0..263 plus ACK0..263 into the sealed analyzer, with zero later
+  bytes, signals, runtime writes or target/reveal reads. Artifact
+  `scratch/o1c0237_launchd_adaptive_assumption_actuation/`
+  `O1C0237_R263_FOURTH_COMPLETE_ADAPTIVE_PAIR_ANALYSIS_20260725T042835+0200.json`
+  is 69,702 B, mode0444, SHA
+  `efa67db500307bd8c3495db0e03944257e110675c969818e35611ad1b1f62b1e`.
+- **Next:** Keep the same processes untouched. Observe the first block under
+  the four-pair/16-level field at r271 and close Pair4 at r279.

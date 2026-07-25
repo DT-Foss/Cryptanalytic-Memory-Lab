@@ -46,11 +46,21 @@ The first full block under that field is now sealed through r255. At identical
 structural score is `2.2535707680`, `+6.69765%` over static control
 `2.1121090804`; its canonical cost-contention label is due only to
 load-sensitive RW/K. Pair3's −score is frozen; the complementary phase and
-fourth carrier update remain pending through r263.
+fourth carrier update are now complete through r263. Pair3 candidate/control
+C/D/P is `65,546/85,077/7,357,129,434` versus
+`65,546/92,180/7,377,673,172`, an exact simultaneous reduction of
+`0/-7,103/-20,543,738` (`0%/-7.70558%/-0.27846%`). Exact contrast is
+`-6.3691022400%` (`-63,691 ppm`). Fixed decay plus fourth-phase superposition
+creates 16 exact nonzero carrier levels spanning `±47,205` through `±422,763`;
+native r264 consumes resulting SHA `7cdb6aa6…76b7`. Across adaptive r200..263,
+C/D/P is now `+11/+1,598/-622,024,104`
+(`+0.00420%/+0.49394%/-2.05875%`). This is the first complete adaptive pair
+with both structural work axes below the static control at equal conflicts;
+terminal endpoint benefit remains open.
 
 | Rank | Action | Decision unlocked |
 |---:|---|---|
-| 1 | Observe O1C-0237 read-only through fixed r263; append ordinary status0 receipts without capsules | Closes Pair3's exact complementary contrast, pair-level work and fourth bounded carrier transition |
+| 1 | Observe O1C-0237 read-only through fixed r271, then close Pair4 at r279; append ordinary status0 receipts without capsules | Tests the first block and full pair under the four-pair/16-level evidence field |
 | 2 | Score only complete predeclared 8-query blocks and 16-query complementary probe pairs; track exact contrast/carrier transitions and matched C/D/P against O1C-0213 | Exact-core/recovery first, otherwise causal adaptive-search geometry at identical budget |
 | 3 | Continue the frozen 19-pair ladder through r503, exploit r504..511 and natural terminal without another science arm | Lets receipt-derived O1 learning compound in one bounded resident state |
 

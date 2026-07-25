@@ -1,6 +1,6 @@
 # O1 Cryptanalytic Memory Lab — Current Status
 
-- **Last updated:** 2026-07-25T03:40:17+02:00 (`Europe/Berlin`)
+- **Last updated:** 2026-07-25T04:35:03+02:00 (`Europe/Berlin`)
 - **Current live arm — O1C-0237:** O1C-0236 proved exact pre-adaptive
   deterministic parity through completed r128, then its Codex-PTY parent was
   externally terminated before r129 completed. The orphaned native closed on a
@@ -92,14 +92,37 @@
   route remains `STRUCTURAL_GREEN_COST_CONTENDED` solely because load-sensitive
   RW/K fail; no threshold changed. Across adaptive r200..255, candidate minus
   control is `+11/+7,162/-595,554,035`
-  (`+0.00420%/+2.32022%/-1.96748%`). This is
+  (`+0.00480%/+2.60476%/-2.23857%`). This is
   `FIRST_THREE_PAIR_FIELD_DECISION_REDUCTION_NEAR_FLAT_PROPAGATION_TRADEOFF`,
   not yet the complete Pair3 or a terminal winner. ACK r255 durably publishes
   complementary full/query SHA `d4b7daa4…6f42` / `c2e73099…6d66` for r256;
   native observation is outside the r255 boundary. Immutable r255 analysis is
-  63,069 B / SHA `68002276…261b`. Observe read-only through fixed r263, then
-  continue the frozen ladder and Core/SAT/natural terminal. Never signal,
-  restart or mutate the live process.
+  63,069 B / SHA `68002276…261b`. Pair3 is now complete through r263. Across
+  r248..263, candidate/control C/D/P is
+  `65,546/85,077/7,357,129,434` versus
+  `65,546/92,180/7,377,673,172`: exact delta
+  `0/-7,103/-20,543,738`, or `0%/-7.70558%/-0.27846%`. This is the first
+  complete adaptive pair with simultaneous decision and propagation reduction
+  at identical conflicts. The complementary r256..263 block alone is
+  `0/-5,564/-26,470,069` (`0%/-11.45728%/-0.73334%`) and has structural score
+  `2.1143313412`, `+7.80192%` over control. Exact −/+ reward scores
+  `249698205607680/2647927973` and `15305847354/184393` yield contrast
+  `-306323325971794711/4809521254763420649`
+  (`-6.3691022400%`, `-63,691 ppm`). Fixed decay and fourth-phase superposition
+  expand the bounded field to 16 exact nonzero levels spanning
+  `±47,205` through `±422,763`; all 238 carriers remain nonzero. ACK r263
+  publishes full/query SHA `7cdb6aa6…76b7` / `ec2e12d0…09f4`; native r264
+  reports selector `updated`, generation1962 and exactly that SHA in
+  `solver.assume()`. Across adaptive r200..263, candidate minus control is
+  `+11/+1,598/-622,024,104`
+  (`+0.00420%/+0.49394%/-2.05875%`): the decision overhead has nearly
+  collapsed while the propagation reduction deepened. This is
+  `PROVEN_FIRST_COMPLETE_ADAPTIVE_PAIR_STRUCTURAL_WORK_ADVANTAGE_AND_FOUR_PAIR_16_LEVEL_ACTUATION`;
+  terminal aggregate advantage, Core/SAT/model, bit and key recovery remain
+  `OPEN`. Immutable r263 analysis is 69,702 B / SHA `efa67db5…2b1e`.
+  Observe read-only through fixed r271, close Pair4 at r279, then continue the
+  frozen ladder and Core/SAT/natural terminal. Never signal, restart or mutate
+  the live process.
 - **Current O1C-0213 terminal state (supersedes every later `LIVE/OPEN`
   sentence below):** O1C-0213 completed naturally at r511 with exact
   512-query/receipt/ACK/checkpoint/result parity and terminal classification
