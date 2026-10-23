@@ -9,7 +9,7 @@
   `https://github.com/DT-Foss/Cryptanalytic-Memory-Lab`
 - **Initial disclosure tag:** `v0.1.0-prior-art`
 - **Living exact-search continuation tag:** `v0.2.0`
-- **License:** Apache-2.0, with the third-party notice in `NOTICE`
+- **License:** PolyForm Noncommercial 1.0.0, with the third-party notice in `NOTICE`
 
 This repository is intentionally disclosed as enabling prior art. The tagged
 source tree, complete experiment capsules, result files, configuration files,

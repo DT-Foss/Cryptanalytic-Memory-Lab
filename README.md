@@ -793,7 +793,7 @@ continual fast/slow learning design is in
 ## Public disclosure and claim boundary
 
 This repository is the defensive publication of the `cryptO1` research line
-under Apache-2.0. It publishes source, frozen configurations, exact positive
+under the PolyForm Noncommercial License 1.0.0. It publishes source, frozen configurations, exact positive
 and negative results, immutable boundary artifacts and the claim ledger. Git
 history is part of the prior-art record.
 
@@ -1998,6 +1998,6 @@ runs/                    immutable timestamped capsules (ignored by Git, never o
 scratch/                 native engines, attempt-local policies and frozen boundary artifacts
 ```
 
-The design is derived from the Apache-2.0 O1 and O1-O projects. No source from
+The design is derived from the O1 and O1-O projects. No source from
 their offensive modules is executed or imported here; only the domain-agnostic
 bounded-state, typed-composition, verification and failure-memory ideas are used.

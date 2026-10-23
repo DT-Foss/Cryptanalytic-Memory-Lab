@@ -9,7 +9,7 @@ authors:
     given-names: "David Tom"
 repository-code: "https://github.com/DT-Foss/Cryptanalytic-Memory-Lab"
 url: "https://github.com/DT-Foss/Cryptanalytic-Memory-Lab"
-license: Apache-2.0
+license: PolyForm-Noncommercial-1.0.0
 abstract: >-
   A reproducible fixed-coordinate O1 policy/evidence architecture around
   resident exact search over standard full-round ChaCha20.

@@ -2,7 +2,7 @@ Cryptanalytic Memory Lab (cryptO1)
 Copyright 2026 David Tom Foss
 
 This product contains original bounded-state cryptanalytic research software
-and experimental records licensed under Apache-2.0.
+and experimental records licensed under the PolyForm Noncommercial License 1.0.0.
 
 Native experiments integrate with the public CaDiCaL API. CaDiCaL itself is
 not vendored in this repository; consult its upstream distribution for its
